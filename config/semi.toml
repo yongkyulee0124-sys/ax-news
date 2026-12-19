@@ -1,0 +1,167 @@
+# 반도체 데일리 앱 설정. 출처를 더하거나 빼려면 [[section.source]] 블록을 고치면 됩니다.
+# must_match: 제목·요약이 이 정규식에 맞는 항목만 남김 (대소문자 무시)
+
+[app]
+id = "semi"
+title = "반도체 데일리"
+subtitle = "계측·검사 중심의 반도체 산업 뉴스, 논문, 특허"
+accent = "#2563eb"
+# 모든 항목에서 빼는 패턴 (시장조사 광고성 글, 주가 페이지 등)
+exclude = 'QYResearch|IndexBox|market size|market (to|by) 20\d\d|\bCAGR\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\)|\bstock\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St'
+
+# 관심 태그: 맞는 항목에 배지가 붙고 '오늘의 핵심'에 먼저 올라옵니다. focus=true 인 태그가 핵심 기준입니다.
+[[tag]]
+name = "CD-SEM"
+pattern = 'cd-?sem|critical dimension|\bCD (metrology|measurement)'
+focus = true
+[[tag]]
+name = "오버레이"
+pattern = 'overlay|오버레이'
+focus = true
+[[tag]]
+name = "결함검사"
+pattern = 'defect (inspection|detection|review)|wafer inspection|결함 ?검사|패턴 ?검사|검사 ?장비'
+focus = true
+[[tag]]
+name = "다크필드"
+pattern = 'dark[- ]?field|암시야|laser scattering|surface scan'
+focus = true
+[[tag]]
+name = "광학계측"
+pattern = 'scatterometr|ellipsometr|optical (critical dimension|metrology)|\bOCD\b|광학 ?계측'
+focus = true
+[[tag]]
+name = "계측·검사장비"
+pattern = '(metrology|inspection) (tool|equipment|system|market)|계측 ?장비|검사 ?장비|process control'
+focus = true
+[[tag]]
+name = "가상계측"
+pattern = 'virtual metrology|가상 ?계측'
+focus = true
+[[tag]]
+name = "E-beam"
+pattern = 'e-?beam|electron beam|\bSEM\b|multi-?beam'
+[[tag]]
+name = "X-ray"
+pattern = 'x-ray (metrology|inspection)|\bCD-?SAXS\b|\bXRF\b'
+[[tag]]
+name = "EUV·리소"
+pattern = '\bEUV\b|high-?NA|lithograph|리소그래피|노광'
+[[tag]]
+name = "HBM·패키징"
+pattern = '\bHBM\b|advanced packaging|hybrid bonding|CoWoS|패키징|하이브리드 본딩'
+[[tag]]
+name = "장비사"
+pattern = '\bKLA\b|ASML|Applied Materials|어플라이드|Lam Research|램리서치|Onto Innovation|Nova (Ltd|Measuring)|Hitachi High-Tech|히타치|Camtek|Park Systems|파크시스템스|넥스틴|오로스테크|Zeiss|Thermo Fisher'
+[[tag]]
+name = "AI·ML"
+pattern = 'machine learning|deep learning|neural network|\bLLM\b|large language model|generative AI|\bAI\b|인공지능|머신러닝|딥러닝'
+
+# ------------------------------------------------------------------ 섹션
+[[section]]
+id = "metrology"
+title = "계측·검사 뉴스"
+lookback_days = 7
+max_items = 25
+  [[section.source]]
+  type = "gnews"
+  lang = "en"
+  when = "7d"
+  query = '(semiconductor OR wafer) (metrology OR "wafer inspection" OR "CD-SEM" OR "overlay metrology" OR "defect inspection" OR "process control")'
+  must_match = 'metrolog|inspection|CD-?SEM|overlay|process control'
+  [[section.source]]
+  type = "gnews"
+  lang = "en"
+  when = "7d"
+  query = 'KLA OR "Onto Innovation" OR "Nova Ltd" OR "Hitachi High-Tech" OR Camtek semiconductor'
+  must_match = '\bKLA\b|Onto Innovation|\bNova\b|Hitachi High-Tech|Camtek'
+  [[section.source]]
+  type = "gnews"
+  lang = "ko"
+  when = "7d"
+  query = '반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)'
+  must_match = '계측|검사|오버레이|KLA|넥스틴|오로스|파크시스템스'
+
+[[section]]
+id = "industry"
+title = "산업 뉴스"
+lookback_days = 2
+max_items = 40
+  [[section.source]]
+  type = "rss"
+  name = "Semiconductor Engineering"
+  url = "https://semiengineering.com/feed/"
+  [[section.source]]
+  type = "rss"
+  name = "SemiWiki"
+  url = "https://semiwiki.com/feed/"
+  # EE Times 피드는 GitHub 러너에서 계속 응답 시간 초과라 제외 (2026-12-14)
+  [[section.source]]
+  type = "rss"
+  name = "Tom's Hardware"
+  url = "https://www.tomshardware.com/feeds/tag/semiconductors"
+  [[section.source]]
+  type = "rss"
+  name = "Semiconductor Digest"
+  url = "https://www.semiconductor-digest.com/feed/"
+  [[section.source]]
+  type = "rss"
+  name = "Digitimes"
+  url = "https://www.digitimes.com/rss/daily.xml"
+  must_match = 'semiconductor|chip|wafer|foundry|TSMC|Samsung|Intel|memory|DRAM|NAND|HBM|EUV|\bfab'
+  match_title_only = true
+
+[[section]]
+id = "korea"
+title = "국내 뉴스"
+lookback_days = 2
+max_items = 30
+  [[section.source]]
+  type = "rss"
+  name = "THE ELEC"
+  url = "https://cdn.thelec.net/rss/gn_rss_allArticle.xml"
+  [[section.source]]
+  type = "gnews"
+  lang = "ko"
+  query = '반도체 (삼성전자 OR SK하이닉스 OR 파운드리 OR HBM OR 장비)'
+
+[[section]]
+id = "papers"
+title = "논문"
+lookback_days = 21
+max_items = 30
+  [[section.source]]
+  type = "arxiv"
+  max_results = 80
+  must_match = 'semiconductor (manufactur|fab|process|device|wafer)|wafer (inspection|metrology|defect|map)|lithograph|photomask|reticle|overlay (error|metrology)|critical dimension|CD-?SEM|scatterometr|ellipsometr|defect inspection|virtual metrology'
+  query = '(abs:metrology OR abs:"defect inspection" OR abs:"wafer inspection" OR abs:scatterometry OR abs:"critical dimension" OR abs:"overlay error" OR abs:"dark-field") AND (abs:wafer OR abs:lithography OR abs:photomask OR abs:reticle OR abs:"semiconductor manufacturing" OR abs:"semiconductor fabrication" OR abs:"semiconductor device" OR abs:"integrated circuit")'
+  [[section.source]]
+  type = "crossref"
+  days = 30
+  rows = 60
+  query = "semiconductor wafer metrology inspection overlay critical dimension"
+  must_match = '(wafer|semiconductor|lithograph|photomask|reticle|integrated circuit)[\s\S]*(metrolog|inspection|overlay|critical dimension|scatterometr|ellipsometr|defect)|(metrolog|inspection|overlay|critical dimension|scatterometr|ellipsometr|defect)[\s\S]*(wafer|semiconductor|lithograph|photomask|reticle)'
+
+[[section]]
+id = "ai_semi"
+title = "AI × 반도체"
+lookback_days = 21
+max_items = 20
+  [[section.source]]
+  type = "arxiv"
+  max_results = 50
+  query = '(abs:"large language model" OR abs:LLM OR abs:"deep learning" OR abs:"machine learning" OR abs:agent) AND (abs:wafer OR abs:lithography OR abs:photomask OR abs:"semiconductor manufacturing" OR abs:"semiconductor fabrication" OR abs:"chip design" OR abs:"integrated circuit" OR abs:"virtual metrology")'
+
+[[section]]
+id = "patents"
+title = "특허 (EPO, 키 설정 시)"
+lookback_days = 21
+max_items = 25
+  [[section.source]]
+  type = "epo"
+  days = 21
+  query = '(ti=metrology or ti=inspection or ti=overlay or ab="critical dimension" or ab="dark field") and (ab=wafer or ab=semiconductor) and ic=G01N'
+  [[section.source]]
+  type = "epo"
+  days = 21
+  query = '(ab=metrology or ab=inspection or ab=overlay) and (ab=wafer or ab=semiconductor) and (ic=H01L21 or ic=G03F7)'

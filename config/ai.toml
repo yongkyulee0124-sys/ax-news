@@ -1,0 +1,128 @@
+# AI 데일리 앱 설정
+
+[app]
+id = "ai"
+title = "AI 데일리"
+subtitle = "AI 최신 발표, 화제 논문, 오픈소스, 업무 자동화·에이전트 동향"
+accent = "#7c3aed"
+exclude = 'uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop'
+
+[[tag]]
+name = "에이전트"
+pattern = '\bagent|agentic|에이전트|computer use|tool use|\bMCP\b'
+focus = true
+[[tag]]
+name = "LLM"
+pattern = '\bLLM|language model|\bGPT|Claude|Gemini|Llama|Qwen|DeepSeek|GLM|Kimi|언어 ?모델'
+focus = true
+[[tag]]
+name = "문서·업무자동화"
+pattern = 'document|spreadsheet|slides?|PowerPoint|Excel|office|workflow|automation|RAG|retrieval|업무 ?자동화|문서'
+focus = true
+[[tag]]
+name = "멀티모달"
+pattern = 'vision|multimodal|image|video|VLM|멀티모달'
+[[tag]]
+name = "제조·산업"
+pattern = 'manufactur|industrial|semiconductor|factory|inspection|제조|반도체|공정'
+focus = true
+[[tag]]
+name = "오픈모델"
+pattern = 'open[- ]?(source|weight)|오픈소스|hugging ?face'
+
+[[section]]
+id = "releases"
+title = "주요 발표"
+lookback_days = 3
+max_items = 30
+  [[section.source]]
+  type = "rss"
+  name = "OpenAI"
+  url = "https://openai.com/news/rss.xml"
+  [[section.source]]
+  type = "rss"
+  name = "Google AI"
+  url = "https://blog.google/technology/ai/rss/"
+  [[section.source]]
+  type = "rss"
+  name = "Google DeepMind"
+  url = "https://deepmind.google/blog/rss.xml"
+  [[section.source]]
+  type = "rss"
+  name = "Hugging Face"
+  url = "https://huggingface.co/blog/feed.xml"
+  [[section.source]]
+  type = "rss"
+  name = "NVIDIA"
+  url = "https://blogs.nvidia.com/feed/"
+  must_match = '\bAI\b|model|agent|LLM|inference|GPU'
+  [[section.source]]
+  type = "rss"
+  name = "Simon Willison"
+  url = "https://simonwillison.net/atom/everything/"
+  [[section.source]]
+  type = "gnews"
+  lang = "en"
+  query = 'Anthropic Claude OR "Meta AI" OR "Mistral AI" OR DeepSeek OR Qwen announces model'
+
+[[section]]
+id = "papers"
+title = "화제 논문"
+lookback_days = 4
+max_items = 20
+sort = "upvotes"
+  [[section.source]]
+  type = "hf_daily"
+  limit = 60
+
+[[section]]
+id = "agents"
+title = "에이전트·업무자동화 논문"
+lookback_days = 4
+max_items = 20
+  [[section.source]]
+  type = "arxiv"
+  max_results = 60
+  query = '(cat:cs.CL OR cat:cs.AI OR cat:cs.LG) AND (abs:"LLM agent" OR abs:"agentic" OR abs:"computer use" OR abs:"tool use" OR abs:"document understanding" OR abs:"slide generation" OR abs:"spreadsheet")'
+
+[[section]]
+id = "community"
+title = "커뮤니티 화제"
+lookback_days = 2
+max_items = 15
+sort = "points"
+  [[section.source]]
+  type = "hackernews"
+  days = 2
+  min_points = 150
+  query = ""
+  must_match = '\bAI\b|LLM|GPT|Claude|Gemini|Llama|model|agent|OpenAI|Anthropic|DeepSeek|Qwen|neural|inference|transformer'
+
+[[section]]
+id = "oss"
+title = "새 오픈소스"
+lookback_days = 7
+max_items = 15
+sort = "stars"
+  [[section.source]]
+  type = "github"
+  days = 7
+  query = "topic:llm stars:>200"
+  [[section.source]]
+  type = "github"
+  days = 7
+  query = "topic:ai-agents stars:>200"
+  [[section.source]]
+  type = "github"
+  days = 7
+  query = "topic:mcp stars:>200"
+
+[[section]]
+id = "korea"
+title = "국내 AI 뉴스"
+lookback_days = 2
+max_items = 25
+  [[section.source]]
+  type = "gnews"
+  lang = "ko"
+  query = '(생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR 도입 OR 출시)'

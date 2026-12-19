@@ -1,0 +1,50 @@
+# AX 뉴스 (AI · 반도체 데일리·위클리)
+
+매일 아침 공개 출처에서 **AI 최신 동향**과 **반도체(계측·검사 중심) 뉴스·논문·특허**를 모아
+정적 웹페이지와 JSON으로 만드는 저장소입니다. 한 주 단위로 묶은 주간 페이지도 함께 만듭니다.
+
+- 공개 출처의 제목·요약·원문 링크만 담습니다. 원문 내용과 저작권은 각 출처에 있습니다.
+- 외부 패키지 없음 (Python 3.11+ 표준 라이브러리만), 외부 CDN·폰트 없음
+
+## 페이지
+
+GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
+
+| 경로 | 내용 |
+|---|---|
+| `/` | 두 앱 허브 (앱별 오늘의 핵심 5개, 주간 묶음 링크) |
+| `/ai/`, `/semi/` | 오늘 데이터. `?embed=1` 을 붙이면 머리말·하단이 빠진 iframe용 화면 |
+| `/weekly/ai/`, `/weekly/semi/` | 최신 주(월~일) 묶음. 주차 선택, 검색, 태그 필터 |
+| `/summary.json` | 위젯용 요약 (앱별 건수, 핵심 항목) |
+| `/ai/latest.json`, `/semi/latest.json` | 그날 전체 데이터 |
+| `/ai/archive/`, `/weekly/ai/weeks.json` | 날짜별·주차별 기록 |
+
+## 자동 실행
+
+`.github/workflows/daily.yml` 이 매일 아침 05:17·06:17·07:47 KST에 수집 → 주간 페이지 갱신 → `docs/` 커밋을 합니다.
+(GitHub 예약 실행은 몇 시간 늦게 시작될 때가 있습니다.)
+Pages는 **Settings → Pages → Deploy from a branch → `main` / `/docs`** 로 켜 두면 커밋마다 자동 배포됩니다.
+
+### 선택 기능 (Settings → Secrets and variables → Actions)
+
+- 특허: `EPO_OPS_KEY`, `EPO_OPS_SECRET` — https://developers.epo.org 무료 키
+- 한국어 요약: `SUMMARY_API_BASE`, `SUMMARY_API_KEY`, `SUMMARY_MODEL` — OpenAI 호환 `/chat/completions` 엔드포인트
+
+## 출처와 설정
+
+출처·검색어·관심 태그는 `config/ai.toml`, `config/semi.toml` 에서 고칩니다. 출처 하나가 실패해도 나머지는 계속 수집되고,
+페이지 하단 **출처 상태**에 성공·실패가 표시됩니다.
+
+## 로컬 실행
+
+```bash
+python -m collector.build            # 데일리 → docs/
+python -m collector.weekly           # 주간 묶음 → docs/weekly/
+python -m tests.offline_run /tmp/out # 네트워크 없이 화면만 확인
+```
+
+## 다른 페이지에 붙이기
+
+- 링크: `https://yongkyulee0124-sys.github.io/ax-news/weekly/ai/`
+- iframe: `<iframe src="https://yongkyulee0124-sys.github.io/ax-news/semi/?embed=1" style="width:100%;height:800px;border:0"></iframe>`
+- 위젯: `summary.json` 을 읽어 앱별 새 항목 수와 핵심 항목 표시

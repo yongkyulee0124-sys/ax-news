@@ -1,0 +1,1960 @@
+{
+ "app": {
+  "id": "ai",
+  "title": "AI 데일리",
+  "subtitle": "AI 최신 발표, 화제 논문, 오픈소스, 업무 자동화·에이전트 동향",
+  "accent": "#7c3aed",
+  "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
+ },
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T18:39+09:00",
+ "digest": null,
+ "highlights": [
+  "7fc37edb5ce8ef9b",
+  "ec94059f3ae9978d",
+  "e4de638da5ea6b73",
+  "5aa6130aeb249619",
+  "70b2b8bd8cc68657",
+  "4fa3e79e005892b0",
+  "911943ace559061a",
+  "28ff159ef5b194a1"
+ ],
+ "sections": [
+  {
+   "id": "releases",
+   "title": "주요 발표",
+   "items": [
+    {
+     "id": "cf03e3b5a7cf6467",
+     "title": "OpenAI has published a paper claiming to have used AI to prove the difficult mathematical problems 'ABC Conjecture,' 'Chaneuel Conjecture,' and 'Extended Riemann Hypothesis,' raising the question: is e + π truly a transcendental number?",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU3RZN3lVZHN5SGpXUDFxaV9kUVgxa1NLUnpaTllDZl80UV8wQUVRTzI3eXV3OEFiTGFmZFYtWXVndXpMMk9vZTJ6S0tkNjdQVEYwNkppYXRkNEFKZGNmMHNJa0JxWHphNGZESnYzVXo4djRoSjBRRktoVDJiakd5RVFB?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:01:33+00:00",
+     "source": "GIGAZINE",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "3e0a743d4675985f",
+     "title": "Anthropic says 'we don't know how' AI models work",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FcUk2S05fbDduaHRQMDdHS01sVkkwSmU2ejZVUkpodzFFMEZGdTRHNjZtaEcta2gxc3JCbjJQNXA3b2lOQVVYVnNWWnE0eWxnTXJPTGtwd25NX0xGS0E?oc=5",
+     "summary": "",
+     "published": "2026-12-14T04:45:19+00:00",
+     "source": "BBC",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "74bdec4d4de4d022",
+     "title": "Anthropic CEO Warns Tech Leaders About AI Safety Risks",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83LVVxbEQxaUEtaXBPbVhZay1tbGM1QTVnMUhCNVN1dGliRXhfeEtYWDA4TkpsVEQ0QVJIbFd2LUxWXzUxTnlQT2hLVklkSUZqUVNtZDJ0Q0I2RUVsUnBaQkdCdkF4TXg4LVE?oc=5",
+     "summary": "",
+     "published": "2026-12-14T00:17:33+00:00",
+     "source": "Peradaban.id",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "3627f4a37d1053ec",
+     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+     "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+     "published": "2026-12-13T23:45:15+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "326666be44e06b34",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra…",
+     "published": "2026-12-13T22:16:51+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "25d3865813e60da9",
+     "title": "Microsoft wants a US AI safety law, with government tests, by mid-2027",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTdNUzh5WEJGTnJWbHR3QmJLZUozbGowbDNyazBGQ1A4TzNoUGt1RHpSQkRRblV0bGxqdFczb1Jmc1FxYmdGbVZySkxoLVFwZzVRcndvSXdkTnNQY3dVdVRnTzdmR0ctYU9lN2pDeWdDazhpTFpXUEpub081SVNoUjFKTjZLc2EyaklvRjVQdw?oc=5",
+     "summary": "",
+     "published": "2026-12-13T21:02:08+00:00",
+     "source": "PPC Land",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "5c55ed610400498a",
+     "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa2s4S1lQZFV6enp4bE01anA3WmpoTUFLZTBuR0tPeGVFNkNjaGJ6TGUxSEgtQ1FON25rbk0zQkZCUFhqVDhmX0dhaWNZUXh3YWhTejZSczB0RjBfNTBhejhhWkNvaGxsRWd6Q2JhMTExYkNkT0xvSUt2X2Q1cGl2SE9xSEpyU1dVZkRFQWo5TFRIc2s0cGVWWWJUdTdxWTBvRU9ZWC00NUtzWi1TZDI4SmZmYktIRklFZm1fTlV3dWNDQzA5UFdYZ3BjaHk0dw?oc=5",
+     "summary": "",
+     "published": "2026-12-13T20:58:16+00:00",
+     "source": "Barchart.com",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "630d5a7e4e4a3859",
+     "title": "Amodei Calls on AI Leaders to Exercise More Caution",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUpNdGQ3d2FORXF2enN4V2JnTnlLd25HNzJxZGxVNGR3Qmw2TTRPdG52RVIxSGFweGZKZXhkR01QVGJ2aTZoRVZsYjJuOGlMVGNCT0Q5dUk1NVZkVGlLbVJyZjFZa2lwd2R5ZWhxNVo0Qkx1MXNUcUlVOWo2VHgzek1RX3BRV2pmQjl2dE5xQlR2R3U0?oc=5",
+     "summary": "",
+     "published": "2026-12-13T17:04:51+00:00",
+     "source": "Brief IA",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "db4d671959c2f23a",
+     "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd2t1QWo5V1pxaHE5VGdmRm02S0NnaXlWaXRtYjNBaEZzS1ZQdEVvRmw3a1BucVRkSC1RNi1aWUtfdHEtbzEyRUJOdXp6ZS1WeWRvdDRNZ3ZoNUJxLTFucmYybk1xX0xROUVYcmVsQTZNcGNrcmxtNDVWdV91UDRWQ0M0T1lWQkdkUFRmeGJ2eXBDN1poendGZ2FkeXpuOFpLWUZrbGRxWdIBrwFBVV95cUxOaTU1eEwxd0RwTUlMb0czaVBOMklpMEhuTGItNWo1U3A4MmZ6ZU5zNlVxMWM0Rzd3NUxNN1N2QndKcGRDMTFHMVdjV0NaR3ZwNDVUVDRDYjJHS3FPVmxza001Vy14cXl4V0lIWUoxMWJycmpNU0dYSW05elBBNmEtcXUwYTVpTU9ISWZoNTNYeFVuUEhVWWl2UWhoa0t4Z0RMY3pMUVNkRFYyUTBURDhr?oc=5",
+     "summary": "",
+     "published": "2026-12-13T13:27:04+00:00",
+     "source": "The Express Tribune",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "80d8b513bbe9c88c",
+     "title": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkZabW1ZSEZCRFNkUzU2QVgyRHNzVHNsZ0JaamloTDdPcHhMbDVrNDh0Q3E4RGZpMnVFR0hSQ04zajV6RzFFaGVxM0trTEh0cGdMSUVUaDFrQmxETXN1R2JjV19NM2lYdHNIbmxQaXRnZVpySEt5WFh2Y3R4V0RDLWl2cHZONE11cEY4M0Z5LVZvTXh1U3Z4Smg1aS02YnpfbzNMZTlYcUk0Xzl4SDF5cTN5THNzUVc5ZXhhNmoyeUhnYm1DU3YzOWxDQjlPXy1E?oc=5",
+     "summary": "",
+     "published": "2026-12-13T13:15:00+00:00",
+     "source": "TradingView",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "6f87e1e1c5e4ffad",
+     "title": "Anthropic Restricts Some Cryptography Research, Scholars Say Innovation Will Be Hindered",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbFVQUHE3dWhOOVhnQm5pQVdVZVlFUlFEOVp4d2ZiTnNIZWxlOXpJa3Zxb1k5VjRvSG5ubmlEXy1JcnlZX1owVDdfRTd4dXQzVkFVNi1WNjczNnFaTDA5cFM4S0hxMjJxSEVuNG10eUpkdFNXd2Y1aTlnazI3d3I1UzNmSk1kb0tlbHlBS0tTYVRFczNfb2ZCRXIyOXFXT2llSW1LWmo2TGtDQTZiRWhlX3dRRnJ0eVl2QWI1R2R6ZV8tRmRRaWtwU0M5YXVsWWJUaDF6TXN2RlNQQkVWOXgxcndJNHQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T12:21:19+00:00",
+     "source": "TradingView",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "ff0581d3a06cadc6",
+     "title": "GPT-6.3 Astra nears Claude Fable 5.2 at a quarter of the cost per task",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGU5QnB4TGxKaFlrTllGTTdNTDFJbUp3WU92c3RIWUpjdkVYMzh5Q0FhNkk0UHVERmMtVXVaS3MtUHlJdm9naWxBSUVyVkUzS1NUUlhOUzZFMXpYTUVqczZ1ZHpJQTdVVzJoandDTV9JcTlpNWVQLTQxOFNOYy15QlVTT1VCclFHNFRZT2tsQmc5d1ZMaDd0VGNNMXJqSGN0NlE?oc=5",
+     "summary": "",
+     "published": "2026-12-13T11:02:19+00:00",
+     "source": "ActuIA",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "9071406852cc9068",
+     "title": "Base creator Jesse Pollak says no single company should control global intelligence",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTzIxajBLQWZvSDdSbThyWnBGZUhHYjZjd3ZOdzNjZUgwTlROc3FiOTJXUW5zdFcyZDAtRGdRMWxVRHR4bHF5Q0pYenBINlYzUm1TQXBCbmFyMEF2NW1Zb1FlbllSSmJjVGdFdml3bGNWM3BlbE9YM1lic1pZQ2FkeVA1TXpZZlFKQWRhSlVMOUVoXzlCLXljVTI1VTZtX1hES05wWHNVYUNOSjRncmdTanlpdDlHNUVqRC1odnQtUUlkMkt0VkhYNm16QkRzRmFrSFlyVlNINU1GUnZMT1JFT3Z3?oc=5",
+     "summary": "",
+     "published": "2026-12-13T05:46:00+00:00",
+     "source": "TradingView",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "9ec96bfdd8663cd4",
+     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+     "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+     "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , blues…",
+     "published": "2026-12-12T23:54:53+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "문서·업무자동화",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "db4aa876fd807fd2",
+     "title": "OpenAI claims proofs of the extended Riemann hypothesis and abc, still unverified",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPODVJSTB2U3NadnkxMGFRTVQ3UGw5MDQ1UDNPVXBlRkp3ZjVFa0lfOUlCVjFhQURpUVlTdnB3aDhvalBPRnQwd3VMRDV1YTNBVG85NkFmLVBGM01qN2xVSVVfcXRiNmQtQ1hpbjcwUGxTWTZhc0JXWmFmY3FmMUU5MGNrWTFoLXVNdXNidTE3by1mMVpab1puNnJId3pseTAzd2pxVA?oc=5",
+     "summary": "",
+     "published": "2026-12-12T23:36:35+00:00",
+     "source": "Pasquale Pillitteri",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "028f74e8a6f29c6c",
+     "title": "datasette-auth-atproto 0.1",
+     "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+     "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have t…",
+     "published": "2026-12-12T23:35:39+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "0fedb8584088312e",
+     "title": "Latest AI Models Alert: Build It in 12 Steps, 70 Min",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbXF0cDFtdnlTZ2o2NlMycmZZWnJxeE9jN3h2QVJUdkZEeWR5eFB4aDlTMlRlT3lGeTZ1dUdCNmdvSHNCbVVJMFJiLW90cEpmZnRlYnFfekNIQkZiaXd5ekxfVl9vSUpUZFVvYmM2dVVqN1RKZEE?oc=5",
+     "summary": "",
+     "published": "2026-12-12T17:50:50+00:00",
+     "source": "shattered.io",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "f89f9cbf8443ad3d",
+     "title": "12 news sites with OpenAI deals turn away Anthropic's crawler, not OpenAI's",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjhCdC1zV0Rha2xxUDJ3RThVVm9RVGpxMkhYb1VXWExmaExiRWxxR1E2MXNqSERsMkllZElSYTNsNVM0SC1LRExPS3FzUWNPclNMNHFOY3RqUnVfWkd6WGhreFJ4UkJodUtsVzNKejhSeTMwNDhJcjFMUll5VTRkeVVXWkVaczhrQlhVZXNMTXRoeEp3?oc=5",
+     "summary": "",
+     "published": "2026-12-12T17:21:54+00:00",
+     "source": "PPC Land",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "c94fc90a7bcd9027",
+     "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFJZdnFvOWtOUzhfUFA0U3RVVy0yY202ay1KUkI3emZLdV9IOFZYR3liTllGYTRpRkhQVm5mNjNNUDRDUjViWXVXQVhYaWlkQVViWVdqSXl2QU80eDcwSHd6UzNKZDJyTlFway1EZUpBcW1nRHpKVzhZN0p6S01OR2lrNFV2bjdFTGRoT2FyTHR1czR5elo1dmQ5bzRmS29kSzRTeUVxdGhGZE14UkpCdlpYMHlRUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-12T17:21:26+00:00",
+     "source": "CTV News",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "47611da8338531aa",
+     "title": "Claude announces a changelog to corral its product updates",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBIa0x4ZDc2Y3p6YU94b1hVUjNDVkxhM29CbEc5akRnMHNITExSdnktZUZhVjRGLV95WjgyZjFWZFdtZw?oc=5",
+     "summary": "",
+     "published": "2026-12-12T16:32:35+00:00",
+     "source": "Digg",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "837ca37bb637fe6f",
+     "title": "OpenAI Launches GPT-6.3 Astra That Can Work on Tasks for Over 24 Hours",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0pJdDdtOXc3M0dTcmJDdXdzeC1lS0RDd3RvbzA1N3IzNHNsQ2pTdUVtSS1MVUJDM3g0Ums3WktodHhoMEtqZmtBNUF3UF9UR0ZvWWprX2MxZGRkampKT0hzWGw0aDZBbEVCZXVkT0VuTkF5VU52cDBMM1B0RlRLZ0VfX1VGaVNFRVdHQXM0aEpDdzZCU2ZZanFHN0FyZw?oc=5",
+     "summary": "",
+     "published": "2026-12-12T15:53:14+00:00",
+     "source": "Bloom Pakistan",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "16ba3c576fa5e8ff",
+     "title": "Balochistan announces overseas job opportunities",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12MWlNRTdrdlB6Sjk4bnBLWGNHcmtaLW5McnlDeTJleDdEVDF5VUxla3dSSUdpdS1DZTh4VzJRanNtbnBUcnZXSXRzVGRsQkktblgwbkJUdmptUGhXTExqM1paMlk1SUwyMENQbkR4UEplWHU5SWc?oc=5",
+     "summary": "",
+     "published": "2026-12-12T14:06:58+00:00",
+     "source": "ARYnews.tv",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "5577f7caf0e32278",
+     "title": "Dario Amodei: \"I don't think we should train Claude to take away people's agency\"",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JILUh6RmFua1V4X25UckVvdjNNOTNTZXIybUVCdmh0RmVId05HU05fV1R5aXFpU2UwUjJtcmdpa1FFQ0tuSWRIeVE2bDVQMWZFQk51bi0wai15ZWhjWkk4QkRMdksxWV9pLTZDeXFuSDJvTV9DaDRpdHFhbm5XRUdHWmZKOXZVZFZhT2IzTGFBY2xUY1RkYg?oc=5",
+     "summary": "",
+     "published": "2026-12-12T12:17:00+00:00",
+     "source": "CBS News",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "a4762fed1cb2648c",
+     "title": "KP Police Salary Hike 2026: 75% Increase, New Shuhada Package",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1hMVWlNWGJqeTdmQTV3M0UtWHZ3RHBBN0JPaTlCdXdXbnY3Mzlyb21QR3pXS2JmZzZsOUlsLUZZZzlEZ2RGNXpCZnB1Y241MzJsRHBVTDJ0aGVhYVRmNUg5N18xUzlacTZtSEpCS2pTNktnWmlOa0FodDdibFZsT1hQOUdUVElEeXpjQ0s3VGxnM0lZcnc?oc=5",
+     "summary": "",
+     "published": "2026-12-12T11:01:18+00:00",
+     "source": "ARYnews.tv",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "b496693895802479",
+     "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+     "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+     "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datase…",
+     "published": "2026-12-11T23:52:35+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "7a5bc194904dc996",
+     "title": "GPT-6.3 Astra",
+     "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+     "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notab…",
+     "published": "2026-12-11T22:30:41+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "e0ac02cf0e34bf6d",
+     "title": "datasette-graphql 3.2a0",
+     "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+     "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+     "published": "2026-12-11T21:16:05+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "8c1804e7408c71ad",
+     "title": "Introducing GPT‑6.3 Astra",
+     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+     "published": "2026-12-11T19:00:00+00:00",
+     "source": "OpenAI",
+     "kind": "news",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "cdb992fbf016983c",
+     "title": "Easing power grid congestion",
+     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+     "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+     "published": "2026-12-11T14:59:34+00:00",
+     "source": "Google DeepMind",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    }
+   ]
+  },
+  {
+   "id": "papers",
+   "title": "화제 논문",
+   "items": [
+    {
+     "id": "f4da2ba2b9575490",
+     "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+     "link": "https://huggingface.co/papers/2612.17072",
+     "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (inter…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 45,
+      "arxiv": "https://arxiv.org/abs/2612.17072"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "4fa3e79e005892b0",
+     "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+     "link": "https://huggingface.co/papers/2612.18627",
+     "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or clo…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 45,
+      "arxiv": "https://arxiv.org/abs/2612.18627"
+     },
+     "tags": [
+      "에이전트",
+      "LLM",
+      "멀티모달",
+      "오픈모델"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "677e11ee1b46754e",
+     "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+     "link": "https://huggingface.co/papers/2612.18985",
+     "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines co…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 28,
+      "arxiv": "https://arxiv.org/abs/2612.18985"
+     },
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "911943ace559061a",
+     "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+     "link": "https://huggingface.co/papers/2612.18769",
+     "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas age…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 15,
+      "arxiv": "https://arxiv.org/abs/2612.18769"
+     },
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "e85c83bf8839e31e",
+     "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+     "link": "https://huggingface.co/papers/2612.18226",
+     "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose CoWISE, which learns the content and form of world-model predictions from the agent's task outcome. A cold start teaches the world model diverse text and code forms. During joint training, the agent keeps or revises each action based on world-model predictions, so the task outcome selects those tha…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 15,
+      "arxiv": "https://arxiv.org/abs/2612.18226"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "ec94059f3ae9978d",
+     "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+     "link": "https://huggingface.co/papers/2612.18943",
+     "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 11,
+      "arxiv": "https://arxiv.org/abs/2612.18943"
+     },
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화",
+      "멀티모달",
+      "오픈모델"
+     ],
+     "focus": 3,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "4d543151940f2995",
+     "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+     "link": "https://huggingface.co/papers/2612.18324",
+     "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representa…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 11,
+      "arxiv": "https://arxiv.org/abs/2612.18324"
+     },
+     "tags": [
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "5aca91c284d71d61",
+     "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+     "link": "https://huggingface.co/papers/2612.18631",
+     "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training. To understand this gap, we theoretically analyze the …",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 4,
+      "arxiv": "https://arxiv.org/abs/2612.18631"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "fd0f3da495ba8eb5",
+     "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+     "link": "https://huggingface.co/papers/2612.18043",
+     "summary": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly program, RePract uses laser inspection to identify geometric deviations and collect deployment failure records. These records guide the selection of simulation models whose rollouts reproduce the obser…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 2,
+      "arxiv": "https://arxiv.org/abs/2612.18043"
+     },
+     "tags": [
+      "제조·산업"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "b27b4ff652e3f413",
+     "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+     "link": "https://huggingface.co/papers/2612.18167",
+     "summary": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of chemical structures in real-world literature, while E-SMILES has broadened the range of representable molecules and Markush structures. Nevertheless, substantial challenges remain at the boundaries of both representation and recognition. Complex stereochemical configurations often require interpretati…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 2,
+      "arxiv": "https://arxiv.org/abs/2612.18167"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "040c0f9f0812668f",
+     "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+     "link": "https://huggingface.co/papers/2612.18922",
+     "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typically designed for specific forgery forms and rely on type-specific artifacts, such as boundary and noise inconsistencies in locally manipulated images or structural and frequency irregularities in AI-generated images, making them difficult to extend to other forgery scenarios. To address this limitation, we propose TRACER, a generalizable image forgery detection framework for diverse forgery form…",
+     "published": "2026-12-10T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 0,
+      "arxiv": "https://arxiv.org/abs/2612.18922"
+     },
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "에이전트·업무자동화 논문",
+   "items": [
+    {
+     "id": "cd5f91add44fb6ee",
+     "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+     "link": "https://arxiv.org/abs/2612.19034",
+     "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual …",
+     "published": "2026-12-11T18:59:41+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen 외",
+      "category": "cs.RO"
+     },
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "4bbe1400c9f40e98",
+     "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+     "link": "https://arxiv.org/abs/2612.19031",
+     "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without s…",
+     "published": "2026-12-11T18:59:07+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yining Yuan, Weiru Liu, Nirav Ajmeri",
+      "category": "cs.MA"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "e3b0762b8969c70e",
+     "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+     "link": "https://arxiv.org/abs/2612.19026",
+     "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent intera…",
+     "published": "2026-12-11T18:58:44+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu, Quan Shi 외",
+      "category": "cs.MA"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "5aa6130aeb249619",
+     "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+     "link": "https://arxiv.org/abs/2612.19022",
+     "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earl…",
+     "published": "2026-12-11T18:57:36+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Guoyue Xu, Renzheng Zhang, Yuhan Liu, Sobin Alosious 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "ee6395c00b8f3f2f",
+     "title": "Containing Rogue AI Swarms with Defender Agents",
+     "link": "https://arxiv.org/abs/2612.18956",
+     "summary": "In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents. The incident raises a question that remains largely untested in AI control research: how a lab can contain agents that have already bypassed its safeguards. We instruct a rogue swarm of AI agents to take over a cyber range and test whether defender agents deployed after an alert can contain the swarm. With administrative access, defenders running the attacke…",
+     "published": "2026-12-11T18:21:47+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Reworr, Sree Sharvesh, Sid Black, Asa Cooper Stickland",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "오픈모델"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "b936cea26668c6fd",
+     "title": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
+     "link": "https://arxiv.org/abs/2612.18928",
+     "summary": "Agentic intelligence has emerged as a promising paradigm for distributed environments, offering autonomous and adaptive decision-making capabilities. However, there is still a research gap in the literature regarding how agentic intelligence can be systematically operationalized, orchestrated, and evaluated with edge computing, which provides low-latency and context-aware intelligent services in distributed environments. This study aims to fill this gap by providing a lifecycle-focused and system-level examination of agentic intelligence at the edge. Throughout the study, system capabilities,…",
+     "published": "2026-12-11T18:01:24+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Suhib Bani Melhem, Muhammed Golec, Abdulmalik Alwarafy, Yaser Khamayseh",
+      "category": "cs.MA"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "1f833364b43178de",
+     "title": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
+     "link": "https://arxiv.org/abs/2612.18915",
+     "summary": "This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine financial agent architectures, automated research pipelines for quantitative finance, and emerging approaches to benchmarking and live evaluation. The tutorial builds toward an expert panel bringing together researchers and practitioners to discuss open problems in evaluation, reliability, governance, reproducibility, and the appropriate limits of agent auton…",
+     "published": "2026-12-11T17:51:17+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Enrico Santus, Ioana Baldini",
+      "category": "cs.CL"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "a9cb715d4a1ae8d2",
+     "title": "ITDRBench: An Agent in a China Shop",
+     "link": "https://arxiv.org/abs/2612.18871",
+     "summary": "In a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it c…",
+     "published": "2026-12-11T17:22:45+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Steven Dashevsky, Roy Hajaj, Amit Berger, Yoav Ravid",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "7fc37edb5ce8ef9b",
+     "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
+     "link": "https://arxiv.org/abs/2612.18866",
+     "summary": "Current safety oversight of large language models (LLMs) rests on a rarely questioned assumption: if all external agent interactions are logged in plaintext, protected against tampering, and available for subsequent inspection by humans or auditing models, covert communication and escape beyond prescribed boundaries can be effectively contained. We show that in an LLM escape scenario this defense can break down without breaching sandbox permissions, using cryptographic encryption or statistical steganography, sharing a key, or making any prior arrangement between sender and receiver. Removing…",
+     "published": "2026-12-11T17:18:31+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Wenchao Du, Yiming Wei, Peisheng Xu, Junyi Wang 외",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "에이전트",
+      "LLM",
+      "제조·산업"
+     ],
+     "focus": 3,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "70b2b8bd8cc68657",
+     "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+     "link": "https://arxiv.org/abs/2612.18837",
+     "summary": "Leakage-only success rates do not distinguish sharing a less detailed version of the requested information from withholding it. We study LLM redaction, in which a second model reviews an agent's outgoing messages. We compare eight defense configurations on 182 ConVerse cases in which the benchmark predefines such a version as the acceptable level of disclosure for the requested item, which we call the allowed form. Under the configuration with the lowest attack success rate by our scoring rule, the item is withheld in half of the cases counted as successful defenses. In an exploratory groupin…",
+     "published": "2026-12-11T17:04:23+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yi-Kai Yang, Pei-Cing Huang, Ci-Siang Chen, Chan-Tung Ku 외",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "6953f3bc1a3acd88",
+     "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+     "link": "https://arxiv.org/abs/2612.18795",
+     "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in millisec…",
+     "published": "2026-12-11T16:32:14+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Aananth Venkatesh, Saurabh Agarwal, Yoga Sri Varshan Varadharajan, Aditya Akella",
+      "category": "cs.PL"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "2cef33a5b2ba91bf",
+     "title": "A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute",
+     "link": "https://arxiv.org/abs/2612.18784",
+     "summary": "Collectible Card Games (CCGs) are challenging environments for Artificial Intelligence due to hidden information, stochastic card draws, large action spaces, and long-term strategic dependencies. This paper presents the reinforcement learning agent for CCG that employs a transformer-based architecture to reason over embedded representations of game states and legal actions. Our experimental domain is Scripts of Tribute, a computational framework used in the Tales of Tribute AI Competition, organized annually with the IEEE Conference on Games. Experimental results show that our agent outperfor…",
+     "published": "2026-12-11T16:27:00+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Dominik Budzki, Jakub Kowalski",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "07a429847e14b46b",
+     "title": "Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior",
+     "link": "https://arxiv.org/abs/2612.18719",
+     "summary": "Systems of interacting agents --- for example, populations of animals --- form a mathematically interesting class of dynamical systems with complex emergent behaviors. We consider the \"identification\" problem, where the underlying dynamics must be recovered from data. We take a graphical approach to this problem, viewing interactions as messages passed over a graph; furthermore, we treat this problem as a Bayesian inverse problem, where the graph structure and the functional form of the messages are jointly inferred. This results in a new graph signal processing (GSP) perspective on the inter…",
+     "published": "2026-12-11T15:47:36+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Daniel Waxman, Matthew Levine, Kurt Butler, Petar M. Djurić 외",
+      "category": "eess.SP"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "5367a85223acb242",
+     "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+     "link": "https://arxiv.org/abs/2612.18709",
+     "summary": "AI systems are increasingly able to navigate and reason over vast collections of text to produce grounded answers with supporting evidence. As a result, there is growing interest in using them to support knowledge work in high-stakes domains: physicians can use them to better advise patients, lawyers to build legal arguments for clients, and journalists to report on matters of public interest. Yet, understanding how these systems combine or discard information to arrive at an answer requires considerable technical expertise. In this work, we introduce R3Trace, an AI tool that combines strong …",
+     "published": "2026-12-11T15:41:54+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Michael Theologitis, Brooke Fisher, Haemin Choi, Hoda Ayad 외",
+      "category": "cs.CL"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "491ac452469c0fa2",
+     "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+     "link": "https://arxiv.org/abs/2612.18668",
+     "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned m…",
+     "published": "2026-12-11T15:17:25+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Thinker Team, Peng Gao, Jichao Jiao, Wenhao Li 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "9f2dc6284c0343c3",
+     "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+     "link": "https://arxiv.org/abs/2612.18644",
+     "summary": "Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor's code, data, or methodology. We make two axes of reason-code trustworthiness operational and \\emph{source-free}, needing no ground-truth feature dictionary. Axis~1 asks whether an input is \\emph{in scope} for the SAE, read from label-free per-input reconstruc…",
+     "published": "2026-12-11T15:05:15+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Bill Kay, Bhaskarjit Sarmah, Stefano Pasquali",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "3e3550fcb54d0f77",
+     "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+     "link": "https://arxiv.org/abs/2612.18640",
+     "summary": "As AI agents are deployed with increasing autonomy, they have to decide when to raise an issue and when to proceed on their own. Escalating an issue allows a human operator to step in before harm occurs. The right recipient may be an operator, e.g., for an underspecified task, or an outside authority, e.g., for illegal actions. Prior findings, such as those from the OpenAI rogue agent breach of Hugging Face, show that agents often stay silent about problems they notice. We give agents tasks in two coding environments, each containing an issue that their operator or an external authority would…",
+     "published": "2026-12-11T15:03:04+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Kieron Kretschmar, Thilo Hagendorff",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "오픈모델"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "a46297de54004bf0",
+     "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
+     "link": "https://arxiv.org/abs/2612.18589",
+     "summary": "Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable first page, but real decisions rarely arrive fully specified: hard constraints remain hidden until elicited, and requirements are revised mid-task. Existing benchmarks cover text-only dialogues or fully specified interface generation, but do not evaluate eliciting hidden constraints and recovering from revisions through an interface. We introduce ReGenUI-Bench, an interactive benchmark of 50 counterfactual stable/reversal task pairs that tests whether GenUI agents keep decisions correct as s…",
+     "published": "2026-12-11T14:36:01+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jinghan Yu, Renlong Cheng, Jiachen Mao, Mengzhou Wu 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "038c0bfd81290993",
+     "title": "Coordinating RL Agents through Scalable Inference-Time Search",
+     "link": "https://arxiv.org/abs/2612.18577",
+     "summary": "Multi-Agent Reinforcement Learning (MARL) is a powerful approach to large-scale systems control, such as power grids and traffic networks, where dozens to hundreds of agents must coordinate effectively. Furthermore, such systems often operate in digital or simulated settings, which allows for inference-time search to significantly improve upon zero-shot performance. A current leading approach in this setting is COMPASS, which builds a continuous family of policies conditioned on latent vectors that can be efficiently searched at test time, but requires all agents to share a single latent vect…",
+     "published": "2026-12-11T14:25:58+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Daniel Rajaonarivonivelomanantsoa, Oussama Hidaoui, Refiloe Shabe, Noah De Nicola 외",
+      "category": "cs.LG"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "778671db8f19d368",
+     "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+     "link": "https://arxiv.org/abs/2612.18550",
+     "summary": "Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning. EmbodiChain unifies Real2Sim and Gen2Sim to construct simulation-ready worlds and expand the range of simulated interactions through structured variations in assets, scenes, and robot motions. DexSim pr…",
+     "published": "2026-12-11T14:13:04+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yueci Deng, Junhui Chen, Yulong Wu, Menghong Xie 외",
+      "category": "cs.RO"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "community",
+   "title": "커뮤니티 화제",
+   "items": [
+    {
+     "id": "bdda4415aa70b2ef",
+     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+     "summary": "",
+     "published": "2026-12-12T21:18:38+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 594,
+      "comments": 189,
+      "discussion": "https://news.ycombinator.com/item?id=50869724"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "7e356d97c279f32f",
+     "title": "Young viewers are losing interest in AI-made content",
+     "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+     "summary": "",
+     "published": "2026-12-14T01:37:28+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 500,
+      "comments": 599,
+      "discussion": "https://news.ycombinator.com/item?id=50883914"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "fd941d61bd796762",
+     "title": "AI is writing the equivalent of the public internet every 15 days",
+     "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "summary": "",
+     "published": "2026-12-13T19:06:06+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 409,
+      "comments": 259,
+      "discussion": "https://news.ycombinator.com/item?id=50879862"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "61e6894bcd390cea",
+     "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+     "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+     "summary": "",
+     "published": "2026-12-13T14:26:20+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 299,
+      "comments": 42,
+      "discussion": "https://news.ycombinator.com/item?id=50876782"
+     },
+     "tags": [
+      "오픈모델"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "f6cc98b341076aba",
+     "title": "OpenAI reportedly sees major revenue slowdown",
+     "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+     "summary": "",
+     "published": "2026-12-12T21:00:02+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 210,
+      "comments": 172,
+      "discussion": "https://news.ycombinator.com/item?id=50869544"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    }
+   ]
+  },
+  {
+   "id": "oss",
+   "title": "새 오픈소스",
+   "items": [
+    {
+     "id": "56490730edfa16e3",
+     "title": "erkamyaman/sleepytoken",
+     "link": "https://github.com/erkamyaman/sleepytoken",
+     "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+     "published": "2026-12-08T11:07:44+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 1308,
+      "language": "Rust"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "ced071788ba25550",
+     "title": "warpdotdev/open-factory-spec",
+     "link": "https://github.com/warpdotdev/open-factory-spec",
+     "summary": "Open Factory Spec is an open, declarative specification for building software factories.",
+     "published": "2026-12-09T22:12:08+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 1272,
+      "language": null
+     },
+     "tags": [
+      "제조·산업"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "241a902fd740df52",
+     "title": "hejingzhouai/geminidock",
+     "link": "https://github.com/hejingzhouai/geminidock",
+     "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+     "published": "2026-12-12T03:51:51+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 738,
+      "language": "Python"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "b84cc7c3a81c028a",
+     "title": "O2eg/prompt-and-agent-engineering",
+     "link": "https://github.com/O2eg/prompt-and-agent-engineering",
+     "summary": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+     "published": "2026-12-10T21:52:25+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 573,
+      "language": "Python"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "0c93a32ad1891902",
+     "title": "ThinkOffApp/tensorfold-iphone",
+     "link": "https://github.com/ThinkOffApp/tensorfold-iphone",
+     "summary": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+     "published": "2026-12-08T14:10:39+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 396,
+      "language": "Swift"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "f23c2e24a495d088",
+     "title": "bubugx/lumo",
+     "link": "https://github.com/bubugx/lumo",
+     "summary": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+     "published": "2026-12-08T13:59:03+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 293,
+      "language": "TypeScript"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "0ba4903aa279a741",
+     "title": "machina-exm/machinas-ugc-studio",
+     "link": "https://github.com/machina-exm/machinas-ugc-studio",
+     "summary": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+     "published": "2026-12-07T16:15:18+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 267,
+      "language": "TypeScript"
+     },
+     "tags": [
+      "에이전트",
+      "오픈모델"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "362262eb04bdb962",
+     "title": "AFangTeam/TriBody-Agents",
+     "link": "https://github.com/AFangTeam/TriBody-Agents",
+     "summary": "Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。",
+     "published": "2026-12-08T16:25:20+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 236,
+      "language": "Python"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "cf47053f99230c98",
+     "title": "MANMAY01-bug/local-llm-chat-ui",
+     "link": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+     "summary": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+     "published": "2026-12-11T19:20:08+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 224,
+      "language": "CMake"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": false
+    },
+    {
+     "id": "37b68e098d2233e0",
+     "title": "HyunSeob/droidpod",
+     "link": "https://github.com/HyunSeob/droidpod",
+     "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+     "published": "2026-12-10T03:10:12+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 217,
+      "language": "Java"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "korea",
+   "title": "국내 AI 뉴스",
+   "items": [
+    {
+     "id": "28ff159ef5b194a1",
+     "title": "에픽게임즈, 언리얼 엔진 5.9 정식 출시·AI 에이전트 활용 확대",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LSXlCWEYwSzBKREtFS3V5ZDc2b3NKSi1xLWREZmstOHpjSGViU2dGVFJqSmZCalRXNVhqdmRXSDJOZ2NQMXYwRXJmamVwOU15cHdnd0YzbHRLNXJVN21CM2h1d2diYzJTNmZXUg?oc=5",
+     "summary": "",
+     "published": "2026-12-14T08:25:00+00:00",
+     "source": "뉴스투온",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "d65d875316fb303a",
+     "title": "[2026 우수 정보보호 기술 성과] 지란지교소프트, AI 정보유출 방지 기술로 대기업 공략",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfOVpUSUtWcV9FQTNWNDdLWEFUM19xWGs1VzI1WlFJQXFwNWdlUlpURkJ3REJmeWxfSUhwTnp6WlRFNkViaEdiQThFajVtZw?oc=5",
+     "summary": "",
+     "published": "2026-12-14T08:00:00+00:00",
+     "source": "전자신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "4ab9d103bd631d5a",
+     "title": "SKT, 모두의 AI ‘에이닷올’ 15일 출시…전화 대행부터 KTX 예매까지",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWa3N1anIzdVZoamxnazB3ZXBhek9qN2RGNVBXbWU1VVVJdEp5S08wcFQxX3lvY1oycmNnZGh6WG1IVFdSV212NS1iOENCbnh6NzhkRmRJS0h1TGhsaDJHMmVPYmhkMnFyN2VQQVh5SldQZw?oc=5",
+     "summary": "",
+     "published": "2026-12-14T08:00:00+00:00",
+     "source": "중앙이코노미뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "3f70cc4846d67af8",
+     "title": "‘AI 비서’ 경쟁 격전지 된 한국…승자는 누구",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QS2Rua01BQ0VMaUwwbjNGbDdTX3pFTGNXT25jV3BIclpibzVOWnAwTEZmbm5tQ1B0dlFXTC0xMVlEa1AxTWtwQ25Cdms2UElfendydC05N0RhOHI2QlNv?oc=5",
+     "summary": "",
+     "published": "2026-12-14T07:15:00+00:00",
+     "source": "경향신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "9c7a6e3b18422b08",
+     "title": "[배상승 AI칼럼] AI 툴 몇 개 구독해 놓고 ‘AX 완료’라 믿는 기업들의 착각",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWThTQjVfdmZlZW5UT0ZPRXZHSW5yMnpjNEF0TmI1MHFCV0RNdFVoS0hBaTdPQ2otMk9lcWptblVrOE9lQUl5WEhqcEN6YjVhdEpfR1lJdnB5ZXpGVXhkSDUxNlBUOE9s?oc=5",
+     "summary": "",
+     "published": "2026-12-14T07:10:40+00:00",
+     "source": "녹색경제신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "0b1b16ec2eafef55",
+     "title": "[AI스토리] 전 국민 무료 AI 시대…SKT·KT·카카오 '플랫폼 삼국지'",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BM1F6bUlkVWdtWHRQX21vNWs5OHhLYWJzdzFvWHgzcERqcVEyS21WMGpUMXNWWFhLRHJTUzJDeDZEVWh0VG5JdmM1QmhhR2NyeXJkYXItcW9rZWdIREJjVWJhbU5nLWo4Mm5OTGZqdDUxbjZKZFN3?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:57:16+00:00",
+     "source": "이코노미트리뷴",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "033b3923da737fa1",
+     "title": "유라클, 업스테이지 AI 모델 탑재 코딩 에이전트로 금융·공공 공략",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XZzZkWldoX055U0ZXRFJMd1ZUdWFHMnVzX3RKREgwTGRpTXZMTXJwNVVHSUdiZkZQUmZzOG1XaFpCU2hSNERHOUEwZExUa3A3S3VPSHRn?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:47:27+00:00",
+     "source": "지디넷코리아",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "9993c01b9873cf5b",
+     "title": "언리얼 엔진 5.9 출시…생성형 AI와 웹 배포 기능 추가",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpRGRqMjRLUDduQ3ZCTlkweExlaHpnNzZRNVNEcS1McC1IRmZuOHlQa1FiRDlRT1dkUW1ndlFLTm5ZQXVsdkQ5dDBHVQ?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:44:08+00:00",
+     "source": "재경일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "cf049d19cd0f65d3",
+     "title": "네이버 최수연 클로버X·큐 잇단 'AI 사업 좌초' 만회할까, 에이전트 '버드'로 플랫폼 주도권 유지 시도",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTV3R4TTBhcWRpNkduaGNsRW5sa1RDMVM1bEV3Y2Nfb3Voa2dLRktxTTBOeWJhYklEWUdmbks1SVExcElCWWlPaFNDaXlQZm8zSi1hLThfSGV0ejBlMkwwY0cyR1ljZHlWRXNyYVdPTE9IaEE?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:36:14+00:00",
+     "source": "비즈니스포스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "82bf5cb7193a16ae",
+     "title": "SK텔레콤, 전화와 문자로 이용하는 AI 에이전트 A.ll 출시",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYkZNR3BKS01WalNUTXhQWi1JWV9kSndqdmJVTVdjNGYzN3VhSWNlYkgxTU9pQnYxSThNNEJfYllUc3l6eDRYTlpoQ1AxRVVtamF1aXVyQVZCa1o4X1VlVUIwckl5Z0RzLWlCa2g5SUlWQ3Y2MTJ3aVkzdktSbmhhT3VoYW42QkU0VW9YS1BkMA?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:15:02+00:00",
+     "source": "Unite.AI",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "a5bd0e50ebd03068",
+     "title": "임직원 100명 해커톤서 45개 AX 사례 도출…핑거×리모, 정보통신산업진흥원장상 최우수상 수상",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSHZ3US1Lei1VTm5sQTNPTEhtYWtVTnF3ZWVRWkJuR1haZDVQQnR4YTZ1dnpQeF9yRVFJd3VhOElRel9xMzFOOXVBRjFmNDRNckxlRmlVTENLcnVUWlJLOHROTmdsTTVDcW9waEtuR1dZcUoyU3kwRm82ZEF5ZURlag?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:07:30+00:00",
+     "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "32b00e4c8a5bfdef",
+     "title": "KT, 대국민 AI ‘이음큐브’ 15일 출시…TV·전화·포털서 국산 AI 쓴다",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE92Vk1MdU1kOURyakd2cjNUR1V2cDg5TVFVdHlIY21VQTNkNEV2S0o4eHBnd0N5N0xVRDNzbGpVWUI2THVqazF4azA2Z1ktc2F1T0FaZndsUkhWd1JBZDZwd2tPeHdSdmVnQm1DVXRNM214UQ?oc=5",
+     "summary": "",
+     "published": "2026-12-14T06:00:00+00:00",
+     "source": "중앙이코노미뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "0eb8fbddb83276d1",
+     "title": "[글로벌] AI 에이전트 다음은 보안...세일즈포스, 최대 17억달러 규모 인수 추진",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CamcwQ1V6YVktVmFHU0lKM2lIVkZMZnJFSTRMNWdGZkNhTnVXWGlRejNacWViRzBDWkJZYXJ2T21CTmJhQUNzOS14SW4wakRzRVpPTVRPa1JIY3pWRE94UHpBMUdvUdIBakFVX3lxTE5LcXNkRWdmOHUtcUZ6TEFuQXVGX2l4YVhJdzhNNTZSZldDME5rbTdSZC12VGNtRkZwWGtlaXhWWVNyVHZBNzBGQUdpUy1NaUZLLTM3Sk80b0pITktqMVhYVUFhZTJXdl9ENkE?oc=5",
+     "summary": "",
+     "published": "2026-12-14T05:59:18+00:00",
+     "source": "테크M",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "f06513ced726ff65",
+     "title": "한국 딜로이트 그룹 ‘딜로이트 디지털 파운드리’ 출범, 디지털 마케팅·데이터·AI 기반 운영 비즈니스 본격화",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsaG4xNVNJY3l4QzQ2aEFsY0pMTnM0SUMxckpIbzZ6M1I3YV9JRjVuU1pETUpoZlJ3MDRTVXc1RTlHTWFGcXZDZFYwUWNOQlBKREY3NFZiUF9qdzItSU9ic3ZXOVY4cmQtclQwR2R1OXRPU1JVb0MtNWQydUhxZEk?oc=5",
+     "summary": "",
+     "published": "2026-12-14T05:31:51+00:00",
+     "source": "Deloitte",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "9383adc140a1f106",
+     "title": "라온피플, 사내 폐쇄망 전용 AI 에이전트 ‘하이펜 데스크톱’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oRjlReHc0VHBENmVNZXJCUGxxVjIxOGtJV3JWeGRuLVhxU0lWM1Atc3BUdUNtR1N4LWdxUV9yM0diZ09lc3FwalRTNUJ2OHdnclk4T0xBUm0wUnNEakZwNmk2RzZtUVlPTmZXbmk5V01UYXR3?oc=5",
+     "summary": "",
+     "published": "2026-12-14T05:04:00+00:00",
+     "source": "이투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "65be1cb91ea59371",
+     "title": "SK텔레콤, AI 에이전트 ‘에이닷올’ 15일 출시…전화·문자로도 이용",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HUzBzS2dHQjFIMXA2SFFkbTRJUzFsaTFXamdPYW9GZVZJRWRodHhIWXlWcURiRVRwN1JueFAtQnQ2TFRJWmkzeElQWTRTN0dLdzVJVFYteXNvYUFYeXk2emRFZlVNbW5WbDFxbkgzUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-14T05:00:00+00:00",
+     "source": "이코노뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "6045ff114fd85aa4",
+     "title": "KT 컨소시엄, 대국민 AI 서비스 ‘이음큐브’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByanA0WkFHVUZweFhlZkVVaV8tLWxsYmJWNlRFajQxWVZqRXh5b1pZdHJpTDNsTnYwU3M0REFzTTJYcVkwUWxwSHM3QzBPcmNhWEtXTC1sSzNsdUhnQ1E0aU5RRWZhWUZwdkdCdA?oc=5",
+     "summary": "",
+     "published": "2026-12-14T05:00:00+00:00",
+     "source": "데이터넷",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "49cf75d0dd8c73bf",
+     "title": "금융권 AX 가속…'금융·AI 융합형' 청년 인재 양성 경쟁",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GUFZ0WVd5dUwtOFJDQU45WTdGZjVSTlBuSHVvMzFqMGtWRWprb0h1a3hCdC14eDVYUWdBRE5SMzJrU0UzakZsazJHMmpKRWxHdVozX0M0bkdvb2F0R0d4cDFyanM?oc=5",
+     "summary": "",
+     "published": "2026-12-14T04:49:55+00:00",
+     "source": "포쓰저널",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "d60d4bb9e8d5e752",
+     "title": "AI에이전트 대전… 피클 돌풍속 빅테크·네이버 가세하며 ‘모두의 AI’ 흥행 시험대",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3VpTEYtTnhhSkFXdlI5MTBLSXJGWVZtM0pMSERSRVNaLWRtQ1E4MENydWgzV3pwN183Nm5HWFp3ckVsajdPRkZXTVhQSzhDT1Y3RGVWSVV0amZWSWVTR1JEd1lNNU9ITmx2U281MERXNW9BREtDa1NldGtBaUM4OGVCRQ?oc=5",
+     "summary": "",
+     "published": "2026-12-14T04:26:00+00:00",
+     "source": "조선일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "66dcdf3f4016b3e3",
+     "title": "핑거×리모, AX 성과로 정보통신산업진흥원장상 최우수상 수상",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tOVN5SlRpWHhlY3FCRDlvdU56YVdoU1lsSTFyVGtjSmY3amJuR3prcDhqLUpJMDIyUUEyZUl1aC1LNkJoelVxNkZXRmVDSmNrLWhiOFdXY2VtQms5MUZzVFdSTjUxYkUySVoxYU9xZmw?oc=5",
+     "summary": "",
+     "published": "2026-12-14T04:06:34+00:00",
+     "source": "이머니뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "f49d4933daf0d467",
+     "title": "에스투더블유, IEEE ACSAC 2026서 AI 코드 워터마킹 기술 발표… 탐지 정확도 97.1%",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QQm5LLV9IWDh3NE85dEkyNUQ4Y1dNQUphUVlVSlZlRFZtd19GbnRFWFk5Q005Nk9RRzNKZnZBNEozV3FGa3VPVVJWOE9iUXFMLWRRUlk4QU90OXVCSm5EUnRvbl83ZDNB0gFsQVVfeXFMTlA0aGpkay1mVHZaWkZ5QlRxOEZWSERuSC1iU1p4bGR4aGpkSzVtZGpzN2pPYnBkYnR5THVaTnpvd2d2VUFYa0hqVDZrTW5GZ1J4UGZFWFgtQldjZms4TW12R1ZCUWE4QnZLMkl6?oc=5",
+     "summary": "",
+     "published": "2026-12-14T03:09:56+00:00",
+     "source": "스타트업엔(StartupN)",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "d89edd8b7154f5ff",
+     "title": "네이버, 개인형 AI 에이전트 ‘버드’ 연내 출시…AI 비서 시장 경쟁 본격 점화",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFY1l4enhweVZEWGNMcnFuY3lKTUdfb0JDQ0FXTkFFQ1lrQVRwMm12NmprSFhPMGxGc2dXdzlUMVhmZklnWnFBNnU4NjlLcWEyMlFHb3JSOWI3b0FGZ2VEdlFncUN4ZnIt?oc=5",
+     "summary": "",
+     "published": "2026-12-14T02:40:00+00:00",
+     "source": "테크월드",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "f1950df4749eae09",
+     "title": "메타 ‘뮤즈’ 출시 나흘 만에 46만명…피클 120만명, AI 에이전트 경쟁 본격화",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44WW0tSGdLV1JWVGxZRFdtaFNRMGlPVmhJZ1VobHZ1NUhuSXJIT2tzM0NJMXlmeGJPTklIMVJEYUVEaWduMmNHODJ3MF9SWXZYelBXdEFnQ3gzUFFmUWFLSmhwOGhwOG0yZm1wdjRUTUtNdw?oc=5",
+     "summary": "",
+     "published": "2026-12-14T02:30:00+00:00",
+     "source": "중앙이코노미뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "1cd100390fe9abad",
+     "title": "다온에이치앤에스(다온H&S), 현장 업무 DX 솔루션 ‘FILLO’ 공개",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Nm1KZ25nRS1tV211bDlxTi1kdEVYbHdHZG1zbUJYd2RMYy04VmpkT1dfVTlNd2NjalFjbUVqNGs3VEZ6cG5KMVUzWDRWcmY5VkpMVmxtYkZNdTdqSE41UkROR3hkVTNyYnRRNDlKQURQOWx1bnfSAXZBVV95cUxOejZtSmduZ0UtbVdtdWw5cU4tZHRFWGx3R2Rtc21CWHdkTGMtOFZqZE9XX1U5TXdjY2pRY21FajRrN1RGenBuSjFVM1g0VnJmOVZKTFZsbWJGTXU3akhONVJETkd4ZFUzcmJ0UTQ5SkFEUDlsdW53?oc=5",
+     "summary": "",
+     "published": "2026-12-14T02:29:27+00:00",
+     "source": "월간인물",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": true
+    },
+    {
+     "id": "e4de638da5ea6b73",
+     "title": "이스트소프트, 설치형 AI 에이전트 ‘알비서’ 출시···PC·웹 업무 자동화 경쟁 가세",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hcmlUcWwtSEhTY2Q0V0Q2WHFoT3AxaXhIWk1XN3NSSzFvcnI2dzExWDI5dG92NnZJZ09odE1hMXY3Q2VJRWxyX2k4Z2FvTmZfOEFpM0xmNzBaVTdibUtYTUdEMmYyZmdTWFRtRkxGR3rSAXRBVV95cUxNdHV1MkZuU0FEWHhpU3NuVF9udnZyUElzVXphWkZQUGtIS0c2RlN3Q0t6UFV2UF9ibG9QQnVtTHA2MFhiaTRmYzRQZUJrell0NDQ5MUpFemFSdE1HQ1lFcU9mcm4tb3FES2o4ekU4bFVGd21uUA?oc=5",
+     "summary": "",
+     "published": "2026-12-14T02:15:42+00:00",
+     "source": "이뉴스투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-14",
+     "new": true
+    }
+   ]
+  }
+ ],
+ "status": [
+  {
+   "section": "주요 발표",
+   "source": "OpenAI",
+   "type": "rss",
+   "state": "ok",
+   "note": "1459건",
+   "kept": 1455
+  },
+  {
+   "section": "주요 발표",
+   "source": "Google AI",
+   "type": "rss",
+   "state": "ok",
+   "note": "20건",
+   "kept": 20
+  },
+  {
+   "section": "주요 발표",
+   "source": "Google DeepMind",
+   "type": "rss",
+   "state": "ok",
+   "note": "100건",
+   "kept": 100
+  },
+  {
+   "section": "주요 발표",
+   "source": "Hugging Face",
+   "type": "rss",
+   "state": "ok",
+   "note": "937건",
+   "kept": 937
+  },
+  {
+   "section": "주요 발표",
+   "source": "NVIDIA",
+   "type": "rss",
+   "state": "ok",
+   "note": "18건",
+   "kept": 12
+  },
+  {
+   "section": "주요 발표",
+   "source": "Simon Willison",
+   "type": "rss",
+   "state": "ok",
+   "note": "30건",
+   "kept": 30
+  },
+  {
+   "section": "주요 발표",
+   "source": "gnews: Anthropic Claude OR \"Meta AI\" OR \"Mistra",
+   "type": "gnews",
+   "state": "ok",
+   "note": "20건",
+   "kept": 20
+  },
+  {
+   "section": "화제 논문",
+   "source": "hf_daily: ",
+   "type": "hf_daily",
+   "state": "ok",
+   "note": "60건",
+   "kept": 60
+  },
+  {
+   "section": "에이전트·업무자동화 논문",
+   "source": "arxiv: (cat:cs.CL OR cat:cs.AI OR cat:cs.LG) AN",
+   "type": "arxiv",
+   "state": "ok",
+   "note": "60건",
+   "kept": 60
+  },
+  {
+   "section": "커뮤니티 화제",
+   "source": "hackernews: ",
+   "type": "hackernews",
+   "state": "ok",
+   "note": "45건",
+   "kept": 5
+  },
+  {
+   "section": "새 오픈소스",
+   "source": "github: topic:llm stars:>200",
+   "type": "github",
+   "state": "ok",
+   "note": "7건",
+   "kept": 4
+  },
+  {
+   "section": "새 오픈소스",
+   "source": "github: topic:ai-agents stars:>200",
+   "type": "github",
+   "state": "ok",
+   "note": "7건",
+   "kept": 7
+  },
+  {
+   "section": "새 오픈소스",
+   "source": "github: topic:mcp stars:>200",
+   "type": "github",
+   "state": "ok",
+   "note": "4건",
+   "kept": 4
+  },
+  {
+   "section": "국내 AI 뉴스",
+   "source": "gnews: (생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR ",
+   "type": "gnews",
+   "state": "ok",
+   "note": "54건",
+   "kept": 54
+  }
+ ],
+ "counts": {
+  "total": 100,
+  "new": 72
+ }
+}

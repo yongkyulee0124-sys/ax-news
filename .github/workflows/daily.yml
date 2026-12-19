@@ -1,0 +1,50 @@
+name: daily-collect
+
+on:
+  schedule:
+    # GitHub 일정 실행은 크게 늦거나 빠질 수 있어서 아침에 세 번 걸어 둠 (05:17, 06:17, 07:47 KST).
+    # 같은 날 다시 돌아도 그날 데이터를 새로 고칠 뿐이고 NEW 표시는 그날 처음 본 항목 기준.
+    - cron: "17 20 * * *"
+    - cron: "17 21 * * *"
+    - cron: "47 22 * * *"
+  workflow_dispatch: {}      # Actions 탭에서 수동 실행
+
+concurrency:
+  group: daily-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect and build
+        run: python -m collector.build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # 선택: 특허(EPO OPS 무료 키)
+          EPO_OPS_KEY: ${{ secrets.EPO_OPS_KEY }}
+          EPO_OPS_SECRET: ${{ secrets.EPO_OPS_SECRET }}
+          # 선택: 한국어 요약(OpenAI 호환 API)
+          SUMMARY_API_BASE: ${{ secrets.SUMMARY_API_BASE }}
+          SUMMARY_API_KEY: ${{ secrets.SUMMARY_API_KEY }}
+          SUMMARY_MODEL: ${{ secrets.SUMMARY_MODEL }}
+      - name: Weekly pages
+        # 주간 묶음이 실패해도 데일리 결과는 커밋되게 함
+        continue-on-error: true
+        run: python -m collector.weekly
+      - name: Commit data
+        run: |
+          git config user.name "ax-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "daily: $(TZ=Asia/Seoul date +%F)"
+          git push
+# 웹페이지: Settings → Pages → Deploy from a branch → main / docs.
+# 이 워크플로가 docs/ 를 커밋할 때마다 Pages가 자동으로 다시 배포됩니다.

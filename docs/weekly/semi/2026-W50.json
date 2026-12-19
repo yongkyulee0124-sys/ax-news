@@ -1,0 +1,1407 @@
+{
+ "week": "2026-W50",
+ "monday": "2026-12-07",
+ "app": {
+  "id": "semi",
+  "title": "반도체 데일리",
+  "subtitle": "계측·검사 중심의 반도체 산업 뉴스, 논문, 특허",
+  "accent": "#2563eb",
+  "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
+ },
+ "sections": [
+  {
+   "id": "metrology",
+   "title": "계측·검사 뉴스",
+   "items": [
+    {
+     "id": "a50e1bb5f51f97c6",
+     "title": "[인터뷰] 넥스틴, 차세대 HBM ‘공기방울’ 잡는다…글로벌 IDM과 검사장비 개발 [세미콘 재팬 2026]",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4TlF3R0huZjJjVzUwdkE1MnBuN2w3NEdZSlBiM0ZOU1IzdE5XbFFFTXdSNjg2b3hLWG8tdlVmaXBEWkxNZkZ5QzVYOXpxQmlJbXlxQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-10T05:12:00+00:00",
+     "source": "이투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비",
+      "HBM·패키징",
+      "장비사"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7cee612c383985af",
+     "title": "미래산업, 中에 136억 반도체 검사장비 공급",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90ODhHWkdsZkhaUXB5SzliaGpNTTJBd2Y5OU1SMzJwYVNsNklwM3BDUktTUTRTbWVLOUN4Q3RvWVNrNUFzVzF0VHFzRXJvemJ2Y0NDWUN2UWY1SVhNb0lVeWJtam9XN0ZOdnFv?oc=5",
+     "summary": "",
+     "published": "2026-12-10T00:51:22+00:00",
+     "source": "https://www.the-today.com/",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "d0f78de89d48a015",
+     "title": "미래산업, 136억 원 규모 반도체 검사장비 공급계약 체결",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00SHItTkpnMHc2RGM0NEozdWx2a3hUT01ULVlOTGM2SDhCcWY5VDFCdmZJWUNRdVhhQm5MWVptZXB5WjZTNldlVTlHcGJoZGhPdVA2eXR6M1lsMTZ0LU9mVVdydnlYSFXSAWtBVV95cUxPQ1phVk1FVUd5S1hxbnhCWUdlLTFtQTV5UkRMWnh1aU83ZkdqdHpsUDYzeVNQT0U3eHRpczBBSkwzVlRWTU5oQ3JCRmJfMGpkenF6TmNSWld4b2ljQUp3MFJaaDRyZ0FJZFRsRQ?oc=5",
+     "summary": "",
+     "published": "2026-12-09T08:30:00+00:00",
+     "source": "한국원자력신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "4d6260b5dbf4ad2c",
+     "title": "미래산업, 136억 반도체 검사장비 공급계약 체결 : 네이버 블로그",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlppX1ZSZnRmaDd3NkVYRmNiWWJSUFRFQjlXTk9BRU52bmtfN0owYnFTOGpYTXJseGllajFoMnFkRVE0ZUJ4eXVJMlZNbGY1VTFsa2wxRmJRZ0wwX2htTDFqQjRIeWtnT3lZcHVVampfU1pTWlNRUVQzTW5fVi1OZVd2OF85aWdEUTlMNTYzZw?oc=5",
+     "summary": "",
+     "published": "2026-12-09T08:27:00+00:00",
+     "source": "Naver Blog",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "5148f463091893de",
+     "title": "미래산업, 136억 반도체 검사장비 공급계약 체결",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HM3pzUHV4V3czQU9QWGh2R1QySkk4ckNqMnd5RzROWVhQZUtXYXVNYWRPZHNFZzc4MkJaeWE1X2dxTkJFdmdNR1ZOaGpWbDA?oc=5",
+     "summary": "",
+     "published": "2026-12-09T06:50:49+00:00",
+     "source": "딜사이트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "1c386d3dccd65ece",
+     "title": "미래산업, 136억 규모 반도체 검사장비 공급계약 체결",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40d0xCMkZhbklPVEZBeWZ5SlBDd0RqSHMwWlNyWHY5OWNYVkJrV3BiUHo1ZkNNUzJIM2dRMlNKbXNZNlQzNG1PWWk4UWd1X285ZHdwSmVDbEtmcFhGMHNVYmN2MUxIVnBn0gFuQVVfeXFMTi1aOGt4aEE4V1FtU1hDY1JVREJaQ0sxcjFkTDZXLUowNTJXU2dQVzJtSGxxaEg4VUFfbmR0VllwUGU0b2hNa1laUFd4NGJEVVJZVUlRWTBpdnlwUmEzTlJvTXNrTEJfT0ZHUnZmaVE?oc=5",
+     "summary": "",
+     "published": "2026-12-09T06:01:15+00:00",
+     "source": "머니투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "23d6d3fc5af36521",
+     "title": "미래산업, 중국 NEXMEMORY와 136억 원 규모 반도체 검사장비 수주… 작년 매출 26.8% 육박",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YcnlPN0p0dmt6TmhVTzlXOFprNnVfRU1KZENXdGlFZGJqMFE0a05zTVROeklIRVdRdEs1eXphNml2b2pObTZkQldNM3ZrYmZYX1pubkRTT3NQdURYWWVhX0pILWZCQdIBakFVX3lxTFBNbVZ5OXR4SWNSTHRzeEt1LUNUeHludlN6dWVXYW9DZmVMMnZEd19ZekpqUVJVLUJqSHdoY1VRYkpSVkwwbTFqSVd2LVJVWDZjYVhzS2JqcDY0b3JtYXFURXpENTZSZTFPc2c?oc=5",
+     "summary": "",
+     "published": "2026-12-09T05:17:39+00:00",
+     "source": "NBN미디어",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "4b7f60dd4728f48d",
+     "title": "미래산업, 중국에 반도체 검사장비 136억원 공급",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yTjZmZlRZbXlDUkdjOWJoQWkwZnEycXBzY2ptQzJQa1F1Nk9UZlotTE00QlNYblA0Mkp5SVE3eTBEY3dXV0dWZnYxb1dkRHcwSXhUODFkbGFhSmRtSzYwak1ybmF5dw?oc=5",
+     "summary": "",
+     "published": "2026-12-09T04:37:44+00:00",
+     "source": "비건뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "bac06462dcae8219",
+     "title": "미래산업, 136억 규모 반도체 검사 장비 공급계약",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15N2lPdDJvS1Q2SjRMczJocWR3TDEwUVAzV2VBcWJ6MXgycndwam45Sy15VS1oUGUzd1c1WDlCSlZlT3NwREVOS3lzWmJQZm9fWEotUnhDbzhwTFFiY25QYQ?oc=5",
+     "summary": "",
+     "published": "2026-12-09T03:34:08+00:00",
+     "source": "증권일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "58ace3dc18fe9564",
+     "title": "미래산업, 중국 NEXMEMORY Technology와 136억40만원 규모 반도체 검사 장비 공급 계약",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yeHVLWjdDOWRuYlE2ZW9sWFNNZEJYU3duVkxpTEZ3c1N3eGVnZ0hjUHc4azZlanFUY3lFVWZCYk9fTGRlcHZQZGpGbnowVHMtN3BzczNFSHVEY1U4VGtka3ZaRko2NG9pY1lXTmxvY2FmU1hNcG5LUG9UZw?oc=5",
+     "summary": "",
+     "published": "2026-12-09T02:41:02+00:00",
+     "source": "디지털투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "fd7b3a0f830c0c5c",
+     "title": "미래산업, 매출 26.78% 규모 반도체 검사 장비 공급 계약 체결",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SdDVTRnFpZGtqT2UxSV9nVnZfZW1ON0gzNkZ4ODVxLTJNZDNKTHlSMnc1b2M3dE8wb2IxYmVLdDc1VFh1V19mVGYxQzRsWFRpcHRfWWNpLVQtY0Zzck05UVI5QzNEdG9NV0ZfeDc3NS1udw?oc=5",
+     "summary": "",
+     "published": "2026-12-09T02:33:10+00:00",
+     "source": "톱스타뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "0798ecfcb33b9e9f",
+     "title": "Amersley targets chipmakers with AI process control platform",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdmTU1jZmtkcjllZlE3YWF4OVFSMHVQNXVqbUt4cWgzZG9UNHBIOWwwUDBXT0NtVVBJS2NaeEptQnFMTUxEM3dxNnVBVjhCZVVWMFcyeW1TVFhGM2hELUxsRXNpS2VKSGxjM1BwMVNDV2xKbFZpVzF3Y21rMGdPSC1R0gGWAUFVX3lxTE1TdGszQ2pEZkJhcFV2NW1HZ19RN0s3cHIwa2p3RFBFRE9xS0dFaHZlUmVjY3E3TEIxa0UxVGswTmhJTldmbHQ3OHRWa3JtZWVLWElJalhQbDlVWkRONkhPeDdTY2w2WG85d1d5cE5vdFcwd0xjeGxXQ1dkLTJXLTYxVTJmajVuT3dxTmdJMnFoamI5SHpLZw?oc=5",
+     "summary": "",
+     "published": "2026-12-12T04:00:00+00:00",
+     "source": "Chosunbiz",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "계측·검사장비",
+      "AI·ML"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "f8041a30f0a4fb6f",
+     "title": "Korea's INEX MAT Extends Wafer Inspection Chuck Technology to Glass Substrates and Hybrid Bonding",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3BKYTlGRHg0RnBWMWtXam16Vm1jd0dqdWxqb1hXVmZJRUZKLVdtSU9xZEhsWEFNZ2Z1M19ld083Q2hocFFBMzJrS3lRVEVxQWoyQXVsOEZ2cUl6SnNaWkEzMGN6YTZOQUdrUmNINUdOMTdhVnFoNXlZejVCTjlLS2szRWhkZElETzVOVzNiUG45MDdO?oc=5",
+     "summary": "",
+     "published": "2026-12-09T14:00:00+00:00",
+     "source": "Yahoo Finance",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "HBM·패키징"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "ee7a7129fb8ab58a",
+     "title": "미쓰비시전기, 반도체 노광·계측장비용 ‘초정밀 액추에이터’ 세계 첫 개발",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckdMVjN4Vy1tVzdpeGExTU5vVjhTNHRUZWpSWjdmU0VjZHZheDR5dG1EVG1PTkhuVk9pZ3JnVGM3R21tSDRaeGUyRXdfY1dld2xhZ1dkY0JrSzJmOEtocEc0dXF3WE1ILXlVZjFsY0xyMThrbEJpYWRhYTBzZW5HRlJ3?oc=5",
+     "summary": "",
+     "published": "2026-12-08T20:55:00+00:00",
+     "source": "글로벌이코노믹",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "계측·검사장비",
+      "EUV·리소"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "5afd36cc29ceb6ca",
+     "title": "KLA Sees Chip Equipment Spending Topping $200 Billion in 2027, but Supply Constraints Loom",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRTNvd0VMRkZiTV9CU3EyS20tWC1MM3N1UXhSYnVRbmpiclhGbkFVdjQ5aXlFaC1ON1lLbnNMUUM1YWVxM043dk94RC1WMXpMUWhDVFZVQW1lWFM4OFhYNXJRTVRYeVRQSk1kc3ZyQWg0Z0N0MjRLX2EwTk9qWkJ6Y19yZDJ6QmJ1WHNsMC1RQm5xcDJiRzFwSFYtSm9TN1VGT3hpSWxUckFDdzJiU2x1eWNPclJQa3VYTGRyZEpTRklxQzhBcXFMQjRsTmZsN2lJMjRzRndpUmFxamVtTTF3R1VR?oc=5",
+     "summary": "",
+     "published": "2026-12-13T10:24:11+00:00",
+     "source": "MarketBeat",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "bb3317202b986881",
+     "title": "KLA Sees Chip Equipment Market Topping $200 Billion in 2027, Expects to Outgrow It",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ2JLYmIwdU1pVWgweDdudXgwOHlXM2FwV2hFYWVwSnVwM1dsMEptOGFzOFlNMlBqM0dKNVk5RkNrSnpEbFBxM09NSU1oeXM0cXI1eWlMa1RqcTN4Wmxwd3QxLW5KUXBNTFN4cW50WU1hOUlfdHdMcHF1S3ZnWl9KLTJLc0dtWjFDQlJIR3pnYXNOYWlCaDdmTkFpUTM0a1lXRkRGeTkzZF8yQlNfUVFQT1RqV3RRbVFIZjhUUW9lRHhNYTJLR3ZZUUJKRWdVNU9Oa1ptcGx3Nko?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:12:00+00:00",
+     "source": "TradingView",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "c64fea50dc958f91",
+     "title": "Adapting Semiconductor Inspection for High-Volume Micro-RFID Production",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcTBvVTNVeTRmbDFPS2RjRGRwcElDdVRNdnBDS0JxRzhDN1htanlCY0NNelhDZ3g0aXh5REltZXdDTWRNUW5adTQxck9wbDk5b1B2b3Y1MVVMWXFPMmdIUldfVC1BUkViYk5PUEhabFZ4bmFmUkh5SC1jLTBHb1ZNbk5EazVPdU1ocGxpZS1XaGVraTdhNFB3RXkyMzFtTHNjMHdQQVZsZEN2Q1dwWjN3TWc0VVpseTktWGc1Qg?oc=5",
+     "summary": "",
+     "published": "2026-12-11T14:00:55+00:00",
+     "source": "RFID Journal",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "ae55a60766a15fdd",
+     "title": "Morgan Stanley buys KLA research facility for $84.1 million By Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkxwSUJOTlJpc0xRVkFZM3JhcTZqQnd6ampTY2thcUVZVGIzbDQxaGw5Z2JRcTdxTFppUkNLOGhJeklEaDA2RWtpd2RpOXV4SlZacDBJbWZ1TFEyT0JCcVYzbkM1Rm1CZHFFbUF1SGdhd0VNd1ZlQzNuQ1FNdTZSYjFlS3VCTURiaUlpVndpbU5hR0x6c2pWUzdLelU3SGJoRl9kaWR4TUFkQnZUTjFhZlh0M2h5TVh2Unc?oc=5",
+     "summary": "",
+     "published": "2026-12-11T12:34:22+00:00",
+     "source": "Investing.com India",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "9ff0770536fbcbec",
+     "title": "KLA celebrates Building 22B opening in Singapore, and outlines plans for further expansion",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzZuZldIYmhZQk1KSEEtTVhPMURzUU83MXNfUTBiMnBZa2syRDZfSU1PcTAtbnNrQ2RNRHRZVkRyWkxwekhXeVJXY3J5cGpFSTR5SDg3Tjlrd19HaGw1NjlUU2FBVG1iRWdkLXhyS2Qtcmw2cGRyRENoQzVwNmdra2ZMZVVvNEZ0Q215RUNsQzJsRHRaQkpRT3U5cTliQ3NuekhRdEo1alhWUTFhWVNEc0dLcFdGYzhQT1huZkxVcDc2bjRsdXdqSG94SDlISzVhNnpF0gHTAUFVX3lxTFBPNm5mV0hiaFlCTUpIQS1NWE8xRHNRTzcxc19RMGIycFlrazJENl9JTU9xMC1uc2tDZE1EdFlWRHJaTHB6SFd5UldjcnlwakVJNHlIODdOOWt3X0dobDU2OVRTYUFUbWJFZ2QteHJLZC1ybDZwZHJEQ2hDNXA2Z2trZkxlVW80RnRDbXlFQ2xDMmxEdFpCSlFPdTlxOWJDc256SFF0SjVqWFZRMWFZU0RzR0twV0ZjOFBPWG5mTFVwNzZuNGx1d2pIb3hIOUhLNWE2ekU?oc=5",
+     "summary": "",
+     "published": "2026-12-10T23:00:37+00:00",
+     "source": "DQ",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "4e65787a3a61d919",
+     "title": "KLA Corp. price target lowered to $210 from $275 at Citi",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNejJfNVZwdVFZV2FldVE5Z29OMVl1ajdmeTlnYUtsdDE4SzNQZTN3cHJqaWZIVUoycGkyNUFrRC1Cck1YdW0wcnR4eVZXVlFxOVJnNjVlMUQ3NE5hWkgxXzE5NjRGeE9mN1o2cmdBazVmam9YRThxdVpZNWlGX1NpaWR4SXdydFpxT1FJWG5CR3lHQnd6aF9BZEJWd01nQlppZUh0S1NB?oc=5",
+     "summary": "",
+     "published": "2026-12-10T11:46:03+00:00",
+     "source": "TipRanks",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "07d1ae79fbfe6306",
+     "title": "中, 0.1나노 반도체 공정용 초정밀 X선 검사기술 개발",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pbmdTckpNN2JLYWxyOGp6YTFvQlhwRXMzZlJEWEtJel9KcGJ0Zy1ILUdLeW5fOFFfdmF6TnIwX1BoLWJNWEpPbEZGVmFVMjlDNThjZGRfSlLSAVhBVV95cUxOaW5nU3JKTTdiS2FscjhqemExb0JYcEVzM2ZSRFhLSXpfSnBidGctSC1HS3luXzhRX3Zhek5yMF9QaC1iTVhKT2xGRlZhVTI5QzU4Y2RkX0pS?oc=5",
+     "summary": "",
+     "published": "2026-12-10T00:23:03+00:00",
+     "source": "아주경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "ac1166038db950b2",
+     "title": "[K-테크 페스티벌] 원자 현미경 계측 강자 파크시스템스…광학 기술로 영역 확대",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TRTRRd1pUVFo2b05zYkFSWnA5azhCanNkdWlkSkVoNjJRQlpVanh3LXVDdVlHRy1SSVJfV2pKNVdRcFAzMkY4WTI3ZTU2SG9FUGlhTGFEQTU4cmtDRXZjdHB0U0FXVmhh?oc=5",
+     "summary": "",
+     "published": "2026-12-09T07:48:47+00:00",
+     "source": "녹색경제신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "8fe765d9a89db162",
+     "title": "KLA at Nasdaq London conference: demand stays strong despite supply limits",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejBaMnNUb3B4d2FTdG8tNXVmVHJkNjdSekVYM1I1V2ZvWnd5U3ZheVlybjd0cDBiT09pbGM3Sjg4UDVTS01XaEZzZzhiTEdOMXNSRGh4T1lNb2dfODRIekFrWUlkUDFUQmhma2lKMGtBVDBucmZrQ2Mya0FwVENIZGIzc2N0TUFDbV92bzFIXzR0TGpibGdnVFF5cUl6dFRQcmZSd1M2ZTZ3UG1hTkVHdVY2TGt0MmJLbDE5cDM4RjUwOXZDTzZtWQ?oc=5",
+     "summary": "",
+     "published": "2026-12-08T12:19:07+00:00",
+     "source": "Investing.com",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "0961b7b0de87b579",
+     "title": "KLA Sees Chip Equipment Spending Topping $200B in 2027",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVEwaEhxaVpPWFcyb0M1UThEaURiSVFoLUlOTG9IVms1NWdheVJESkxXcFlvcWlQSkl3T1RSSXZDNng1a0pCa2pHYVk0SFpRZ3otQlRselZMdGtpa1hoM2ZiUVhDTmdSRFpCYnZJNEgzckVyYy1YMzhjRDYxemxIaGJmdGhVUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-08T12:08:00+00:00",
+     "source": "Wisevoter",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "0791adf7e2ed191b",
+     "title": "Park Systems Launches VectorScan, Extending Conventional AFM to Vertical Sidewall Metrology for Wafer-Scale Sample",
+     "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQUW1JOUZUd2pDNXdocjlqSl90eDFSdm1KWUFKNy0wYzdhNlBfY2pXWXFHTHk5QXptcTBjYnh2MmpsZVhfT24zOXYzV0NrcG03b1o1UlFYS3QzdGlzVGhVQVJfN28zcWhUX1pGLURGVEI2OGdHbGljNmF5dkVOUzcxdHg5VExFMXhxZHM2ZTRvU3pGcXFnY1pMX3JDbnFLek1BSld6cUxmWmtkY09EOWJuaWdrclQzeXI5cThWZ3NBaEVKX2pJVGJveVg1SE00eWNkQ3hGQWhfN1VmQTltQUd0Q2dtMHJ2TGxkUnhUZ2VQemgwcDdMRzU1WFJmb1JPNHhSai1aRDhSaWhMNTE2VkJLZmJET1VhQndRMkcyQngzZWM1MEMtS29WVTVzX2REeTdBM0d1Nmg5S3ZZLTQwYVN6cGgwYnFjblRtSzVj?oc=5",
+     "summary": "",
+     "published": "2026-12-08T00:00:00+00:00",
+     "source": "New Britain Herald",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "산업 뉴스",
+   "items": [
+    {
+     "id": "3283fdf2eebdfa4f",
+     "title": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve",
+     "link": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+     "summary": "Five TSMC Lego sets are up for pre-order on the official employee store.",
+     "published": "2026-12-13T12:35:00+00:00",
+     "source": "Tom's Hardware",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "942b1fee1b5e9786",
+     "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+     "link": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+     "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+     "published": "2026-12-12T06:19:29+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "970bb4b78ae69269",
+     "title": "Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/tsmc/377061-semiconductor-packaging-is-becoming-a-bigger-part-of-the-chip-innovation-race/",
+     "summary": "An AI accelerator can perform enormous numbers of calculations, but it can only work as fast as its memory supplies the data. Making the transistors smaller can improve the compute engine. Moving memory closer and giving it a wider connection can improve how much of that engine gets used. That second set of decisions happens inside… Read More The post Semiconductor Packaging Is Becoming a Bigger Part of the Chip Innovation Race appeared first on SemiWiki .",
+     "published": "2026-12-11T16:00:55+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "310281d7b4606071",
+     "title": "Faster Fabs Start with Smarter Infrastructure Planning",
+     "link": "https://www.semiconductor-digest.com/faster-fabs-start-with-smarter-infrastructure-planning/?utm_source=rss&utm_medium=rss&utm_campaign=faster-fabs-start-with-smarter-infrastructure-planning",
+     "summary": "Ketan Maroo of Black & Veatch notes that more than 100 utility systems, from chemicals and gases to multiple grades of water and exhaust, must be planned around requirements that may keep changing. The post Faster Fabs Start with Smarter Infrastructure Planning appeared first on Semiconductor Digest .",
+     "published": "2026-12-11T15:01:26+00:00",
+     "source": "Semiconductor Digest",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "874234ab09648cc5",
+     "title": "Why Materials Are Driving the Next Era of Semiconductor Innovation",
+     "link": "https://www.semiconductor-digest.com/why-materials-are-driving-the-next-era-of-semiconductor-innovation/?utm_source=rss&utm_medium=rss&utm_campaign=why-materials-are-driving-the-next-era-of-semiconductor-innovation",
+     "summary": "René Jonker, chief product officer at Soitec, argues that the semiconductor roadmap has become a materials roadmap. The post Why Materials Are Driving the Next Era of Semiconductor Innovation appeared first on Semiconductor Digest .",
+     "published": "2026-12-11T14:54:17+00:00",
+     "source": "Semiconductor Digest",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "2455ceaf57ed2c54",
+     "title": "When Does the Next Node Earn the Volume?",
+     "link": "https://www.semiconductor-digest.com/when-does-the-next-node-earn-the-volume/?utm_source=rss&utm_medium=rss&utm_campaign=when-does-the-next-node-earn-the-volume",
+     "summary": "Ron Honig, managing partner and co-CEO of From-Honig Family Office, revisits an Nvidia slide from around 2012 that showed rising wafer costs eroding the economic benefit of moving to 20 nm and 14 nm. The post When Does the Next Node Earn the Volume? appeared first on Semiconductor Digest .",
+     "published": "2026-12-11T14:51:02+00:00",
+     "source": "Semiconductor Digest",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7b9311ff05e0b777",
+     "title": "Positioning India in the Global Semiconductor Value Chain",
+     "link": "https://www.semiconductor-digest.com/positioning-india-in-the-global-semiconductor-value-chain/?utm_source=rss&utm_medium=rss&utm_campaign=positioning-india-in-the-global-semiconductor-value-chain",
+     "summary": "International affairs researcher Angana Guha Roy explains that the second phase of the India Semiconductor Mission (ISM 2.0), approved in July, aims both to make India more self-sufficient in chipmaking and to position it as a critical node in the global supply chain by building on its strengths in chip design and 2.5D/3D packaging. The post Positioning India in the Global Semiconductor Value Chain appeared first on Semiconductor Digest .",
+     "published": "2026-12-11T14:46:34+00:00",
+     "source": "Semiconductor Digest",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "554d82b80f52f0a5",
+     "title": "Panther Lake: Intel’s First Chip on 18A",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377310-panther-lake-intels-first-chip-on-18a/",
+     "summary": "A processor launch makes years of engineering look like a single event. Intel Technology’s Talking Tech documentary The Making of Panther Lake stretches that moment back out, following the chip that became Intel Core Ultra Series 3 from product planning to its first customer shipment. Interviews recorded beginning in 2025 bring… Read More The post Panther Lake: Intel’s First Chip on 18A appeared first on SemiWiki .",
+     "published": "2026-12-11T14:00:26+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "korea",
+   "title": "국내 뉴스",
+   "items": [
+    {
+     "id": "4a5141801fbb8db2",
+     "title": "삼성전자·SK하이닉스, 마이크론과 차별화된 성장 주목…메모리 반도체 경쟁 재편",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KMko2Q2VGSld4TDh4OFpCbVVyYU9tRTA3Vi01bVp6WVBkdUJ3N3hNYVlEMFFkdEJJcEpJckMwRzU2T3RydUVFXzRiN21zQ2RVY1IwZkJGalFjRnBiZEo3XzNDeHNMZw?oc=5",
+     "summary": "",
+     "published": "2026-12-13T12:16:21+00:00",
+     "source": "제민일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "df17610ce257170e",
+     "title": "반도체 칩 'HBM4' 시장 판도 변화...삼성전자, SK하이닉스와의 점유율 9%p로 줄여",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vVUFqcHc4dHhmbkMyQ3JrQm1uUERaN2VEZmg0Q0p1dnY5OHpXN2h3cm1UZkRSUmFUR2dtQjBLSUlTUnNmRlN0eFUzTFlSUDg?oc=5",
+     "summary": "",
+     "published": "2026-12-13T11:37:44+00:00",
+     "source": "사이렌스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "a64a9947050bee88",
+     "title": "[분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zdEdfYVJrZ1RpaV9OVU1ObTFLSXhIUXI4TUQ2WEM0bjNxcnRrTXc5TFBUUjZBeENDWTE4bDFWRVE1V0l1OHNZZWRrWHZTZGEyU2lWUm1xYXJEczREdkxGMG9ULU9mN0hvMmRSWWwzQ3VDTnBl?oc=5",
+     "summary": "",
+     "published": "2026-12-13T11:13:20+00:00",
+     "source": "파이낸셜포스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "51e77b3a710b6f1b",
+     "title": "삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tRnJCdG5Qb2dWSlBxUGpkRUdHY0syT3dOSkV2MzQ1NVhlRkZ5bHZlRmtha2luc1pFekVBWTYzd09DOGhHXzZ4OVZ4OVJaWldEc19pUURKMjBnYkx2N2lxWQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T09:50:42+00:00",
+     "source": "아시아경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "5fff0e9e24b1e403",
+     "title": "삼성전자, 국내 AI반도체기업 리벨리온 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02UjVvdHoxaGkyM2RCZHU2alZjeU16Ulg3QWdSTFBsSTZzTWdtYzZvUXlXVXN3cXJMOVhHUHpqRHgzaTJQMVBGYmJfN2VDYlpSM1dBYUxieWxuc0xmM1JhWGVoa0JEdU0?oc=5",
+     "summary": "",
+     "published": "2026-12-13T09:41:00+00:00",
+     "source": "연합뉴스TV",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "e2401af6869aff5c",
+     "title": "삼성전자, 리벨리온에 3000억 베팅 추진…AI 반도체 동맹",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TeWhnNGtjdHpfVjFzblpmRVM3dFhmODFlWWJhSElxcVVKQ2RZQ0N2ZGV0VHRKRzRNUmgybG1ud3Q5a2laTEJtejNUeWdNVWM2ZWdjYVBMVXFtcWZpbHVxbTlSR0UtbTNmTmc?oc=5",
+     "summary": "",
+     "published": "2026-12-13T09:21:38+00:00",
+     "source": "OBC 뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "5e21d2b387410984",
+     "title": "전남광주, 반도체 팹·AI데이터센터·냉각장비 제조공장까지 한 곳에 ‘집적’",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sQ2NXdG1IX0JTTE1qZlA3YkFvWW05MTBfMDl2d0hIWDBlZENfSjFQaG1qNE9GcDVZYzJ2TXEyMkF3WkdoU0JHQzBmLUNmbWZyM1d0aS02X0o4RmU3NzA0ZU1sa0g5aXV3ajc4cmREQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T08:52:39+00:00",
+     "source": "서울신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "bd5271fadb29b844",
+     "title": "전남광주, 반도체·데이터센터·냉각장비 집적…'AI 산업' 도약",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wOTMwNGVkYkY5ckNaUjFxQ3pLSEpVRUhEMmF4S3Uwbk9WRTNSSUE0aF9SVWVfbDUwOHctQmI5QzBYMEs3TWhjTDc2MnlzQ1BYWENjZTdXTUJsSUxT?oc=5",
+     "summary": "",
+     "published": "2026-12-13T08:29:00+00:00",
+     "source": "뉴스핌",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "c0b938e5781c1ddc",
+     "title": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 지분 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pbXhKb2xIWmdfM3A1NTBYRVVON2NCNTRqcVczQkNSZ3RvNGFuZ3B0a0R1aGpqaERzMUNfNmVUd1dXdTRSNGNVRktfWWMwUUx3bFVleF9uRHVtYVdVeGdj?oc=5",
+     "summary": "",
+     "published": "2026-12-13T08:18:57+00:00",
+     "source": "MTN 머니투데이방송",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "2bda8d4f867535fb",
+     "title": "삼성전자, AI 반도체 팹리스 리벨리온에 3000억 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UdzhNTXV5RGU5WERfYjJMT1E4TF9kNXhjQXJQQjZOc3VENVNaR2p3NmVBNzVkR01JNnljVHVhQ1J5bG03alZqa0ZfTnc1UUNiZTRjWTNMQy1SOExmSjJtVw?oc=5",
+     "summary": "",
+     "published": "2026-12-13T08:18:35+00:00",
+     "source": "뉴스토마토",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "c2b5cb2eff4bf7c5",
+     "title": "SK하이닉스, GSA어워즈 아태 반도체 기업상",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11WU52SDhvRkJYaEpZWTVkS2Q5aUswdVZDblk1QjNpM0tWTmJ4ZFVaQlc4a0t2d3ZoYmI4M3lQWC04QVlGSVZNYTJ6QkUyaWpYTENLZExB?oc=5",
+     "summary": "",
+     "published": "2026-12-13T08:04:38+00:00",
+     "source": "매일경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "56d2751dd9f58006",
+     "title": "삼성전자, 16일부터 글로벌 전략회의…AI·반도체 전략 점검",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQYWJ0N2c0Ry1HVzNZNXBqVW81RzA1am5HbW05dDM0SnYybHFKalFqLU50bEZ5Ui1JRWFXZUR5Y0FnUFNmNHV1YkxjWWxuOVF5VHF4VktJdVNPMFppeVdF?oc=5",
+     "summary": "",
+     "published": "2026-12-13T08:01:46+00:00",
+     "source": "뉴스토마토",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7e3a73dba7b76868",
+     "title": "SK하이닉스, 우수 아시아태평양 반도체 기업상",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JdTd6a3l6N0FUS0RzMTY5djh0bnluNjNKMFZjUE95a0dQQ19RTzliaFdibEJWSnpxcDB0TUVXYTVmQmNZeFVIam9WQVkyQUVUYkJWeWpEUGFDemllUWRnMGFPaFhjUjZJR3c?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:55:00+00:00",
+     "source": "충청매일",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "5ff51a9a8005f45e",
+     "title": "삼성전자, 리벨리온에 3,000억 투자 추진…5조 기업가치로 국산 AI 반도체 동맹 강화",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5ZW5kb3VLeEFlQVVsSG9pZlZ2Ukw5MmpyZEYySFhHTmRGNDB1ZU93TFZqYjVlR1NYV3piaS14MEl5anVGVWNwMDhhZVZmbExPQ2lyQloxUHlXTUlKTjBrYWZ4U2JqN1E?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:52:06+00:00",
+     "source": "제민일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "37052f041caada6d",
+     "title": "★ 리벨리온 기업가치 5조원 거론 /삼성전자, 3천억원 규모 지분투자 논의(관련주)",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSlV2bmxYcFQ0aDFyZ0x0cFNqY2l3dWJBVnFVeWYwQ3kxalZBMFZ0NnNZNFZ3LXN2UWZtSVQ3dHNiZzVwcmRiSV9veERNYy10aDNvSmRYa0lkWmNDUVZHRDNMUEpVLWFQTl9pdkgwMFVTRlBxOG00MUFuQWk4MldMb09R?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:46:00+00:00",
+     "source": "네이버 프리미엄콘텐츠",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "a05a86fc409320f8",
+     "title": "삼성전자, 토종 AI 반도체 리벨리온에 3000억원 지분 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TWtkakdVOThScHQ2NXN0Q0xMeTdwSlFMMG5zUWpETC1hMjhRYWpITG1rbG5NRmVkaFRvdUxzSDNhTmk4QWFrMW9GLWM2djBZRy0wTUp3?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:44:30+00:00",
+     "source": "중앙일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "35df7259c8d57e62",
+     "title": "삼성전자, AI 반도체 스타트업 리벨리온에 2655억원 투자 추진…역대 최대 규모",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XeTlBNmdRTm01ZTRlS1M4aUNKbEZ4UTd4RFJHSk5OcEdBRWZxRlNsWUJfWUl2R1pmRnp4T01NcnNNZ2NNMk50Z1VhOF9PVWF6VlAzWTVFT3AzVkxhNEtRZW91VlR1azVqZ18wT283SQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:26:49+00:00",
+     "source": "전남일보|진일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "c79dc3f013a19ba5",
+     "title": "네이버·카카오보다 삼성전자·SK하이닉스…성과급 기대에 직장인 이직 판도 뒤집혔다",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WMHpvQ09SaDBTOXVfWWpZdUV2SzA2RXlhQ3VMX00wYkxZdkF6VEF0VklXSkU0aGVlSlN6ZmhSMlk3OVNISm45WkxaM19HYXpnNVFwVEFkM2tnbWppX2VYT2l1eHFwdW9XaTlpZGtn?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:24:38+00:00",
+     "source": "데일리25",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "866ef5469fe8bebf",
+     "title": "SK하이닉스, GSA 아시아·태평양 반도체 기업상 2년 연속 수상",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyT3A0ZGNjN0pobEVCVV9CZzZId1ZQWG5rMUExanV4X2dJSmJVVVBxME8teXpNdHZpV2VvV2JRaXdYV01rd2p2eElmMmdaLTBCRFJvY0lsTUF3a19MU0JmV3VhNnUtZUw2Tnc?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:23:42+00:00",
+     "source": "천지일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7e7648ec01e87282",
+     "title": "“AI 수요 급증 때문”…삼성이 미 짬짜미 소송서 ‘매치법’ 꺼낸 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HY2JMNXEtczMzekJqNGhxUzhRdjV2QUtUUWlNY1ZYNVh5WGlLSkdXUVN4ZXJISUN5TzZUb3JkM3NUWmxhbEpzWndqeXFGNlZkbVFKS1ZSeWNKLXZ3cmhqUnJBRkNFZw?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:23:00+00:00",
+     "source": "한겨레",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "a4fb562e5c0bc1cd",
+     "title": "반도체 생산-AI데이터센터 운영-첨단냉각장비 제조까지 전남광주통합특별시, ‘대한민국 AI산업 핵심 거점’ 도약",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52NG1KY0JjSWw2ZFBNdy1lSnRhejZNZElVQ2ZhanAySVB4RTRxVzIxSmhCYjhSeGpURU90aGNNMENkLU5kQTVNcThHTQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T07:13:23+00:00",
+     "source": "더코리아",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "b69c520ea830370e",
+     "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEeWFfV0xtQkc3RE1YdVYwamdDNGZfX0F3X25PMWxxcXVKckEteU1DVkZrYjJaQmI4a2ZWdnBpOVBra1ByZTBJOTFaVEZ6VEpRUERsZTZfVDZ1Nno1djRGR3lXYkN0RFE?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:55:00+00:00",
+     "source": "연합뉴스TV",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "2d05776dc446898b",
+     "title": "삼성전자, 국내 AI 반도체 설계기업 '리벨리온'에 3천억 규모 지분투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KV092YzhFMWxSbXpzdVhKOHljZkJ4NWtwaVU2QUUtVi1KcFczckdhRHpKMEQ3NzNnaEtudDFzOXVXaUpNdGtIM3o1S1RjZE9yWEd2MjhCSWpKaEFwRF9fbDU0NHlsejh5ZEVIamtZbnFWSUU?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:51:18+00:00",
+     "source": "비즈니스포스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7ab5bdf31d72f14b",
+     "title": "‘반도체 투톱’ 삼전·닉스, 코스피 시총 비중 44.6%로 뚝",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JaDVqVGZJVWZabFZQdTB1TXozVVZjMU1EclBCeEdybkNQOGg4NE1vNkRvRE8wcVVqZ3p6NUFHd2ZnYnVNeHRtUi1DdmxVeUdUMnJnMmw1bUV1MVNsbkUxblJNaVdMOUU?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:43:30+00:00",
+     "source": "강원도민일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "242e244f331dfd25",
+     "title": "전남광주, 반도체·AI데이터센터·냉각장비 집적…AI산업 핵심 거점 도약",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95Z09KWGNlNkh4OEtXRVBLYnYzbG1jcGcwLWc3amhabFpiSXJYakxlN1hpNDlFNDFrcUhRdkRvVTRGdVVudHc?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:42:00+00:00",
+     "source": "일등방송",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "f948288ef989115b",
+     "title": "SK하이닉스, 'GSA 어워즈' 아태 지역 우수 반도체 기업 2년 연속 선정",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SSVdUendTMFdUNE1LN1F3V2plTEhELS1nQVhOa1N5UGkzR01TbGVLM3pyNE9JVnJGVTB5QWt5R0VhZDNpV3lVRVdzbVcyUzRmaXVjaTlndm9Mc0VEVG52M1J0cXVISW1qVlRiWUlIWFc?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:35:08+00:00",
+     "source": "신아일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "73ea59a02badeb5e",
+     "title": "삼성전자, 리벨리온에 3000억 투자 추진…AI 반도체 동맹 강화",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KSWVaZDM1ZUxBQjZRY0FtUVdrUlF5VWdLOUN4WlFfZkpFeXpZVTNDWlQteUhlZ1RYVDlxb1pzVll2Ym5hNm5yODJrYUdCQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:34:12+00:00",
+     "source": "www.dt.co.kr",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "516ccf729e8a978e",
+     "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PTGxLc3NXaGdqY0ViQVR2QzNUbnZ2eTFZNVk1QnRFZV9aX0RGUmFvTjZTOGdCTzhWbUxkb2ZiVmxYcEdwLU5LVU41THNCUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:31:24+00:00",
+     "source": "전자신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "ef3aaf24aefe4b9c",
+     "title": "반도체·AI데이터센터·냉각장비까지…전남광주, AI 산업 거점 도약",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzdlZWc2dYY1duZC12b1dLLWJSSDJQeGNYOFJ2eVlRcTJKQUI2N3d2LVpJU3FUOXJmOVJKa1RCVS1pMXZNOXFEWFM3WEJZUzJEaUQtaHNR?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:23:49+00:00",
+     "source": "어반톡",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "e5975911a2f4f35a",
+     "title": "SK하이닉스, GSA '우수 아태 반도체 기업상' 2년 연속 수상",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5c3pVQ1pSREdhZnJFLWMwRjFUTkNVSy1CTU8wSExadklxeXNvaUZaQzF3VnY5end0OEhHMWFvaWZhNFFFZG1Qek4yc1lPcmMzd0hUYk9yaF9ZSVVz?oc=5",
+     "summary": "",
+     "published": "2026-12-13T06:23:00+00:00",
+     "source": "뉴스핌",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "papers",
+   "title": "논문",
+   "items": [
+    {
+     "id": "b94e4788669bfcab",
+     "title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
+     "link": "https://arxiv.org/abs/2612.15882",
+     "summary": "Photolithography and wafer inspection are critical to integrated circuit manufacturing, and their throughput depends on the acceleration and control performance of the wafer and reticle stages. To meet rising productivity demands, next-generation precision motion systems must achieve high control precision and bandwidth while reducing stage mass for higher acceleration. However, lightweight stages typically have lower structural resonance frequencies, which limit bandwidth and strongly couple the hardware and control designs. To address this challenge, this paper presents a surrogate-assisted…",
+     "published": "2026-12-09T22:55:09+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jingjie Wu, Lei Zhou",
+      "category": "eess.SY"
+     },
+     "tags": [
+      "결함검사",
+      "EUV·리소"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "eebd3423fd7730b0",
+     "title": "Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching",
+     "link": "https://arxiv.org/abs/2612.06659",
+     "summary": "Learning to make reliable decisions in physical systems is challenging when observations are costly, delayed, and selectively acquired. Measurement decisions then determine not only immediate costs but also the information available for future learning, creating a feedback loop for prediction and control. We study this loop in virtual metrology for plasma etching, where each wafer's etch-depth map is either predicted from sensor data and observable chamber states or physically measured at a cost. A two-stage online Bayesian learning model predicts wafer-level mean etch depth and then its spat…",
+     "published": "2026-12-04T00:24:27+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Ziyan Li, Alex Carroll, Elenna Dugundji, Duane Boning",
+      "category": "eess.SY"
+     },
+     "tags": [
+      "가상계측"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "984e5d0019d5902e",
+     "title": "Incoherent Dark-Field Direct Sensing of Large-Range Two-Dimensional Transverse Displacement with Subnanometer Precision",
+     "link": "https://arxiv.org/abs/2612.03835",
+     "summary": "Precise, wide-range transverse-displacement measurement underpins applications in microscopy, semiconductor manufacturing, quantum technologies, and materials science. Most existing optical approaches measure displacement indirectly through fabricated markers or structured illumination, limiting their applicability. Existing direct approaches impose stringent requirements on illumination and system stability, limiting their measurement range and hindering their use in practice. Here, we demonstrate direct dark-field sensing of large-range two-dimensional transverse displacement with subnanome…",
+     "published": "2026-12-02T13:39:06+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Delong Feng, Shupei Lin, Jianwei Tang, Xue-Wen Chen",
+      "category": "physics.optics"
+     },
+     "tags": [
+      "다크필드"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7a594b666097eb6a",
+     "title": "AFM metrology for 3D high aspect ratio semiconductor structures",
+     "link": "https://arxiv.org/abs/2611.34507",
+     "summary": "Transistors have long been the foundation of the semiconductor industry, with continuous architectural innovations enabling the scaling of integrated circuits while maintaining high performance. Advancements in deposition and lithographic techniques have further expanded design possibilities, while increasing structural complexity demands stricter process control. Atomic force microscopy (AFM) offers a rapid and reliable metrology solution, providing high-resolution measurements and robust statistical analysis of critical parameters. In this work, we present clearly resolved individual profil…",
+     "published": "2026-11-25T14:57:30+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Hokyun Chin, Shihwei Yu, Lucas Rencker, Omid Tajalizadehkhoob 외",
+      "category": "cond-mat.mtrl-sci"
+     },
+     "tags": [
+      "계측·검사장비",
+      "EUV·리소"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-13",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "ai_semi",
+   "title": "AI × 반도체",
+   "items": [
+    {
+     "id": "a82cf505dd9ee3bd",
+     "title": "Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning",
+     "link": "https://arxiv.org/abs/2612.17157",
+     "summary": "Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for nearly every task in chip design, from RTL/testbench generation at the front-end to DRC cleanup at the back-end. Writing RTL, however, is not the same as understanding what that RTL represents and what it becomes after logic synthesis. This report addresses the lack of understanding of how LLMs reason about RTL constructs. We ask four frontier models with different capabilities to reason about four synthesis-relevant properties of common RTL idioms (flip-flop…",
+     "published": "2026-12-10T17:29:08+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Samuel Pagliarini, Mayler Martins",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "906e79a4693f3036",
+     "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+     "link": "https://arxiv.org/abs/2612.15841",
+     "summary": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a determini…",
+     "published": "2026-12-09T22:05:29+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "a3b87af7c2a43592",
+     "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+     "link": "https://arxiv.org/abs/2612.14480",
+     "summary": "Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generation as a finite-horizon Markov decision process to preserve verified progress during simulator-guided revisions. It further accumulates verification …",
+     "published": "2026-12-09T07:18:21+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jiayi Tu, Jindong Tu, Baofu Han, Meng Zhang 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "497058692a64f508",
+     "title": "EnMem: Experience as Intuitive Encoder Memory",
+     "link": "https://arxiv.org/abs/2612.13219",
+     "summary": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active experience into a 435M cross-encoder with Brier training, flushing transient patches. In 20-39 ms w…",
+     "published": "2026-12-08T14:04:21+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Tianyi Li, Wenxuan Dong, Nan Wang, Donger Luo 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "7c114db7fd731c45",
+     "title": "ThermoAgent: Multimodal LLM-Guided 3D Floorplanning with Distilled Thermal Strategies",
+     "link": "https://arxiv.org/abs/2612.09327",
+     "summary": "Thermal-aware floorplanning is a key step to mitigate hotspots in three-dimensional integrated circuits (3D ICs), where vertically stacked dies make heat removal difficult. Existing thermal-aware floorplanners reduce the simulated temperature field to one or a few scalar values, or replace simulation with thermal proxies. Their moves are therefore blind to the cause of a hotspot. The search spends many simulations on ineffective moves and can become trapped in local optima, and the experience gained during search cannot be reused. In this work, we propose ThermoAgent, a multimodal large langu…",
+     "published": "2026-12-06T02:47:34+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yao Lu, Shang Liu, Qijun Zhang, Wenkai Li 외",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "5da41883082780e7",
+     "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+     "link": "https://arxiv.org/abs/2612.07261",
+     "summary": "Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so far required expert layout designers: drawing new standard cells. We present AION (AI-Optimized Netlist-to-Layout), a fully open-source RTL-to-GDS flow in which an LLM agent extends the standard-cell library of the open IHP SG13G2 130nm PDK with cells derived from the target design. AION keeps deterministic every step that existing tools already solve well and uses …",
+     "published": "2026-12-04T10:45:07+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Filippo Quadri, Davide Schiavone, David Mallasén, David Atienza",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "c59c8bb9c8fc6448",
+     "title": "Artificial Intelligence based Design of Photonic Integrated Directional Couplers",
+     "link": "https://arxiv.org/abs/2612.01214",
+     "summary": "Directional couplers (DCs) are fundamental building blocks in photonic integrated circuits (PICs), yet achieving their efficient and accurate design in high-dimensional structural design parameter (SDP) spaces remains challenging for existing mode simulation approaches. Here, we propose a machine learning (ML) framework that learns from low-resolution three-dimensional (3D) mode-simulation results, allowing accurate prediction of wavelength dependent coupling strengths of DCs with high resolution SDPs across a five dimensional design space. To improve the cost effectiveness of training datase…",
+     "published": "2026-12-01T07:54:28+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "David J. Moss",
+      "category": "physics.optics"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "e1d6f988ff483d24",
+     "title": "VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators",
+     "link": "https://arxiv.org/abs/2611.38811",
+     "summary": "Pre-silicon verification of RISC-V processors and AI accelerators faces a trade-off between local throughput and deep-state reachability: local reinforcement-learning (RL) generators stall before multi-step preconditions, whereas one-way large language model (LLM) pipelines suffer from template ceilings, retry latency, hidden offsets, parameter collapse, and cold-reset restarting. We present VeriSegue, a closed-loop local-cloud framework pairing compact on-premise RL with execution-guided frozen-LLM reasoning. Grounded in our findings, this paradigm points to a promising direction across chip…",
+     "published": "2026-11-28T13:16:46+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yiran He, Haihua Shen, Pei Chen, Shan Li 외",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "3c865540b9a1a811",
+     "title": "Simultaneous Multi-Anomaly Detection Using Quantum Kernel-Based Machine Learning",
+     "link": "https://arxiv.org/abs/2611.37006",
+     "summary": "Maintaining production equipment is essential in manufacturing, yet the computational cost of machine-learning-based monitoring increases with the number of machines. Autoregressive (AR) model coefficients combined with one-class support vector machines (OCSVMs) are widely used for anomaly detection in vibration and acoustic signals. This study extends our previous work from single-anomaly detection to simultaneous multi-anomaly scenarios and evaluates quantum kernel methods in both settings. Five miniature semiconductor manufacturing devices were operated simultaneously, and ten anomaly type…",
+     "published": "2026-11-27T07:10:25+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Takao Tomono, Kazuya Tsujimura",
+      "category": "quant-ph"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    },
+    {
+     "id": "1a62adcd66cb5071",
+     "title": "IC-Atlas: Benchmarking AI Agents for Chip Design from Specifications to Physical Layout",
+     "link": "https://arxiv.org/abs/2612.04375",
+     "summary": "AI agents are extending integrated circuit (IC) design automation from RTL generation and circuit sizing to complete specification-to-layout workflows. Evaluation must establish whether their physical implementations satisfy coupled functional, electrical, and physical constraints and measure how efficiently agents improve their designs. We introduce IC-Atlas, a benchmark with 24 digital and 9 analog tasks. Agents construct physical implementations from specifications by exploring digital microarchitectures, analog topologies and device sizes, and implementation flows. Independent evaluators …",
+     "published": "2026-11-25T13:49:47+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Qingyao Yang, Tianrun Gou, Wendong Xu, Chenchen Ding 외",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "patents",
+   "title": "특허 (EPO, 키 설정 시)",
+   "items": []
+  }
+ ],
+ "highlights": [
+  "a50e1bb5f51f97c6",
+  "7cee612c383985af",
+  "d0f78de89d48a015",
+  "b94e4788669bfcab",
+  "eebd3423fd7730b0",
+  "984e5d0019d5902e"
+ ],
+ "dates": [
+  "2026-12-13"
+ ]
+}
