@@ -1,4 +1,4 @@
-# Windows 예약 작업 등록: 매일 09:00, 11:30, 13:30 에 run-enrich.ps1 실행 (PC가 꺼져 있었으면 켜진 뒤 실행).
+﻿# Windows 예약 작업 등록: 매일 09:00, 11:30, 13:30 에 run-enrich.ps1 실행 (PC가 꺼져 있었으면 켜진 뒤 실행).
 # GitHub 수집이 몇 시간씩 늦을 때가 있어 세 번 겁니다. 새 기사가 없으면 모델을 부르지 않습니다.
 #   설치:  powershell -NoProfile -ExecutionPolicy Bypass -File pc\install-task.ps1
 #   삭제:  Unregister-ScheduledTask -TaskName "ax-news-enrich" -Confirm:$false

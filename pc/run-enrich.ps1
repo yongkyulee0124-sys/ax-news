@@ -1,4 +1,4 @@
-# ax-news: 한국어 정리·카드 편집 (ChatGPT 구독의 Codex 사용). 예약 작업이 부르며, 직접 실행해도 됩니다.
+﻿# ax-news: 한국어 정리·카드 편집 (ChatGPT 구독의 Codex 사용). 예약 작업이 부르며, 직접 실행해도 됩니다.
 #   powershell -NoProfile -ExecutionPolicy Bypass -File pc\run-enrich.ps1
 # 이 저장소 폴더는 자동 실행 전용으로 두세요. 매번 GitHub 최신본으로 맞춘 뒤(reset) 작업합니다.
 $ErrorActionPreference = "Continue"
