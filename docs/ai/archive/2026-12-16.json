@@ -1545,7 +1545,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "freefall은 macOS용 오픈소스 음성·화면 에이전트로, OpenAI Skydive의 대안을 표방한다. 음성 지시로 클릭하며 다양한 모델을 사용할 수 있다.",
+     "ko_points": [
+      "macOS",
+      "음성·화면 에이전트",
+      "모델 선택 지원"
+     ]
     },
     {
      "id": "ced071788ba25550",
@@ -1680,7 +1686,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "localdive는 로컬 모델로 음성을 듣고 응답하며 화면을 가리키고 클릭하는 무료 오픈소스 도구다. macOS·Windows·Linux에서 작동하는 Skydive 대안을 표방한다.",
+     "ko_points": [
+      "로컬 모델",
+      "macOS·Windows·Linux",
+      "npx localdive"
+     ]
     },
     {
      "id": "cf47053f99230c98",

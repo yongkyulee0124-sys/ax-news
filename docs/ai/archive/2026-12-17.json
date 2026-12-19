@@ -1628,7 +1628,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "freefall은 macOS용 오픈소스 음성·화면 에이전트로, OpenAI Skydive의 대안을 표방한다. 음성 지시로 클릭하며 다양한 모델을 사용할 수 있다.",
+     "ko_points": [
+      "macOS",
+      "음성·화면 에이전트",
+      "모델 선택 지원"
+     ]
     },
     {
      "id": "d2b54b1dfdf108cf",
@@ -1669,7 +1675,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-17",
-     "new": true
+     "new": true,
+     "ko_summary": "DeskDive는 약 17MB 크기의 Rust 기반 오픈소스 Skydive 대안이다. 세 운영체제를 지원하며, 6ms 미만 화면 캡처와 다양한 모델·stdio MCP 연동을 내세운다.",
+     "ko_points": [
+      "약 17MB",
+      "화면 캡처 6ms 미만",
+      "stdio MCP"
+     ],
+     "ko_big": {
+      "value": "약 17MB",
+      "label": "앱 크기"
+     }
     },
     {
      "id": "b84cc7c3a81c028a",
@@ -1770,7 +1786,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-16",
-     "new": false
+     "new": false,
+     "ko_summary": "localdive는 로컬 모델로 음성을 듣고 응답하며 화면을 가리키고 클릭하는 무료 오픈소스 도구다. macOS·Windows·Linux에서 작동하는 Skydive 대안을 표방한다.",
+     "ko_points": [
+      "로컬 모델",
+      "macOS·Windows·Linux",
+      "npx localdive"
+     ]
     },
     {
      "id": "c7b3c086bd9a4548",
@@ -1806,7 +1828,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-17",
-     "new": true
+     "new": true,
+     "ko_summary": "craft-flow는 Google Antigravity용 창작 도구로, Flow 크레딧을 써 API 키나 Chrome 확장 없이 이미지·영상을 생성한다. 레이어·SVG 텍스트·타임라인을 로컬에서 편집하며 Lyria 4 음악 기능은 미리보기 단계다.",
+     "ko_points": [
+      "Google Flow 크레딧",
+      "로컬 편집",
+      "Lyria 4 미리보기"
+     ]
     },
     {
      "id": "b3585fa35bcffb78",
@@ -1845,7 +1873,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-17",
-     "new": true
+     "new": true,
+     "ko_summary": "AI-IAM은 사람과 AI 에이전트의 기업 내 신원·역할별 접근 권한·게이트웨이를 관리한다. OIDC/JWT, 토큰 교환, APISIX 및 MCP 게이트웨이를 지원한다.",
+     "ko_points": [
+      "RBAC",
+      "OIDC/JWT",
+      "APISIX·MCP"
+     ]
     },
     {
      "id": "cf47053f99230c98",
@@ -1900,7 +1934,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-17",
-     "new": true
+     "new": true,
+     "ko_summary": "openwaka는 AI 직원을 표방하는 오픈소스 프로젝트다. Viktor의 오픈소스 대안으로 소개한다.",
+     "ko_points": [
+      "openwaka",
+      "AI 직원",
+      "Viktor 대안"
+     ]
     }
    ]
   },
