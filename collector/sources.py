@@ -307,6 +307,21 @@ def _yt_channel_id(handle: str) -> str:
     return ids[handle]
 
 
+def _yt_feed(cid: str) -> bytes:
+    """유튜브 RSS 는 가끔 404·500 을 내서, 채널 피드와 '업로드 재생목록' 피드를 번갈아 몇 번 시도."""
+    urls = [f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}",
+            f"https://www.youtube.com/feeds/videos.xml?playlist_id=UU{cid[2:]}"]
+    last = None
+    for attempt in range(3):
+        for u in urls:
+            try:
+                return net.get(u, retries=0)
+            except Exception as e:  # noqa: BLE001
+                last = e
+        time.sleep(2 + attempt * 2)
+    raise RuntimeError(str(last))
+
+
 def youtube(cfg, ctx):
     """채널들의 최근 영상. 조회수(RSS 의 media:statistics)로 '시간당 조회수'를 매겨 화제 영상 순으로.
     cfg: channels = ["@핸들", "UC..."], days, min_views"""
@@ -315,10 +330,9 @@ def youtube(cfg, ctx):
     for ch in cfg.get("channels", []):
         try:
             cid = ch if ch.startswith("UC") else _yt_channel_id(ch)
-            raw = net.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", retries=1)
-            root = ET.fromstring(raw)
+            root = ET.fromstring(_yt_feed(cid))
         except Exception as e:  # noqa: BLE001  채널 하나가 안 돼도 나머지는 계속
-            errors.append(f"{ch}: {str(e)[:60]}")
+            errors.append(f"{ch}: {str(e)[-70:]}")
             continue
         author = ""
         for el in root:
@@ -375,7 +389,7 @@ def github_from_rss(cfg, ctx):
     if os.environ.get("GITHUB_TOKEN"):
         hdr["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     api = os.environ.get("GITHUB_API_URL", "https://api.github.com")
-    out, seen = [], set()
+    out, seen, followed = [], set(), 0
     for en in entries:
         blob = urllib.parse.unquote(ET.tostring(en, encoding="unicode"))
         post_title = post_link = None
@@ -390,7 +404,17 @@ def github_from_rss(cfg, ctx):
                 pub = parse_date(el.text)
         if pub and pub < since:
             continue
-        for owner, name in _GH_REPO.findall(blob):
+        found = _GH_REPO.findall(blob)
+        if not found and cfg.get("follow_match") and post_link and followed < cfg.get("follow_max", 15) \
+                and re.search(cfg["follow_match"], post_title or "", re.I):
+            followed += 1  # 피드 글에 주소가 없으면 소개글 페이지를 열어 맨 처음 나오는 저장소 하나만
+            try:
+                page = net.get(post_link, retries=0, headers={"Accept": "text/html"}).decode("utf-8", "replace")
+                m = _GH_REPO.search(page)
+                found = [m.groups()] if m else []
+            except Exception:  # noqa: BLE001
+                found = []
+        for owner, name in found:
             name = re.sub(r"\.git$", "", name.rstrip("."))
             full = f"{owner}/{name}"
             if owner.lower() in _GH_SKIP or full.lower() in seen:

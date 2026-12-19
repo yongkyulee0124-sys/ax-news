@@ -108,7 +108,7 @@ sort = "points"
   # Reddit 은 GitHub 서버를 막을 때가 있어요 (막히면 상태 표에 '실패'로만 남음)
   type = "rss"
   name = "Reddit r/LocalLLaMA"
-  url = "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day&limit=10"
+  url = "https://old.reddit.com/r/LocalLLaMA/top/.rss?t=day"
   kind = "discussion"
 
 [[section]]
@@ -185,3 +185,4 @@ sort = "stars"
   type = "github_from_rss"
   name = "GeekNews 소개 저장소"
   url = "https://news.hada.io/rss/news"
+  follow_match = 'Show GN|Show HN|오픈소스|MCP|에이전트|Agent|CLI|라이브러리|도구|플러그인|스킬|Skill|자동화|LLM|Claude|Codex'
