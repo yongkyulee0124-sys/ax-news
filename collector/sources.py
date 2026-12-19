@@ -312,7 +312,7 @@ def _yt_feed(cid: str) -> bytes:
     urls = [f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}",
             f"https://www.youtube.com/feeds/videos.xml?playlist_id=UU{cid[2:]}"]
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         for u in urls:
             try:
                 return net.get(u, retries=0)

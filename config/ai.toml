@@ -176,8 +176,5 @@ sort = "stars"
   type = "github"
   days = 7
   query = "pdf OR excel OR pptx OR document in:description llm stars:>80"
-  [[section.source]]
-  type = "github_from_rss"
-  name = "GeekNews 소개 저장소"
-  url = "https://news.hada.io/rss/news"
-  follow_match = 'Show GN|Show HN|오픈소스|MCP|에이전트|Agent|CLI|라이브러리|도구|플러그인|스킬|Skill|자동화|LLM|Claude|Codex'
+  # GeekNews 소개글(Show GN 등)은 '커뮤니티 화제'에서 모아 AX 깃허브 코너에 함께 보여 줌
+  # (GeekNews 글 페이지는 GitHub 서버에서 열리지 않아 저장소 주소를 따로 뽑지 않음, 2026-12-19 확인)
