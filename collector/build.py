@@ -14,7 +14,7 @@ import tomllib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import render, summarize
+from . import archive, render, summarize
 from .sources import REGISTRY, SkipSource
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -170,6 +170,8 @@ def main(argv=None):
                            for h in d["highlights"]],
             "errors": sum(1 for s in d["status"] if s["state"] == "error"),
         })
+    for d in results:  # 지난 날짜 페이지 전부 최신 날짜 목록으로 다시 그림 + 모아보기
+        archive.rebuild(out / d["app"]["id"])
     write_json(out / "summary.json", summary)
     (out / "index.html").write_text(render.hub_page(summary), "utf-8")
     (out / ".nojekyll").write_text("", "utf-8")

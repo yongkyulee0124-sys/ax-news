@@ -19,7 +19,8 @@ GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
 | `/weekly/ai/`, `/weekly/semi/` | 최신 주(월~일) 묶음. 주차 선택, 검색, 태그 필터 |
 | `/summary.json` | 위젯용 요약 (앱별 건수, 핵심 항목) |
 | `/ai/latest.json`, `/semi/latest.json` | 그날 전체 데이터 |
-| `/ai/archive/`, `/weekly/ai/weeks.json` | 날짜별·주차별 기록 |
+| `/ai/archive/`, `/semi/archive/` | **지난 날짜 모아보기**: 날짜마다 건수와 그날의 핵심 3개, 주별 카드뉴스·목록 링크. 날짜별 페이지에는 이전·다음 날 링크 |
+| `/weekly/ai/weeks.json` | 주차 목록 |
 
 ## 자동 실행
 
@@ -49,7 +50,8 @@ Pages는 **Settings → Pages → Deploy from a branch → `main` / `/docs`** �
 
 ```bash
 python -m collector.build            # 데일리 → docs/
-python -m collector.weekly           # 주간 묶음 → docs/weekly/
+python -m collector.weekly           # 주간 묶음·카드뉴스 → docs/weekly/
+python -m collector.archive          # 지난 날짜 페이지 다시 그리기 (build 끝에 자동 실행)
 python -m tests.offline_run /tmp/out # 네트워크 없이 화면만 확인
 ```
 

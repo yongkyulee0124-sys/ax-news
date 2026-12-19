@@ -114,6 +114,45 @@ def _item(it: dict) -> str:
             f'<div class="m">{" · ".join(meta)}</div>{ko}{summ}</article>')
 
 
+def _day_nav(today: str, dates: list[str], base: str) -> str:
+    """이전·다음 날 링크 (dates 는 최신순)."""
+    if today not in dates:
+        return ""
+    i = dates.index(today)
+    older = dates[i + 1] if i + 1 < len(dates) else None
+    newer = dates[i - 1] if i > 0 else None
+    parts = []
+    if older:
+        parts.append(f'<a href="{base}archive/{older}.html">← {older[5:]}</a>')
+    if newer:
+        parts.append(f'<a href="{base}archive/{newer}.html">{newer[5:]} →</a>')
+    return f'<br><span class="arch">{" · ".join(parts)}</span>' if parts else ""
+
+
+def archive_index(app: dict, rows: list[dict]) -> str:
+    """지난 날짜 모아보기: 날짜마다 건수와 그날의 핵심 3개, 주 단위로 묶어 카드뉴스·주간 목록 링크."""
+    weekday = "월화수목금토일"
+    blocks, cur_week = [], None
+    for r in rows:
+        if r["week"] != cur_week:
+            cur_week = r["week"]
+            blocks.append(f'<h2 class="wk">{e(r["week"])} <span class="n"><a href="../../weekly/{e(app["id"])}/cards/{e(r["week"])}.html">카드뉴스</a>'
+                          f' · <a href="../../weekly/{e(app["id"])}/{e(r["week"])}.html">주간 목록</a></span></h2>')
+        hl = "".join(f'<li><a href="{safe_url(h.get("link"))}" target="_blank" rel="noopener">{e(h["title"])}</a>'
+                     f' <span class="sub">{e(h.get("source"))}</span></li>' for h in r["highlights"][:3])
+        blocks.append(f'<div class="it"><a class="t" href="{e(r["date"])}.html">{e(r["date"])} ({weekday[r["wd"]]}) →</a>'
+                      f'<div class="m">새 항목 {r["new"]} / 전체 {r["total"]}</div>'
+                      + (f'<ul style="padding-left:18px;margin:6px 0 0">{hl}</ul>' if hl else "") + '</div>')
+    css = CSS.replace("ACCENT", app.get("accent", "#2563eb")) + ".wk{font-size:16px;margin:22px 0 8px}.wk .n{font-weight:400;font-size:13px}"
+    return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(app["title"])} · 지난 날짜</title>
+<style>{css}</style></head><body><div class="wrap">
+<header class="top"><div><h1>{e(app["title"])} · 지난 날짜</h1><div class="sub">모은 날 {len(rows)}일 · 날짜를 누르면 그날 전체 목록</div></div>
+<div class="meta"><a href="../">오늘</a> · <a href="../../">홈</a></div></header>
+{"".join(blocks) or '<div class="empty">아직 기록이 없어요.</div>'}
+</div></body></html>"""
+
+
 def app_page(data: dict, dates: list[str], archive: bool = False) -> str:
     app = data["app"]
     base = "../" if archive else ""
@@ -149,7 +188,8 @@ def app_page(data: dict, dates: list[str], archive: bool = False) -> str:
 <header class="top"><div><h1>{e(app["title"])}</h1><div class="sub">{e(app.get("subtitle"))}</div></div>
 <div class="meta"><b>{e(data["date"])}</b> · 새 항목 <b>{data["counts"]["new"]}</b> / 전체 {data["counts"]["total"]}<br>
 갱신 {e(data["generated_at"].replace("T", " "))} KST <span class="arch">· <select id="arch" aria-label="날짜 선택">{opts}</select>
-· <a href="{base}../">홈</a></span></div></header>
+· <a href="{base}archive/">지난 날짜 모아보기</a> · <a href="{base}../weekly/{e(app["id"])}/cards/">이번 주 카드뉴스</a> · <a href="{base}../">홈</a></span>
+{_day_nav(data["date"], dates, base)}</div></header>
 {digest}
 <div class="toolbar"><input id="q" type="search" placeholder="검색 (제목·요약·출처)">
 <span class="chip" id="onlynew">새 항목만</span>{nav}</div>
@@ -170,7 +210,8 @@ def hub_page(summary: dict) -> str:
                      f'<div class="m">{e(a["date"])} · 새 항목 {a["counts"]["new"]} / 전체 {a["counts"]["total"]}</div>'
                      + (f'<div class="digest" style="margin:8px 0">{e(a["digest"])}</div>' if a.get("digest") else "")
                      + f'<ul style="padding-left:18px;margin:8px 0 0">{hl or "<li class=sub>오늘 핵심 항목 없음</li>"}</ul>'
-                     + f'<div class="m" style="margin-top:8px"><a href="weekly/{e(a["id"])}/cards/">이번 주 카드뉴스</a> · <a href="weekly/{e(a["id"])}/">주간 목록</a></div></div>')
+                     + f'<div class="m" style="margin-top:8px"><a href="weekly/{e(a["id"])}/cards/">이번 주 카드뉴스</a> · <a href="weekly/{e(a["id"])}/">주간 목록</a>'
+                     + f' · <a href="{e(a["id"])}/archive/">지난 날짜</a></div></div>')
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>AX 데일리</title>
 <style>{CSS.replace("ACCENT", "#0f766e")}</style></head><body><div class="wrap">
