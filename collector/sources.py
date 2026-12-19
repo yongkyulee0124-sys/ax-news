@@ -410,8 +410,12 @@ def github_from_rss(cfg, ctx):
             followed += 1  # 피드 글에 주소가 없으면 소개글 페이지를 열어 맨 처음 나오는 저장소 하나만
             try:
                 page = net.get(post_link, retries=0, headers={"Accept": "text/html"}).decode("utf-8", "replace")
-                m = _GH_REPO.search(page)
-                found = [m.groups()] if m else []
+                found = []
+                for f in _GH_REPO.findall(page):  # 사이트 공통 링크를 빼고 처음 나오는 저장소 2개까지
+                    if f[0].lower() not in _GH_SKIP and f[0].lower() not in ("hada", "hada-io", "xguru") and f not in found:
+                        found.append(f)
+                found = found[:2]
+                print(f"      소개글 {post_title[:30]!r} → {['/'.join(f) for f in found]}")
             except Exception:  # noqa: BLE001
                 found = []
         for owner, name in found:
@@ -422,7 +426,8 @@ def github_from_rss(cfg, ctx):
             seen.add(full.lower())
             try:
                 r = net.get_json(f"{api}/repos/{full}", headers=hdr, retries=0)
-            except Exception:  # noqa: BLE001
+            except Exception as e:  # noqa: BLE001
+                print(f"      {full}: {str(e)[-60:]}")
                 continue
             checked += 1
             if r.get("stargazers_count", 0) < cfg.get("min_stars", 3):

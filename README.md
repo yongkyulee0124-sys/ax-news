@@ -65,7 +65,7 @@ OpenAI API 키도 같은 방식으로 됩니다 (`SUMMARY_API_BASE=https://api.o
 출처·검색어·관심 태그는 `config/ai.toml`, `config/semi.toml` 에서 고칩니다. 출처 하나가 실패해도 나머지는 계속 수집되고,
 페이지 하단 **출처 상태**에 성공·실패가 표시됩니다.
 
-화제 출처: 유튜브 공식 채널 RSS(시간당 조회수 순, `channels` 에 @핸들), Hacker News, GeekNews RSS, Reddit RSS(GitHub 서버를 막을 때가 있음).
+화제 출처: 유튜브 공식 채널 RSS(시간당 조회수 순, `channels` 에 @핸들), Hacker News, GeekNews RSS, (Reddit 은 GitHub 서버에서 막혀 뺌).
 X(트위터)·링크드인은 읽기 API가 유료이거나 자동 수집을 금지해서 넣지 않았습니다.
 
 ## 로컬 실행

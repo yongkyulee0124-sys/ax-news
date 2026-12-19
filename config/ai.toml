@@ -104,12 +104,7 @@ sort = "points"
   url = "https://news.hada.io/rss/news"
   kind = "discussion"
   must_match = '\bAI\b|LLM|GPT|Claude|Gemini|에이전트|Agent|MCP|모델|자동화|Codex|Copilot|RAG|오픈소스'
-  [[section.source]]
-  # Reddit 은 GitHub 서버를 막을 때가 있어요 (막히면 상태 표에 '실패'로만 남음)
-  type = "rss"
-  name = "Reddit r/LocalLLaMA"
-  url = "https://old.reddit.com/r/LocalLLaMA/top/.rss?t=day"
-  kind = "discussion"
+  # Reddit RSS 는 GitHub 서버에서 열리지 않아 뺐어요 (2026-12-19 확인, 404)
 
 [[section]]
 id = "oss"
