@@ -7,10 +7,10 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2026-12-20",
- "generated_at": "2026-12-20T08:01+09:00",
+ "generated_at": "2026-12-20T08:55+09:00",
  "digest": null,
  "highlights": [
-  "ab90abb86c5d0c0b",
+  "78c28bb11b3d7809",
   "5595c3c115bff656",
   "3884d972c333e163",
   "03cc792f61c43056",
@@ -140,12 +140,12 @@
      "new": true
     },
     {
-     "id": "a98535180934adbc",
-     "title": "Anthropic Tightens Safeguards on Claude AI Research Use",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0xqTjk0d0ZaX0N6YU12blN2MFMtZkhxVERWNmJqRzgtNXpZV2Q5b3h2OTZfaTJIUDFJUHBWbHppR3FWTGtBR1ZSX0p1M3lrMDhTbExJcFBVM0ltMXd6alVYYUFnLXpQUk5ZV2V3UWxETTUxWkJqcktvTjQ5MThLcmVCbGJURU1nQmFyRjE5bjBzN3QxQjVHRQ?oc=5",
+     "id": "ff20b01b17ec7b45",
+     "title": "Anthropic tightens safeguards on Claude AI research use",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1hzbWl5VV9ZcWx3OTJpNTVjaHVBMWVUdE5iYjJkbkxNUDBXLUdJcktRSGhRUU12YmpZbk5wdG80QnJkNzRZOWF4SEVUa1ByZ3ViNlk0QUwtcC0xbER4TWM3Nmd4VEtYWGlTZE9sa3JYUU5HRU4wWkc0bEN3elYxa2hZOG1UNnYtQzZST3NpU3lleHFCc2pLaEllOGpsZzB4MTdEQnRXQQ?oc=5",
      "summary": "",
-     "published": "2026-12-19T12:02:44+00:00",
-     "source": "Fana News -",
+     "published": "2026-12-19T11:36:14+00:00",
+     "source": "The Peninsula Qatar",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -164,24 +164,6 @@
      "summary": "",
      "published": "2026-12-19T11:18:12+00:00",
      "source": "KarloBag.eu",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-20",
-     "new": true
-    },
-    {
-     "id": "40cc7978ad6aeb1a",
-     "title": "Anthropic brings voice typing and real-time translation to Claude",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3kyVHd6QUEySV9KNmdaOUFFY29GOHZTdDBEak9FYWdXT3k2YUpxS3BOdTREeTl2cXY5enRLM0l3N2l3UTlzcVhoTjFDc09odXRnT1JHTkFLWkxRak9PRVlnbFUtbGVtVVdXYmduTzFWSGd6NzhuWjNad0N3MnZoZ09MaWFmUWhNU3J6MHNVX3MxUnlCRHFqNVJKZw?oc=5",
-     "summary": "",
-     "published": "2026-12-19T10:49:30+00:00",
-     "source": "varindia",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -389,6 +371,28 @@
      "focus": 0,
      "first_seen": "2026-12-20",
      "new": true
+    },
+    {
+     "id": "5f9271b0b8723f6a",
+     "title": "Anthropic, PBC (ANT) Stock Price, News, Quote & History",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
+     "summary": "",
+     "published": "2026-12-18T21:14:17+00:00",
+     "source": "Yahoo! Finance Canada",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-18",
+     "new": false,
+     "ko_summary": "Anthropic, PBC(ANT)의 주가·뉴스·시세·이력을 다루는 페이지다.",
+     "ko_points": [
+      "Anthropic, PBC",
+      "ANT",
+      "주가·시세·이력"
+     ]
     },
     {
      "id": "9ff1d78a03648d8e",
@@ -651,7 +655,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 66,
+      "upvotes": 67,
       "arxiv": "https://arxiv.org/abs/2612.29160"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29160.png",
@@ -701,6 +705,30 @@
      }
     },
     {
+     "id": "bc9c221f598a98d0",
+     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+     "link": "https://huggingface.co/papers/2612.29132",
+     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nest…",
+     "published": "2026-12-17T11:56:37+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 50,
+      "arxiv": "https://arxiv.org/abs/2612.29132"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": false,
+     "ko_summary": "Recurva는 AI가 자신의 개선 방식까지 발전시키는 과정을 설계·실행·점검하는 기반 도구다. 과제 성능 향상과 개선 능력의 발전을 구분하고, 개선 원인을 추적하는 문제를 다룬다.",
+     "ko_points": [
+      "Recurva",
+      "재귀적 자기개선",
+      "개선 과정 점검"
+     ]
+    },
+    {
      "id": "ce97a473c8a9e09e",
      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
      "link": "https://huggingface.co/papers/2612.27404",
@@ -722,30 +750,6 @@
       "COOK-E",
       "사람·로봇 협업",
       "판단 지연"
-     ]
-    },
-    {
-     "id": "bc9c221f598a98d0",
-     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-     "link": "https://huggingface.co/papers/2612.29132",
-     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nest…",
-     "published": "2026-12-17T11:56:37+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 49,
-      "arxiv": "https://arxiv.org/abs/2612.29132"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": false,
-     "ko_summary": "Recurva는 AI가 자신의 개선 방식까지 발전시키는 과정을 설계·실행·점검하는 기반 도구다. 과제 성능 향상과 개선 능력의 발전을 구분하고, 개선 원인을 추적하는 문제를 다룬다.",
-     "ko_points": [
-      "Recurva",
-      "재귀적 자기개선",
-      "개선 과정 점검"
      ]
     },
     {
@@ -1702,8 +1706,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1790,
-      "comments": 658,
+      "points": 1862,
+      "comments": 681,
       "discussion": "https://news.ycombinator.com/item?id=50965083"
      },
      "tags": [],
@@ -1720,8 +1724,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1519,
-      "comments": 384,
+      "points": 1584,
+      "comments": 396,
       "discussion": "https://news.ycombinator.com/item?id=50966598"
      },
      "tags": [
@@ -1740,8 +1744,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 806,
-      "comments": 658,
+      "points": 808,
+      "comments": 659,
       "discussion": "https://news.ycombinator.com/item?id=50953587"
      },
      "tags": [
@@ -1764,8 +1768,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 791,
-      "comments": 440,
+      "points": 793,
+      "comments": 441,
       "discussion": "https://news.ycombinator.com/item?id=50953345"
      },
      "tags": [],
@@ -1787,8 +1791,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 744,
-      "comments": 759,
+      "points": 748,
+      "comments": 765,
       "discussion": "https://news.ycombinator.com/item?id=50960304"
      },
      "tags": [],
@@ -1810,7 +1814,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 557,
+      "points": 560,
       "comments": 148,
       "discussion": "https://news.ycombinator.com/item?id=50958822"
      },
@@ -1838,7 +1842,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 543,
+      "points": 544,
       "comments": 190,
       "discussion": "https://news.ycombinator.com/item?id=50948647"
      },
@@ -1860,8 +1864,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 468,
-      "comments": 206,
+      "points": 471,
+      "comments": 208,
       "discussion": "https://news.ycombinator.com/item?id=50953208"
      },
      "tags": [
@@ -1886,7 +1890,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 396,
+      "points": 398,
       "comments": 152,
       "discussion": "https://news.ycombinator.com/item?id=50960937"
      },
@@ -1904,8 +1908,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 318,
-      "comments": 203,
+      "points": 319,
+      "comments": 204,
       "discussion": "https://news.ycombinator.com/item?id=50964854"
      },
      "tags": [],
@@ -1944,6 +1948,46 @@
      }
     },
     {
+     "id": "78c28bb11b3d7809",
+     "title": "Don't Pay Claude API Rates",
+     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "summary": "",
+     "published": "2026-12-19T22:47:07+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 205,
+      "comments": 79,
+      "discussion": "https://news.ycombinator.com/item?id=50971112"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
+     "id": "5595c3c115bff656",
+     "title": "Cancel Claude and Keep AI Research Open",
+     "link": "https://dumpclaude.com/",
+     "summary": "",
+     "published": "2026-12-19T21:29:21+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 191,
+      "comments": 44,
+      "discussion": "https://news.ycombinator.com/item?id=50970379"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
      "id": "46ce3c8ab99ed5dc",
      "title": "Ask HN: What is the point of LICENCE in the AI age?",
      "link": "https://news.ycombinator.com/item?id=50954030",
@@ -1962,26 +2006,6 @@
      "new": true
     },
     {
-     "id": "5595c3c115bff656",
-     "title": "Cancel Claude and Keep AI Research Open",
-     "link": "https://dumpclaude.com/",
-     "summary": "",
-     "published": "2026-12-19T21:29:21+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 173,
-      "comments": 38,
-      "discussion": "https://news.ycombinator.com/item?id=50970379"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-20",
-     "new": true
-    },
-    {
      "id": "3884d972c333e163",
      "title": "It's Time to Declaude",
      "link": "https://twitter.com/ylecun/status/2134295429923676256",
@@ -1990,25 +2014,10 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 166,
+      "points": 169,
       "comments": 5,
       "discussion": "https://news.ycombinator.com/item?id=50968602"
      },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-20",
-     "new": true
-    },
-    {
-     "id": "ab90abb86c5d0c0b",
-     "title": "이제 Claude를 떠날 때다",
-     "link": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Yann LeCun 이 X에서 Claude를 떠날 때라는 말에 동의함 게시물에서 @alexocheema 를 태그함 “ Time to declaude ”라는 문구를 인용함 여기서 declaude 는 ‘Claude에서 벗어나다’라는 뜻의 동사로 쓰임 인용문 뒤에 💯 이모지를 덧붙임 Yann LeCun의 X 게시물 원문 : @alexocheema \"Time to declaude\" 💯",
-     "published": "2026-12-19T22:30:40+00:00",
-     "source": "GeekNews",
-     "kind": "discussion",
      "tags": [
       "LLM"
      ],
@@ -2031,7 +2040,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 33691,
+      "stars": 33760,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
@@ -2058,7 +2067,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 3979,
+      "stars": 3988,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
@@ -2090,7 +2099,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1615,
+      "stars": 1619,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/nexu-io/opentv",
@@ -2123,7 +2132,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1146,
+      "stars": 1187,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Bndrwe/bob",
@@ -2143,7 +2152,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1024,
+      "stars": 1032,
       "language": "Go"
      },
      "image": "https://opengraph.githubassets.com/1/web-casa/divemakeup",
@@ -2175,7 +2184,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 822,
+      "stars": 825,
       "language": "Java"
      },
      "image": "https://opengraph.githubassets.com/1/huizhi-ai/AI-IAM",
@@ -2227,7 +2236,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 646,
+      "stars": 654,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/rustyardorg/rustyard",
@@ -2254,7 +2263,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 473,
+      "stars": 474,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/EschatiaLabs/localdive",
@@ -2280,7 +2289,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 408,
+      "stars": 409,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/ZSeven-W/craft-flow",
@@ -2296,6 +2305,27 @@
       "로컬 편집",
       "Lyria 4 미리보기"
      ]
+    },
+    {
+     "id": "83a6b9f423335b33",
+     "title": "zeeekh35k/ai-trading-agent",
+     "link": "https://github.com/zeeekh35k/ai-trading-agent",
+     "summary": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+     "published": "2026-12-13T11:11:21+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 294,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/zeeekh35k/ai-trading-agent",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": false
     },
     {
      "id": "c075514c2974d1d5",
@@ -2362,7 +2392,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 226,
+      "stars": 227,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/ndragun92/gamedev-craft",
@@ -2376,27 +2406,6 @@
      "new": false
     },
     {
-     "id": "83a6b9f423335b33",
-     "title": "zeeekh35k/ai-trading-agent",
-     "link": "https://github.com/zeeekh35k/ai-trading-agent",
-     "summary": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
-     "published": "2026-12-13T11:11:21+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 211,
-      "language": "Python"
-     },
-     "image": "https://opengraph.githubassets.com/1/zeeekh35k/ai-trading-agent",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-19",
-     "new": false
-    },
-    {
      "id": "4349e653cb22a966",
      "title": "JoasASantos/artex-arsenal-kit",
      "link": "https://github.com/JoasASantos/artex-arsenal-kit",
@@ -2405,7 +2414,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 211,
+      "stars": 213,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/JoasASantos/artex-arsenal-kit",
@@ -2429,6 +2438,22 @@
      "summary": "",
      "published": "2026-12-19T05:00:02+00:00",
      "source": "블로터",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
+     "id": "3139420ff96d4121",
+     "title": "AI 협업툴 ‘플로우’ 운영사 마드라스체크, 클라우드 산업 공로 인정",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKeFZrdGEzNG5DaXZZZW9aQnFYTFVXdENrbW9tVGZkWHFOTWpldE4wQVlpRGs0bkVVdEFsbEtzLUNHbkx5UzlKbi1Vd1lXdFVFWEZaNXV2S2hkTG9aajRsX3RIb05qbV9MRWkwSA?oc=5",
+     "summary": "",
+     "published": "2026-12-19T01:01:34+00:00",
+     "source": "뉴스탭",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2625,6 +2650,22 @@
      "new": true
     },
     {
+     "id": "b3e752a27dd7e358",
+     "title": "정부, AI에 쇼핑·결제 맡기는 시대 대비…안전성 검증 추진",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15QW02cDZMV3RsOXI0WmwtM0hIV2FHWTJzcVhWQlZFcTNaT0gxVjFTUUZZSzYxR083SnlBTjlwNFJQMjhkbHpCUDN3Z0tVMUJtUXd3cENjaVpseWNhdlZsLUpLQnJodjZOMWpRTzNRY01Pdw?oc=5",
+     "summary": "",
+     "published": "2026-12-18T07:17:06+00:00",
+     "source": "중앙이코노미뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
      "id": "9e09b848323409b3",
      "title": "네이버, AI 에이전트 버드 출시",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYXB4bVRRelllQk9ma3VjME1kQ21kNmU5MnBQUW0yeVMzOHlqaGZSd0FYQzNrZFAzYXhadXJ5dE5ZbHJVaXdtanBVbFVfeE5Ea3ZGc09WOFZxMkRBYktyWXdITEtUV08zNk9BWWdHTFBPYTFkY0VhRUFlUmN3Uk53bnFScW9DenVoZDh2anZ0Z2c3UHJoLWc?oc=5",
@@ -2649,12 +2690,12 @@
      ]
     },
     {
-     "id": "d92d24da902c30a7",
+     "id": "7ecac7c73ea1b25d",
      "title": "개발자 공급에서 AI 솔루션으로… 베트남 IT 기업 소타텍의 대전환",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ybzlxNHBBclBpUmN6WW5uSnE3NWI2VHBIWFE0ZWVXRUJvOUFEOWdFbGJ1QVdOZnd1aGw0MDhXbl9BWW1QSm8yNU5n?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zaFF3MUZua05xNTZPSjVMVWFQMDROTXg4bnQ1c0xtcXBMZWN1Q2w1X0Y2d1R0QWxJemo0cmU0N183WEZ6a1hHcXVRQQ?oc=5",
      "summary": "",
      "published": "2026-12-18T06:45:00+00:00",
-     "source": "미디어투데이",
+     "source": "더시그널뉴스",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2893,44 +2934,6 @@
      "focus": 0,
      "first_seen": "2026-12-20",
      "new": true
-    },
-    {
-     "id": "ab2e5a2fc6f40533",
-     "title": "이글루코퍼레이션, KISA AI 보안 과제 완료…‘자율형 SOC’ 구현 에이전틱 AI 플랫폼 시제품 개발",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IZmliVDd5Zi1OVXg2S0Z4WVNsbGlYTnM4SzBqRTJoX2dmUGg1TzZqdjNfM09BNXY3QW5pUUVqaTNrR1liRTlGVHhicm5vYllOVEVJTVJvX3F3RjZ5eGdDSDFITlpxSnoy?oc=5",
-     "summary": "",
-     "published": "2026-12-18T02:20:00+00:00",
-     "source": "테크월드",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-20",
-     "new": true
-    },
-    {
-     "id": "848304a95fce1ebc",
-     "title": "오픈엔, 기업용 AI 계정·비용 통합 관리 추진…챗GPT·클로드·제미나이 연동 계획",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WNGRvQ3F5T3lZR0xUeE9Oazh6cDFNOUExZENPbldKV0xmVDRKVlcxVTE4RnloaDZwNFJ6ZEtDSmZrMjZPVHRtSUFYTHE0Zw?oc=5",
-     "summary": "",
-     "published": "2026-12-18T01:23:17+00:00",
-     "source": "전자신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-18",
-     "new": false,
-     "ko_summary": "오픈엔이 기업용 AI 계정과 비용의 통합 관리를 추진하며 챗GPT·클로드·제미나이 연동을 계획한다.",
-     "ko_points": [
-      "오픈엔",
-      "AI 계정·비용 관리",
-      "챗GPT·클로드·제미나이"
-     ]
     }
    ]
   },
@@ -2947,8 +2950,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 770405,
-      "heat": 25158
+      "views": 774680,
+      "heat": 24578
      },
      "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
      "tags": [
@@ -2969,8 +2972,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 109537,
-      "heat": 18256
+      "views": 148463,
+      "heat": 21693
      },
      "image": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
      "tags": [
@@ -2990,8 +2993,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 195174,
-      "heat": 8340
+      "views": 198173,
+      "heat": 8155
      },
      "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
      "tags": [
@@ -3011,8 +3014,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 342328,
-      "heat": 7759
+      "views": 345707,
+      "heat": 7680
      },
      "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
      "tags": [],
@@ -3029,8 +3032,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 190628,
-      "heat": 6225
+      "views": 192079,
+      "heat": 6094
      },
      "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
      "tags": [
@@ -3050,30 +3053,10 @@
      "source": "AI Explained",
      "kind": "video",
      "extra": {
-      "views": 267131,
-      "heat": 5100
+      "views": 268916,
+      "heat": 5048
      },
      "image": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": false
-    },
-    {
-     "id": "3e2c716594e6ca9e",
-     "title": "Introducing Claude Conjectures",
-     "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
-     "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may already be known to scientists, but many would be important if confirmed. We can’t test this many ideas alone, so the catalog is open for anyone to pursue. Explore it at https://conjectures.claude.com",
-     "published": "2026-12-17T17:12:59+00:00",
-     "source": "Anthropic",
-     "kind": "video",
-     "extra": {
-      "views": 242325,
-      "heat": 4503
-     },
-     "image": "https://i2.ytimg.com/vi/1tyywaRhWck/hqdefault.jpg",
      "tags": [
       "LLM"
      ],
@@ -3090,13 +3073,33 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 380051,
-      "heat": 4493
+      "views": 380876,
+      "heat": 4455
      },
      "image": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
      "tags": [
       "LLM",
       "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": false
+    },
+    {
+     "id": "3e2c716594e6ca9e",
+     "title": "Introducing Claude Conjectures",
+     "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+     "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may already be known to scientists, but many would be important if confirmed. We can’t test this many ideas alone, so the catalog is open for anyone to pursue. Explore it at https://conjectures.claude.com",
+     "published": "2026-12-17T17:12:59+00:00",
+     "source": "Anthropic",
+     "kind": "video",
+     "extra": {
+      "views": 243270,
+      "heat": 4447
+     },
+     "image": "https://i2.ytimg.com/vi/1tyywaRhWck/hqdefault.jpg",
+     "tags": [
+      "LLM"
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
@@ -3111,8 +3114,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 456067,
-      "heat": 4057
+      "views": 457679,
+      "heat": 4039
      },
      "image": "https://i2.ytimg.com/vi/I_DQY3v5Hfo/hqdefault.jpg",
      "tags": [
@@ -3131,8 +3134,8 @@
      "source": "Google DeepMind",
      "kind": "video",
      "extra": {
-      "views": 327365,
-      "heat": 3871
+      "views": 327906,
+      "heat": 3837
      },
      "image": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
      "tags": [
@@ -3152,8 +3155,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 503230,
-      "heat": 3433
+      "views": 503584,
+      "heat": 3414
      },
      "image": "https://i2.ytimg.com/vi/ykamGE8Eghg/hqdefault.jpg",
      "tags": [],
@@ -3170,8 +3173,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 107447,
-      "heat": 2821
+      "views": 108121,
+      "heat": 2773
      },
      "image": "https://i3.ytimg.com/vi/b4uvP8CrK6o/hqdefault.jpg",
      "tags": [
@@ -3239,7 +3242,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 470,
+      "stars": 471,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/KhairallahA/awesome-free-ai",
@@ -3260,7 +3263,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 399,
+      "stars": 400,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Prithvi-Web/cinematic-city-blender",
@@ -3280,7 +3283,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 387,
+      "stars": 391,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/commithillproxy/arturia-augmented-voices",
@@ -3288,6 +3291,26 @@
      "focus": 0,
      "first_seen": "2026-12-19",
      "new": false
+    },
+    {
+     "id": "62e57802d88a7c47",
+     "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+     "link": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+     "summary": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT A…",
+     "published": "2026-12-18T09:07:51+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 358,
+      "language": null
+     },
+     "image": "https://opengraph.githubassets.com/1/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-20",
+     "new": true
     },
     {
      "id": "06c861d43f8f455f",
@@ -3310,26 +3333,6 @@
      "new": false
     },
     {
-     "id": "62e57802d88a7c47",
-     "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-     "link": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-     "summary": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT A…",
-     "published": "2026-12-18T09:07:51+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 327,
-      "language": null
-     },
-     "image": "https://opengraph.githubassets.com/1/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-20",
-     "new": true
-    },
-    {
      "id": "5f8bf119c2007ed8",
      "title": "distinctperspective/neos-home-assistant-dashboard-kit",
      "link": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
@@ -3338,7 +3341,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 326,
+      "stars": 329,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/distinctperspective/neos-home-assistant-dashboard-kit",
@@ -3358,7 +3361,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 239,
+      "stars": 240,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/nekt0/free-trading-apis",
@@ -3366,6 +3369,27 @@
       "에이전트"
      ],
      "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": false
+    },
+    {
+     "id": "2dd74c9567a03e32",
+     "title": "yyexee/stocks-agent",
+     "link": "https://github.com/yyexee/stocks-agent",
+     "summary": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+     "published": "2026-12-15T06:09:53+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 200,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/yyexee/stocks-agent",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
      "first_seen": "2026-12-19",
      "new": false
     },
@@ -3434,7 +3458,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 186,
+      "stars": 187,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/0xSero/obliterate-model",
@@ -3456,7 +3480,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 177,
+      "stars": 178,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/xiaoguo123456/qc-meteo",
@@ -3496,7 +3520,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 166,
+      "stars": 167,
       "language": "Swift"
      },
      "image": "https://opengraph.githubassets.com/1/kendrekaran/glide",
@@ -3517,7 +3541,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 164,
+      "stars": 166,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/HarukiExplorer/tsubunova",
@@ -3569,26 +3593,6 @@
      "focus": 1,
      "first_seen": "2026-12-19",
      "new": false
-    },
-    {
-     "id": "b98cbe13e94d8ae1",
-     "title": "Mars-CRM-Agent/OpenSkydive",
-     "link": "https://github.com/Mars-CRM-Agent/OpenSkydive",
-     "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
-     "published": "2026-12-15T12:05:46+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 134,
-      "language": "JavaScript"
-     },
-     "image": "https://opengraph.githubassets.com/1/Mars-CRM-Agent/OpenSkydive",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": false
     }
    ]
   }
@@ -3614,9 +3618,9 @@
    "section": "주요 발표",
    "source": "Google DeepMind",
    "type": "rss",
-   "state": "error",
-   "note": "not well-formed (invalid token): line 1, column 0",
-   "kept": 0
+   "state": "ok",
+   "note": "100건",
+   "kept": 100
   },
   {
    "section": "주요 발표",
@@ -3647,8 +3651,8 @@
    "source": "gnews: Anthropic Claude OR \"Meta AI\" OR \"Mistra",
    "type": "gnews",
    "state": "ok",
-   "note": "38건",
-   "kept": 38
+   "note": "37건",
+   "kept": 37
   },
   {
    "section": "화제 논문",
@@ -3672,7 +3676,7 @@
    "type": "hackernews",
    "state": "ok",
    "note": "50건",
-   "kept": 14
+   "kept": 15
   },
   {
    "section": "커뮤니티 화제",
@@ -3703,8 +3707,8 @@
    "source": "github: topic:mcp stars:>200",
    "type": "github",
    "state": "ok",
-   "note": "14건",
-   "kept": 14
+   "note": "15건",
+   "kept": 15
   },
   {
    "section": "국내 AI 뉴스",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:01+09:00",
+ "generated_at": "2026-12-20T08:55+09:00",
  "apps": [
   {
    "id": "ai",
@@ -13,9 +13,9 @@
    "digest": null,
    "highlights": [
     {
-     "title": "이제 Claude를 떠날 때다",
-     "link": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
+     "title": "Don't Pay Claude API Rates",
+     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "source": "Hacker News",
      "tags": [
       "LLM"
      ],
@@ -86,7 +86,7 @@
      "ko_summary": null
     }
    ],
-   "errors": 1
+   "errors": 0
   },
   {
    "id": "semi",
@@ -95,7 +95,7 @@
    "url": "semi/",
    "counts": {
     "total": 109,
-    "new": 20
+    "new": 21
    },
    "digest": null,
    "highlights": [],

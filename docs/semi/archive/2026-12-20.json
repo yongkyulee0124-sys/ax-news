@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-20",
- "generated_at": "2026-12-20T08:01+09:00",
+ "generated_at": "2026-12-20T08:55+09:00",
  "digest": null,
  "highlights": [],
  "sections": [
@@ -1394,6 +1394,22 @@
    "title": "국내 뉴스",
    "items": [
     {
+     "id": "ab1b1c76a0df583a",
+     "title": "SK하이닉스, 용인 반도체 클러스터 방류수 관리 강화…안성 주민 공동점검",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNN0F5R0JrVUwwdTdpeEhPM0RYcXBrdXpZSWxoUDJGWWx3SlQ2VlJETVgydzFpRkJQQkp1QV9ybTlSU2RtUHB5bURwZjg0UndPX2RUTkNMVGhiYXBtM2k3Q0JHMk5NY21sc1ZF0gFvQVVfeXFMUGt5Y1VOdU04WEJFZmxXRzJBNHpwbmZUbUZORFNJdm1Ud0NzZlJxZHFCRkVvcnlWMVZGN2dsaEpscWpHWUh2YVFUMmF5WDZRQ083ZGtlQk9UTHp5N0RVUTN5dUxfXy1QZk9Lck43QXpN?oc=5",
+     "summary": "",
+     "published": "2026-12-19T23:23:44+00:00",
+     "source": "더퍼블릭",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
      "id": "3f3ef7f86106b5a1",
      "title": "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A 경쟁 본격화 [칩칩팹팹]",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBocEdmYUdvS2Fqb1hoeU11NDU5QTZLZDJPZDRLRS14YnBhRG5oa0t6bERLNlQ1R3BJbFpaQkdBR3M1c1Jia2pFZDNHRFJKaHJnZ0VtWVNn?oc=5",
@@ -1444,12 +1460,12 @@
      "new": true
     },
     {
-     "id": "dfeb5e5bd6f2bbb2",
+     "id": "59b5f0a77b6c5eb0",
      "title": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pM3NEbmstNFdrQTRXbk16TTFGQ1lCcHJETGExNDJfLXdmYmZUaW8wTXJUQ1lIZkhCakNPN3dIVG8wSG1QckZURkV4eFVncmg2YUE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Dc2s3eEpqQmtlN3dhMldNNmtxdXE1T0Rud3ZfUjFMQUMwektuYXVyMVNPOFA0SEVla2lOendJZzFXNXFhWm56YkdhWVJBNEE4dVU1MUxrRTRCWGM3VG1KdtIBYEFVX3lxTE5Dc2s3eEpqQmtlN3dhMldNNmtxdXE1T0Rud3ZfUjFMQUMwektuYXVyMVNPOFA0SEVla2lOendJZzFXNXFhWm56YkdhWVJBNEE4dVU1MUxrRTRCWGM3VG1Kdg?oc=5",
      "summary": "",
      "published": "2026-12-19T21:11:01+00:00",
-     "source": "매일경제 마켓",
+     "source": "연합뉴스",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -1950,30 +1966,6 @@
       "value": "6.68조원",
       "label": "KF-21 체계개발 비용"
      }
-    },
-    {
-     "id": "9b98e2053e3fa420",
-     "title": "HD Hyundai Completes First Ship at Philippine Shipyard",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16570",
-     "summary": "HD Hyundai is strengthening the competitiveness of its Philippine shipyard to secure more orders and expand its share of the conventional commercial ship market.HD Hyundai said it held a naming ceremony on Dec. 17 local time for a 115,000-ton petroleum product carrier (PC) built at its HD Hyundai Ph",
-     "published": "2026-12-18T13:05:03+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16570_16963_927.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": false,
-     "ko_summary": "HD현대가 필리핀 조선소에서 첫 선박을 완성하고 11만5000톤급 석유제품운반선 명명식을 열었다. 조선소 경쟁력을 높여 추가 수주와 일반 상선 시장 점유율 확대를 추진한다.",
-     "ko_points": [
-      "HD현대",
-      "필리핀 조선소",
-      "석유제품운반선"
-     ],
-     "ko_big": {
-      "value": "11만5000톤",
-      "label": "선박 규모"
-     }
     }
    ]
   },
@@ -2424,8 +2416,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 147094,
-      "heat": 3063
+      "views": 148076,
+      "heat": 3027
      },
      "image": "https://i1.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
      "tags": [
@@ -2444,8 +2436,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 173814,
-      "heat": 2555
+      "views": 173869,
+      "heat": 2523
      },
      "image": "https://i3.ytimg.com/vi/ryznuN7qLc4/hqdefault.jpg",
      "tags": [
@@ -2464,8 +2456,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 208625,
-      "heat": 2318
+      "views": 208613,
+      "heat": 2295
      },
      "image": "https://i3.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
      "tags": [
@@ -2485,7 +2477,7 @@
      "kind": "video",
      "extra": {
       "views": 154001,
-      "heat": 1097
+      "heat": 1090
      },
      "image": "https://i2.ytimg.com/vi/iTmctx5qmBc/hqdefault.jpg",
      "tags": [
@@ -2504,8 +2496,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 117641,
-      "heat": 816
+      "views": 117764,
+      "heat": 812
      },
      "image": "https://i4.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
      "tags": [],
@@ -2522,8 +2514,8 @@
    "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
    "type": "gnews",
    "state": "ok",
-   "note": "31건",
-   "kept": 7
+   "note": "33건",
+   "kept": 9
   },
   {
    "section": "계측·검사 뉴스",
@@ -2538,7 +2530,7 @@
    "source": "gnews: 반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)",
    "type": "gnews",
    "state": "ok",
-   "note": "52건",
+   "note": "49건",
    "kept": 14
   },
   {
@@ -2648,6 +2640,6 @@
  ],
  "counts": {
   "total": 109,
-  "new": 20
+  "new": 21
  }
 }
