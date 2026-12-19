@@ -28,6 +28,15 @@ GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
 (GitHub 예약 실행은 몇 시간 늦게 시작될 때가 있습니다.)
 Pages는 **Settings → Pages → Deploy from a branch → `main` / `/docs`** 로 켜 두면 커밋마다 자동 배포됩니다.
 
+### 한국어 요약·설명 켜기 (Gemini 무료 키 권장)
+
+Google AI Studio 에서 API 키를 만든 뒤 **Settings → Secrets and variables → Actions** 에:
+- Secrets: `SUMMARY_API_KEY` = 발급한 키
+- Variables: `SUMMARY_API_BASE` = `https://generativelanguage.googleapis.com/v1beta/openai/`, `SUMMARY_MODEL` = AI Studio 무료 등급의 Flash(-Lite) 모델 이름
+
+OpenAI API 키도 같은 방식으로 됩니다 (`SUMMARY_API_BASE=https://api.openai.com/v1`). 켜지면 모든 항목에 한국어 2~3문장 정리, 핵심 포인트, 카드의 핵심 숫자가 붙습니다.
+대표 이미지는 키 없이 수집되며, 끄려면 Variables 에 `CARD_IMAGES=0`.
+
 ### 선택 기능 (Settings → Secrets and variables → Actions)
 
 - 특허: `EPO_OPS_KEY`, `EPO_OPS_SECRET` — https://developers.epo.org 무료 키
