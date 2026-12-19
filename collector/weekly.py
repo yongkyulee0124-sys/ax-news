@@ -1,5 +1,5 @@
 """주간 페이지 만들기: docs/<앱>/archive/YYYY-MM-DD.json 을 주(월~일) 단위로 묶어
-docs/weekly/<앱>/ 에 주차별 HTML과 JSON을 만듭니다.
+docs/weekly/<앱>/ 에 주차별 HTML과 JSON, cards/ 에 카드뉴스, docs/weekly/brief/ 에 AI+반도체 월요일 브리핑을 만듭니다.
 
 사용:  python -m collector.weekly              # ai, semi 모두
        python -m collector.weekly --apps ai
@@ -14,6 +14,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
+from . import cards as cardmod
 from .render import CSS, JS, _item, e
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -92,7 +93,7 @@ def page(app: dict, key: str, monday: date, data: dict, weeks: list[tuple[str, d
 <style>{CSS.replace("ACCENT", app.get("accent", "#2563eb"))}</style></head><body><div class="wrap">
 <header class="top"><div><h1>{e(app["title"].replace("데일리", "위클리"))}</h1><div class="sub">{e(app.get("subtitle"))} · 한 주 묶음</div></div>
 <div class="meta"><b>{key}</b> ({rng}) · <b>{total}</b>건 · 수집일 {len(data["dates"])}일<br>
-<span class="arch"><select id="arch" aria-label="주차 선택">{opts}</select> · <a href="../../">데일리 홈</a></span></div></header>
+<span class="arch"><select id="arch" aria-label="주차 선택">{opts}</select> · <a href="cards/{key}.html"><b>카드뉴스로 보기</b></a> · <a href="../../">데일리 홈</a></span></div></header>
 <div class="toolbar"><input id="q" type="search" placeholder="이번 주 검색 (제목·요약·출처)">
 <span class="chip" id="onlynew">처음 본 항목만</span>{nav}</div>
 <div class="toolbar" style="position:static;border:0;padding-top:0">{tags}</div>
@@ -102,11 +103,12 @@ def page(app: dict, key: str, monday: date, data: dict, weeks: list[tuple[str, d
 </div><script>{JS}</script></body></html>"""
 
 
-def build(app_id: str) -> list[str]:
+def build(app_id: str) -> dict:
+    """주간 페이지와 카드뉴스를 만들고 {주차: (월요일, 주간데이터)} 를 돌려줌 (월요일 브리핑용)."""
     days = load_days(app_id)
     if not days:
         print(f"[{app_id}] archive 없음 → 건너뜀")
-        return []
+        return {}
     groups: dict[str, list[dict]] = {}
     mondays: dict[str, date] = {}
     for d in days:
@@ -115,24 +117,74 @@ def build(app_id: str) -> list[str]:
         mondays[k] = m
     weeks = sorted(mondays.items(), key=lambda kv: kv[1], reverse=True)
     out = DOCS / "weekly" / app_id
-    out.mkdir(parents=True, exist_ok=True)
+    (out / "cards").mkdir(parents=True, exist_ok=True)
+    result = {}
     for i, (k, m) in enumerate(weeks):
         data = merge_week(groups[k])
+        result[k] = (m, data)
         html = page(data["app"], k, m, data, weeks)
         (out / f"{k}.html").write_text(html, "utf-8")
         (out / f"{k}.json").write_text(json.dumps({"week": k, "monday": m.isoformat(), **data}, ensure_ascii=False, indent=1), "utf-8")
+        # 카드뉴스
+        cards = cardmod.pick_cards(data)
+        total = sum(len(s["items"]) for s in data["sections"])
+        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", total)
+        slides.append(cardmod.end_slide("이번 주 더 보기", [(f"이번 주 전체 {total}건 목록", f"../{k}.html"),
+                                                         ("AI + 반도체 월요일 브리핑", f"../../brief/{k}.html"),
+                                                         ("오늘 데일리", "../../../")], data["app"].get("accent", "#0f766e")))
+        name = data["app"]["title"].replace("데일리", "카드뉴스")
+        cpage = cardmod.page(name, k, m, slides, weeks, [("목록", f"../{k}.html"), ("홈", "../../../")])
+        (out / "cards" / f"{k}.html").write_text(cpage, "utf-8")
+        (out / "cards" / f"{k}.json").write_text(json.dumps([{"title": c["item"]["title"], "link": c["item"].get("link"), "source": c["item"].get("source"),
+                                                              "section": c["section"]["title"], "sources": c["sources"], "tags": c["tags"]} for c in cards],
+                                                             ensure_ascii=False, indent=1), "utf-8")
         if i == 0:  # 가장 최근 주 = index.html
             (out / "index.html").write_text(html, "utf-8")
+            (out / "cards" / "index.html").write_text(cpage, "utf-8")
     (out / "weeks.json").write_text(json.dumps([{"week": k, "monday": m.isoformat()} for k, m in weeks], ensure_ascii=False, indent=1), "utf-8")
-    print(f"[{app_id}] {len(weeks)}주 → {out.relative_to(ROOT)}")
-    return [k for k, _ in weeks]
+    print(f"[{app_id}] {len(weeks)}주 → {out.relative_to(ROOT)} (카드뉴스 포함)")
+    return result
+
+
+def build_brief(per_app: dict[str, dict]) -> None:
+    """월요일 브리핑: 앱별 카드를 한 덱으로 (표지 → AI 카드 → 반도체 카드 → 끝)."""
+    keys = sorted({k for r in per_app.values() for k in r}, reverse=True)
+    if not keys:
+        return
+    out = DOCS / "weekly" / "brief"
+    out.mkdir(parents=True, exist_ok=True)
+    weeks = [(k, next(r[k][0] for r in per_app.values() if k in r)) for k in keys]
+    for i, (k, m) in enumerate(weeks):
+        decks = []
+        for app_id, r in per_app.items():
+            if k in r:
+                data = r[k][1]
+                decks.append((app_id, data, cardmod.pick_cards(data)))
+        grand = sum(len(c) for _, _, c in decks)
+        tags = []
+        for _, _, cs in decks:
+            tags += [t for t in cardmod._top_tags(cs) if t not in tags]
+        slides = [cardmod._cover(f"{k} · {cardmod.week_range(m)}", "월요일 브리핑",
+                                 " · ".join(f'{d["app"]["title"].replace("데일리", "").strip()} {len(cs)}장' for _, d, cs in decks), tags, "#0f766e")]
+        n = 1
+        for app_id, data, cs in decks:
+            total = sum(len(s["items"]) for s in data["sections"])
+            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", total, start=n, grand=grand)
+            n += len(cs)
+        slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
+                                        + [("오늘 데일리", "../../")]))
+        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("홈", "../../")])
+        (out / f"{k}.html").write_text(html, "utf-8")
+        if i == 0:
+            (out / "index.html").write_text(html, "utf-8")
+    print(f"[brief] {len(weeks)}주 → {out.relative_to(ROOT)}")
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--apps", nargs="*", default=["ai", "semi"])
-    for a in ap.parse_args().apps:
-        build(a)
+    per_app = {a: build(a) for a in ap.parse_args().apps}
+    build_brief({a: r for a, r in per_app.items() if r})
 
 
 if __name__ == "__main__":

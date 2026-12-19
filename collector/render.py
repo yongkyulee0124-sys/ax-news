@@ -170,15 +170,18 @@ def hub_page(summary: dict) -> str:
                      f'<div class="m">{e(a["date"])} · 새 항목 {a["counts"]["new"]} / 전체 {a["counts"]["total"]}</div>'
                      + (f'<div class="digest" style="margin:8px 0">{e(a["digest"])}</div>' if a.get("digest") else "")
                      + f'<ul style="padding-left:18px;margin:8px 0 0">{hl or "<li class=sub>오늘 핵심 항목 없음</li>"}</ul>'
-                     + f'<div class="m" style="margin-top:8px"><a href="weekly/{e(a["id"])}/">이번 주 묶음 보기 →</a></div></div>')
+                     + f'<div class="m" style="margin-top:8px"><a href="weekly/{e(a["id"])}/cards/">이번 주 카드뉴스</a> · <a href="weekly/{e(a["id"])}/">주간 목록</a></div></div>')
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>AX 데일리</title>
 <style>{CSS.replace("ACCENT", "#0f766e")}</style></head><body><div class="wrap">
 <header class="top"><div><h1>AX 데일리</h1><div class="sub">매일 아침 자동 갱신되는 AI·반도체 동향</div></div>
 <div class="meta">갱신 {e(summary["generated_at"].replace("T", " "))} KST</div></header>
+<a class="it" href="weekly/brief/" style="display:block;text-decoration:none;margin-bottom:14px;border-left:6px solid #0f766e">
+<b style="font-size:18px">월요일 브리핑 · 이번 주 핵심 카드뉴스 →</b><div class="m">AI와 반도체 이번 주 핵심을 한 장씩 넘겨 보고, 궁금한 카드는 원문이나 주간 목록으로 들어가요.</div></a>
 <div class="hl" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">{"".join(cards)}</div>
 <details class="st"><summary>대시보드 연동용 주소</summary><ul>
 <li>요약 JSON: <code>summary.json</code></li><li>앱별 전체 JSON: <code>ai/latest.json</code>, <code>semi/latest.json</code></li>
 <li>iframe용: <code>ai/?embed=1</code>, <code>semi/?embed=1</code></li><li>날짜별 기록: <code>ai/archive/index.json</code></li>
-<li>주간 묶음: <code>weekly/ai/</code>, <code>weekly/semi/</code> (주차 목록 <code>weekly/ai/weeks.json</code>)</li></ul></details>
+<li>주간 묶음: <code>weekly/ai/</code>, <code>weekly/semi/</code> (주차 목록 <code>weekly/ai/weeks.json</code>)</li>
+<li>카드뉴스: <code>weekly/brief/</code> (AI+반도체), <code>weekly/ai/cards/</code>, <code>weekly/semi/cards/</code>, iframe은 <code>?embed=1</code></li></ul></details>
 </div><script>if(new URLSearchParams(location.search).get('embed')==='1')document.body.classList.add('embed');</script></body></html>"""

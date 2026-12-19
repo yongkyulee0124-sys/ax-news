@@ -14,6 +14,8 @@ GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
 |---|---|
 | `/` | 두 앱 허브 (앱별 오늘의 핵심 5개, 주간 묶음 링크) |
 | `/ai/`, `/semi/` | 오늘 데이터. `?embed=1` 을 붙이면 머리말·하단이 빠진 iframe용 화면 |
+| `/weekly/brief/` | **월요일 브리핑**: AI·반도체 이번 주 핵심을 카드뉴스처럼 한 장씩 넘겨 보기 |
+| `/weekly/ai/cards/`, `/weekly/semi/cards/` | 앱별 카드뉴스 (카드마다 원문 링크, 주간 목록 링크) |
 | `/weekly/ai/`, `/weekly/semi/` | 최신 주(월~일) 묶음. 주차 선택, 검색, 태그 필터 |
 | `/summary.json` | 위젯용 요약 (앱별 건수, 핵심 항목) |
 | `/ai/latest.json`, `/semi/latest.json` | 그날 전체 데이터 |
@@ -29,6 +31,14 @@ Pages는 **Settings → Pages → Deploy from a branch → `main` / `/docs`** �
 
 - 특허: `EPO_OPS_KEY`, `EPO_OPS_SECRET` — https://developers.epo.org 무료 키
 - 한국어 요약: `SUMMARY_API_BASE`, `SUMMARY_API_KEY`, `SUMMARY_MODEL` — OpenAI 호환 `/chat/completions` 엔드포인트
+
+## 카드뉴스 고르는 기준
+
+`collector/cards.py` 에서 정합니다.
+- 같은 사건을 다룬 기사는 제목이 비슷하면 한 장으로 묶고 '관련 보도 N곳'으로 표시 (`SIMILAR`, `WORD_SIMILAR`)
+- 점수 = 관심 태그 점수 + 일별 '오늘의 핵심'에 오른 항목 가산 + 여러 곳이 보도한 사건 가산
+- 앱마다 10장(`CARDS`), 한 섹션에서 3장(`PER_SECTION`), 논문 4장·오픈소스 2장까지(`KIND_CAP`). 뉴스 카드가 앞에 옴
+- 넘기는 법: 손가락으로 밀기, ← → 키, 화면 양옆 버튼. 주소 끝 `#5` 는 5번째 카드
 
 ## 출처와 설정
 
