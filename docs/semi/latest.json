@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-19",
- "generated_at": "2026-12-19T15:28+09:00",
+ "generated_at": "2026-12-19T15:33+09:00",
  "digest": "• 첨단 공정 웨이퍼 결함 검사 시스템의 시장 전망을 다룬 소식이 나왔다.",
  "highlights": [
   "daa984d7e4c411ec"
@@ -2714,46 +2714,7 @@
   {
    "id": "videos",
    "title": "화제 영상",
-   "items": [
-    {
-     "id": "abd441bf9154d70e",
-     "title": "The Missing Piece Between SRAM and HBM",
-     "link": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
-     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-     "published": "2026-12-17T23:00:21+00:00",
-     "source": "Asianometry",
-     "kind": "video",
-     "extra": {
-      "views": 127756,
-      "heat": 4059
-     },
-     "image": "https://i1.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
-     "tags": [
-      "HBM·패키징"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "eaca6ceb63980cb0",
-     "title": "Why Airlines Don’t Make Airplanes",
-     "link": "https://www.youtube.com/watch?v=s74HmD5gonE",
-     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-     "published": "2026-12-13T23:00:10+00:00",
-     "source": "Asianometry",
-     "kind": "video",
-     "extra": {
-      "views": 116286,
-      "heat": 912
-     },
-     "image": "https://i4.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    }
-   ]
+   "items": []
   }
  ],
  "status": [
@@ -2762,7 +2723,7 @@
    "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
    "type": "gnews",
    "state": "ok",
-   "note": "36건",
+   "note": "37건",
    "kept": 8
   },
   {
@@ -2778,7 +2739,7 @@
    "source": "gnews: 반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)",
    "type": "gnews",
    "state": "ok",
-   "note": "51건",
+   "note": "50건",
    "kept": 14
   },
   {
@@ -2881,13 +2842,13 @@
    "section": "화제 영상",
    "source": "youtube: ",
    "type": "youtube",
-   "state": "ok",
-   "note": "2건",
-   "kept": 2
+   "state": "error",
+   "note": "@Asianometry: ylist_id=UU1LpsuAUaKoMzzJSEt5WImw: HTTP Error 503: Service Unavailable; @unrealtech: ylist_id=UUeN2YeJcBCRJoXgzF_OU3qw: HTTP Error 503: Service Unavailable",
+   "kept": 0
   }
  ],
  "counts": {
-  "total": 113,
-  "new": 67
+  "total": 111,
+  "new": 65
  }
 }
