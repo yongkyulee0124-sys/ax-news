@@ -21,6 +21,7 @@ from .render import CSS, JS, _item, e
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 TOP_N = 12  # '이번 주 핵심'에 올릴 개수
+EDIT_CACHE = DOCS / "weekly" / "edit_cache.json"  # 카드 편집(LLM) 결과 저장
 
 
 def week_key(d: date) -> tuple[str, date]:
@@ -157,8 +158,9 @@ def build(app_id: str) -> dict:
         (out / f"{k}.json").write_text(json.dumps({"week": k, "monday": m.isoformat(), **data}, ensure_ascii=False, indent=1), "utf-8")
         # 카드뉴스
         cards = pick_with_images(data, i == 0)
+        ed = cardmod.enhance(cards, data["app"]["title"], EDIT_CACHE)  # 요약 키가 있을 때만 (없으면 빈 dict)
         total = sum(len(s["items"]) for s in data["sections"])
-        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", data)
+        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", data, flow=ed.get("flow"))
         slides.append(cardmod.end_slide("이번 주 더 보기", [(f"이번 주 전체 {total}건 목록", f"../{k}.html"),
                                                          ("AI + 반도체 월요일 브리핑", f"../../brief/{k}.html"),
                                                          ("오늘 데일리", "../../../")], data["app"].get("accent", "#0f766e")))
@@ -199,7 +201,8 @@ def build_brief(per_app: dict[str, dict]) -> None:
         n = 1
         for app_id, data, cs in decks:
             total = sum(len(s["items"]) for s in data["sections"])
-            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", data, start=n, grand=grand)
+            ed = cardmod.enhance(cs, data["app"]["title"], EDIT_CACHE)
+            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", data, start=n, grand=grand, flow=ed.get("flow"))
             n += len(cs)
         slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
                                         + [("오늘 데일리", "../../")]))
