@@ -4,11 +4,19 @@ GitHub Actions 가 새벽에 뉴스를 모으고, 내 PC가 아침에 **Codex(Ch
 구독 로그인은 공개 저장소의 Actions 에서 쓰지 않는 게 OpenAI 안내라서, 이 단계만 PC에서 돌립니다.
 
 ## 한 번만 준비
-1. Python 3.11 이상, Git, Codex CLI (`npm i -g @openai/codex`)가 있고 `codex login` 이 되어 있어야 해요.
+1. 필요한 프로그램: Git, Python 3.11 이상, Codex CLI (`codex login` 까지). 없는 것만 설치하고, 설치 뒤엔 PowerShell 을 새로 여세요.
+   ```
+   winget install --id Git.Git -e
+   winget install --id Python.Python.3.12 -e
+   npm i -g @openai/codex
+   ```
+   `python` 을 쳤을 때 Microsoft Store 가 열리면 아직 설치가 안 된 거예요.
 2. ax-news 를 **자동 실행 전용 폴더**에 클론하세요. 이 폴더는 매번 GitHub 최신본으로 덮어쓰니 직접 고치지 마세요.
    ```
    git clone https://github.com/yongkyulee0124-sys/ax-news.git C:\Users\<계정>\ax-news-auto
    ```
+   저장소가 비공개이거나 처음 올릴 때는 GitHub 로그인 창이 뜹니다. 한 번 로그인하면 Windows 자격 증명에 저장돼 예약 작업도 그대로 씁니다.
+   커밋은 `ax-news-bot` 이름으로 올라가서 개인 메일 주소가 공개 기록에 남지 않아요.
 3. 한 번 직접 돌려 보세요 (처음엔 밀린 기사가 많아 10~20분 걸릴 수 있어요).
    ```
    cd C:\Users\<계정>\ax-news-auto

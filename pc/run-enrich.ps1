@@ -11,6 +11,9 @@ Start-Transcript -Path $Log -Append | Out-Null
 try {
     $env:SUMMARY_BACKEND = "codex"
     $env:PYTHONUTF8 = "1"
+    if (-not (Get-Command git -ErrorAction SilentlyContinue)) { throw "git 명령을 찾을 수 없어요. 'winget install --id Git.Git -e' 후 PowerShell 을 새로 열어 주세요." }
+    $py = Get-Command python -ErrorAction SilentlyContinue
+    if (-not $py -or $py.Source -like "*WindowsApps*") { throw "python 명령을 찾을 수 없어요. 'winget install --id Python.Python.3.12 -e' 후 PowerShell 을 새로 열어 주세요." }
     if (-not (Get-Command codex -ErrorAction SilentlyContinue)) { throw "codex 명령을 찾을 수 없어요. 'npm i -g @openai/codex' 후 'codex login' 을 해 주세요." }
     for ($try = 1; $try -le 3; $try++) {
         git fetch -q origin main
@@ -20,7 +23,7 @@ try {
         git add docs
         git diff --cached --quiet
         if ($LASTEXITCODE -eq 0) { Write-Output "바뀐 것 없음"; break }
-        git commit -q -m ("enrich: " + (Get-Date -Format "yyyy-MM-dd HH:mm") + " (Codex)")
+        git -c user.name="ax-news-bot" -c user.email="ax-news-bot@users.noreply.github.com" commit -q -m ("enrich: " + (Get-Date -Format "yyyy-MM-dd HH:mm") + " (Codex)")
         git push -q origin HEAD:main
         if ($LASTEXITCODE -eq 0) { Write-Output "ax-news 에 올림"; break }
         Write-Output "GitHub 쪽에 새 커밋이 있어 다시 받아서 재시도 ($try/3)"
