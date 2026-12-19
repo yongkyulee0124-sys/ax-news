@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-19",
- "generated_at": "2026-12-19T10:42+09:00",
+ "generated_at": "2026-12-19T13:16+09:00",
  "digest": null,
  "highlights": [
   "daa984d7e4c411ec"
@@ -894,21 +894,6 @@
      "new": true
     },
     {
-     "id": "a24397879c0e0278",
-     "title": "NVIDIA shifts to AI chip leasing, clouding revenue, depreciation",
-     "link": "https://www.digitimes.com/news/a20261218PD204/revenue-ai-chip-equipment-chips-sales.html",
-     "summary": "Nvidia is adjusting its artificial intelligence (AI) chip sales strategy by leasing chips to some regional cloud providers instead of selling only the hardware directly. The new model could help the company track chip destinations, but may also affect short-term revenue and financial performance.",
-     "published": "2026-12-18T04:03:23+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
      "id": "53c6fbf21de7da9a",
      "title": "Micron announces $25 billion HBM packaging facility in New York state",
      "link": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs",
@@ -1035,6 +1020,19 @@
      "focus": 0,
      "first_seen": "2026-12-18",
      "new": false
+    },
+    {
+     "id": "9727dde8fdff31ca",
+     "title": "Chinese state media claims Trump is open to expanding chip exports",
+     "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet",
+     "summary": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector, according to a report from China, but the details remain unclear.",
+     "published": "2026-12-17T12:40:00+00:00",
+     "source": "Tom's Hardware",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-18",
+     "new": false
     }
    ]
   },
@@ -1043,12 +1041,114 @@
    "title": "국내 뉴스",
    "items": [
     {
+     "id": "8f7c74b26c22eaac",
+     "title": "[지금 노려볼 외교시장은?] 일본 반도체 시장 571억 달러로 급성장…韓 소부장·피지컬 AI 기업에 새 기회",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUU1hkOWsyeDNVODVGZ2FRcngzUVFpazhETW9UNEEyX3U2VG5QVmpVMUFocTd3WVVDTzN0TmZtY2JQaWIyRlhFeUJuUHBXekFpb1FiRG1HdGo1UV9SWEI1VlJCcmhfdWJlNlJZY1ln?oc=5",
+     "summary": "",
+     "published": "2026-12-19T04:00:00+00:00",
+     "source": "코리아포스트 한글판",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "94c6d1bfa5029d05",
+     "title": "경기도, 용인 반도체 방류수 세계 최고 수준 관리체계 ‘결실’",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UTGVLSmNvSlRxUDVoT25fT2pWWmlXeHd4RDdxdU9YWW5MWG9QdXdFcDE1VnNyZnk3NTZ3MTZXdThXS1Uwd255cV9YX3JRaTNYRzUwbnQ1UGRXbXpoVW1TeVFOeGw?oc=5",
+     "summary": "",
+     "published": "2026-12-19T03:28:58+00:00",
+     "source": "매일일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "0d83f69e1a81dc85",
+     "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증'",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
+     "summary": "",
+     "published": "2026-12-19T03:00:00+00:00",
+     "source": "이코노미트리뷴",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "bb7b9f5c437f648f",
+     "title": "화웨이, AI칩 출하량 두 배 확대 추진…HBM 부족에 발목",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nWmhfSFZiTHBrWTE1RzhQNGxBT25uTFJiR29jb2RZZ3k4SWNNbDdqYl9TWFVPSkRncG9xczNlQ0pvU3JIaGRZd2MxSFF5dDI2SktadmJsLXNwT19DQWxxX0lTdFE?oc=5",
+     "summary": "",
+     "published": "2026-12-19T02:34:17+00:00",
+     "source": "서울경제TV",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "c8c369fd91175544",
+     "title": "엔비디아 빈자리 노리는 화웨이…HBM 부족에 고객사에 손 벌렸다",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2dYdkFKOTcwNVRWdUNkcXJKaDl2V28wdEowTUJNOWc2VFdLdVZ3bzVvWlMxS1BYX0hSY19HeTRxZG5JaVFLY2Z4QXhJX2dHS1pzTS1TLVlQTTdJRlRWbk1LNEZlLWwwM2VDTkJCeFFmQ21vUlVTektkUlROZ1pFQw?oc=5",
+     "summary": "",
+     "published": "2026-12-19T02:09:59+00:00",
+     "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
      "id": "19c87ff2d6ed45aa",
      "title": "중국 저가 공세 꺾일까…美 '반도체 3법'과 韓 기업의 생존 전략",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fMUdQWXVGTjktbUJqa2dpMmxoOTJEQnc2dkFQOEdUVmVXODRaam9ISzZibHRWS1ZwdFVjY0IwZ3FwUS01MWJ6UkZvZWhsdXVEZVRaZmdvYUFsSjQtWEdNc9IBeEFVX3lxTE9XaHpYbUZ1eDRnZmttZ1ZvdnAxWTFmMWlaUUVTNFY5UHVsbTJZeHZiQzlVRWV4ejJlY0xKdG9FMUNDVEhqdUtIbWZRR0ZBVXM5SGczM0FFYllKLXIzSllEN3MxYzd4Vk5ybk5NcTNpSVZmeTZjWkFpUw?oc=5",
      "summary": "",
      "published": "2026-12-19T01:00:00+00:00",
      "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "81da267e8db32edc",
+     "title": "SK하이닉스, 법보다 깐깐한 방류수 관리…왜?",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQXzAzd3h5a2k2V05pTVItZUhrMTkwaUV2MmF4SC1fREczOEVRVDhrblZxa3J1ZTZBU0QzaWV2Nm9xUTNrd1Q1cXhXU3dDLXdOR3NkaUJ0WWdOV1RnXzNWcWJLQ1Z6eElna0tJ0gFvQVVfeXFMTXBfeUF4aWZYWEJsWS1xeGVUdnFTTGdURmgzbVZCaGFId1ZYVGJ5aHU1NzJGMjRMOEpyQkk1Slo1MGhFSFR4enN1MFBuZUhHYjV4NkE5TEk4RmlhVXpIRFh4LVJfek9xdlNIOERab01j?oc=5",
+     "summary": "",
+     "published": "2026-12-19T00:14:49+00:00",
+     "source": "한스경제",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -1091,9 +1191,9 @@
      "new": true
     },
     {
-     "id": "6dfe6274bfcf856d",
+     "id": "48bfe1453c4450c0",
      "title": "충북·SK하이닉스 등 9개 민관 ‘원팀’… “반도체 클러스터 지정 총력”",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RdUpBMFJlRUoxbVFyUjRfZ0o4MWJaLUZEWW0wcUlWWXJzRGdtOTFORk85cUpZc3o5LS1Wb0lrYXJGSE1aQW05QXJHVzhCdW90cjNEVklOSFY3ZzdJaWVmaEFJS0hLT2swRjU4?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Qnp6b0p6T2tlaW03d2RzblRkMi1SZHU0bEV0QXJYOXBJalZfd0NUNktfWmZ0cDBUMnJOMGQ5ZU1NTTlUZ3ZHeFIwd1RSRm5SNTZKdg?oc=5",
      "summary": "",
      "published": "2026-12-18T23:02:01+00:00",
      "source": "세계일보",
@@ -1378,417 +1478,18 @@
      "focus": 0,
      "first_seen": "2026-12-19",
      "new": true
-    },
-    {
-     "id": "264515c110a55a90",
-     "title": "경기도-기후에너지환경부-안성시-SK하이닉스-한국농어촌공사, ‘용인 반도체클러스터 일반산단 상생협력 강화 위한 공동협약’ 체결",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MbHJPaFdqT1dQTWxTOHFMRTRYbU5nRHpJUlF5RFR5R25vY1JpRENpdjhiM092aHJTcHZfOE9pZGVlSloxWkNsdWlfTGlfR1FRLWFETzdhSndsbjMwUkZndmxHWTFHczlV?oc=5",
-     "summary": "",
-     "published": "2026-12-18T12:25:30+00:00",
-     "source": "정경시사 FOCUS",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "aeb4a61a7d17e9ec",
-     "title": "中 대만 침공에 TSMC 멈추면…삼성·SK하이닉스도 웃을 수 없다",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMGVqU1hPVzBkV19FU3FlVHV0Sk1jandfZjk5QzFaWElxaWRKZ1VOOUVkeHhVYjdvRkJmV3VNcDRFd3VmQ3NoQUo4cUJNQ3JGekhTd0wzeDNUNDd2NXR6Y18zOHprSkg1SXc?oc=5",
-     "summary": "",
-     "published": "2026-12-18T11:04:11+00:00",
-     "source": "OBC 뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "a351e5b1354e5e23",
-     "title": "용인 ‘SK하이닉스 반도체 방류수’ 안성 고삼저수지 우회… 관계기관 추가 협약",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tSTBaMExnZTYwTG1YWi1JX3V1SDl4YlpNTzd3RDhZa3RQQ1NyTjI2MXB1VUtnWEhtRVoya1pCWEZyMVMxV1l4a3pRMF9NZUw1VGc?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:50:43+00:00",
-     "source": "경인일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "6393cc34f94995ca",
-     "title": "SK하이닉스, 용인 반도체 방류수 고삼저수지 우회관로 설치",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVG9TWFg4RWg0cjhhWkpES0JRd2xHTmJmclg2VmtTcDczRjYtcmRJREhhOXlVMWJYVHE2bExON0FpSnl5bXJpVklzMkRpZTFZQWU3WEdGbENBU2hNc3VCVVM0aWd3MHhQa2ZOLW52MA?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:26:13+00:00",
-     "source": "전남일보|진일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "e5c6378cc03118c4",
-     "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성 MOU",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zS2dvZWpONDVydWdwYzBOaklLZnVxM0lxOENXNWVrMXJScFRIYVhrZUFDZ2NNMWdIWTVTMmNaYmZQaU5YazBZQVRtaGc1VjNUQ3FnMTV6ck1mQXMwdWRURkRWZEtEQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:25:30+00:00",
-     "source": "디일렉",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "03b80460743b821f",
-     "title": "SK하이닉스-정부, 내년 용인 반도체 클러스터 클린룸 오픈 앞두고 수질 관리와 환경 보호 대책 논의",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ibUl6Mlo0Vk1NTG03Ymd2aE9RcnZCLWNzY1JycHpPZnJnVFBPUnhmQWZGcmdZbVhmdUJYMTM3LWktX1FTSHFZemxWQkJWbEF0Um1nN2JZNFVIVXljWlNGME5fanR1S0hKS1E?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:24:09+00:00",
-     "source": "디지털경제뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
     }
    ]
   },
   {
    "id": "papers",
    "title": "논문",
-   "items": [
-    {
-     "id": "bca8ae18f6cb498d",
-     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
-     "link": "https://arxiv.org/abs/2612.19555",
-     "summary": "Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions. This paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by inter…",
-     "published": "2026-12-12T02:04:45+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Koushik Ghosh, Avishek Arora, Crispin Velez, Neelima Reddy 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-15",
-     "new": false
-    },
-    {
-     "id": "b94e4788669bfcab",
-     "title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
-     "link": "https://arxiv.org/abs/2612.15882",
-     "summary": "Photolithography and wafer inspection are critical to integrated circuit manufacturing, and their throughput depends on the acceleration and control performance of the wafer and reticle stages. To meet rising productivity demands, next-generation precision motion systems must achieve high control precision and bandwidth while reducing stage mass for higher acceleration. However, lightweight stages typically have lower structural resonance frequencies, which limit bandwidth and strongly couple the hardware and control designs. To address this challenge, this paper presents a surrogate-assisted…",
-     "published": "2026-12-09T22:55:09+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Jingjie Wu, Lei Zhou",
-      "category": "eess.SY"
-     },
-     "tags": [
-      "결함검사",
-      "EUV·리소"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "eebd3423fd7730b0",
-     "title": "Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching",
-     "link": "https://arxiv.org/abs/2612.06659",
-     "summary": "Learning to make reliable decisions in physical systems is challenging when observations are costly, delayed, and selectively acquired. Measurement decisions then determine not only immediate costs but also the information available for future learning, creating a feedback loop for prediction and control. We study this loop in virtual metrology for plasma etching, where each wafer's etch-depth map is either predicted from sensor data and observable chamber states or physically measured at a cost. A two-stage online Bayesian learning model predicts wafer-level mean etch depth and then its spat…",
-     "published": "2026-12-04T00:24:27+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Ziyan Li, Alex Carroll, Elenna Dugundji, Duane Boning",
-      "category": "eess.SY"
-     },
-     "tags": [
-      "가상계측"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "984e5d0019d5902e",
-     "title": "Incoherent Dark-Field Direct Sensing of Large-Range Two-Dimensional Transverse Displacement with Subnanometer Precision",
-     "link": "https://arxiv.org/abs/2612.03835",
-     "summary": "Precise, wide-range transverse-displacement measurement underpins applications in microscopy, semiconductor manufacturing, quantum technologies, and materials science. Most existing optical approaches measure displacement indirectly through fabricated markers or structured illumination, limiting their applicability. Existing direct approaches impose stringent requirements on illumination and system stability, limiting their measurement range and hindering their use in practice. Here, we demonstrate direct dark-field sensing of large-range two-dimensional transverse displacement with subnanome…",
-     "published": "2026-12-02T13:39:06+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Delong Feng, Shupei Lin, Jianwei Tang, Xue-Wen Chen",
-      "category": "physics.optics"
-     },
-     "tags": [
-      "다크필드"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-13",
-     "new": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "ai_semi",
    "title": "AI × 반도체",
-   "items": [
-    {
-     "id": "855d0e317ea0dd97",
-     "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
-     "link": "https://arxiv.org/abs/2612.28179",
-     "summary": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. Instead of pixel-wise representations, …",
-     "published": "2026-12-17T08:31:40+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Nanxing Chen, Yuxiang Sun, Shuo Wang, Geyang Qu 외",
-      "category": "physics.optics"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "2c106b8329e31d61",
-     "title": "AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures",
-     "link": "https://arxiv.org/abs/2612.22502",
-     "summary": "Matrix inversion (INV) is a key primitive in scientific computing, machine learning, and signal processing. Although recent progress has been made toward high-precision and scalable analog matrix inversion, there remains a lack of comprehensive tools for evaluating architectural performance, especially in the presence of hardware non-idealities. We present AMISim, a circuit-to-system modeling framework for high-precision and scalable analog INV architectures. AMISim integrates circuit-level and system-level models to capture the impact of hardware non-idealities on computational accuracy, as …",
-     "published": "2026-12-14T15:31:44+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Junbin Long, Saitao Zhang, Zhong Sun",
-      "category": "cs.AR"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-15",
-     "new": false
-    },
-    {
-     "id": "22682cd39eb42015",
-     "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
-     "link": "https://arxiv.org/abs/2612.21080",
-     "summary": "Tool-using LLM agents now do open-ended expert work that no trusted verifier can score, and teams using frontier models through an API cannot change the weights; they can change only the agent's package: its prompts, skills, tool grants, approval gates and code. Most self-improving agents keep a package change that scores best on a benchmark or that an LLM judge prefers, so they can keep changes that only look better: a lucky run, or an answer the judge happens to like. We propose Onus, a training-free method that treats every change as guilty until proven better. LLM judges from different ve…",
-     "published": "2026-12-13T19:14:47+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-15",
-     "new": false
-    },
-    {
-     "id": "10465e20d1551559",
-     "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
-     "link": "https://arxiv.org/abs/2612.20526",
-     "summary": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to…",
-     "published": "2026-12-13T08:10:55+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Shang Liu, Wenji Fang, Jing Wang, Ziyan Guo 외",
-      "category": "cs.AR"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-15",
-     "new": false
-    },
-    {
-     "id": "fb210fbdeb50d515",
-     "title": "Fully autonomous tuning of a modular spin qubit tile",
-     "link": "https://arxiv.org/abs/2612.18874",
-     "summary": "Scaling spin-based quantum processors requires statistical insight into qubit performance. Quantifying this performance, which depends intricately on the host material and fabrication processes, necessitates the measurement of large ensembles of quantum devices. Repeated manual measurements, however, are time-consuming and not amenable to fast feedback cycles. Here, we alleviate this bottleneck by introducing a fully autonomous tuning pipeline for existing crossbar chips designed to benchmark semiconductor spin qubits. Using classical computer vision methods, deep learning, and Bayesian optim…",
-     "published": "2026-12-11T17:26:24+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Cornelius Carlsson, Federico Poggiali, Asser Elsayed, Barnaby van Straaten 외",
-      "category": "cond-mat.mes-hall"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-14",
-     "new": false
-    },
-    {
-     "id": "a82cf505dd9ee3bd",
-     "title": "Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning",
-     "link": "https://arxiv.org/abs/2612.17157",
-     "summary": "Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for nearly every task in chip design, from RTL/testbench generation at the front-end to DRC cleanup at the back-end. Writing RTL, however, is not the same as understanding what that RTL represents and what it becomes after logic synthesis. This report addresses the lack of understanding of how LLMs reason about RTL constructs. We ask four frontier models with different capabilities to reason about four synthesis-relevant properties of common RTL idioms (flip-flop…",
-     "published": "2026-12-10T17:29:08+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Samuel Pagliarini, Mayler Martins",
-      "category": "cs.AR"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "906e79a4693f3036",
-     "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-     "link": "https://arxiv.org/abs/2612.15841",
-     "summary": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a determini…",
-     "published": "2026-12-09T22:05:29+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "a3b87af7c2a43592",
-     "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
-     "link": "https://arxiv.org/abs/2612.14480",
-     "summary": "Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generation as a finite-horizon Markov decision process to preserve verified progress during simulator-guided revisions. It further accumulates verification …",
-     "published": "2026-12-09T07:18:21+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Jiayi Tu, Jindong Tu, Baofu Han, Meng Zhang 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "497058692a64f508",
-     "title": "EnMem: Experience as Intuitive Encoder Memory",
-     "link": "https://arxiv.org/abs/2612.13219",
-     "summary": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active experience into a 435M cross-encoder with Brier training, flushing transient patches. In 20-39 ms w…",
-     "published": "2026-12-08T14:04:21+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Tianyi Li, Wenxuan Dong, Nan Wang, Donger Luo 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "7c114db7fd731c45",
-     "title": "ThermoAgent: Multimodal LLM-Guided 3D Floorplanning with Distilled Thermal Strategies",
-     "link": "https://arxiv.org/abs/2612.09327",
-     "summary": "Thermal-aware floorplanning is a key step to mitigate hotspots in three-dimensional integrated circuits (3D ICs), where vertically stacked dies make heat removal difficult. Existing thermal-aware floorplanners reduce the simulated temperature field to one or a few scalar values, or replace simulation with thermal proxies. Their moves are therefore blind to the cause of a hotspot. The search spends many simulations on ineffective moves and can become trapped in local optima, and the experience gained during search cannot be reused. In this work, we propose ThermoAgent, a multimodal large langu…",
-     "published": "2026-12-06T02:47:34+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Yao Lu, Shang Liu, Qijun Zhang, Wenkai Li 외",
-      "category": "cs.AR"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "5da41883082780e7",
-     "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
-     "link": "https://arxiv.org/abs/2612.07261",
-     "summary": "Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so far required expert layout designers: drawing new standard cells. We present AION (AI-Optimized Netlist-to-Layout), a fully open-source RTL-to-GDS flow in which an LLM agent extends the standard-cell library of the open IHP SG13G2 130nm PDK with cells derived from the target design. AION keeps deterministic every step that existing tools already solve well and uses …",
-     "published": "2026-12-04T10:45:07+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Filippo Quadri, Davide Schiavone, David Mallasén, David Atienza",
-      "category": "cs.AR"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    },
-    {
-     "id": "c59c8bb9c8fc6448",
-     "title": "Artificial Intelligence based Design of Photonic Integrated Directional Couplers",
-     "link": "https://arxiv.org/abs/2612.01214",
-     "summary": "Directional couplers (DCs) are fundamental building blocks in photonic integrated circuits (PICs), yet achieving their efficient and accurate design in high-dimensional structural design parameter (SDP) spaces remains challenging for existing mode simulation approaches. Here, we propose a machine learning (ML) framework that learns from low-resolution three-dimensional (3D) mode-simulation results, allowing accurate prediction of wavelength dependent coupling strengths of DCs with high resolution SDPs across a five dimensional design space. To improve the cost effectiveness of training datase…",
-     "published": "2026-12-01T07:54:28+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "David J. Moss",
-      "category": "physics.optics"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-13",
-     "new": false
-    }
-   ]
+   "items": []
   },
   {
    "id": "patents",
@@ -1802,15 +1503,15 @@
    "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
    "type": "gnews",
    "state": "ok",
-   "note": "34건",
-   "kept": 9
+   "note": "37건",
+   "kept": 8
   },
   {
    "section": "계측·검사 뉴스",
    "source": "gnews: KLA OR \"Onto Innovation\" OR \"Nova Ltd\" O",
    "type": "gnews",
    "state": "ok",
-   "note": "36건",
+   "note": "37건",
    "kept": 11
   },
   {
@@ -1818,8 +1519,8 @@
    "source": "gnews: 반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)",
    "type": "gnews",
    "state": "ok",
-   "note": "52건",
-   "kept": 16
+   "note": "51건",
+   "kept": 15
   },
   {
    "section": "산업 뉴스",
@@ -1859,7 +1560,7 @@
    "type": "rss",
    "state": "ok",
    "note": "35건",
-   "kept": 18
+   "kept": 17
   },
   {
    "section": "국내 뉴스",
@@ -1875,15 +1576,15 @@
    "type": "gnews",
    "state": "ok",
    "note": "100건",
-   "kept": 98
+   "kept": 97
   },
   {
    "section": "논문",
    "source": "arxiv: (abs:metrology OR abs:\"defect inspection",
    "type": "arxiv",
-   "state": "ok",
-   "note": "80건",
-   "kept": 36
+   "state": "error",
+   "note": "GET 실패 https://export.arxiv.org/api/query?search_query=%28abs%3Ametrology+OR+abs%3A%22defect+inspection%22+OR+abs%3A%22wafer+in: HTTP Error 429: Unknown Error",
+   "kept": 0
   },
   {
    "section": "논문",
@@ -1897,9 +1598,9 @@
    "section": "AI × 반도체",
    "source": "arxiv: (abs:\"large language model\" OR abs:LLM O",
    "type": "arxiv",
-   "state": "ok",
-   "note": "50건",
-   "kept": 50
+   "state": "error",
+   "note": "GET 실패 https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3ALLM+OR+abs%3A%22deep+learni: HTTP Error 429: Unknown Error",
+   "kept": 0
   },
   {
    "section": "특허 (EPO, 키 설정 시)",
@@ -1919,7 +1620,7 @@
   }
  ],
  "counts": {
-  "total": 111,
-  "new": 66
+  "total": 95,
+  "new": 64
  }
 }

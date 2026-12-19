@@ -1672,21 +1672,6 @@
      "new": true
     },
     {
-     "id": "a24397879c0e0278",
-     "title": "NVIDIA shifts to AI chip leasing, clouding revenue, depreciation",
-     "link": "https://www.digitimes.com/news/a20261218PD204/revenue-ai-chip-equipment-chips-sales.html",
-     "summary": "Nvidia is adjusting its artificial intelligence (AI) chip sales strategy by leasing chips to some regional cloud providers instead of selling only the hardware directly. The new model could help the company track chip destinations, but may also affect short-term revenue and financial performance.",
-     "published": "2026-12-18T04:03:23+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
      "id": "742333e19a3cfe34",
      "title": "Micron's record quarter rides on memory prices as consumer demand softens",
      "link": "https://www.digitimes.com/news/a20261218VL200/micron-demand-nand-dram-shipments.html",
@@ -3541,12 +3526,114 @@
    "title": "국내 뉴스",
    "items": [
     {
+     "id": "8f7c74b26c22eaac",
+     "title": "[지금 노려볼 외교시장은?] 일본 반도체 시장 571억 달러로 급성장…韓 소부장·피지컬 AI 기업에 새 기회",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUU1hkOWsyeDNVODVGZ2FRcngzUVFpazhETW9UNEEyX3U2VG5QVmpVMUFocTd3WVVDTzN0TmZtY2JQaWIyRlhFeUJuUHBXekFpb1FiRG1HdGo1UV9SWEI1VlJCcmhfdWJlNlJZY1ln?oc=5",
+     "summary": "",
+     "published": "2026-12-19T04:00:00+00:00",
+     "source": "코리아포스트 한글판",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "94c6d1bfa5029d05",
+     "title": "경기도, 용인 반도체 방류수 세계 최고 수준 관리체계 ‘결실’",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UTGVLSmNvSlRxUDVoT25fT2pWWmlXeHd4RDdxdU9YWW5MWG9QdXdFcDE1VnNyZnk3NTZ3MTZXdThXS1Uwd255cV9YX3JRaTNYRzUwbnQ1UGRXbXpoVW1TeVFOeGw?oc=5",
+     "summary": "",
+     "published": "2026-12-19T03:28:58+00:00",
+     "source": "매일일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "0d83f69e1a81dc85",
+     "title": "[반도체포커스] 삼성·SK하이닉스, HBM4 증산 고삐…핵심 소재 조달 '급증'",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14Xy1wU0ktbFR4YlBwVThQX3Q5cVdDQXFxeW5wZ0ZDbEstRXhEREtuVnVGRlVLWlMwSzR1TTdFZU9jRXdzblVILWZDLWZBeGxkMmlIWmIzMnFHc1JrSHVSclZocG5OMFJzN0NLY0o2NEdQTGpWR2J3?oc=5",
+     "summary": "",
+     "published": "2026-12-19T03:00:00+00:00",
+     "source": "이코노미트리뷴",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "bb7b9f5c437f648f",
+     "title": "화웨이, AI칩 출하량 두 배 확대 추진…HBM 부족에 발목",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nWmhfSFZiTHBrWTE1RzhQNGxBT25uTFJiR29jb2RZZ3k4SWNNbDdqYl9TWFVPSkRncG9xczNlQ0pvU3JIaGRZd2MxSFF5dDI2SktadmJsLXNwT19DQWxxX0lTdFE?oc=5",
+     "summary": "",
+     "published": "2026-12-19T02:34:17+00:00",
+     "source": "서울경제TV",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "c8c369fd91175544",
+     "title": "엔비디아 빈자리 노리는 화웨이…HBM 부족에 고객사에 손 벌렸다",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc2dYdkFKOTcwNVRWdUNkcXJKaDl2V28wdEowTUJNOWc2VFdLdVZ3bzVvWlMxS1BYX0hSY19HeTRxZG5JaVFLY2Z4QXhJX2dHS1pzTS1TLVlQTTdJRlRWbk1LNEZlLWwwM2VDTkJCeFFmQ21vUlVTektkUlROZ1pFQw?oc=5",
+     "summary": "",
+     "published": "2026-12-19T02:09:59+00:00",
+     "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
      "id": "19c87ff2d6ed45aa",
      "title": "중국 저가 공세 꺾일까…美 '반도체 3법'과 韓 기업의 생존 전략",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fMUdQWXVGTjktbUJqa2dpMmxoOTJEQnc2dkFQOEdUVmVXODRaam9ISzZibHRWS1ZwdFVjY0IwZ3FwUS01MWJ6UkZvZWhsdXVEZVRaZmdvYUFsSjQtWEdNc9IBeEFVX3lxTE9XaHpYbUZ1eDRnZmttZ1ZvdnAxWTFmMWlaUUVTNFY5UHVsbTJZeHZiQzlVRWV4ejJlY0xKdG9FMUNDVEhqdUtIbWZRR0ZBVXM5SGczM0FFYllKLXIzSllEN3MxYzd4Vk5ybk5NcTNpSVZmeTZjWkFpUw?oc=5",
      "summary": "",
      "published": "2026-12-19T01:00:00+00:00",
      "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "81da267e8db32edc",
+     "title": "SK하이닉스, 법보다 깐깐한 방류수 관리…왜?",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQXzAzd3h5a2k2V05pTVItZUhrMTkwaUV2MmF4SC1fREczOEVRVDhrblZxa3J1ZTZBU0QzaWV2Nm9xUTNrd1Q1cXhXU3dDLXdOR3NkaUJ0WWdOV1RnXzNWcWJLQ1Z6eElna0tJ0gFvQVVfeXFMTXBfeUF4aWZYWEJsWS1xeGVUdnFTTGdURmgzbVZCaGFId1ZYVGJ5aHU1NzJGMjRMOEpyQkk1Slo1MGhFSFR4enN1MFBuZUhHYjV4NkE5TEk4RmlhVXpIRFh4LVJfek9xdlNIOERab01j?oc=5",
+     "summary": "",
+     "published": "2026-12-19T00:14:49+00:00",
+     "source": "한스경제",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -3589,9 +3676,9 @@
      "new": true
     },
     {
-     "id": "6dfe6274bfcf856d",
+     "id": "48bfe1453c4450c0",
      "title": "충북·SK하이닉스 등 9개 민관 ‘원팀’… “반도체 클러스터 지정 총력”",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RdUpBMFJlRUoxbVFyUjRfZ0o4MWJaLUZEWW0wcUlWWXJzRGdtOTFORk85cUpZc3o5LS1Wb0lrYXJGSE1aQW05QXJHVzhCdW90cjNEVklOSFY3ZzdJaWVmaEFJS0hLT2swRjU4?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40Qnp6b0p6T2tlaW03d2RzblRkMi1SZHU0bEV0QXJYOXBJalZfd0NUNktfWmZ0cDBUMnJOMGQ5ZU1NTTlUZ3ZHeFIwd1RSRm5SNTZKdg?oc=5",
      "summary": "",
      "published": "2026-12-18T23:02:01+00:00",
      "source": "세계일보",
@@ -3872,102 +3959,6 @@
      "published": "2026-12-18T13:03:55+00:00",
      "source": "THE ELEC",
      "kind": "news",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "264515c110a55a90",
-     "title": "경기도-기후에너지환경부-안성시-SK하이닉스-한국농어촌공사, ‘용인 반도체클러스터 일반산단 상생협력 강화 위한 공동협약’ 체결",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MbHJPaFdqT1dQTWxTOHFMRTRYbU5nRHpJUlF5RFR5R25vY1JpRENpdjhiM092aHJTcHZfOE9pZGVlSloxWkNsdWlfTGlfR1FRLWFETzdhSndsbjMwUkZndmxHWTFHczlV?oc=5",
-     "summary": "",
-     "published": "2026-12-18T12:25:30+00:00",
-     "source": "정경시사 FOCUS",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "aeb4a61a7d17e9ec",
-     "title": "中 대만 침공에 TSMC 멈추면…삼성·SK하이닉스도 웃을 수 없다",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMGVqU1hPVzBkV19FU3FlVHV0Sk1jandfZjk5QzFaWElxaWRKZ1VOOUVkeHhVYjdvRkJmV3VNcDRFd3VmQ3NoQUo4cUJNQ3JGekhTd0wzeDNUNDd2NXR6Y18zOHprSkg1SXc?oc=5",
-     "summary": "",
-     "published": "2026-12-18T11:04:11+00:00",
-     "source": "OBC 뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "a351e5b1354e5e23",
-     "title": "용인 ‘SK하이닉스 반도체 방류수’ 안성 고삼저수지 우회… 관계기관 추가 협약",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tSTBaMExnZTYwTG1YWi1JX3V1SDl4YlpNTzd3RDhZa3RQQ1NyTjI2MXB1VUtnWEhtRVoya1pCWEZyMVMxV1l4a3pRMF9NZUw1VGc?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:50:43+00:00",
-     "source": "경인일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "6393cc34f94995ca",
-     "title": "SK하이닉스, 용인 반도체 방류수 고삼저수지 우회관로 설치",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HVG9TWFg4RWg0cjhhWkpES0JRd2xHTmJmclg2VmtTcDczRjYtcmRJREhhOXlVMWJYVHE2bExON0FpSnl5bXJpVklzMkRpZTFZQWU3WEdGbENBU2hNc3VCVVM0aWd3MHhQa2ZOLW52MA?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:26:13+00:00",
-     "source": "전남일보|진일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "e5c6378cc03118c4",
-     "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성 MOU",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zS2dvZWpONDVydWdwYzBOaklLZnVxM0lxOENXNWVrMXJScFRIYVhrZUFDZ2NNMWdIWTVTMmNaYmZQaU5YazBZQVRtaGc1VjNUQ3FnMTV6ck1mQXMwdWRURkRWZEtEQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:25:30+00:00",
-     "source": "디일렉",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "03b80460743b821f",
-     "title": "SK하이닉스-정부, 내년 용인 반도체 클러스터 클린룸 오픈 앞두고 수질 관리와 환경 보호 대책 논의",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ibUl6Mlo0Vk1NTG03Ymd2aE9RcnZCLWNzY1JycHpPZnJnVFBPUnhmQWZGcmdZbVhmdUJYMTM3LWktX1FTSHFZemxWQkJWbEF0Um1nN2JZNFVIVXljWlNGME5fanR1S0hKS1E?oc=5",
-     "summary": "",
-     "published": "2026-12-18T09:24:09+00:00",
-     "source": "디지털경제뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
@@ -6481,23 +6472,6 @@
    "id": "ai_semi",
    "title": "AI × 반도체",
    "items": [
-    {
-     "id": "855d0e317ea0dd97",
-     "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
-     "link": "https://arxiv.org/abs/2612.28179",
-     "summary": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. Instead of pixel-wise representations, …",
-     "published": "2026-12-17T08:31:40+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Nanxing Chen, Yuxiang Sun, Shuo Wang, Geyang Qu 외",
-      "category": "physics.optics"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
     {
      "id": "2c106b8329e31d61",
      "title": "AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:42+09:00",
+ "generated_at": "2026-12-19T13:16+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,22 +7,11 @@
    "date": "2026-12-19",
    "url": "ai/",
    "counts": {
-    "total": 117,
-    "new": 91
+    "total": 96,
+    "new": 71
    },
    "digest": null,
    "highlights": [
-    {
-     "title": "Building Agentic Inference Platforms: The Case for Storage",
-     "link": "https://arxiv.org/abs/2612.29155",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": null
-    },
     {
      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -37,26 +26,6 @@
      "title": "Quoting Hang Xu",
      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
      "source": "Simon Willison",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
-     "link": "https://arxiv.org/abs/2612.29390",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Self-Induced Livelock in LLM Agent Harnesses",
-     "link": "https://arxiv.org/abs/2612.29384",
-     "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM"
@@ -94,9 +63,37 @@
       "멀티모달"
      ],
      "ko_summary": null
+    },
+    {
+     "title": "Anthropic Offers $100 Million to Verify Scientific Discoveries Made by Claude AI",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbEozRzZpck1JQUw3Unh2YjRleFBNSm11NUstM1dHRFJZY092Y0hEYkduSVRyX0pBelhYb0tTZzMwMVBPdFRVY3U5bGZsSi1wWHFTczdld2ppaWNGZ1pwZVh1NFNfNFFMOWVyOFQ4SlNSMUxBejBvUEtlbVF3VjZvdDJacXJqTjRjVk9nZFl4VF85V0J0UktFMmoyTnhIcWt2UHJaak1RSFhmNTgwVVRubkNYVjk4TFdHdE5tTzV6c1A?oc=5",
+     "source": "Sakshi Post",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Gemini Helium",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "source": "Hacker News",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "source": "Hacker News",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "ko_summary": null
     }
    ],
-   "errors": 0
+   "errors": 2
   },
   {
    "id": "semi",
@@ -104,8 +101,8 @@
    "date": "2026-12-19",
    "url": "semi/",
    "counts": {
-    "total": 111,
-    "new": 66
+    "total": 95,
+    "new": 64
    },
    "digest": null,
    "highlights": [
@@ -120,7 +117,7 @@
      "ko_summary": null
     }
    ],
-   "errors": 0
+   "errors": 2
   }
  ]
 }
