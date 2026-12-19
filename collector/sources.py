@@ -389,7 +389,7 @@ def github_from_rss(cfg, ctx):
     if os.environ.get("GITHUB_TOKEN"):
         hdr["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     api = os.environ.get("GITHUB_API_URL", "https://api.github.com")
-    out, seen, followed = [], set(), 0
+    out, seen, followed, checked = [], set(), 0, 0
     for en in entries:
         blob = urllib.parse.unquote(ET.tostring(en, encoding="unicode"))
         post_title = post_link = None
@@ -404,7 +404,7 @@ def github_from_rss(cfg, ctx):
                 pub = parse_date(el.text)
         if pub and pub < since:
             continue
-        found = _GH_REPO.findall(blob)
+        found = [f for f in _GH_REPO.findall(blob) if f[0].lower() not in _GH_SKIP]
         if not found and cfg.get("follow_match") and post_link and followed < cfg.get("follow_max", 15) \
                 and re.search(cfg["follow_match"], post_title or "", re.I):
             followed += 1  # 피드 글에 주소가 없으면 소개글 페이지를 열어 맨 처음 나오는 저장소 하나만
@@ -424,7 +424,8 @@ def github_from_rss(cfg, ctx):
                 r = net.get_json(f"{api}/repos/{full}", headers=hdr, retries=0)
             except Exception:  # noqa: BLE001
                 continue
-            if r.get("stargazers_count", 0) < cfg.get("min_stars", 20):
+            checked += 1
+            if r.get("stargazers_count", 0) < cfg.get("min_stars", 3):
                 continue
             it = item(r["full_name"], r["html_url"], clean(r.get("description"), 300), pub or parse_date(r.get("pushed_at")),
                       cfg.get("name") or "GeekNews", "repo", stars=r.get("stargazers_count"), language=r.get("language"),
@@ -432,7 +433,8 @@ def github_from_rss(cfg, ctx):
             it["image"] = f"https://opengraph.githubassets.com/1/{r['full_name']}"
             out.append(it)
             if len(out) >= cfg.get("limit", 15):
-                return out
+                break
+    print(f"    (글 {len(entries)}개, 소개글 열람 {followed}, 저장소 확인 {checked}, 담음 {len(out)})")
     return out
 
 
