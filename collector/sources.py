@@ -44,8 +44,11 @@ def rss(cfg, ctx):
     for e in parse_feed(raw):
         if not e["title"] or not e["link"]:
             continue
-        out.append(item(e["title"], e["link"], e["summary"], e["published"],
-                        cfg.get("name") or e["source_name"] or "RSS", cfg.get("kind", "news")))
+        it = item(e["title"], e["link"], e["summary"], e["published"],
+                  cfg.get("name") or e["source_name"] or "RSS", cfg.get("kind", "news"))
+        if e.get("image"):
+            it["image"] = e["image"]
+        out.append(it)
     return out
 
 
@@ -155,9 +158,12 @@ def hf_daily(cfg, ctx):
         if not title or not pid:
             continue
         pub = parse_date(d.get("publishedAt") or p.get("publishedAt"))
-        out.append(item(title, f"https://huggingface.co/papers/{pid}", clean(p.get("summary")),
-                        pub, "HF Daily Papers", "paper",
-                        upvotes=p.get("upvotes", 0), arxiv=f"https://arxiv.org/abs/{pid}"))
+        it = item(title, f"https://huggingface.co/papers/{pid}", clean(p.get("summary")),
+                  pub, "HF Daily Papers", "paper",
+                  upvotes=p.get("upvotes", 0), arxiv=f"https://arxiv.org/abs/{pid}")
+        if p.get("thumbnail") or d.get("thumbnail"):
+            it["image"] = p.get("thumbnail") or d.get("thumbnail")
+        out.append(it)
     return out
 
 
@@ -196,9 +202,11 @@ def github(cfg, ctx):
         {"q": q, "sort": "stars", "order": "desc", "per_page": str(cfg.get("limit", 15))}), headers=hdr)
     out = []
     for r in data.get("items", []):
-        out.append(item(r["full_name"], r["html_url"], clean(r.get("description"), 300),
-                        parse_date(r.get("created_at")), "GitHub", "repo",
-                        stars=r.get("stargazers_count"), language=r.get("language")))
+        it = item(r["full_name"], r["html_url"], clean(r.get("description"), 300),
+                  parse_date(r.get("created_at")), "GitHub", "repo",
+                  stars=r.get("stargazers_count"), language=r.get("language"))
+        it["image"] = f"https://opengraph.githubassets.com/1/{r['full_name']}"  # GitHub 공식 소개 카드 이미지
+        out.append(it)
     return out
 
 

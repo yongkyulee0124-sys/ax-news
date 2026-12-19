@@ -118,9 +118,12 @@ def build_app(cfg_path: Path, out_root: Path, now: datetime) -> dict:
     digest = None
     if summarize.enabled():
         cache = load_json(app_dir / "summary_cache.json", {})
-        summarize.summarize_items(highlights, cache)
+        # 오늘의 핵심을 먼저, 그다음 새 항목 전부 (카드뉴스·주간 목록도 한국어로 보이게)
+        rest = [i for s in sections for i in s["items"] if i not in highlights]
+        everything = highlights + [i for i in rest if i["new"]] + [i for i in rest if not i["new"]]
+        summarize.summarize_items(everything, cache)
         digest = summarize.digest(app["title"], highlights)
-        write_json(app_dir / "summary_cache.json", dict(list(cache.items())[-3000:]))
+        write_json(app_dir / "summary_cache.json", dict(list(cache.items())[-6000:]))
 
     # seen 정리 (90일 지난 것 삭제)
     cutoff = (now.astimezone(KST) - timedelta(days=90)).strftime("%Y-%m-%d")

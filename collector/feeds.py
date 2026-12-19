@@ -63,8 +63,31 @@ def _text(el, *names):
     return None
 
 
+_IMG_SRC = re.compile(r'<img[^>]+src="(https?://[^"]+)"', re.I)
+
+
+def _image(e) -> str | None:
+    """피드가 주는 대표 이미지: media:content / media:thumbnail / enclosure / 본문 첫 <img>."""
+    for c in e.iter():
+        name = _local(c.tag)
+        url = c.get("url") or c.get("href")
+        if name in ("thumbnail", "content") and url and c.get("medium", "image") == "image" \
+                and not (c.get("type") or "image").startswith(("video", "audio")):
+            if re.search(r"\.(jpe?g|png|webp|gif)(\?|$)", url, re.I) or c.get("medium") == "image" or name == "thumbnail":
+                return url
+        if name == "enclosure" and url and (c.get("type") or "").startswith("image"):
+            return url
+    for n in ("encoded", "content", "description", "summary"):
+        c = _child(e, n)
+        if c is not None and c.text:
+            m = _IMG_SRC.search(c.text)
+            if m:
+                return html.unescape(m.group(1))
+    return None
+
+
 def parse_feed(raw: bytes) -> list[dict]:
-    """RSS/Atom 원문을 [{title, link, summary, published, source}] 로 변환."""
+    """RSS/Atom 원문을 [{title, link, summary, published, source, image}] 로 변환."""
     root = ET.fromstring(raw)
     items = []
     kind = _local(root.tag)
@@ -91,5 +114,6 @@ def parse_feed(raw: bytes) -> list[dict]:
             "summary": summary,
             "published": pub,
             "source_name": clean(src.text, 80) if src is not None and src.text else None,
+            "image": _image(e),
         })
     return items

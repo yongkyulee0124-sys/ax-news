@@ -31,10 +31,10 @@ jobs:
           # 선택: 특허(EPO OPS 무료 키)
           EPO_OPS_KEY: ${{ secrets.EPO_OPS_KEY }}
           EPO_OPS_SECRET: ${{ secrets.EPO_OPS_SECRET }}
-          # 선택: 한국어 요약(OpenAI 호환 API)
-          SUMMARY_API_BASE: ${{ secrets.SUMMARY_API_BASE }}
+          # 선택: 한국어 요약·설명 (OpenAI 호환 API: Gemini 무료 키 또는 OpenAI 키). collector/summarize.py 참고
+          SUMMARY_API_BASE: ${{ vars.SUMMARY_API_BASE || secrets.SUMMARY_API_BASE }}
           SUMMARY_API_KEY: ${{ secrets.SUMMARY_API_KEY }}
-          SUMMARY_MODEL: ${{ secrets.SUMMARY_MODEL }}
+          SUMMARY_MODEL: ${{ vars.SUMMARY_MODEL || secrets.SUMMARY_MODEL }}
       - name: Weekly pages
         # 주간 묶음이 실패해도 데일리 결과는 커밋되게 함
         continue-on-error: true

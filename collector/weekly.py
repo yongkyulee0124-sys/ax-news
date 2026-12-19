@@ -15,6 +15,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from . import cards as cardmod
+from . import images
 from .render import CSS, JS, _item, e
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -103,6 +104,35 @@ def page(app: dict, key: str, monday: date, data: dict, weeks: list[tuple[str, d
 </div><script>{JS}</script></body></html>"""
 
 
+def pick_with_images(data: dict, fetch: bool) -> list[dict]:
+    """카드를 고른 뒤 대표 이미지를 채움. 기사 페이지는 최신 주(fetch=True)에만 새로 열어 보고, 나머지는 저장된 결과만 씀."""
+    cards = cardmod.pick_cards(data)
+    targets = []
+    for c in cards:
+        if not c.get("image"):
+            targets += [c["item"]] + c["related"][:2]
+    cache = DOCS / "weekly" / "image_cache.json"
+    if targets:
+        if fetch:
+            images.find_images(targets, cache)
+        else:
+            _apply_cache(targets, cache)
+        for c in cards:
+            if not c.get("image"):
+                c["image"] = c["item"].get("image") or next((m.get("image") for m in c["related"] if m.get("image")), None)
+    return cards
+
+
+def _apply_cache(items: list[dict], cache_file: Path) -> None:
+    try:
+        cache = json.loads(cache_file.read_text("utf-8")) if cache_file.exists() else {}
+    except ValueError:
+        return
+    for it in items:
+        if not it.get("image") and cache.get(it["id"]):
+            it["image"] = cache[it["id"]]
+
+
 def build(app_id: str) -> dict:
     """주간 페이지와 카드뉴스를 만들고 {주차: (월요일, 주간데이터)} 를 돌려줌 (월요일 브리핑용)."""
     days = load_days(app_id)
@@ -126,9 +156,9 @@ def build(app_id: str) -> dict:
         (out / f"{k}.html").write_text(html, "utf-8")
         (out / f"{k}.json").write_text(json.dumps({"week": k, "monday": m.isoformat(), **data}, ensure_ascii=False, indent=1), "utf-8")
         # 카드뉴스
-        cards = cardmod.pick_cards(data)
+        cards = pick_with_images(data, i == 0)
         total = sum(len(s["items"]) for s in data["sections"])
-        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", total)
+        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", data)
         slides.append(cardmod.end_slide("이번 주 더 보기", [(f"이번 주 전체 {total}건 목록", f"../{k}.html"),
                                                          ("AI + 반도체 월요일 브리핑", f"../../brief/{k}.html"),
                                                          ("오늘 데일리", "../../../")], data["app"].get("accent", "#0f766e")))
@@ -159,7 +189,7 @@ def build_brief(per_app: dict[str, dict]) -> None:
         for app_id, r in per_app.items():
             if k in r:
                 data = r[k][1]
-                decks.append((app_id, data, cardmod.pick_cards(data)))
+                decks.append((app_id, data, pick_with_images(data, False)))
         grand = sum(len(c) for _, _, c in decks)
         tags = []
         for _, _, cs in decks:
@@ -169,7 +199,7 @@ def build_brief(per_app: dict[str, dict]) -> None:
         n = 1
         for app_id, data, cs in decks:
             total = sum(len(s["items"]) for s in data["sections"])
-            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", total, start=n, grand=grand)
+            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", data, start=n, grand=grand)
             n += len(cs)
         slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
                                         + [("오늘 데일리", "../../")]))

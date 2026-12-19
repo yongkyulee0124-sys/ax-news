@@ -12,6 +12,7 @@
 """
 from __future__ import annotations
 
+import hashlib
 import re
 from datetime import date, timedelta
 
@@ -104,8 +105,12 @@ def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
         tags = []
         for _, m in members:
             tags += [t for t in m.get("tags", []) if t not in tags]
+        ko = rep.get("ko_summary") or next((m.get("ko_summary") for _, m in members if m.get("ko_summary")), "")
+        points = rep.get("ko_points") or next((m.get("ko_points") for _, m in members if m.get("ko_points")), [])
+        image = rep.get("image") or next((m.get("image") for _, m in members if m.get("image")), None)
+        big = rep.get("ko_big") or next((m.get("ko_big") for _, m in members if m.get("ko_big")), None)
         cards.append({"item": rep, "section": sec, "related": [m for _, m in members[1:]], "sources": sources,
-                      "summary": summary, "tags": tags[:4], "score": score})
+                      "summary": summary, "ko": ko, "points": points, "image": image, "big": big, "tags": tags[:4], "score": score})
     cards.sort(key=lambda c: (c["score"], c["item"].get("published") or ""), reverse=True)
     out, per = [], {}
     for c in cards:
@@ -127,43 +132,57 @@ def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
     return out
 
 
+# ---------------------------------------------------------------- 화면 (키노트처럼 넘기는 슬라이드)
 CARD_CSS = """
-:root{--bg:#0d0f13;--fg:#f1f3f6;--muted:#a3abb8;--card:#181b22;--line:#2a2f3a}
-@media (prefers-color-scheme:light){:root{--bg:#eef0f4;--fg:#14161a;--muted:#5d6470;--card:#fff;--line:#e2e5ea}}
+:root{--bg:#0b0d12;--fg:#f3f4f7;--muted:#a3abb8;--card:#151922;--line:#262c38}
+@media (prefers-color-scheme:light){:root{--bg:#e9ecf2;--fg:#111318;--muted:#5b6370;--card:#fff;--line:#dfe3ea}}
 *{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);
  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
 a{color:inherit}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;font-size:13px;color:var(--muted)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 18px;font-size:13px;color:var(--muted);flex-wrap:wrap}
 .top b{color:var(--fg);font-size:15px}.top select{font:inherit;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:3px 6px}
-.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:0;height:calc(100% - 92px);scrollbar-width:none}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:calc(100% - 96px);scrollbar-width:none}
 .deck::-webkit-scrollbar{display:none}
-.slot{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:6px 14px}
-.card{position:relative;width:min(100%,460px);height:min(100%,600px);aspect-ratio:4/5;background:var(--card);border:1px solid var(--line);
- border-radius:22px;padding:26px 24px 20px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden}
-.card::before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:var(--acc)}
-.no{font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.04em}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
-.chip{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted)}
-.chip.k{background:var(--acc);border-color:var(--acc);color:#fff}
-.ttl{font-size:clamp(19px,4.6vw,24px);line-height:1.35;font-weight:800;margin:0 0 10px;word-break:keep-all;overflow-wrap:anywhere}
-.src{font-size:12.5px;color:var(--muted);margin-bottom:12px}
-.sum{font-size:14.5px;line-height:1.65;color:var(--fg);opacity:.9;flex:1;overflow:hidden;display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical}
-.rel{font-size:12px;color:var(--muted);margin:10px 0 0}
-.acts{display:flex;gap:8px;margin-top:14px}
+.slot{flex:0 0 100%;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:6px 16px}
+.sl{position:relative;width:min(100%,1120px);height:min(100%,630px);background:var(--card);border-radius:22px;overflow:hidden;
+ box-shadow:0 18px 50px rgba(0,0,0,.35);display:grid;grid-template-columns:1.05fr 1fr;opacity:.35;transform:scale(.96);transition:opacity .45s,transform .45s}
+.slot.on .sl{opacity:1;transform:none}
+.vis{position:relative;overflow:hidden;background:var(--acc)}
+.vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vis svg{position:absolute;inset:0;width:100%;height:100%}
+.vis .cr{position:absolute;right:10px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.55);padding:2px 8px;border-radius:6px}
+.vis .big{position:absolute;left:22px;top:18px;font-size:64px;font-weight:900;color:rgba(255,255,255,.92);line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.txt{padding:34px 34px 26px;display:flex;flex-direction:column;min-width:0}
+.kick{font-size:12.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.kick .k{background:var(--acc);color:#fff;border-radius:999px;padding:1px 10px;font-weight:600}
+.ttl{font-size:clamp(19px,2.3vw,27px);line-height:1.3;font-weight:800;margin:12px 0 12px;word-break:keep-all;overflow-wrap:anywhere}
+.ko{font-size:clamp(15px,1.45vw,17.5px);line-height:1.7;flex:0 1 auto;overflow:hidden;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical}
+.en{font-size:13px;color:var(--muted);line-height:1.6;overflow:hidden;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical}
+.pts{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-direction:column;gap:6px}
+.pts li{font-size:14px;font-weight:600;padding-left:14px;border-left:3px solid var(--acc)}
+.rel{font-size:12px;color:var(--muted);margin-top:auto;padding-top:12px}
+.acts{display:flex;gap:8px;margin-top:12px}
 .btn{flex:1;text-align:center;text-decoration:none;font-size:13.5px;font-weight:600;padding:10px 8px;border-radius:12px;border:1px solid var(--line)}
 .btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
-.cover{justify-content:center;background:linear-gradient(160deg,var(--acc),#111827)!important;color:#fff;border:0}
-.cover::before{display:none}.cover .k1{font-size:14px;opacity:.85}.cover h1{font-size:clamp(28px,7vw,38px);line-height:1.2;margin:10px 0 12px;font-weight:900}
-.cover .k2{font-size:15px;opacity:.9}.cover .chip{color:#fff;border-color:rgba(255,255,255,.5)}
-.cover .hint{position:absolute;bottom:20px;left:24px;right:24px;font-size:12.5px;opacity:.75}
-.end h2{font-size:22px;margin:0 0 14px}.end a.btn{display:block;margin:8px 0;flex:none}
-.nav{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);
- color:var(--fg);font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.85;z-index:2}
-.nav:disabled{opacity:.2}.nav.l{left:max(8px,calc(50% - 300px))}.nav.r{right:max(8px,calc(50% - 300px))}
-@media (max-width:640px){.nav{display:none}}
-.foot{display:flex;justify-content:center;align-items:center;gap:10px;height:40px;font-size:12.5px;color:var(--muted)}
-.dots{display:flex;gap:5px}.dots i{width:6px;height:6px;border-radius:3px;background:var(--line);transition:all .2s}.dots i.on{width:18px;background:var(--acc)}
-body.embed .top{display:none}body.embed .deck{height:calc(100% - 40px)}
+.full{grid-template-columns:1fr}.full .txt{padding:46px 56px}
+.cover{background:linear-gradient(135deg,var(--acc),#0b1020 85%);color:#fff;grid-template-columns:1.2fr 1fr}
+.cover .txt{justify-content:center}.cover h1{font-size:clamp(30px,4.4vw,52px);line-height:1.15;margin:12px 0;font-weight:900}
+.cover .sub{font-size:16px;opacity:.9}.cover .chip{display:inline-block;margin:14px 6px 0 0;font-size:12.5px;border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:2px 10px}
+.cover .hint{position:absolute;left:34px;bottom:22px;font-size:12.5px;opacity:.75}
+.stat h2{font-size:24px;margin:0 0 4px}.stat .sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.stat .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}.stat h3{font-size:13px;color:var(--muted);font-weight:600;margin:0 0 8px}
+.num{display:flex;gap:28px;margin-bottom:18px}.num b{display:block;font-size:40px;line-height:1;font-weight:900;color:var(--acc)}.num span{font-size:12.5px;color:var(--muted)}
+.end h2{font-size:26px;margin:0 0 16px}.end a.btn{display:block;margin:8px 0;flex:none}
+.nav{position:fixed;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);
+ color:var(--fg);font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.9;z-index:2}
+.nav:disabled{opacity:.15}.nav.l{left:10px}.nav.r{right:10px}
+.foot{display:flex;justify-content:center;align-items:center;gap:12px;height:44px;font-size:12.5px;color:var(--muted)}
+.dots{display:flex;gap:5px}.dots i{width:6px;height:6px;border-radius:3px;background:var(--line);transition:all .25s}.dots i.on{width:20px;background:var(--fg)}
+@media (max-width:760px){
+ .sl{grid-template-columns:1fr;grid-template-rows:38% 1fr;height:100%}.cover{grid-template-rows:1fr auto}
+ .txt{padding:18px 18px 14px}.full .txt{padding:26px 22px}.ttl{margin:8px 0}.ko{-webkit-line-clamp:7}.nav{display:none}
+ .stat .grid{grid-template-columns:1fr}.num b{font-size:30px}.vis .big{font-size:44px}}
+body.embed .top{display:none}body.embed .deck{height:calc(100% - 44px)}
 """
 
 CARD_JS = """
@@ -171,44 +190,148 @@ CARD_JS = """
  l=document.getElementById('prev'),r=document.getElementById('next'),cur=0;
  if(new URLSearchParams(location.search).get('embed')==='1')document.body.classList.add('embed');
  slots.forEach(function(){dots.appendChild(document.createElement('i'))});
- function set(i){cur=i;[].forEach.call(dots.children,function(x,k){x.classList.toggle('on',k===i)});cnt.textContent=(i+1)+' / '+slots.length;
-  l.disabled=i===0;r.disabled=i===slots.length-1;if(history.replaceState)history.replaceState(null,'','#'+(i+1));}
+ function set(i){cur=i;slots.forEach(function(s,k){s.classList.toggle('on',k===i)});[].forEach.call(dots.children,function(x,k){x.classList.toggle('on',k===i)});
+  cnt.textContent=(i+1)+' / '+slots.length;l.disabled=i===0;r.disabled=i===slots.length-1;if(history.replaceState)history.replaceState(null,'','#'+(i+1));}
  function go(i){i=Math.max(0,Math.min(slots.length-1,i));d.scrollTo({left:slots[i].offsetLeft-d.offsetLeft,behavior:'smooth'});set(i);}
  var t;d.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){set(Math.round(d.scrollLeft/d.clientWidth))},80)});
  l.onclick=function(){go(cur-1)};r.onclick=function(){go(cur+1)};
- document.addEventListener('keydown',function(ev){if(ev.target.tagName==='SELECT')return;if(ev.key==='ArrowRight'||ev.key===' '){ev.preventDefault();go(cur+1)}if(ev.key==='ArrowLeft'){ev.preventDefault();go(cur-1)}});
+ document.addEventListener('keydown',function(ev){if(ev.target.tagName==='SELECT')return;
+  if(ev.key==='ArrowRight'||ev.key===' '||ev.key==='PageDown'){ev.preventDefault();go(cur+1)}
+  if(ev.key==='ArrowLeft'||ev.key==='PageUp'){ev.preventDefault();go(cur-1)}
+  if(ev.key==='Home'){go(0)}if(ev.key==='End'){go(slots.length-1)}});
+ [].forEach.call(document.querySelectorAll('.vis img'),function(im){im.onerror=function(){im.remove();var c=im.parentNode.querySelector('.cr');if(c)c.remove();}});
  var s=document.getElementById('wk');if(s)s.onchange=function(){location.href=s.value};
- var h=parseInt((location.hash||'').slice(1),10);setTimeout(function(){if(h>1){d.style.scrollBehavior='auto';go(h-1);d.style.scrollBehavior='';}else set(0)},30);
+ var h=parseInt((location.hash||'').slice(1),10);setTimeout(function(){if(h>1){go(h-1)}else set(0)},30);
 })();
 """
+
+KIND_GLYPH = {
+    "news": '<path d="M-60 20 Q-30 -20 0 20 T60 20" stroke-width="10" fill="none"/><path d="M-60 50 Q-30 10 0 50 T60 50" stroke-width="10" fill="none" opacity=".6"/>',
+    "paper": '<rect x="-48" y="-62" width="96" height="124" rx="10" fill="none" stroke-width="9"/><path d="M-28 -30h56M-28 -6h56M-28 18h36" stroke-width="9"/>',
+    "repo": '<path d="M-30 -40 L-66 0 L-30 40M30 -40 L66 0 L30 40M12 -54 L-12 54" stroke-width="10" fill="none"/>',
+    "patent": '<circle r="50" fill="none" stroke-width="10"/><path d="M-20 0 L-4 16 L26 -18" stroke-width="10" fill="none"/>',
+    "discussion": '<path d="M-60 -40h120v70h-70l-30 26v-26h-20z" stroke-width="9" fill="none"/>',
+}
+
+
+def art_svg(seed: str, kind: str, label: str) -> str:
+    """이미지가 없을 때 쓰는 그림: 항목마다 다른 무늬 + 종류 아이콘 + 큰 태그 글자. 외부 파일 없음, 저작권 걱정 없음."""
+    h = int(hashlib.sha1(seed.encode()).hexdigest(), 16)
+    circles = "".join(
+        f'<circle cx="{(h >> (i * 7)) % 400}" cy="{(h >> (i * 5 + 3)) % 400}" r="{30 + (h >> (i * 3)) % 90}" fill="#fff" opacity="{0.05 + ((h >> i) % 7) / 60:.2f}"/>'
+        for i in range(7))
+    glyph = KIND_GLYPH.get(kind, KIND_GLYPH["news"])
+    return (f'<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{circles}'
+            f'<g transform="translate(200 210)" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" opacity=".9">{glyph}</g>'
+            f'<text x="20" y="380" fill="#fff" opacity=".22" font-size="54" font-weight="900" font-family="sans-serif">{e(label[:10])}</text></svg>')
+
+
+def _clip(t: str, n: int) -> str:
+    return t if len(t) <= n else t[:n].rstrip() + "…"
 
 
 def _news_card(n: int, total: int, c: dict, accent: str, list_href: str) -> str:
     it = c["item"]
     kind = KIND_LABEL.get(it.get("kind"), it.get("kind") or "")
-    summ = c["summary"] or ""
-    if len(summ) > SUMMARY_CHARS:
-        summ = summ[:SUMMARY_CHARS].rstrip() + "…"
-    chips = f'<span class="chip k">{e(c["section"]["title"])}</span><span class="chip">{e(kind)}</span>' + "".join(
-        f'<span class="chip">#{e(t)}</span>' for t in c["tags"])
     when = fmt_date(it.get("published"))
+    if c.get("image"):
+        vis = (f'<img src="{safe_url(c["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer">'
+               f'<span class="cr">이미지: {e(it.get("source"))}</span>')
+    else:
+        vis = art_svg(it["id"], it.get("kind") or "news", "" if c.get("big") else (c["tags"] or [c["section"]["title"]])[0])
+    figure = ""
+    if c.get("big") and not c.get("image"):  # 이미지가 없으면 LLM이 고른 핵심 숫자를 크게
+        figure = (f'<div style="position:absolute;left:24px;right:24px;bottom:28px;color:#fff">'
+                  f'<div style="font-size:clamp(34px,5vw,60px);font-weight:900;line-height:1.05">{e(c["big"]["value"])}</div>'
+                  f'<div style="font-size:15px;opacity:.85;margin-top:6px">{e(c["big"].get("label", ""))}</div></div>')
+    vis = f'<div class="vis">{art_svg(it["id"], it.get("kind") or "news", "") if c.get("image") else ""}{vis}{figure}<div class="big">{n:02d}</div></div>'
+    if c.get("ko"):
+        body = f'<div class="ko">{e(_clip(c["ko"], 220))}</div>'
+        pts = "".join(f"<li>{e(p)}</li>" for p in c.get("points", [])[:3])
+        body += f'<ul class="pts">{pts}</ul>' if pts else ""
+    elif c["summary"]:
+        body = f'<div class="en">{e(_clip(c["summary"], 300))}</div>'
+    else:
+        body = ""
     rel = ""
     if len(c["sources"]) > 1:
         others = c["sources"][1:5]
         rel = f'<div class="rel">관련 보도 {len(c["sources"])}곳 · {e(", ".join(others))}{" 외" if len(c["sources"]) > 5 else ""}</div>'
-    return (f'<div class="slot"><article class="card" style="--acc:{e(accent)}"><div class="no">{n:02d} / {total:02d}</div>'
-            f'<div class="chips">{chips}</div><h2 class="ttl">{e(it["title"])}</h2>'
-            f'<div class="src">{e(it.get("source"))}{" · " + e(when) if when else ""}</div>'
-            f'<div class="sum">{e(summ) if summ else "<span style=opacity:.6>요약이 없는 기사예요. 원문에서 확인해 주세요.</span>"}</div>{rel}'
+    tags = "".join(f"<span>#{e(t)}</span>" for t in c["tags"][:3])
+    return (f'<div class="slot"><article class="sl" style="--acc:{e(accent)}">{vis}<div class="txt">'
+            f'<div class="kick"><span class="k">{e(c["section"]["title"])}</span><span>{e(kind)} · {e(it.get("source"))}{" · " + e(when) if when else ""}</span>{tags}</div>'
+            f'<h2 class="ttl">{e(it["title"])}</h2>{body}{rel}'
             f'<div class="acts"><a class="btn p" href="{safe_url(it.get("link"))}" target="_blank" rel="noopener">원문 보기 ↗</a>'
-            f'<a class="btn" href="{e(list_href)}#{e(c["section"]["id"])}">이번 주 목록</a></div></article></div>')
+            f'<a class="btn" href="{e(list_href)}#{e(c["section"]["id"])}">이번 주 목록</a></div>'
+            f'<div class="kick" style="margin-top:8px">{n} / {total}</div></div></article></div>')
 
 
-def _cover(kicker: str, title: str, sub: str, tags: list[str], accent: str, hint: str = "옆으로 넘겨 보세요 →") -> str:
+def _cover(kicker: str, title: str, sub: str, tags: list[str], accent: str, hint: str = "→ 키나 옆으로 밀어서 넘기기") -> str:
     chips = "".join(f'<span class="chip">#{e(t)}</span>' for t in tags[:6])
-    return (f'<div class="slot"><article class="card cover" style="--acc:{e(accent)}"><div class="k1">{e(kicker)}</div>'
-            f'<h1>{e(title)}</h1><div class="k2">{e(sub)}</div><div class="chips" style="margin-top:16px">{chips}</div>'
+    return (f'<div class="slot"><article class="sl cover" style="--acc:{e(accent)}"><div class="txt"><div>{e(kicker)}</div>'
+            f'<h1>{e(title)}</h1><div class="sub">{e(sub)}</div><div>{chips}</div></div>'
+            f'<div class="vis" style="background:transparent">{art_svg(title + kicker, "news", "")}</div>'
             f'<div class="hint">{e(hint)}</div></article></div>')
+
+
+def _bars(rows: list[tuple[str, int]], accent: str, width: int = 420) -> str:
+    """가로 막대 그래프 (SVG). rows: [(이름, 값)]"""
+    if not rows:
+        return ""
+    mx = max(v for _, v in rows) or 1
+    h = 26 * len(rows)
+    out = []
+    for i, (name, v) in enumerate(rows):
+        w = max(4, int((width - 170) * v / mx))
+        y = i * 26
+        out.append(f'<text x="0" y="{y + 16}" font-size="12.5" fill="currentColor">{e(_clip(name, 12))}</text>'
+                   f'<rect x="120" y="{y + 5}" width="{w}" height="14" rx="4" fill="{e(accent)}"/>'
+                   f'<text x="{126 + w}" y="{y + 16}" font-size="12" fill="currentColor" opacity=".7">{v}</text>')
+    return f'<svg viewBox="0 0 {width} {h}" width="100%" role="img">{"".join(out)}</svg>'
+
+
+def _days(items: list[dict], dates: list[str], accent: str) -> str:
+    """요일별 새 항목 수 (세로 막대)."""
+    cnt = {d: 0 for d in dates}
+    for it in items:
+        d = it.get("first_seen")
+        if d in cnt:
+            cnt[d] += 1
+    if not cnt:
+        return ""
+    mx = max(cnt.values()) or 1
+    bw, out = 44, []
+    wd = "월화수목금토일"
+    for i, (d, v) in enumerate(sorted(cnt.items())):
+        hgt = int(110 * v / mx)
+        x = i * (bw + 12)
+        try:
+            lab = wd[date.fromisoformat(d).weekday()]
+        except ValueError:
+            lab = d[5:]
+        out.append(f'<rect x="{x}" y="{120 - hgt}" width="{bw}" height="{hgt}" rx="6" fill="{e(accent)}"/>'
+                   f'<text x="{x + bw / 2}" y="{114 - hgt}" font-size="12" text-anchor="middle" fill="currentColor">{v}</text>'
+                   f'<text x="{x + bw / 2}" y="138" font-size="12" text-anchor="middle" fill="currentColor" opacity=".7">{lab}</text>')
+    return f'<svg viewBox="0 0 {len(cnt) * (bw + 12)} 142" width="100%" role="img">{"".join(out)}</svg>'
+
+
+def stats_slide(name: str, week: dict, cards: list[dict], accent: str) -> str:
+    """이번 주 숫자: 전체·새 항목·여러 곳이 보도한 사건 수, 섹션별 막대, 많이 나온 태그, 요일별 새 항목."""
+    items = [i for s in week["sections"] for i in s["items"]]
+    tag_cnt: dict[str, int] = {}
+    for it in items:
+        for t in it.get("tags", []):
+            tag_cnt[t] = tag_cnt.get(t, 0) + 1
+    secs = sorted(((s["title"], len(s["items"])) for s in week["sections"] if s["items"]), key=lambda x: -x[1])[:7]
+    tags = sorted(tag_cnt.items(), key=lambda x: -x[1])[:7]
+    multi = sum(1 for c in cards if len(c["sources"]) > 1)
+    return (f'<div class="slot"><article class="sl full stat" style="--acc:{e(accent)}"><div class="txt">'
+            f'<h2>이번 주 {e(name)} 숫자로 보기</h2><div class="sub">모인 항목을 섹션·태그·요일별로 셌어요</div>'
+            f'<div class="num"><div><b>{len(items)}</b><span>모인 항목</span></div><div><b>{len(cards)}</b><span>고른 카드</span></div>'
+            f'<div><b>{multi}</b><span>여러 곳이 다룬 사건</span></div></div>'
+            f'<div class="grid"><div><h3>섹션별</h3>{_bars(secs, accent)}</div><div><h3>많이 나온 태그</h3>{_bars(tags, accent)}</div></div>'
+            f'<div style="margin-top:14px"><h3>요일별 처음 본 항목</h3>{_days(items, week.get("dates", []), accent)}</div>'
+            f'</div></article></div>')
 
 
 def _top_tags(cards: list[dict]) -> list[str]:
@@ -230,24 +353,27 @@ def page(doc_title: str, week: str, monday: date, slides: list[str], weeks: list
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{e(doc_title)} · {e(week)}</title>
 <style>{CARD_CSS}</style></head><body>
 <div class="top"><div><b>{e(doc_title)}</b> · {e(week)} ({week_range(monday)})</div><div><select id="wk" aria-label="주차 선택">{opts}</select> · {links}</div></div>
-<button class="nav l" id="prev" aria-label="이전 카드">‹</button><button class="nav r" id="next" aria-label="다음 카드">›</button>
+<button class="nav l" id="prev" aria-label="이전">‹</button><button class="nav r" id="next" aria-label="다음">›</button>
 <main class="deck" id="deck">{"".join(slides)}</main>
 <div class="foot"><span id="cnt"></span><span class="dots" id="dots"></span></div>
 <script>{CARD_JS}</script></body></html>"""
 
 
-def app_slides(app: dict, week: str, monday: date, cards: list[dict], list_href: str, total_items: int, start: int = 1, grand: int | None = None) -> list[str]:
+def app_slides(app: dict, week: str, monday: date, cards: list[dict], list_href: str, week_data: dict,
+               start: int = 1, grand: int | None = None) -> list[str]:
     accent = app.get("accent", "#2563eb")
     name = app["title"].replace("데일리", "").strip()
     grand = grand or len(cards)
-    slides = [_cover(f"{week} · {week_range(monday)}", f"이번 주 {name} 핵심 {len(cards)}", f"한 주 동안 모인 {total_items}건 중에서 골랐어요",
-                     _top_tags(cards), accent)]
+    total_items = sum(len(s["items"]) for s in week_data["sections"])
+    slides = [_cover(f"{week} · {week_range(monday)}", f"이번 주 {name} 핵심 {len(cards)}", f"한 주 동안 모인 {total_items}건에서 골랐어요",
+                     _top_tags(cards), accent),
+              stats_slide(name, week_data, cards, accent)]
     slides += [_news_card(start + i, grand, c, accent, list_href) for i, c in enumerate(cards)]
     return slides
 
 
 def end_slide(title: str, links: list[tuple[str, str]], accent: str = "#0f766e") -> str:
     btns = "".join(f'<a class="btn{" p" if i == 0 else ""}" href="{e(u)}">{e(n)}</a>' for i, (n, u) in enumerate(links))
-    return (f'<div class="slot"><article class="card end" style="--acc:{e(accent)}"><div class="no">끝</div>'
-            f'<h2>{e(title)}</h2><div style="flex:1">{btns}</div>'
-            f'<div class="src">모든 카드는 공개 출처의 제목·요약과 원문 링크입니다. 원문 내용과 저작권은 각 출처에 있습니다.</div></article></div>')
+    return (f'<div class="slot"><article class="sl full end" style="--acc:{e(accent)}"><div class="txt">'
+            f'<h2>{e(title)}</h2><div>{btns}</div>'
+            f'<div class="rel">카드의 제목·요약·이미지는 각 출처의 것이고, 한국어 정리는 자동 생성이라 틀릴 수 있어요. 원문으로 확인해 주세요.</div></div></article></div>')
