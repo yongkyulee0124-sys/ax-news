@@ -7,23 +7,41 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2026-12-19",
- "generated_at": "2026-12-19T14:03+09:00",
+ "generated_at": "2026-12-19T15:23+09:00",
  "digest": "• 에이전트의 세션 메모리 유지를 위해 GPU 서버 증설 없이 저장 용량·대역폭을 늘리는 분산 스토리지 계층이 제안됐다.\n• 과부하 시 SGLang·vLLM의 세션 지연 중앙값은 측정 가능한 경우 최소 20.8~35.4배 늘었다. 대화 요약이 필요한 파일 정보를 지워 작업이 반복되는 현상도 분석됐다.\n• REINFORCE-K는 생성·학습 모델 간 확률 차이 보정을, ARISE는 로봇 경로 실행 전 물리적 결과 점검을 제안했다.",
  "highlights": [
+  "66618b353d1f94e4",
   "6a1ac5ad5005c039",
+  "5298bb0cc4285da0",
+  "eb08940a2f678b88",
+  "2dcc76b61b053065",
   "5eaa0db34caf425d",
   "754aa2d8e121cca7",
-  "b7c20583254162df",
-  "5c010d1058e46ffd",
-  "ddb62d9e6dfbb53b",
-  "be568717c7941e53",
-  "b6cdf8a70c876a01"
+  "b7c20583254162df"
  ],
  "sections": [
   {
    "id": "releases",
    "title": "주요 발표",
    "items": [
+    {
+     "id": "e3208b25c6210b24",
+     "title": "Anthropic Expands Claude Safeguards on AI Research",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXA1clliQjdsQUE3VGJOVFdHaEpRMmhCRC1GREtMc3ZzdWt2a0xtb3A2c01pNXRzNmctWWQtWmpUZUI1cGp4S2FJTW5adG4wN2JXN21hakVyMkc2SldhXzJUbTNkd2RHcjZIY0V0YTcwcWxkX0hLYWJ1eW5fbWpIazZGbGQtWHJNSzRJ?oc=5",
+     "summary": "",
+     "published": "2026-12-19T04:59:24+00:00",
+     "source": "NTD News",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
     {
      "id": "0562d64a393fc07f",
      "title": "Anthropic Offers $100 Million to Verify Scientific Discoveries Made by Claude AI",
@@ -98,30 +116,6 @@
       "Levent Alpöge",
       "Claude",
       "행동 사과"
-     ]
-    },
-    {
-     "id": "8033acda38590ac9",
-     "title": "Anthropic announces a proof of the abc conjecture with support from Claude",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1ZaYU1NaVhBQ0x4RW9CQ25EQ2xWTHhOV1V2SHRRSC1LY3JnVGZMTnpfcFV2dDRLM3JQeTlOYWVnRHV2bV9ZOHFCa3FhWjhFSnRjZE0tNUxCTEJzdU1oVnNXc1dxdi1MTTRkYmhIajdCM2pVbGdBZi13SkhITEdIcWlQWVhLVkdXOU85TzE2Q1U4SW10TXh6S3RiLTlyci15VnQzSmZsNGdrOVJOZ2RqbVRB?oc=5",
-     "summary": "",
-     "published": "2026-12-18T23:31:23+00:00",
-     "source": "Foro3D",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "Anthropic이 Claude의 지원을 받은 abc 추측 증명을 발표했다는 보도다.",
-     "ko_points": [
-      "Anthropic",
-      "Claude",
-      "abc 추측"
      ]
     },
     {
@@ -305,6 +299,24 @@
      }
     },
     {
+     "id": "3f11a1778012314f",
+     "title": "AI's turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia's scandal",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjNFaUlJZGJQZDRldkNUWjAzNGxZTFFfUUVsMThXb2Q2UkVlcjl4QUxJb1BPd0lvZndEMWxmcU03VU5hS1BiRE9RUktqZGtRNFlzX1BzVGFxdFp5Y2FxME80Y2U5M3dlTlpxbFh1akhqby1wQUZZS2l3UWhWdU5USncxNUJqakRybjZ0WHJRYmNTWHgxYTcyNU9wZmhaZ2lucGI4WGQtbmk0eHBwRWZRd3pxTGhTWHJ4NkQ2NzJQYnR6MFNUQ3MtTzZB0gHPAUFVX3lxTE5XR0I3SGxpVGtfbVRUQ3BHamZnS1hwd2VXOWdoWG10bEU4ZGl0VEp3MHNjb1RpX2lEVjBSQXVidGVfeHlfV0wzWk5hcGU3TDFkMk1RSDRBWF85T29Cc0U1UHBCTDJ6NlJZZWF1YUNWcDJTSko2RkZRUUM3Sm8xOUUwTjBNQ0U0UUtqSV9XNk9FN3BlQzNUNmw1OGN1bFltTHoxZXFGVXE4UEwtVG9GM2lIX256NER6V2ZkZlB4U2hoMThWZTJRbm5HNG1qc3NuZw?oc=5",
+     "summary": "",
+     "published": "2026-12-18T16:23:00+00:00",
+     "source": "The Korea Times",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
      "id": "5eaa0db34caf425d",
      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -326,34 +338,6 @@
       "Gemini Neon",
       "Gemma 4"
      ]
-    },
-    {
-     "id": "df3f0b7a53b944f5",
-     "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaVY3MS1BUXpUQUlVeFZhQ3Qzek9SVFBpMFpVLVNrT1R4aUJleFJCTGFhdDFkRjdNSEFBS19wNm9ERHd4MG10WHEwVE1DUkdPZEthWERzRXppQURld3lkV20tNUhlSHFfTDByM0JJZXozbWQ5a3ZiT3ZfUWRPcEx5QXVBaEFDTmZZdWxYWXo4Sy1hU19ieHpZQ0Q0aHBjOElVX2kzV0VXV1RBOGJXbVVxcy1hLVgwZE9XZGtpVnJ3?oc=5",
-     "summary": "",
-     "published": "2026-12-18T15:53:09+00:00",
-     "source": "WTOP News",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "2026년 AI의 혼란을 일탈하는 에이전트, 심화하는 미·중 기술 경쟁, 엔비디아 스캔들로 짚는다.",
-     "ko_points": [
-      "2026년",
-      "미·중 기술 경쟁",
-      "엔비디아"
-     ],
-     "ko_big": {
-      "value": "2026년",
-      "label": "기사에서 다룬 연도"
-     }
     },
     {
      "id": "692443d3cdf057d7",
@@ -755,7 +739,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 72,
+      "upvotes": 73,
       "arxiv": "https://arxiv.org/abs/2612.28817"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28817.png",
@@ -835,6 +819,30 @@
      }
     },
     {
+     "id": "bc9c221f598a98d0",
+     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+     "link": "https://huggingface.co/papers/2612.29132",
+     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nest…",
+     "published": "2026-12-17T11:56:37+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 48,
+      "arxiv": "https://arxiv.org/abs/2612.29132"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true,
+     "ko_summary": "Recurva는 AI가 자신의 개선 방식까지 발전시키는 과정을 설계·실행·점검하는 기반 도구다. 과제 성능 향상과 개선 능력의 발전을 구분하고, 개선 원인을 추적하는 문제를 다룬다.",
+     "ko_points": [
+      "Recurva",
+      "재귀적 자기개선",
+      "개선 과정 점검"
+     ]
+    },
+    {
      "id": "ce97a473c8a9e09e",
      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
      "link": "https://huggingface.co/papers/2612.27404",
@@ -856,30 +864,6 @@
       "COOK-E",
       "사람·로봇 협업",
       "판단 지연"
-     ]
-    },
-    {
-     "id": "bc9c221f598a98d0",
-     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-     "link": "https://huggingface.co/papers/2612.29132",
-     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nest…",
-     "published": "2026-12-17T11:56:37+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 47,
-      "arxiv": "https://arxiv.org/abs/2612.29132"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29132.png",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "Recurva는 AI가 자신의 개선 방식까지 발전시키는 과정을 설계·실행·점검하는 기반 도구다. 과제 성능 향상과 개선 능력의 발전을 구분하고, 개선 원인을 추적하는 문제를 다룬다.",
-     "ko_points": [
-      "Recurva",
-      "재귀적 자기개선",
-      "개선 과정 점검"
      ]
     },
     {
@@ -910,6 +894,37 @@
      ]
     },
     {
+     "id": "b94844ffff25a517",
+     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+     "link": "https://huggingface.co/papers/2612.29408",
+     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert …",
+     "published": "2026-12-17T13:54:49+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 41,
+      "arxiv": "https://arxiv.org/abs/2612.29408"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29408.png",
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true,
+     "ko_summary": "AutoCV-Bench는 AI가 배포 가능한 영상 인식 시스템을 자율 개발하는 능력을 평가한다. 6개 분야의 46개 문제에 전문가 기준과 연산 예산을 제공해 실제 개발 역량을 살핀다.",
+     "ko_points": [
+      "AutoCV-Bench",
+      "6개 분야",
+      "모델 4개 평가"
+     ],
+     "ko_big": {
+      "value": "46개",
+      "label": "영상 인식 문제 수"
+     }
+    },
+    {
      "id": "0b472207016a7c8c",
      "title": "PEAR-Go: Learning to Use Robots Efficiently",
      "link": "https://huggingface.co/papers/2612.29072",
@@ -936,37 +951,6 @@
      ]
     },
     {
-     "id": "b94844ffff25a517",
-     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-     "link": "https://huggingface.co/papers/2612.29408",
-     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert …",
-     "published": "2026-12-17T13:54:49+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 39,
-      "arxiv": "https://arxiv.org/abs/2612.29408"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29408.png",
-     "tags": [
-      "에이전트",
-      "멀티모달"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "AutoCV-Bench는 AI가 배포 가능한 영상 인식 시스템을 자율 개발하는 능력을 평가한다. 6개 분야의 46개 문제에 전문가 기준과 연산 예산을 제공해 실제 개발 역량을 살핀다.",
-     "ko_points": [
-      "AutoCV-Bench",
-      "6개 분야",
-      "모델 4개 평가"
-     ],
-     "ko_big": {
-      "value": "46개",
-      "label": "영상 인식 문제 수"
-     }
-    },
-    {
      "id": "1e7f8a3363f44c0a",
      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
      "link": "https://huggingface.co/papers/2612.28590",
@@ -975,7 +959,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 21,
+      "upvotes": 22,
       "arxiv": "https://arxiv.org/abs/2612.28590"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28590.png",
@@ -1001,7 +985,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 19,
+      "upvotes": 20,
       "arxiv": "https://arxiv.org/abs/2612.26210"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.26210.png",
@@ -1114,7 +1098,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 15,
+      "upvotes": 16,
       "arxiv": "https://arxiv.org/abs/2612.29142"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29142.png",
@@ -1186,34 +1170,6 @@
       "value": "419회",
       "label": "실제 로봇 시험 수"
      }
-    },
-    {
-     "id": "b6cdf8a70c876a01",
-     "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-     "link": "https://huggingface.co/papers/2612.24235",
-     "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution remains bottlenecked by imprecise action proposals causing irreversible failures beyond post-hoc intervention. In this work, we propose ARISE (Action Rehearsal with Iterative Stage-wise Evolution), in which a VLM inspects each proposed tool-center-point (TCP) trajectory before execution. Using images and on-demand 3D point queries, the VLM assesses the trajectory's expected physical consequences and …",
-     "published": "2026-12-15T06:04:56+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 13,
-      "arxiv": "https://arxiv.org/abs/2612.24235"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24235.png",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "멀티모달"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "ARISE는 이미지와 언어를 이해하는 모델이 로봇의 이동 경로를 실행 전에 점검하는 방법이다. 영상과 필요할 때 조회하는 3차원 위치 정보를 바탕으로 물리적 결과를 예상해, 실행 후 되돌리기 어려운 실패를 다룬다.",
-     "ko_points": [
-      "ARISE",
-      "실행 전 경로 점검",
-      "3차원 위치 조회"
-     ]
     },
     {
      "id": "a1fb7dc3170cc009",
@@ -1295,6 +1251,26 @@
       "동시 물리 사건",
       "영상 생성"
      ]
+    },
+    {
+     "id": "39f75d22f494a33e",
+     "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+     "link": "https://huggingface.co/papers/2612.28028",
+     "summary": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answers by a deadline, no fixed budget fits every load. Larger budgets can improve accuracy at light load but miss deadlines at high load. Existing systems for test-time search set each search's budget without regard to the load. We present Weir, a practical serving layer that adapts every search's budg…",
+     "published": "2026-12-17T01:43:35+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 10,
+      "arxiv": "https://arxiv.org/abs/2612.28028"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.28028.png",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
     }
    ]
   },
@@ -1879,7 +1855,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 665,
+      "points": 667,
       "comments": 403,
       "discussion": "https://news.ycombinator.com/item?id=50938868"
      },
@@ -1903,8 +1879,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 643,
-      "comments": 531,
+      "points": 655,
+      "comments": 544,
       "discussion": "https://news.ycombinator.com/item?id=50953587"
      },
      "tags": [
@@ -1927,8 +1903,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 609,
-      "comments": 370,
+      "points": 625,
+      "comments": 372,
       "discussion": "https://news.ycombinator.com/item?id=50953345"
      },
      "tags": [],
@@ -1950,8 +1926,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 512,
-      "comments": 179,
+      "points": 515,
+      "comments": 183,
       "discussion": "https://news.ycombinator.com/item?id=50948647"
      },
      "tags": [],
@@ -1998,8 +1974,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 420,
-      "comments": 191,
+      "points": 425,
+      "comments": 195,
       "discussion": "https://news.ycombinator.com/item?id=50953208"
      },
      "tags": [
@@ -2024,8 +2000,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 380,
-      "comments": 90,
+      "points": 401,
+      "comments": 94,
       "discussion": "https://news.ycombinator.com/item?id=50958822"
      },
      "tags": [],
@@ -2044,6 +2020,29 @@
      }
     },
     {
+     "id": "96e54bdc79735e86",
+     "title": "Expanding our safeguards on AI research",
+     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "summary": "",
+     "published": "2026-12-19T01:45:19+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 340,
+      "comments": 309,
+      "discussion": "https://news.ycombinator.com/item?id=50960304"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true,
+     "ko_summary": "AI 연구에 대한 안전장치 확대를 다룬다.",
+     "ko_points": [
+      "AI 연구",
+      "안전장치 확대"
+     ]
+    },
+    {
      "id": "447441854796bbb6",
      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
      "link": "https://github.com/web-casa/divemakeup",
@@ -2052,7 +2051,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 280,
+      "points": 281,
       "comments": 122,
       "discussion": "https://news.ycombinator.com/item?id=50947359"
      },
@@ -2074,27 +2073,79 @@
      }
     },
     {
-     "id": "96e54bdc79735e86",
-     "title": "Expanding our safeguards on AI research",
-     "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "summary": "",
-     "published": "2026-12-19T01:45:19+00:00",
-     "source": "Hacker News",
+     "id": "e9ce2e6e8e496514",
+     "title": "Anthropic, Claude를 활용한 AI 연구에 대한 안전장치 확대",
+     "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Anthropic은 차기 Opus 모델부터 연구 대상 모델의 크기와 관계없이 대규모 언어 모델(LLM) 사전학습 연구 를 차단할 예정임 Claude Fable 5.2 출시 이후 공개 모델의 학습 방식도 바꿔, LLM 연구개발 역량이 Claude Opus 5.5 수준 을 크게 넘어서지 않도록 역량 향상 속도를 늦추고 있음 AI가 더 적은 연산으로 강력한 모델을 만드는 알고리듬 을 찾아내면, 안전장치 없는 모델이 확산되거나 AI 발전이 인간의 통제를 벗어날 수 있다는 판단임 요청이 차단되면 사용자에게 알리고 이전 Claude 모델 에서 작업을 이어갈 수 있도록 함. 일반 코 …",
+     "published": "2026-12-19T05:34:19+00:00",
+     "source": "GeekNews",
      "kind": "discussion",
-     "extra": {
-      "points": 204,
-      "comments": 134,
-      "discussion": "https://news.ycombinator.com/item?id=50960304"
-     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "5298bb0cc4285da0",
+     "title": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
+     "link": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Claude에서 네이버 메일을 찾아 읽고, 네이버 캘린더 일정을 조회·등록하고, 일정 장소까지 몇 시에 나서야 하는지 물어볼 수 있게 해 주는 MCP 서버입니다. Claude 데스크톱에서는 Releases의 설치 파일(.mcpb)을 더블클릭한 뒤 네이버 아이디와 애플리케이션 비밀번호만 넣으면 메일과 캘린더를 바로 쓸 수 있습니다. 다른 MCP 클라이언트는 npx naver-mcp setup 으로 설정합니다. 제가 개인 메일과 일정을 네이버에서 관리하는데, 검색 API나 NAVER WORKS용 MCP는 있어도 개인 네이버 메일·캘린더를 다루는 것은 찾지 못해 직접 만들었습니다. 네이버가 공식으로 열어 둔 IMAP, SMTP, CalDAV, 네이버 클라우드 Maps만 사용하고, 메일 발송과 일정 삭제는 기본으로 꺼 두었습니다. 만들면서 확인한 네이버 쪽 동작 중 같은 서비스를 다루는 분께 도움이 될 만한 것만 적습니다. …",
+     "published": "2026-12-19T02:06:23+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "96a54747369af2ef",
+     "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
+     "link": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "chonk.cpp 는 llama.cpp를 수정해 49.72GiB 모델 중 44.6GiB의 전문가 가중치를 시스템 RAM에 두고, GPU에는 필요한 전문가를 캐싱해 추론하는 프로젝트 v1에서 초당 107.92토큰 을 기록한 조건은 반복된 텍스트 4,096토큰을 입력하고 128토큰을 생성하는 테스트로, 입력 처리 시간을 제외한 3회 디코딩 속도의 중앙값임 v1.1 은 Q8_0 양자화와 MTP-2를 활성화한 상태에서 4K, 16K, 32K 컨텍스트의 프롬프트 처리 속도가 v1 대비 3.6~4.2배 빨라짐 32K 컨텍스트에서는 디코딩 속도가 초당 67.63토큰에서 79.33토큰으로 17.3% 향상 됐으며, Q6 …",
+     "published": "2026-12-19T01:50:38+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "eb08940a2f678b88",
+     "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
+     "link": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Eugene Yan이 NeurIPS 2026 워크숍 기조연설에서 AI에 일을 맡길 때 매번 성공하는 과제가 얼마나 되는지 , 결과를 검토하고 고치는 데 사람의 시간이 얼마나 드는지 평가하자고 제안함 ThinkingBox에서 1회 평균 성공률은 GPT-5.4가 65%로 GPT-6 Astra의 58%보다 높았지만, 20회 모두 성공한 과제 는 각각 128개와 231개로 순위가 뒤집힘 평가 자체도 불안정해 LiveMCPBench의 95개 과제를 같은 에이전트와 채점 모델로 23회 평가했을 때 최저 58%, 최고 77%를 기록함 모델이 실수해도 채점기가 통과시키는 경우도 있음. 이메일에 완료 3건 …",
+     "published": "2026-12-19T01:50:02+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "fe61b7400fdd0cb2",
+     "title": "AI 검색의 ‘새로운’ SEO 기법 7가지, 뿌리는 웹보다 오래됐다",
+     "link": "https://news.hada.io/topic?id=39278&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "AI 검색 최적화의 핵심 원리는 수십 년 전 도서관학, 인지심리학, 정보 검색 연구에서 나왔고, 달라진 건 이를 대규모로 적용할 수 있게 된 점 임 다른 출처의 인용을 바탕으로 신뢰도를 판단하는 방식은 1873년 미국에서 후속 판결이 기존 판례를 어떻게 인용했는지 기록한 목록까지 거슬러 올라감 Ahrefs가 7만 5,000개 브랜드를 분석한 결과, Google AI Overviews 노출과의 상관계수는 웹상의 브랜드 언급 이 0.664로 백링크의 0.218보다 약 3배였음 AI 검색은 ‘최고의 러닝화’를 평발용, 트레일용, 100달러 미만 등으로 나눠 검색할 …",
+     "published": "2026-12-19T01:40:02+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "AI 연구에 대한 안전장치 확대를 다룬다.",
-     "ko_points": [
-      "AI 연구",
-      "안전장치 확대"
-     ]
+     "new": true
     }
    ]
   },
@@ -2111,7 +2162,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 31223,
+      "stars": 31375,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
@@ -2138,7 +2189,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 3464,
+      "stars": 3519,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
@@ -2170,7 +2221,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1502,
+      "stars": 1513,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/nexu-io/opentv",
@@ -2203,7 +2254,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 809,
+      "stars": 828,
       "language": "Go"
      },
      "image": "https://opengraph.githubassets.com/1/web-casa/divemakeup",
@@ -2235,7 +2286,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 776,
+      "stars": 784,
       "language": "Java"
      },
      "image": "https://opengraph.githubassets.com/1/huizhi-ai/AI-IAM",
@@ -2261,7 +2312,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 614,
+      "stars": 620,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/A7s-AI/a7s-builder",
@@ -2287,7 +2338,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 439,
+      "stars": 449,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/rustyardorg/rustyard",
@@ -2314,7 +2365,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 426,
+      "stars": 427,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/EschatiaLabs/localdive",
@@ -2340,7 +2391,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 398,
+      "stars": 400,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/ZSeven-W/craft-flow",
@@ -2392,7 +2443,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 232,
+      "stars": 233,
       "language": "C++"
      },
      "image": "https://opengraph.githubassets.com/1/witnesstodark/broken-sky",
@@ -2946,34 +2997,6 @@
      ]
     },
     {
-     "id": "7491c9c8396fa5c3",
-     "title": "Solid, 기업 운영을 위한 AI 에이전트 확대에 시드 투자금 600만 달러 유치",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUduWU1FajdUOWxRNFBhb004S1NlT19paW8wMWlieEI3enJBRVFyZEItRE03NUJFdFFHd2VJUVdOSGQxZVZQbG5ndl9vdlRHZDF0WktERV9UbEM0UEg0UDc5MFNWR3pLVzJqQ052am5Yd1RlTE5pdkxINy1DM1Q4Y2F6SG82bThkTkVCTHd4VEdzRWM?oc=5",
-     "summary": "",
-     "published": "2026-12-17T12:22:06+00:00",
-     "source": "Unite.AI",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-18",
-     "new": false,
-     "ko_summary": "Solid가 기업 운영용 AI 에이전트 확대를 위해 시드 투자금 600만 달러를 유치했다.",
-     "ko_points": [
-      "Solid",
-      "기업 운영용 AI 에이전트",
-      "시드 투자"
-     ],
-     "ko_big": {
-      "value": "600만 달러",
-      "label": "시드 투자 유치액"
-     }
-    },
-    {
      "id": "3bd1253f92f6a75c",
      "title": "기업별 보안환경 맞춤형 AI에이전트 플랫폼 나온다-증권플러스",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02LXp5M2tQcFVPVEpwUDBLcG1lWV9tYkQ3TGVxdVlZeldFVFZDdm5XbkRwOC13MzN2MUlYbDcwaThjVHJra2hyLWlTdnhkaFBtdTYzZ3ZfNA?oc=5",
@@ -3019,6 +3042,675 @@
       "자체 호스팅",
       "에이전틱 AI"
      ]
+    },
+    {
+     "id": "0f59cffb242ba661",
+     "title": "클라우드 종속성 낮추고 AI 통제권 강화… 유아이패스, 엔터프라이즈 자동화 플랫폼 고도화",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05NGlxN05mQTJYck8wYm52dTFhaUE5MlJwb3VFd0Nzd2k4M3ZlOXBaYThHUExyUHduVUJBUklrLXRseHZxemxOR3ZjUmpiOVh0blZHZllpcWhaZUJOT2xXY1ctMEE2U19EX0NsM2lfNA?oc=5",
+     "summary": "",
+     "published": "2026-12-17T09:39:21+00:00",
+     "source": "테크데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "videos",
+   "title": "화제 영상",
+   "items": [
+    {
+     "id": "2dcc76b61b053065",
+     "title": "GPT-Live 1.2 is here",
+     "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+     "summary": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
+     "published": "2026-12-18T16:24:05+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 643950,
+      "heat": 46018
+     },
+     "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "adba384119aa4152",
+     "title": "What’s new with GPT-6.3 Astra?",
+     "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+     "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan. Learn more about GPT‑6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+     "published": "2026-12-18T23:37:19+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 97258,
+      "heat": 14360
+     },
+     "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "8d0051a313442fec",
+     "title": "Meet Live Video in ChatGPT Voice",
+     "link": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+     "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right. Try Live Video in ChatGPT Voice: https://chatgpt.com/voice",
+     "published": "2026-12-18T16:24:12+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 143097,
+      "heat": 10227
+     },
+     "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "fe219c6c0a556c7e",
+     "title": "Access your dot on Apple Watch",
+     "link": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+     "summary": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face. Learn more at https://chatgpt.com/dots Chapters 00:00 Notifications from your dot 00:41 Three ways to reach your dot 01:01 Adding a shortcut to your watch face 01:16 A proactive update from your dot 01:40 Getting started",
+     "published": "2026-12-18T02:54:31+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 279235,
+      "heat": 10159
+     },
+     "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "1355f84ea202d5e4",
+     "title": "Calling your dot from Apple CarPlay",
+     "link": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
+     "summary": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
+     "published": "2026-12-17T20:13:07+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 277779,
+      "heat": 8127
+     },
+     "image": "https://i2.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "5dcfc08736bf4972",
+     "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+     "link": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+     "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027 is set to be … discombobulating… 80k Hours: https://www.youtube.com/@eightythousandhours Exclusive Patreon Vids ($9!): https://www.patreon.com/AIExplained Chapters: 00:00 - Introduction 00:44 - how good is GPT-6.3 Astra? 05:00 - OpenAI Skydive 06:10 - passwords and handwriting 08:58 - hallucinations 11:31 - still missi…",
+     "published": "2026-12-17T18:39:07+00:00",
+     "source": "AI Explained",
+     "kind": "video",
+     "extra": {
+      "views": 230537,
+      "heat": 6449
+     },
+     "image": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "fb9beed49d61759c",
+     "title": "ChatGPT for Marketing | Market beyond your means",
+     "link": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+     "summary": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results. Market beyond your means.",
+     "published": "2026-12-18T17:11:39+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 56404,
+      "heat": 4272
+     },
+     "image": "https://i4.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "6aa27bff725d8c78",
+     "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+     "link": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+     "summary": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models of the brain to help doctors and medical students plan for surgery. 🏠 SpatialOS — Kyle Bimm built a plugin that uses a 3D scan of your home to determine whether a new desk will fit by your window, ri…",
+     "published": "2026-12-18T19:00:27+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 15360,
+      "heat": 1348
+     },
+     "image": "https://i2.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "2450aad7bd967846",
+     "title": "What’s new for ChatGPT plugin developers",
+     "link": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+     "summary": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to understand where users drop off, what keeps them coming back, and which tools and skills they use most. Chapters 0:00 What’s new with ChatGPT plugins 0:19 Plugin extensions in action with Bits & Bolts 0…",
+     "published": "2026-12-18T01:18:17+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 36555,
+      "heat": 1256
+     },
+     "image": "https://i3.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "e066b69a79859339",
+     "title": "Make a thought a thing | with ChatGPT",
+     "link": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+     "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+     "published": "2026-12-17T22:32:30+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 19828,
+      "heat": 622
+     },
+     "image": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "b3443dbf54fdb577",
+     "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+     "link": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+     "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: Gimme Some Lovin’ by The Spencer Davis Group, Can You Get to That by Funkadelic",
+     "published": "2026-12-17T22:32:30+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 13926,
+      "heat": 437
+     },
+     "image": "https://i3.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "475d820109f876da",
+     "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+     "link": "https://www.youtube.com/watch?v=OdtnEOckO10",
+     "summary": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and his advice for founders building with the latest models. Explore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+     "published": "2026-12-17T18:00:11+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 14908,
+      "heat": 409
+     },
+     "image": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+     "tags": [
+      "LLM",
+      "오픈모델"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "axtools",
+   "title": "AX 도구 깃허브",
+   "items": [
+    {
+     "id": "a45b9fa563eda2ed",
+     "title": "zhenbai123/GPT-code-video-skills",
+     "link": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+     "published": "2026-12-12T08:03:30+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 1132,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/zhenbai123/GPT-code-video-skills",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "3d6e81a4c81c53b7",
+     "title": "xzx34/PaperDraw",
+     "link": "https://github.com/xzx34/PaperDraw",
+     "summary": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+     "published": "2026-12-16T21:50:17+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 898,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/xzx34/PaperDraw",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "0138e45fd90f620e",
+     "title": "xsser/agx",
+     "link": "https://github.com/xsser/agx",
+     "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+     "published": "2026-12-12T09:11:12+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 761,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/xsser/agx",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "95153b030fafdc19",
+     "title": "icodehq/icode-dive",
+     "link": "https://github.com/icodehq/icode-dive",
+     "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
+     "published": "2026-12-15T07:17:07+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 561,
+      "language": "Go"
+     },
+     "image": "https://opengraph.githubassets.com/1/icodehq/icode-dive",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "cfdb3ce65c05da34",
+     "title": "Prithvi-Web/cinematic-city-blender",
+     "link": "https://github.com/Prithvi-Web/cinematic-city-blender",
+     "summary": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
+     "published": "2026-12-16T05:16:47+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 370,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/Prithvi-Web/cinematic-city-blender",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "06c861d43f8f455f",
+     "title": "current/matter",
+     "link": "https://github.com/current/matter",
+     "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+     "published": "2026-12-15T01:23:47+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 334,
+      "language": "TypeScript"
+     },
+     "image": "https://opengraph.githubassets.com/1/current/matter",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "99936d551c2480d4",
+     "title": "KhairallahA/awesome-free-ai",
+     "link": "https://github.com/KhairallahA/awesome-free-ai",
+     "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+     "published": "2026-12-15T15:15:56+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 312,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/KhairallahA/awesome-free-ai",
+     "tags": [
+      "LLM",
+      "제조·산업"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "5f8bf119c2007ed8",
+     "title": "distinctperspective/neos-home-assistant-dashboard-kit",
+     "link": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
+     "summary": "Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.",
+     "published": "2026-12-13T13:18:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 299,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/distinctperspective/neos-home-assistant-dashboard-kit",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "009aa93ab285a93c",
+     "title": "commithillproxy/arturia-augmented-voices",
+     "link": "https://github.com/commithillproxy/arturia-augmented-voices",
+     "summary": "Blends sampled vocal recordings with synthesized layers and morphs between them in the Windows plugin Arturia Augmented Voices.",
+     "published": "2026-12-15T22:44:17+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 296,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/commithillproxy/arturia-augmented-voices",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "83a6b9f423335b33",
+     "title": "zeeekh35k/ai-trading-agent",
+     "link": "https://github.com/zeeekh35k/ai-trading-agent",
+     "summary": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+     "published": "2026-12-13T11:11:21+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 196,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/zeeekh35k/ai-trading-agent",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "65ab4c15997420ef",
+     "title": "Labsandwhite66/tal-u-no-lx",
+     "link": "https://github.com/Labsandwhite66/tal-u-no-lx",
+     "summary": "For Windows users who want local AI without setup, Tal U No Lx runs a self-contained LLM workspace on your own machine.",
+     "published": "2026-12-14T00:33:18+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 190,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Labsandwhite66/tal-u-no-lx",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "023265af1c96482b",
+     "title": "owl-client/quest-toad-for-sql-server-8",
+     "link": "https://github.com/owl-client/quest-toad-for-sql-server-8",
+     "summary": "Quest Toad For SQL Server 8; SQL Server database management toolkit for Windows desktop; schema compare, SQL optimization and data export. Database developers and DBAs.",
+     "published": "2026-12-14T00:37:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 189,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/owl-client/quest-toad-for-sql-server-8",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "997a9d0809801756",
+     "title": "Roycarolyn4/quest-spotlight-for-sql-server-14",
+     "link": "https://github.com/Roycarolyn4/quest-spotlight-for-sql-server-14",
+     "summary": "Quest Software's Spotlight For Sql Server 14 gives database administrators a Windows diagnostic console for monitoring server health, with wait-state analysis and drill-down into blocking and deadlock events.",
+     "published": "2026-12-14T00:33:06+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 188,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Roycarolyn4/quest-spotlight-for-sql-server-14",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "66618b353d1f94e4",
+     "title": "ndragun92/gamedev-craft",
+     "link": "https://github.com/ndragun92/gamedev-craft",
+     "summary": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+     "published": "2026-12-17T20:44:35+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 187,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/ndragun92/gamedev-craft",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "focus": 3,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "bfb444c99acb600b",
+     "title": "0xSero/obliterate-model",
+     "link": "https://github.com/0xSero/obliterate-model",
+     "summary": "Agent skill for native-format refusal-direction ablation (OBLITERATUS) on any LLM (BF16/FP8/MXFP4/NVFP4, MoE, Hyper-Connections, CoT, speculative decoding) with Grid-Aware quantization and watchdog HuggingFace publishing.",
+     "published": "2026-12-15T11:55:59+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 183,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/0xSero/obliterate-model",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "1e9f0d56f1a7c058",
+     "title": "deonmenezes/hinge-skillAll",
+     "link": "https://github.com/deonmenezes/hinge-skillAll",
+     "summary": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
+     "published": "2026-12-16T02:51:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 166,
+      "language": null
+     },
+     "image": "https://opengraph.githubassets.com/1/deonmenezes/hinge-skillAll",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "c603731389909262",
+     "title": "xiaoguo123456/qc-meteo",
+     "link": "https://github.com/xiaoguo123456/qc-meteo",
+     "summary": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
+     "published": "2026-12-14T13:09:45+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 163,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/xiaoguo123456/qc-meteo",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "9fae886897dd5b02",
+     "title": "kendrekaran/glide",
+     "link": "https://github.com/kendrekaran/glide",
+     "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+     "published": "2026-12-15T07:32:54+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 159,
+      "language": "Swift"
+     },
+     "image": "https://opengraph.githubassets.com/1/kendrekaran/glide",
+     "tags": [
+      "LLM",
+      "오픈모델"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "590688f68145a05d",
+     "title": "nekt0/free-trading-apis",
+     "link": "https://github.com/nekt0/free-trading-apis",
+     "summary": "OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Explore 42 public endpoints in your browser or terminal.",
+     "published": "2026-12-18T16:54:16+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 156,
+      "language": "JavaScript"
+     },
+     "image": "https://opengraph.githubassets.com/1/nekt0/free-trading-apis",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "41e8a2892dc7bbaf",
+     "title": "WinkLore/cartoon-shorts-kit",
+     "link": "https://github.com/WinkLore/cartoon-shorts-kit",
+     "summary": "Free Claude Code skill for vertical animated shorts: flat 2D characters in a painted 3D world, built with three.js + Remotion. Example scene, character kit and PASS/FAIL checkers.",
+     "published": "2026-12-12T18:06:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 151,
+      "language": "TypeScript"
+     },
+     "image": "https://opengraph.githubassets.com/1/WinkLore/cartoon-shorts-kit",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
     }
    ]
   }
@@ -3077,8 +3769,8 @@
    "source": "gnews: Anthropic Claude OR \"Meta AI\" OR \"Mistra",
    "type": "gnews",
    "state": "ok",
-   "note": "43건",
-   "kept": 43
+   "note": "41건",
+   "kept": 41
   },
   {
    "section": "화제 논문",
@@ -3103,6 +3795,22 @@
    "state": "ok",
    "note": "50건",
    "kept": 10
+  },
+  {
+   "section": "커뮤니티 화제",
+   "source": "GeekNews",
+   "type": "rss",
+   "state": "ok",
+   "note": "20건",
+   "kept": 11
+  },
+  {
+   "section": "커뮤니티 화제",
+   "source": "Reddit r/LocalLLaMA",
+   "type": "rss",
+   "state": "error",
+   "note": "GET 실패 https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day&limit=10: HTTP Error 404: Not Found",
+   "kept": 0
   },
   {
    "section": "새 오픈소스",
@@ -3133,12 +3841,68 @@
    "source": "gnews: (생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR ",
    "type": "gnews",
    "state": "ok",
-   "note": "40건",
-   "kept": 40
+   "note": "35건",
+   "kept": 35
+  },
+  {
+   "section": "화제 영상",
+   "source": "youtube: ",
+   "type": "youtube",
+   "state": "ok",
+   "note": "13건",
+   "kept": 13
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "source": "github: topic:mcp-server stars:>80",
+   "type": "github",
+   "state": "ok",
+   "note": "14건",
+   "kept": 14
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "source": "github: topic:automation llm stars:>80",
+   "type": "github",
+   "state": "ok",
+   "note": "1건",
+   "kept": 1
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "source": "github: topic:rag stars:>80",
+   "type": "github",
+   "state": "ok",
+   "note": "1건",
+   "kept": 1
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "source": "github: claude code in:name,description stars:>8",
+   "type": "github",
+   "state": "ok",
+   "note": "15건",
+   "kept": 15
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "source": "github: pdf OR excel OR pptx OR document in:desc",
+   "type": "github",
+   "state": "ok",
+   "note": "6건",
+   "kept": 6
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "source": "GeekNews 소개 저장소",
+   "type": "github_from_rss",
+   "state": "ok",
+   "note": "0건",
+   "kept": 0
   }
  ],
  "counts": {
-  "total": 116,
-  "new": 94
+  "total": 153,
+  "new": 132
  }
 }
