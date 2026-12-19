@@ -152,10 +152,11 @@ JSON 하나만 출력해: {{"flow": ["..",".."], "cards": [{{"n": 1, "headline":
 
 
 def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
-    """요약 키가 있으면 카드마다 headline·why·visual 을 붙이고 주간 flow 를 돌려줌. 결과는 카드 구성별로 저장해 다시 부르지 않음."""
+    """모델(키·PC의 Codex)이 있으면 카드마다 headline·why·visual 을 붙이고 주간 flow 를 돌려줌.
+    결과는 카드 구성별로 저장해 다시 부르지 않고, 모델이 없는 GitHub 수집 때도 저장된 결과를 씀."""
     import json as _json
     from . import summarize
-    if not cards or not summarize.enabled():
+    if not cards:
         return {}
     key = hashlib.sha1("|".join(c["item"]["id"] for c in cards).encode()).hexdigest()[:16]
     try:
@@ -163,6 +164,8 @@ def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
     except ValueError:
         cache = {}
     res = cache.get(key)
+    if res is None and not summarize.enabled():
+        return {}  # 모델이 없으면 저장된 편집만 씀 (GitHub 수집 때)
     if res is None:
         lines = []
         for n, c in enumerate(cards, 1):
@@ -172,7 +175,7 @@ def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
         try:
             out = summarize._chat(EDIT_PROMPT.format(cards="\n\n".join(lines)), max_tokens=4000)
             m = re.search(r"\{.*\}", out, re.S)
-            res = _json.loads(m.group(0)) if m else {}
+            res = _json.loads(m.group(0)) if m and summarize._safe(m.group(0)) else {}
         except Exception as ex:  # noqa: BLE001
             print(f"  [카드 편집 실패] {ex}")
             return {}

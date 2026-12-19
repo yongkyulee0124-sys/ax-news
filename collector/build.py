@@ -116,6 +116,11 @@ def build_app(cfg_path: Path, out_root: Path, now: datetime) -> dict:
             break
 
     digest = None
+    # PC(Codex)나 키로 만든 한국어 정리가 저장돼 있으면 모델 없이도 붙임 → GitHub 수집이 정리를 지우지 않음
+    summarize.apply_cache([i for s in sections for i in s["items"]], load_json(app_dir / "summary_cache.json", {}))
+    prev = load_json(app_dir / "archive" / f"{today}.json", {})
+    if prev.get("digest"):
+        digest = prev["digest"]
     if summarize.enabled():
         cache = load_json(app_dir / "summary_cache.json", {})
         # 오늘의 핵심을 먼저, 그다음 새 항목 전부 (카드뉴스·주간 목록도 한국어로 보이게)

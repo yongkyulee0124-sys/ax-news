@@ -1,0 +1,34 @@
+# PC에서 한국어 정리·카드 편집 돌리기 (ChatGPT 구독, Codex)
+
+GitHub Actions 가 새벽에 뉴스를 모으고, 내 PC가 아침에 **Codex(ChatGPT 구독)** 로 한국어 정리와 카드뉴스 편집을 해서 다시 올립니다.
+구독 로그인은 공개 저장소의 Actions 에서 쓰지 않는 게 OpenAI 안내라서, 이 단계만 PC에서 돌립니다.
+
+## 한 번만 준비
+1. Python 3.11 이상, Git, Codex CLI (`npm i -g @openai/codex`)가 있고 `codex login` 이 되어 있어야 해요.
+2. ax-news 를 **자동 실행 전용 폴더**에 클론하세요. 이 폴더는 매번 GitHub 최신본으로 덮어쓰니 직접 고치지 마세요.
+   ```
+   git clone https://github.com/yongkyulee0124-sys/ax-news.git C:\Users\<계정>\ax-news-auto
+   ```
+3. 한 번 직접 돌려 보세요 (처음엔 밀린 기사가 많아 10~20분 걸릴 수 있어요).
+   ```
+   cd C:\Users\<계정>\ax-news-auto
+   powershell -NoProfile -ExecutionPolicy Bypass -File pc\run-enrich.ps1
+   ```
+4. 잘 되면 예약 작업을 등록하세요 (매일 09:00, 11:30, 13:30, 꺼져 있었으면 켜진 뒤).
+   ```
+   powershell -NoProfile -ExecutionPolicy Bypass -File pc\install-task.ps1
+   ```
+
+## 무엇을 하나
+- `python -m collector.enrich`: 최근 14일 기사 중 한국어 정리가 없는 것만 골라 Codex 로 정리(2~3문장, 핵심 포인트, 핵심 숫자) →
+  날짜·주간 페이지, 카드뉴스(카드 제목·왜 볼까·도식·이번 주 흐름)를 다시 만들고 ax-news 에 push.
+- 정리 결과는 `docs/*/summary_cache.json`, `docs/weekly/edit_cache.json` 에 저장돼, 이후 GitHub 수집도 그대로 씁니다.
+- 하루 Codex 호출은 보통 15~20번 정도예요 (처음 한 번은 밀린 만큼 더 많음).
+
+## 안전장치
+- Codex 는 빈 임시 폴더에서 기본(읽기 전용) 샌드박스로 실행합니다.
+- 뉴스 글에 섞인 지시문을 대비해, 결과에 경로·키처럼 보이는 문자열이 있으면 버리고 올리지 않습니다.
+
+## 기록과 끄기
+- 실행 기록: `pc\logs\enrich-날짜.log`
+- 끄기: `Unregister-ScheduledTask -TaskName "ax-news-enrich" -Confirm:$false`

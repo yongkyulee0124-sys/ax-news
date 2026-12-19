@@ -213,11 +213,15 @@ def build_brief(per_app: dict[str, dict]) -> None:
     print(f"[brief] {len(weeks)}주 → {out.relative_to(ROOT)}")
 
 
+def main_args(apps: list[str]) -> None:
+    per_app = {a: build(a) for a in apps}
+    build_brief({a: r for a, r in per_app.items() if r})
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--apps", nargs="*", default=["ai", "semi"])
-    per_app = {a: build(a) for a in ap.parse_args().apps}
-    build_brief({a: r for a, r in per_app.items() if r})
+    main_args(ap.parse_args().apps)
 
 
 if __name__ == "__main__":

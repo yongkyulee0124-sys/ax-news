@@ -7,7 +7,10 @@
        SUMMARY_API_BASE=https://generativelanguage.googleapis.com/v1beta/openai
        SUMMARY_MODEL=AI Studio 에서 무료로 쓸 수 있는 Flash 계열 모델 이름
    - OpenAI API 키 (사용한 만큼 결제): SUMMARY_API_BASE=https://api.openai.com/v1, SUMMARY_MODEL=쓰려는 모델 이름
-2) Claude 구독 — 시크릿 CLAUDE_CODE_OAUTH_TOKEN (`claude setup-token` 으로 만든 토큰, 워크플로가 Claude Code CLI 설치)
+2) ChatGPT 구독 (Codex CLI, 내 PC에서) — 환경 변수 SUMMARY_BACKEND=codex
+   PC에 `codex login` 해 둔 상태에서 `codex exec` 로 부릅니다. pc/README.md 의 예약 작업이 이걸 씁니다.
+   GitHub Actions(공개 저장소)에서는 쓰지 않습니다.
+3) Claude 구독 — 시크릿 CLAUDE_CODE_OAUTH_TOKEN (`claude setup-token` 으로 만든 토큰, 워크플로가 Claude Code CLI 설치)
 
 뉴스 본문은 다른 사람이 쓴 글이라, 모델에게는 '자료'로만 넘기고 도구는 모두 끈 채로 부릅니다.
 """
@@ -30,6 +33,8 @@ TEXT_CHARS = 1200   # 항목당 넘기는 원문 길이
 
 
 def backend() -> str | None:
+    if os.environ.get("SUMMARY_BACKEND") == "codex" and shutil.which("codex"):
+        return "codex"
     if all(os.environ.get(k) for k in ("SUMMARY_API_BASE", "SUMMARY_API_KEY", "SUMMARY_MODEL")):
         return "openai"
     if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") and shutil.which("claude"):
@@ -43,6 +48,17 @@ def enabled() -> bool:
 
 def _chat(prompt: str, max_tokens: int = 4000) -> str:
     be = backend()
+    if be == "codex":
+        exe = shutil.which("codex")
+        with tempfile.TemporaryDirectory() as tmp:  # 빈 폴더에서 실행 (기본은 읽기 전용 샌드박스)
+            out_file = os.path.join(tmp, "last.txt")
+            r = subprocess.run([exe, "exec", "--skip-git-repo-check", "--ephemeral", "-o", out_file, "-"],
+                               input=SYSTEM + "\n\n" + prompt, capture_output=True, text=True, encoding="utf-8",
+                               errors="replace", timeout=900, cwd=tmp)
+            if r.returncode != 0:
+                raise RuntimeError(f"codex exec 실패 ({r.returncode}): {(r.stderr or r.stdout)[-300:]}")
+            with open(out_file, encoding="utf-8", errors="replace") as f:
+                return f.read().strip()
     if be == "claude":
         cmd = ["claude", "-p", "--output-format", "json", "--max-turns", "1",
                "--append-system-prompt", SYSTEM,
@@ -96,6 +112,28 @@ JSON 배열만 출력해: [{{"n": 번호, "ko": "...", "points": ["..."], "big":
 </자료>"""
 
 
+_SUSPICIOUS = re.compile(r"(sk-[A-Za-z0-9]{10,}|ghp_[A-Za-z0-9]{10,}|github_pat_|AKIA[0-9A-Z]{12,}|-----BEGIN|[A-Za-z]:\\Users\\|/home/|\.ssh|auth\.json|[A-Za-z0-9+/]{60,})")
+
+
+def _safe(text: str) -> bool:
+    """공개 페이지에 올리기 전 검사: 경로·키처럼 보이는 문자열이 섞인 출력은 버림 (뉴스 속 지시문 대비)."""
+    return not _SUSPICIOUS.search(text or "")
+
+
+def apply_cache(items: list[dict], cache: dict) -> None:
+    """저장된 정리를 항목에 붙임 (모델 호출 없음). GitHub 수집이 PC에서 만든 정리를 지우지 않게 항상 부름."""
+    for it in items:
+        c = cache.get(it["id"])
+        if isinstance(c, str):
+            it["ko_summary"] = c
+        elif isinstance(c, dict):
+            it["ko_summary"] = c.get("ko")
+            if c.get("points"):
+                it["ko_points"] = c["points"]
+            if c.get("big"):
+                it["ko_big"] = c["big"]
+
+
 def summarize_items(items: list[dict], cache: dict) -> None:
     """items 에 'ko_summary', 'ko_points' 를 채운다. cache: id -> {"ko":..., "points":[...]} (예전 형식 문자열도 읽음)."""
     todo = [it for it in items if it["id"] not in cache][:MAX_ITEMS]
@@ -115,23 +153,14 @@ def summarize_items(items: list[dict], cache: dict) -> None:
                 n = int(row.get("n"))
             except (TypeError, ValueError):
                 continue
-            if 1 <= n <= len(batch) and isinstance(row.get("ko"), str) and row["ko"].strip():
+            if 1 <= n <= len(batch) and isinstance(row.get("ko"), str) and row["ko"].strip() and _safe(json.dumps(row, ensure_ascii=False)):
                 pts = [str(p)[:40] for p in (row.get("points") or []) if str(p).strip()][:3]
                 entry = {"ko": row["ko"].strip()[:400], "points": pts}
                 big = row.get("big")
                 if isinstance(big, dict) and str(big.get("value") or "").strip():
                     entry["big"] = {"value": str(big["value"])[:12], "label": str(big.get("label") or "")[:16]}
                 cache[batch[n - 1]["id"]] = entry
-    for it in items:
-        c = cache.get(it["id"])
-        if isinstance(c, str):
-            it["ko_summary"] = c
-        elif isinstance(c, dict):
-            it["ko_summary"] = c.get("ko")
-            if c.get("points"):
-                it["ko_points"] = c["points"]
-            if c.get("big"):
-                it["ko_big"] = c["big"]
+    apply_cache(items, cache)
 
 
 def digest(app_title: str, items: list[dict]) -> str | None:
@@ -139,8 +168,9 @@ def digest(app_title: str, items: list[dict]) -> str | None:
         return None
     lines = "\n".join(f"- {it.get('ko_summary') or it['title']}" for it in items[:15])
     try:
-        return _chat(f"다음은 오늘의 '{app_title}' 핵심 항목이다. 팀에 공유하듯 3줄 이내 한국어로 오늘의 흐름을 정리해. "
+        out = _chat(f"다음은 오늘의 '{app_title}' 핵심 항목이다. 팀에 공유하듯 3줄 이내 한국어로 오늘의 흐름을 정리해. "
                      f"각 줄은 '• '로 시작하고, 자료에 없는 내용은 쓰지 마.\n\n<자료>\n{lines}\n</자료>", max_tokens=600)
+        return out if _safe(out) else None
     except Exception as e:  # noqa: BLE001
         print(f"  [다이제스트 실패] {e}")
         return None

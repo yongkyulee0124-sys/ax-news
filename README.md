@@ -28,7 +28,11 @@ GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
 (GitHub 예약 실행은 몇 시간 늦게 시작될 때가 있습니다.)
 Pages는 **Settings → Pages → Deploy from a branch → `main` / `/docs`** 로 켜 두면 커밋마다 자동 배포됩니다.
 
-### 한국어 요약·설명 켜기 (Gemini 무료 키 권장)
+### 한국어 요약·설명 켜기
+
+**지금 쓰는 방식: PC에서 ChatGPT 구독(Codex)** — `pc/README.md` 참고. 매일 아침 PC가 정리와 카드 편집을 해서 올립니다.
+
+API 키로 GitHub 에서 바로 돌리고 싶을 때 (선택):
 
 Google AI Studio 에서 API 키를 만든 뒤 **Settings → Secrets and variables → Actions** 에:
 - Secrets: `SUMMARY_API_KEY` = 발급한 키
