@@ -489,31 +489,6 @@
      }
     },
     {
-     "id": "b303780f955a4d45",
-     "title": "llm-openai-via-codex 0.1a1",
-     "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-     "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-     "published": "2026-12-18T07:10:13+00:00",
-     "source": "Simon Willison",
-     "kind": "news",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "llm-openai-via-codex 0.1a1이 최신 LLM 릴리스와 호환되도록 수정됐다. 기존 Codex·ChatGPT 세션으로 모델을 이용하며 요금은 기존 구독에 반영된다.",
-     "ko_points": [
-      "llm-openai-via-codex",
-      "0.1a1",
-      "기존 구독 활용"
-     ],
-     "ko_big": {
-      "value": "0.1a1",
-      "label": "플러그인 버전"
-     }
-    },
-    {
      "id": "408b8ba5b91930b0",
      "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2dBSXNvMUc1bmlYOUd2UEU3SmItM2h6UW9OMkU3dFhCdTJFWjlBVVJvZUtFZXV5allLUkxMVUF4M0NmTVVaRnl2SHB3MzVFQUVJN1FhTUVDVUJPZERDS253SU1oalJVY1pCRTVRMV9DTnpOaVlHQUxsZU84bUZodFI1eWNBWGdtTm1pTEFUa2k4ZTk5SzFTU2FGRzJ5UlFaVHJlWURUQ2lyU3JrVW02bmR2UnFRRDNWMTlXVks1UGY3dkhWRHc4?oc=5",
@@ -1815,6 +1790,22 @@
      "new": false
     },
     {
+     "id": "f07b32c34e7293b5",
+     "title": "Google Researcher Resigns Over AI Safety Concerns",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DWUtUMkt1YkgxWl9LQlcxaHZlcG5ONFphcEExUkZtSEphY0R3UzJkWUJ0WV9wY1dOeHJOdmRwWUdxU29TM095NHUwcWxQWVEzSFcwMTFsQktiMFJxcFU4Si05bkViN1lpSnpnSTNWa0k?oc=5",
+     "summary": "",
+     "published": "2026-12-19T02:23:41+00:00",
+     "source": "Demokratis.co.id",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
      "id": "79e84cafecde9e5b",
      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
@@ -2029,32 +2020,6 @@
       "서버 측 컴파일러",
       "플랫폼별 렌더러"
      ]
-    },
-    {
-     "id": "155570ef6b20e047",
-     "title": "​Anthropic Announces Up to Rs 900 Crore in Grants to Test AI Biological Leads",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ0lQb3h4eGItUl9ybnZNWkNXM2JtSTRvNjM1a0dSSUM4QTFYb3MyY0ZmMWNHNjNRcmZuY2hYQ3ZUNFlqbG5ZQW1zR2tNRzhnQkl3LUpudHAxUXV4aG4wUVdKeUlpTExoZUF0aHBQVlVKcGJrMERlWnhDV3FGU1VNYk1mS0pfTkR4U29TMGlvWS1JZ1RfRjViekxXRQ?oc=5",
-     "summary": "",
-     "published": "2026-12-18T06:40:40+00:00",
-     "source": "The 420.in",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "앤트로픽이 AI가 제시한 생물학 후보를 검증하는 데 최대 900크로어 루피의 보조금을 제공한다고 발표했다.",
-     "ko_points": [
-      "앤트로픽",
-      "생물학 후보 검증",
-      "보조금"
-     ],
-     "ko_big": {
-      "value": "900크로어루피",
-      "label": "최대 보조금"
-     }
     },
     {
      "id": "b2c6bc0d12bc0994",
@@ -8188,8 +8153,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 340,
-      "comments": 309,
+      "points": 356,
+      "comments": 318,
       "discussion": "https://news.ycombinator.com/item?id=50960304"
      },
      "tags": [],
@@ -8224,7 +8189,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 401,
+      "points": 403,
       "comments": 94,
       "discussion": "https://news.ycombinator.com/item?id=50958822"
      },
@@ -9491,12 +9456,12 @@
      }
     },
     {
-     "id": "8a7daa3f23cdb14e",
+     "id": "2ca1d3f3df73d0a7",
      "title": "파주도시공사, 대표 홈페이지 ‘지능형 대민 AI 에이전트’ 본격 운영",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02Tl9mbkZpMENhaTVsWjJzOW9PbG9yVTBrMVowOC1nUmExZG9WM3NlSkROQmZPQnh6MVFPaXBMdjFJM3hRUVJpbnM1c1pzQjFiZjg1ZHV6N2dXNEpCWmNkb0t2YWdkbC1TZFB5eWFTMA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1obHVMOU1pVDgwb1RPSVU2MmlPZkRUTmlueG1uT2doS09tWEJEdENyTGg5THducWhxUFNwaVJtZjRaaFpTSDFGTGhsQVVWQ29EaWhuWm8wNW8wRlhlbWstazFaaWx6MlktSGVUSVVubw?oc=5",
      "summary": "",
      "published": "2026-12-18T02:46:21+00:00",
-     "source": "뉴스파이어",
+     "source": "서프라이즈뉴스",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -9506,13 +9471,7 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true,
-     "ko_summary": "파주도시공사가 대표 홈페이지에서 지능형 대민 AI 에이전트를 본격 운영한다.",
-     "ko_points": [
-      "파주도시공사",
-      "대표 홈페이지",
-      "지능형 대민 AI 에이전트"
-     ]
+     "new": true
     },
     {
      "id": "dadd4bc1f79c7ddb",
@@ -11634,86 +11593,44 @@
    "title": "화제 영상",
    "items": [
     {
-     "id": "2dcc76b61b053065",
-     "title": "GPT-Live 1.2 is here",
-     "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-     "summary": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
-     "published": "2026-12-18T16:24:05+00:00",
-     "source": "OpenAI",
+     "id": "468c3fdb7c4b0555",
+     "title": "A look back at AI in 2026 with Hannah Fry",
+     "link": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+     "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science have reshaped what’s possible. In this episode, Hannah revisits conversations with: • Koray Kavukcuoglu on recursive self-improvement, agentic research loops, and building the next generation of Gemini • …",
+     "published": "2026-12-17T18:00:28+00:00",
+     "source": "Google DeepMind",
      "kind": "video",
      "extra": {
-      "views": 643950,
-      "heat": 46018
+      "views": 105937,
+      "heat": 2904
      },
-     "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
+     "image": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
      "tags": [
       "에이전트",
-      "LLM",
-      "멀티모달"
+      "LLM"
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
      "new": true
     },
     {
-     "id": "adba384119aa4152",
-     "title": "What’s new with GPT-6.3 Astra?",
-     "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-     "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan. Learn more about GPT‑6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
-     "published": "2026-12-18T23:37:19+00:00",
-     "source": "OpenAI",
+     "id": "9af5122827ec93a9",
+     "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+     "link": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+     "summary": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden used Gemini models in Google Antigravity to complete the final piece of the puzzle. Building on recent breakthroughs in the community, Professor Hayden established perturbative stability and formally verified th…",
+     "published": "2026-12-16T10:28:33+00:00",
+     "source": "Google DeepMind",
      "kind": "video",
      "extra": {
-      "views": 97258,
-      "heat": 14360
+      "views": 320950,
+      "heat": 4719
      },
-     "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+     "image": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
      "tags": [
       "LLM",
-      "멀티모달"
+      "문서·업무자동화"
      ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "8d0051a313442fec",
-     "title": "Meet Live Video in ChatGPT Voice",
-     "link": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-     "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right. Try Live Video in ChatGPT Voice: https://chatgpt.com/voice",
-     "published": "2026-12-18T16:24:12+00:00",
-     "source": "OpenAI",
-     "kind": "video",
-     "extra": {
-      "views": 143097,
-      "heat": 10227
-     },
-     "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
-     "tags": [
-      "LLM",
-      "멀티모달"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "1355f84ea202d5e4",
-     "title": "Calling your dot from Apple CarPlay",
-     "link": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
-     "summary": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
-     "published": "2026-12-17T20:13:07+00:00",
-     "source": "OpenAI",
-     "kind": "video",
-     "extra": {
-      "views": 277779,
-      "heat": 8127
-     },
-     "image": "https://i2.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
+     "focus": 2,
      "first_seen": "2026-12-19",
      "new": true
     },
@@ -11726,8 +11643,8 @@
      "source": "AI Explained",
      "kind": "video",
      "extra": {
-      "views": 230537,
-      "heat": 6449
+      "views": 230233,
+      "heat": 6426
      },
      "image": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
      "tags": [
@@ -11738,133 +11655,179 @@
      "new": true
     },
     {
-     "id": "475d820109f876da",
-     "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-     "link": "https://www.youtube.com/watch?v=OdtnEOckO10",
-     "summary": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and his advice for founders building with the latest models. Explore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
-     "published": "2026-12-17T18:00:11+00:00",
-     "source": "OpenAI",
+     "id": "03ab0d7fe96f952c",
+     "title": "The latest from our biology team",
+     "link": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+     "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
+     "published": "2026-12-17T17:24:23+00:00",
+     "source": "Anthropic",
      "kind": "video",
      "extra": {
-      "views": 14908,
-      "heat": 409
+      "views": 95876,
+      "heat": 2586
      },
-     "image": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+     "image": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
      "tags": [
-      "LLM",
-      "오픈모델"
+      "LLM"
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
      "new": true
     },
     {
-     "id": "6aa27bff725d8c78",
-     "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-     "link": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-     "summary": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models of the brain to help doctors and medical students plan for surgery. 🏠 SpatialOS — Kyle Bimm built a plugin that uses a 3D scan of your home to determine whether a new desk will fit by your window, ri…",
-     "published": "2026-12-18T19:00:27+00:00",
-     "source": "OpenAI",
+     "id": "3e2c716594e6ca9e",
+     "title": "Introducing Claude Conjectures",
+     "link": "https://www.youtube.com/watch?v=1tyywaRhWck",
+     "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may already be known to scientists, but many would be important if confirmed. We can’t test this many ideas alone, so the catalog is open for anyone to pursue. Explore it at https://conjectures.claude.com",
+     "published": "2026-12-17T17:12:59+00:00",
+     "source": "Anthropic",
      "kind": "video",
      "extra": {
-      "views": 15360,
-      "heat": 1348
+      "views": 226985,
+      "heat": 6092
      },
-     "image": "https://i2.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "fb9beed49d61759c",
-     "title": "ChatGPT for Marketing | Market beyond your means",
-     "link": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
-     "summary": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results. Market beyond your means.",
-     "published": "2026-12-18T17:11:39+00:00",
-     "source": "OpenAI",
-     "kind": "video",
-     "extra": {
-      "views": 56404,
-      "heat": 4272
-     },
-     "image": "https://i4.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "fe219c6c0a556c7e",
-     "title": "Access your dot on Apple Watch",
-     "link": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-     "summary": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face. Learn more at https://chatgpt.com/dots Chapters 00:00 Notifications from your dot 00:41 Three ways to reach your dot 01:01 Adding a shortcut to your watch face 01:16 A proactive update from your dot 01:40 Getting started",
-     "published": "2026-12-18T02:54:31+00:00",
-     "source": "OpenAI",
-     "kind": "video",
-     "extra": {
-      "views": 279235,
-      "heat": 10159
-     },
-     "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-19",
-     "new": true
-    },
-    {
-     "id": "2450aad7bd967846",
-     "title": "What’s new for ChatGPT plugin developers",
-     "link": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-     "summary": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to understand where users drop off, what keeps them coming back, and which tools and skills they use most. Chapters 0:00 What’s new with ChatGPT plugins 0:19 Plugin extensions in action with Bits & Bolts 0…",
-     "published": "2026-12-18T01:18:17+00:00",
-     "source": "OpenAI",
-     "kind": "video",
-     "extra": {
-      "views": 36555,
-      "heat": 1256
-     },
-     "image": "https://i3.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
+     "image": "https://i2.ytimg.com/vi/1tyywaRhWck/hqdefault.jpg",
      "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "dc9a32c05ead6787",
+     "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+     "link": "https://www.youtube.com/watch?v=aCTQE97erXo",
+     "summary": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original working files. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testing an idea. Lyria is developed responsibly to support rather than replace human…",
+     "published": "2026-12-17T12:10:42+00:00",
+     "source": "Google DeepMind",
+     "kind": "video",
+     "extra": {
+      "views": 5707,
+      "heat": 134
+     },
+     "image": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "f018897d6a642a51",
+     "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+     "link": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+     "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust specific lyrics and translate lines while keeping the melody and surrounding track intact. We built Lyria 4 to give musicians deeper studio control while keeping the workflow approachable for anyone testin…",
+     "published": "2026-12-16T12:05:24+00:00",
+     "source": "Google DeepMind",
+     "kind": "video",
+     "extra": {
+      "views": 9380,
+      "heat": 141
+     },
+     "image": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "e1c43a4d90dfb510",
+     "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+     "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav338876/status/2132498350578581585 https://x.com/Super_Nius/status/2132460434422960298/video/1 https://x.com/RezAIT00/status/2132462759807795390/video/1 https://x.com/RezAIT00/status/2132468432788468024 https://x.com/likka_ailive/status/2132467715428254043 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B…",
+     "published": "2026-12-16T10:26:22+00:00",
+     "source": "Two Minute Papers",
+     "kind": "video",
+     "extra": {
+      "views": 372923,
+      "heat": 5481
+     },
+     "image": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
+     "tags": [
+      "LLM",
       "멀티모달"
      ],
-     "focus": 0,
+     "focus": 1,
      "first_seen": "2026-12-19",
      "new": true
     },
     {
-     "id": "e066b69a79859339",
-     "title": "Make a thought a thing | with ChatGPT",
-     "link": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-     "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
-     "published": "2026-12-17T22:32:30+00:00",
-     "source": "OpenAI",
+     "id": "e702223641ba6994",
+     "title": "Making a track with Mathame and Lyria 4",
+     "link": "https://www.youtube.com/watch?v=7xRooahzm-8",
+     "summary": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along the way, they worked with stems, reshaped melodies on the fly, swapped genres, and pushed the track in new directions as the day unfolded. Lyria 4 is built to give musicians deeper studio control while …",
+     "published": "2026-12-15T17:57:04+00:00",
+     "source": "Google DeepMind",
      "kind": "video",
      "extra": {
-      "views": 19828,
-      "heat": 622
+      "views": 22400,
+      "heat": 265
      },
-     "image": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+     "image": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
      "tags": [
-      "멀티모달"
+      "문서·업무자동화"
      ],
-     "focus": 0,
+     "focus": 1,
      "first_seen": "2026-12-19",
      "new": true
     },
     {
-     "id": "b3443dbf54fdb577",
-     "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-     "link": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-     "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: Gimme Some Lovin’ by The Spencer Davis Group, Can You Get to That by Funkadelic",
-     "published": "2026-12-17T22:32:30+00:00",
-     "source": "OpenAI",
+     "id": "e60993ff06fd9988",
+     "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+     "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf Sources: https://x.com/Dimillian/status/2131676819099361417 https://x.com/korodesign/status/2131615964735348974 https://x.com/TokenGremlin/status/2132062028676112460 https://x.com/TokenGremlin/status/2131553197080576035 https://x.com/mindblown_ai/status/2131832153688113499 https://x.com/norio/status/2131707015533871262 https://x.com/emollick/status/2131471744556802165…",
+     "published": "2026-12-15T12:39:27+00:00",
+     "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 13926,
-      "heat": 437
+      "views": 239536,
+      "heat": 2666
      },
-     "image": "https://i3.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
+     "image": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "d5647f095bdd94c1",
+     "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+     "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+     "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts Pushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM 📝 The AlphaFold Kinome paper is available here: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/ https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinas…",
+     "published": "2026-12-14T08:23:10+00:00",
+     "source": "Two Minute Papers",
+     "kind": "video",
+     "extra": {
+      "views": 210722,
+      "heat": 1784
+     },
+     "image": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": true
+    },
+    {
+     "id": "61ebaca0995080d7",
+     "title": "Behind the scenes of Dear Upstairs Neighbors",
+     "link": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+     "summary": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel https://www.youtube.com/@googledeepmind Find us on X https://twitter.com/GoogleDeepMind Follow us on Instagram https://instagram.com/googledeepmind Add us on LinkedIn https://www.linkedin.com/company/deepmind/",
+     "published": "2026-12-14T21:03:59+00:00",
+     "source": "Google DeepMind",
+     "kind": "video",
+     "extra": {
+      "views": 18258,
+      "heat": 173
+     },
+     "image": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
@@ -11907,7 +11870,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 898,
+      "stars": 900,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/xzx34/PaperDraw",
@@ -11928,7 +11891,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 312,
+      "stars": 314,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/KhairallahA/awesome-free-ai",
@@ -12035,7 +11998,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 370,
+      "stars": 371,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Prithvi-Web/cinematic-city-blender",
