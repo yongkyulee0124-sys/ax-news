@@ -53,6 +53,21 @@ def _save(p: Path, obj) -> None:
     p.write_text(json.dumps(obj, ensure_ascii=False, indent=1), "utf-8")
 
 
+def _card_candidates(days: list[dict]) -> list[dict]:
+    """가장 최근 주의 카드 후보(넉넉히 30장)와 AX 깃허브 후보."""
+    if not days:
+        return []
+    from datetime import date as _date
+    latest = max(d["date"] for d in days)
+    wk, _ = weekly.week_key(_date.fromisoformat(latest))
+    same = [d for d in days if weekly.week_key(_date.fromisoformat(d["date"]))[0] == wk]
+    data = weekly.merge_week(same)
+    from . import cards
+    picks = cards.pick_cards(data, limit=30)
+    out = [c["item"] for c in picks] + [m for c in picks for m in c["related"][:1]]
+    return out + [r["item"] for r in cards.ax_repos(data)]
+
+
 def enrich_app(app_id: str, days: int) -> int:
     app_dir = DOCS / app_id
     arch = app_dir / "archive"
@@ -66,8 +81,8 @@ def enrich_app(app_id: str, days: int) -> int:
     before = len(cache)
     datas = [(f, _load(f, None)) for f in files]
     datas = [(f, d) for f, d in datas if d]
-    # 최신 날짜부터, 그날의 핵심 → 나머지 순으로
-    order = []
+    # 이번 주 카드 후보 → 최신 날짜부터 그날의 핵심 → 나머지 순으로 (카드에 영어만 남지 않게)
+    order = _card_candidates([d for _, d in datas])
     for _, d in sorted(datas, key=lambda x: x[1]["date"], reverse=True):
         by_id = {i["id"]: i for s in d["sections"] for i in s["items"]}
         order += [by_id[h] for h in d.get("highlights", []) if h in by_id]

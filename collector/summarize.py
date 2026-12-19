@@ -33,6 +33,8 @@ TEXT_CHARS = 1200   # 항목당 넘기는 원문 길이
 
 
 def backend() -> str | None:
+    if os.environ.get("SUMMARY_BACKEND_OFF"):
+        return None  # 잠깐 모델을 끄고 저장된 결과만 쓰고 싶을 때
     if os.environ.get("SUMMARY_BACKEND") == "codex" and shutil.which("codex"):
         return "codex"
     if all(os.environ.get(k) for k in ("SUMMARY_API_BASE", "SUMMARY_API_KEY", "SUMMARY_MODEL")):
@@ -100,8 +102,9 @@ def _parse_json_list(text: str) -> list:
 PROMPT = """아래 <자료> 의 각 항목(뉴스·논문·오픈소스)을 엔지니어가 월요일 아침에 훑어볼 수 있게 한국어로 정리해.
 
 각 항목마다:
-- ko: 2~3문장(150자 안쪽). 무엇이 나왔고 왜 중요한지. 논문은 어려운 용어를 쉬운 말로 풀어 설명.
-  자료에 제목만 있으면 제목이 말하는 사실만 한 문장으로 풀어 쓰고 추측하지 마.
+- ko: 2~3문장(180자 안쪽). 누가 무엇을 내놓았고 이전과 무엇이 다른지, 숫자·방법을 구체적으로.
+  "발표했다", "주목된다" 같은 빈말 대신 내용을 쓰고, 논문은 어려운 용어를 쉬운 말로 풀어 설명.
+  영어 자료도 반드시 한국어로. 자료에 제목만 있으면 제목이 말하는 사실만 한 문장으로 풀어 쓰고 추측하지 마.
 - points: 핵심 3개 이내, 각 20자 안쪽 (숫자·회사·기술 이름 위주, 자료에 있는 것만)
 - big: 카드에 크게 보여 줄 숫자 하나가 자료에 있으면 {{"value": "540억원", "label": "공급 계약 규모"}} (value 10자, label 14자 안쪽). 없으면 null
 

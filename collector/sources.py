@@ -278,6 +278,140 @@ def epo(cfg, ctx):
     return out
 
 
+# ---------------------------------------------------------------- YouTube 채널 (공식 RSS, 키 없음)
+_YT_IDS_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "youtube_ids.json")
+_YT_ID = re.compile(r'(?:"externalId"|"channelId")\s*:\s*"(UC[\w-]{22})"|youtube\.com/channel/(UC[\w-]{22})')
+
+
+def _yt_channel_id(handle: str) -> str:
+    """@핸들 → 채널 ID (UC...). 한 번 찾은 값은 docs/youtube_ids.json 에 저장."""
+    try:
+        with open(_YT_IDS_FILE, encoding="utf-8") as f:
+            ids = json.load(f)
+    except (OSError, ValueError):
+        ids = {}
+    if ids.get(handle):
+        return ids[handle]
+    page = net.get(f"https://www.youtube.com/{urllib.parse.quote(handle, safe="@")}", retries=1,
+                   headers={"Accept": "text/html", "Accept-Language": "ko,en;q=0.8",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}).decode("utf-8", "replace")
+    m = _YT_ID.search(page)
+    if not m:
+        raise RuntimeError(f"{handle}: 채널 ID를 찾지 못함")
+    ids[handle] = m.group(1) or m.group(2)
+    try:
+        with open(_YT_IDS_FILE, "w", encoding="utf-8") as f:
+            json.dump(ids, f, ensure_ascii=False, indent=1)
+    except OSError:
+        pass
+    return ids[handle]
+
+
+def youtube(cfg, ctx):
+    """채널들의 최근 영상. 조회수(RSS 의 media:statistics)로 '시간당 조회수'를 매겨 화제 영상 순으로.
+    cfg: channels = ["@핸들", "UC..."], days, min_views"""
+    since = ctx["now"] - timedelta(days=cfg.get("days", 7))
+    out, errors = [], []
+    for ch in cfg.get("channels", []):
+        try:
+            cid = ch if ch.startswith("UC") else _yt_channel_id(ch)
+            raw = net.get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", retries=1)
+            root = ET.fromstring(raw)
+        except Exception as e:  # noqa: BLE001  채널 하나가 안 돼도 나머지는 계속
+            errors.append(f"{ch}: {str(e)[:60]}")
+            continue
+        author = ""
+        for el in root:
+            if el.tag.endswith("}author"):
+                author = "".join(x.text or "" for x in el if x.tag.endswith("}name")).strip()
+        for en in [x for x in root if x.tag.endswith("}entry")]:
+            title = link = pub = thumb = desc = None
+            views = 0
+            for el in en.iter():
+                t = el.tag.rsplit("}", 1)[-1]
+                if t == "title" and title is None:
+                    title = clean(el.text, 300)
+                elif t == "link" and el.get("rel", "alternate") == "alternate" and not link:
+                    link = el.get("href")
+                elif t == "published":
+                    pub = parse_date(el.text)
+                elif t == "thumbnail":
+                    thumb = el.get("url")
+                elif t == "description":
+                    desc = clean(el.text, 600)
+                elif t == "statistics":
+                    try:
+                        views = int(el.get("views") or 0)
+                    except ValueError:
+                        views = 0
+            if not title or not link or (pub and pub < since) or "/shorts/" in link:
+                continue
+            if views < cfg.get("min_views", 0):
+                continue
+            hours = max(6.0, (ctx["now"] - pub).total_seconds() / 3600) if pub else 168.0
+            it = item(title, link, desc or "", pub, author or ch, "video", views=views, heat=int(views / hours))
+            if thumb:
+                it["image"] = thumb.replace("/hqdefault.", "/maxresdefault.") if cfg.get("hd_thumbs") else thumb
+            out.append(it)
+    if not out and errors:
+        raise RuntimeError("; ".join(errors)[:200])
+    if errors:
+        print("    (일부 채널 실패) " + "; ".join(errors)[:300])
+    return out
+
+
+# ---------------------------------------------------------------- RSS(예: GeekNews) 글에 나온 GitHub 저장소
+_GH_REPO = re.compile(r"github\.com/([A-Za-z0-9][\w.-]*)/([\w.-]+)")
+_GH_SKIP = {"sponsors", "orgs", "topics", "features", "about", "marketplace", "settings", "apps", "login", "collections", "trending"}
+
+
+def github_from_rss(cfg, ctx):
+    """피드 글(제목·링크·본문)에 github.com/주인/저장소 가 있으면 그 저장소를 GitHub API로 확인해 담음."""
+    raw = net.get(cfg["url"], retries=1, headers={"Accept": "application/rss+xml, application/atom+xml, application/xml"})
+    root = ET.fromstring(raw)
+    entries = [e for e in root.iter() if e.tag.rsplit("}", 1)[-1] in ("item", "entry")]
+    since = ctx["now"] - timedelta(days=cfg.get("days", 7))
+    hdr = {"Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):
+        hdr["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    api = os.environ.get("GITHUB_API_URL", "https://api.github.com")
+    out, seen = [], set()
+    for en in entries:
+        blob = urllib.parse.unquote(ET.tostring(en, encoding="unicode"))
+        post_title = post_link = None
+        pub = None
+        for el in en:
+            t = el.tag.rsplit("}", 1)[-1]
+            if t == "title":
+                post_title = clean(el.text, 200)
+            elif t == "link":
+                post_link = el.get("href") or (el.text or "").strip()
+            elif t in ("pubDate", "published", "updated") and pub is None:
+                pub = parse_date(el.text)
+        if pub and pub < since:
+            continue
+        for owner, name in _GH_REPO.findall(blob):
+            name = re.sub(r"\.git$", "", name.rstrip("."))
+            full = f"{owner}/{name}"
+            if owner.lower() in _GH_SKIP or full.lower() in seen:
+                continue
+            seen.add(full.lower())
+            try:
+                r = net.get_json(f"{api}/repos/{full}", headers=hdr, retries=0)
+            except Exception:  # noqa: BLE001
+                continue
+            if r.get("stargazers_count", 0) < cfg.get("min_stars", 20):
+                continue
+            it = item(r["full_name"], r["html_url"], clean(r.get("description"), 300), pub or parse_date(r.get("pushed_at")),
+                      cfg.get("name") or "GeekNews", "repo", stars=r.get("stargazers_count"), language=r.get("language"),
+                      via=post_title, discussion=post_link)
+            it["image"] = f"https://opengraph.githubassets.com/1/{r['full_name']}"
+            out.append(it)
+            if len(out) >= cfg.get("limit", 15):
+                return out
+    return out
+
+
 REGISTRY = {
     "rss": rss,
     "gnews": gnews,
@@ -287,4 +421,6 @@ REGISTRY = {
     "hackernews": hackernews,
     "github": github,
     "epo": epo,
+    "youtube": youtube,
+    "github_from_rss": github_from_rss,
 }

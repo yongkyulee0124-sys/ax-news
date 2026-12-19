@@ -165,3 +165,16 @@ max_items = 25
   type = "epo"
   days = 21
   query = '(ab=metrology or ab=inspection or ab=overlay) and (ab=wafer or ab=semiconductor) and (ic=H01L21 or ic=G03F7)'
+
+[[section]]
+id = "videos"
+title = "화제 영상"
+lookback_days = 7
+max_items = 10
+sort = "heat"
+  [[section.source]]
+  # 공식 채널 RSS (키 없음). 시간당 조회수 순.
+  type = "youtube"
+  days = 7
+  min_views = 2000
+  channels = ["@Asianometry", "@TechTechPotato", "@HighYield", "@unrealtech", "@SemiAnalysis"]

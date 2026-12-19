@@ -5,7 +5,7 @@ import html
 from datetime import datetime, timedelta, timezone
 
 KST = timezone(timedelta(hours=9))
-KIND_LABEL = {"news": "뉴스", "paper": "논문", "patent": "특허", "repo": "저장소", "discussion": "토론"}
+KIND_LABEL = {"news": "뉴스", "paper": "논문", "patent": "특허", "repo": "저장소", "discussion": "토론", "video": "영상"}
 
 
 def e(s) -> str:
@@ -99,6 +99,10 @@ def _item(it: dict) -> str:
         meta.append(f"▲ {e(x['upvotes'])}")
     if x.get("points"):
         meta.append(f'▲ {e(x["points"])} · <a href="{safe_url(x.get("discussion"))}" target="_blank" rel="noopener">댓글 {e(x.get("comments") or 0)}</a>')
+    if x.get("views"):
+        meta.append(f"조회 {int(x['views']):,}")
+    if x.get("via"):
+        meta.append(f'<a href="{safe_url(x.get("discussion"))}" target="_blank" rel="noopener">소개글: {e(str(x["via"])[:40])}</a>')
     if x.get("stars"):
         meta.append(f"★ {e(x['stars'])}" + (f" · {e(x['language'])}" if x.get("language") else ""))
     if x.get("number"):

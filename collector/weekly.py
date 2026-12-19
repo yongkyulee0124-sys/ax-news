@@ -121,7 +121,24 @@ def pick_with_images(data: dict, fetch: bool) -> list[dict]:
         for c in cards:
             if not c.get("image"):
                 c["image"] = c["item"].get("image") or next((m.get("image") for m in c["related"] if m.get("image")), None)
+    images.apply_links([c["item"] for c in cards])  # Google News 항목은 풀어 둔 원문 주소로 연결
     return cards
+
+
+def ax_rows(data: dict, latest: bool) -> list[dict]:
+    """AI 앱의 'AX 도구 깃허브' 코너 (모델은 최신 주에만 부름)."""
+    rows = cardmod.ax_repos(data)
+    if not rows:
+        return []
+    from . import summarize
+    if latest or not summarize.enabled():
+        return cardmod.enhance_ax(rows, EDIT_CACHE)
+    import os
+    os.environ["SUMMARY_BACKEND_OFF"] = "1"
+    try:
+        return cardmod.enhance_ax(rows, EDIT_CACHE)
+    finally:
+        os.environ.pop("SUMMARY_BACKEND_OFF", None)
 
 
 def _apply_cache(items: list[dict], cache_file: Path) -> None:
@@ -158,9 +175,11 @@ def build(app_id: str) -> dict:
         (out / f"{k}.json").write_text(json.dumps({"week": k, "monday": m.isoformat(), **data}, ensure_ascii=False, indent=1), "utf-8")
         # 카드뉴스
         cards = pick_with_images(data, i == 0)
-        ed = cardmod.enhance(cards, data["app"]["title"], EDIT_CACHE)  # 요약 키가 있을 때만 (없으면 빈 dict)
+        ed = cardmod.enhance(cards, data["app"]["title"], EDIT_CACHE)  # 모델이 있거나 저장된 편집이 있을 때만
+        ax = ax_rows(data, i == 0) if app_id == "ai" else []
         total = sum(len(s["items"]) for s in data["sections"])
-        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", data, flow=ed.get("flow"))
+        slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", data, flow=ed.get("flow"),
+                                    for_team=ed.get("for_team"), ax=ax)
         slides.append(cardmod.end_slide("이번 주 더 보기", [(f"이번 주 전체 {total}건 목록", f"../{k}.html"),
                                                          ("AI + 반도체 월요일 브리핑", f"../../brief/{k}.html"),
                                                          ("오늘 데일리", "../../../")], data["app"].get("accent", "#0f766e")))
@@ -202,7 +221,9 @@ def build_brief(per_app: dict[str, dict]) -> None:
         for app_id, data, cs in decks:
             total = sum(len(s["items"]) for s in data["sections"])
             ed = cardmod.enhance(cs, data["app"]["title"], EDIT_CACHE)
-            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", data, start=n, grand=grand, flow=ed.get("flow"))
+            ax = ax_rows(data, i == 0) if app_id == "ai" else []
+            slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", data, start=n, grand=grand,
+                                         flow=ed.get("flow"), for_team=ed.get("for_team"), ax=ax)
             n += len(cs)
         slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
                                         + [("오늘 데일리", "../../")]))
