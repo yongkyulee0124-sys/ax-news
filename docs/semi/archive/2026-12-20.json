@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-20",
- "generated_at": "2026-12-20T10:28+09:00",
+ "generated_at": "2026-12-20T11:09+09:00",
  "digest": null,
  "highlights": [],
  "sections": [
@@ -1149,6 +1149,7 @@
      "source": "SemiWiki",
      "kind": "news",
      "tags": [
+      "신공정",
       "AI·ML"
      ],
      "focus": 0,
@@ -1514,7 +1515,9 @@
      "extra": {
       "via": "Google News"
      },
-     "tags": [],
+     "tags": [
+      "신공정"
+     ],
      "focus": 0,
      "first_seen": "2026-12-20",
      "new": true
@@ -1858,7 +1861,9 @@
      "extra": {
       "via": "Google News"
      },
-     "tags": [],
+     "tags": [
+      "신공정"
+     ],
      "focus": 0,
      "first_seen": "2026-12-19",
      "new": false,
@@ -2514,8 +2519,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 149347,
-      "heat": 2959
+      "views": 150231,
+      "heat": 2936
      },
      "image": "https://i1.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
      "tags": [
@@ -2539,8 +2544,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 174013,
-      "heat": 2469
+      "views": 174123,
+      "heat": 2446
      },
      "image": "https://i3.ytimg.com/vi/ryznuN7qLc4/hqdefault.jpg",
      "tags": [
@@ -2569,8 +2574,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 209041,
-      "heat": 2261
+      "views": 209150,
+      "heat": 2245
      },
      "image": "https://i3.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
      "tags": [
@@ -2600,7 +2605,7 @@
      "kind": "video",
      "extra": {
       "views": 154033,
-      "heat": 1078
+      "heat": 1073
      },
      "image": "https://i2.ytimg.com/vi/iTmctx5qmBc/hqdefault.jpg",
      "tags": [
@@ -2629,8 +2634,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 117909,
-      "heat": 804
+      "views": 117989,
+      "heat": 801
      },
      "image": "https://i4.ytimg.com/vi/s74HmD5gonE/hqdefault.jpg",
      "tags": [],
@@ -2660,7 +2665,7 @@
    "source": "gnews: KLA OR \"Onto Innovation\" OR \"Nova Ltd\" O",
    "type": "gnews",
    "state": "ok",
-   "note": "35건",
+   "note": "36건",
    "kept": 11
   },
   {
@@ -2725,7 +2730,7 @@
    "type": "gnews",
    "state": "ok",
    "note": "100건",
-   "kept": 97
+   "kept": 96
   },
   {
    "section": "논문",

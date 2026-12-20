@@ -7,7 +7,7 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2026-12-20",
- "generated_at": "2026-12-20T10:28+09:00",
+ "generated_at": "2026-12-20T11:09+09:00",
  "digest": "• Anthropic의 Claude 안전 조치 확대와 차기 Opus의 사전학습 연구 요청 차단 방침 속에, Claude 이용·API 결제 중단과 연구 개방성 유지 주장이 나왔다.\n• OpenAI는 GPT-6.3 Astra의 코딩·프런트엔드 디자인·음성·영상 이해 기능을 시연한다. Codex의 새 Persistent 모드는 대규모 프로젝트 수행을 돕는다.\n• 검색에서 AI 에이전트로의 전환이 플랫폼 시장 지배력에 미치는 영향을 다룬다.",
  "highlights": [
   "85969cddaf63d5a6",
@@ -229,28 +229,6 @@
       "Anthropic",
       "Claude",
       "안전 조치 확대"
-     ]
-    },
-    {
-     "id": "a6e3ad48c76fc5ed",
-     "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQTTZXa1RWWF9ZVVFLTW11cU0tZGl5MXdMQ3RCN1ZOUFNiNFJwa1lFaW9ZQ1lxZjZuYTV0QkpuclE2cHVxUmtwejBmaUxXYktjZ2dUVHp6UkNXMzhQTmhjQTBhbE1YOUw5RXB6MDcyQ0Zkc3lyZFBMV2hUWlZaZ1E2bGw2cnBwV3d5dFpyQ3FKUmYxN2lwck9rLUVtU1BDMHNpVC1hNjdlZF9vX3ZYREszMXhXZjE5ekpXRlJBR1VwZlJfa2g5Y3VXMEZLWHFWR19BOGtzVTBGWkJ2NEZMMmJ5RlZuLWlqVXNnYmNva1pPb3U1LWpPeTlEOXREbHNIQnBxbER4QWYwdjZLRTRraXBwbjV3MkdPVzFTMTRJLUpwWGZGVW5GU2pRdG1xOHNhVm15Nldn?oc=5",
-     "summary": "",
-     "published": "2026-12-19T14:08:19+00:00",
-     "source": "CMS Critic",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-20",
-     "new": true,
-     "ko_summary": "Anthropic이 기업공개와 동시 진행한 사모 발행을 마쳤으며, 인수단의 추가 주식 매입 선택권도 전부 행사됐다.",
-     "ko_points": [
-      "Anthropic 기업공개",
-      "추가 주식 매입권 전부 행사",
-      "동시 사모 발행 완료"
      ]
     },
     {
@@ -695,6 +673,25 @@
       "Anthropic",
       "Rattle",
       "x86 바이트"
+     ]
+    },
+    {
+     "id": "03748f6496f0630f",
+     "title": "ijson-pyodide 3.6.0.post1",
+     "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+     "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+     "published": "2026-12-18T17:30:39+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": false,
+     "ko_summary": "ijson-pyodide 3.6.0.post1이 출시됐다. JSON을 순차적으로 읽는 ijson의 WebAssembly/Pyodide용 설치 파일이 PyPI에 없어, 이를 임시 제공한다.",
+     "ko_points": [
+      "ijson-pyodide",
+      "3.6.0.post1",
+      "WebAssembly·Pyodide"
      ]
     }
    ]
@@ -1174,7 +1171,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 10,
+      "upvotes": 11,
       "arxiv": "https://arxiv.org/abs/2612.29445"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.29445.png",
@@ -1800,8 +1797,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1996,
-      "comments": 704,
+      "points": 2041,
+      "comments": 717,
       "discussion": "https://news.ycombinator.com/item?id=50965083"
      },
      "tags": [],
@@ -1823,8 +1820,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1668,
-      "comments": 407,
+      "points": 1692,
+      "comments": 410,
       "discussion": "https://news.ycombinator.com/item?id=50966598"
      },
      "tags": [
@@ -1895,8 +1892,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 757,
-      "comments": 771,
+      "points": 760,
+      "comments": 773,
       "discussion": "https://news.ycombinator.com/item?id=50960304"
      },
      "tags": [],
@@ -1918,7 +1915,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 563,
+      "points": 564,
       "comments": 148,
       "discussion": "https://news.ycombinator.com/item?id=50958822"
      },
@@ -1947,7 +1944,7 @@
      "kind": "discussion",
      "extra": {
       "points": 544,
-      "comments": 190,
+      "comments": 191,
       "discussion": "https://news.ycombinator.com/item?id=50948647"
      },
      "tags": [],
@@ -1968,7 +1965,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 471,
+      "points": 473,
       "comments": 208,
       "discussion": "https://news.ycombinator.com/item?id=50953208"
      },
@@ -1986,29 +1983,6 @@
      ]
     },
     {
-     "id": "375e66a08cb55b9b",
-     "title": "Ask HN: How can one help improve open models?",
-     "link": "https://news.ycombinator.com/item?id=50960937",
-     "summary": "",
-     "published": "2026-12-19T03:07:18+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 399,
-      "comments": 154,
-      "discussion": "https://news.ycombinator.com/item?id=50960937"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-20",
-     "new": true,
-     "ko_summary": "공개 모델의 개선에 어떻게 기여할 수 있는지 묻는 Hacker News 토론이다.",
-     "ko_points": [
-      "공개 모델",
-      "모델 개선 참여"
-     ]
-    },
-    {
      "id": "78c28bb11b3d7809",
      "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
@@ -2017,8 +1991,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 355,
-      "comments": 183,
+      "points": 417,
+      "comments": 206,
       "discussion": "https://news.ycombinator.com/item?id=50971112"
      },
      "tags": [
@@ -2034,6 +2008,29 @@
      ]
     },
     {
+     "id": "375e66a08cb55b9b",
+     "title": "Ask HN: How can one help improve open models?",
+     "link": "https://news.ycombinator.com/item?id=50960937",
+     "summary": "",
+     "published": "2026-12-19T03:07:18+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 400,
+      "comments": 154,
+      "discussion": "https://news.ycombinator.com/item?id=50960937"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true,
+     "ko_summary": "공개 모델의 개선에 어떻게 기여할 수 있는지 묻는 Hacker News 토론이다.",
+     "ko_points": [
+      "공개 모델",
+      "모델 개선 참여"
+     ]
+    },
+    {
      "id": "33fc32f62c261c37",
      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -2042,7 +2039,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 322,
+      "points": 323,
       "comments": 206,
       "discussion": "https://news.ycombinator.com/item?id=50964854"
      },
@@ -2066,7 +2063,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 293,
+      "points": 294,
       "comments": 124,
       "discussion": "https://news.ycombinator.com/item?id=50947359"
      },
@@ -2096,8 +2093,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 219,
-      "comments": 48,
+      "points": 227,
+      "comments": 51,
       "discussion": "https://news.ycombinator.com/item?id=50970379"
      },
      "tags": [
@@ -2121,7 +2118,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 190,
+      "points": 191,
       "comments": 268,
       "discussion": "https://news.ycombinator.com/item?id=50954030"
      },
@@ -2174,7 +2171,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 33877,
+      "stars": 33940,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/walidboulanouar/freefall",
@@ -2201,7 +2198,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 4025,
+      "stars": 4034,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/lymvista/DeskDive",
@@ -2233,7 +2230,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1626,
+      "stars": 1630,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/nexu-io/opentv",
@@ -2266,7 +2263,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1252,
+      "stars": 1281,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Bndrwe/bob",
@@ -2296,7 +2293,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1049,
+      "stars": 1054,
       "language": "Go"
      },
      "image": "https://opengraph.githubassets.com/1/web-casa/divemakeup",
@@ -2354,7 +2351,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 665,
+      "stars": 671,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/rustyardorg/rustyard",
@@ -2381,7 +2378,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 663,
+      "stars": 665,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/A7s-AI/a7s-builder",
@@ -2407,7 +2404,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 480,
+      "stars": 483,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/EschatiaLabs/localdive",
@@ -2546,7 +2543,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 231,
+      "stars": 232,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/ndragun92/gamedev-craft",
@@ -2574,7 +2571,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 223,
+      "stars": 228,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/JoasASantos/artex-arsenal-kit",
@@ -3167,8 +3164,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 202942,
-      "heat": 24156
+      "views": 222001,
+      "heat": 24426
      },
      "image": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
      "tags": [
@@ -3194,8 +3191,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 781999,
-      "heat": 23642
+      "views": 786055,
+      "heat": 23281
      },
      "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
      "tags": [
@@ -3226,8 +3223,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 202189,
-      "heat": 7819
+      "views": 204361,
+      "heat": 7699
      },
      "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
      "tags": [
@@ -3257,8 +3254,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 351615,
-      "heat": 7550
+      "views": 354803,
+      "heat": 7508
      },
      "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
      "tags": [],
@@ -3281,8 +3278,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 194521,
-      "heat": 5881
+      "views": 195851,
+      "heat": 5800
      },
      "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
      "tags": [
@@ -3308,8 +3305,8 @@
      "source": "AI Explained",
      "kind": "video",
      "extra": {
-      "views": 272766,
-      "heat": 4975
+      "views": 273932,
+      "heat": 4934
      },
      "image": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
      "tags": [
@@ -3334,8 +3331,8 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 381583,
-      "heat": 4384
+      "views": 381945,
+      "heat": 4353
      },
      "image": "https://i4.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
      "tags": [
@@ -3360,8 +3357,8 @@
      "source": "Anthropic",
      "kind": "video",
      "extra": {
-      "views": 244636,
-      "heat": 4348
+      "views": 245268,
+      "heat": 4306
      },
      "image": "https://i2.ytimg.com/vi/1tyywaRhWck/hqdefault.jpg",
      "tags": [
@@ -3390,8 +3387,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 460259,
-      "heat": 4007
+      "views": 461393,
+      "heat": 3993
      },
      "image": "https://i2.ytimg.com/vi/I_DQY3v5Hfo/hqdefault.jpg",
      "tags": [
@@ -3416,8 +3413,8 @@
      "source": "Google DeepMind",
      "kind": "video",
      "extra": {
-      "views": 328326,
-      "heat": 3773
+      "views": 328590,
+      "heat": 3747
      },
      "image": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
      "tags": [
@@ -3447,8 +3444,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 504306,
-      "heat": 3383
+      "views": 504708,
+      "heat": 3370
      },
      "image": "https://i2.ytimg.com/vi/ykamGE8Eghg/hqdefault.jpg",
      "tags": [],
@@ -3471,8 +3468,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 109178,
-      "heat": 2693
+      "views": 109587,
+      "heat": 2658
      },
      "image": "https://i3.ytimg.com/vi/b4uvP8CrK6o/hqdefault.jpg",
      "tags": [
@@ -3557,7 +3554,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 474,
+      "stars": 475,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/KhairallahA/awesome-free-ai",
@@ -3588,7 +3585,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 411,
+      "stars": 432,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
@@ -3660,6 +3657,36 @@
      ]
     },
     {
+     "id": "5f8bf119c2007ed8",
+     "title": "distinctperspective/neos-home-assistant-dashboard-kit",
+     "link": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
+     "summary": "Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.",
+     "published": "2026-12-13T13:18:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 334,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/distinctperspective/neos-home-assistant-dashboard-kit",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": false,
+     "ko_summary": "neos-home-assistant-dashboard-kit은 Claude Code로 Home Assistant용 맞춤 네이티브 앱을 만드는 도구다. 아이폰·안드로이드·맥·애플 TV·애플 워치를 지원하며, 플러그인이나 카드 묶음 형태가 아니다.",
+     "ko_points": [
+      "100% 맞춤 대시보드",
+      "Home Assistant",
+      "네이티브 앱"
+     ],
+     "ko_big": {
+      "value": "100%",
+      "label": "대시보드 맞춤 구성"
+     }
+    },
+    {
      "id": "06c861d43f8f455f",
      "title": "current/matter",
      "link": "https://github.com/current/matter",
@@ -3686,36 +3713,6 @@
      ]
     },
     {
-     "id": "5f8bf119c2007ed8",
-     "title": "distinctperspective/neos-home-assistant-dashboard-kit",
-     "link": "https://github.com/distinctperspective/neos-home-assistant-dashboard-kit",
-     "summary": "Build your own native apps for Home Assistant: 100% custom dashboards on iPhone, Android, Mac, Apple TV and Apple Watch, with Claude Code. Not an HA plugin or card pack.",
-     "published": "2026-12-13T13:18:27+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 332,
-      "language": "Python"
-     },
-     "image": "https://opengraph.githubassets.com/1/distinctperspective/neos-home-assistant-dashboard-kit",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": false,
-     "ko_summary": "neos-home-assistant-dashboard-kit은 Claude Code로 Home Assistant용 맞춤 네이티브 앱을 만드는 도구다. 아이폰·안드로이드·맥·애플 TV·애플 워치를 지원하며, 플러그인이나 카드 묶음 형태가 아니다.",
-     "ko_points": [
-      "100% 맞춤 대시보드",
-      "Home Assistant",
-      "네이티브 앱"
-     ],
-     "ko_big": {
-      "value": "100%",
-      "label": "대시보드 맞춤 구성"
-     }
-    },
-    {
      "id": "590688f68145a05d",
      "title": "nekt0/free-trading-apis",
      "link": "https://github.com/nekt0/free-trading-apis",
@@ -3724,7 +3721,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 240,
+      "stars": 241,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/nekt0/free-trading-apis",
@@ -3891,7 +3888,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 178,
+      "stars": 179,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/xiaoguo123456/qc-meteo",
@@ -3910,6 +3907,36 @@
      "ko_big": {
       "value": "3,577개",
       "label": "날씨 제공 도시"
+     }
+    },
+    {
+     "id": "a39289df6e1badd9",
+     "title": "tonyzedginidze/svgdiagram",
+     "link": "https://github.com/tonyzedginidze/svgdiagram",
+     "summary": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
+     "published": "2026-12-14T22:35:15+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 174,
+      "language": "JavaScript"
+     },
+     "image": "https://opengraph.githubassets.com/1/tonyzedginidze/svgdiagram",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-19",
+     "new": false,
+     "ko_summary": "svgdiagram은 AI 에이전트가 JSON으로 로컬에서 렌더링할 수 있는 출판용 SVG 도표 템플릿 1,073개를 제공한다. CLI, 표준 입출력 기반 MCP 서버, 에이전트 스킬, 자바스크립트 SDK를 지원한다.",
+     "ko_points": [
+      "SVG 템플릿 1,073개",
+      "JSON 로컬 렌더링",
+      "MCP·JS SDK"
+     ],
+     "ko_big": {
+      "value": "1,073개",
+      "label": "SVG 도표 템플릿"
      }
     },
     {
@@ -3937,36 +3964,6 @@
       "Claude Code·Codex",
       "댓글·답장 초안"
      ]
-    },
-    {
-     "id": "a39289df6e1badd9",
-     "title": "tonyzedginidze/svgdiagram",
-     "link": "https://github.com/tonyzedginidze/svgdiagram",
-     "summary": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
-     "published": "2026-12-14T22:35:15+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 168,
-      "language": "JavaScript"
-     },
-     "image": "https://opengraph.githubassets.com/1/tonyzedginidze/svgdiagram",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-19",
-     "new": false,
-     "ko_summary": "svgdiagram은 AI 에이전트가 JSON으로 로컬에서 렌더링할 수 있는 출판용 SVG 도표 템플릿 1,073개를 제공한다. CLI, 표준 입출력 기반 MCP 서버, 에이전트 스킬, 자바스크립트 SDK를 지원한다.",
-     "ko_points": [
-      "SVG 템플릿 1,073개",
-      "JSON 로컬 렌더링",
-      "MCP·JS SDK"
-     ],
-     "ko_big": {
-      "value": "1,073개",
-      "label": "SVG 도표 템플릿"
-     }
     },
     {
      "id": "9fae886897dd5b02",
@@ -4031,7 +4028,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 146,
+      "stars": 148,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/ThinkFlowLab/openSkydive",
@@ -4073,9 +4070,9 @@
    "section": "주요 발표",
    "source": "Google DeepMind",
    "type": "rss",
-   "state": "ok",
-   "note": "100건",
-   "kept": 100
+   "state": "error",
+   "note": "not well-formed (invalid token): line 1, column 0",
+   "kept": 0
   },
   {
    "section": "주요 발표",
@@ -4106,8 +4103,8 @@
    "source": "gnews: Anthropic Claude OR \"Meta AI\" OR \"Mistra",
    "type": "gnews",
    "state": "ok",
-   "note": "38건",
-   "kept": 38
+   "note": "37건",
+   "kept": 37
   },
   {
    "section": "화제 논문",
@@ -4139,7 +4136,7 @@
    "type": "rss",
    "state": "ok",
    "note": "20건",
-   "kept": 12
+   "kept": 10
   },
   {
    "section": "새 오픈소스",
@@ -4224,6 +4221,6 @@
  ],
  "counts": {
   "total": 157,
-  "new": 45
+  "new": 44
  }
 }

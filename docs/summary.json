@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:28+09:00",
+ "generated_at": "2026-12-20T11:09+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,7 +8,7 @@
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 45
+    "new": 44
    },
    "digest": "• Anthropic의 Claude 안전 조치 확대와 차기 Opus의 사전학습 연구 요청 차단 방침 속에, Claude 이용·API 결제 중단과 연구 개방성 유지 주장이 나왔다.\n• OpenAI는 GPT-6.3 Astra의 코딩·프런트엔드 디자인·음성·영상 이해 기능을 시연한다. Codex의 새 Persistent 모드는 대규모 프로젝트 수행을 돕는다.\n• 검색에서 AI 에이전트로의 전환이 플랫폼 시장 지배력에 미치는 영향을 다룬다.",
    "highlights": [
@@ -87,7 +87,7 @@
      "ko_summary": "검색에서 AI 에이전트로의 전환이 플랫폼 시장 지배력을 어떻게 바꾸는지 다룬다."
     }
    ],
-   "errors": 0
+   "errors": 1
   },
   {
    "id": "semi",
