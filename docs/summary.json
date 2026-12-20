@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:55+09:00",
+ "generated_at": "2026-12-20T10:28+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,12 +8,31 @@
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 40
+    "new": 45
    },
    "digest": "• Anthropic의 Claude 안전 조치 확대와 차기 Opus의 사전학습 연구 요청 차단 방침 속에, Claude 이용·API 결제 중단과 연구 개방성 유지 주장이 나왔다.\n• OpenAI는 GPT-6.3 Astra의 코딩·프런트엔드 디자인·음성·영상 이해 기능을 시연한다. Codex의 새 Persistent 모드는 대규모 프로젝트 수행을 돕는다.\n• 검색에서 AI 에이전트로의 전환이 플랫폼 시장 지배력에 미치는 영향을 다룬다.",
    "highlights": [
     {
-     "title": "Don't Pay Claude API Rates",
+     "title": "Lukas Schwab argues Claude API users overpay versus OpenAI on cost per task",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3pRQjBCTExHZlpCSXBiTG1iZDZSdmJYeFNQM21qd2g4SE44SlFvaEtYbUZiclZJck54dnVSd1BHRzJJem1sSzd6c0lNWTlyaEJFZlBiRzJSSFRtTEdMR1RGX1RDbzRMNjRhcWFQbm11ek1xS3RIdnhOa0NMNDAxdzQ4dElQeDBSUVhiVG5DVGg2REUzZnBrNW51S0ZzU2hyNkM5NWszaw?oc=5",
+     "source": "news.lavx.hu",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "source": "Simon Willison",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "source": "Hacker News",
      "tags": [
@@ -31,6 +50,15 @@
      "ko_summary": "Claude 이용을 중단하고 AI 연구의 개방성을 유지하자는 주장이다."
     },
     {
+     "title": "Anthropic Restricts Claude for Training Other Models",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUg5T0FaZDVpY0p4QVQyTDlsenEtZFNGX1hSRHlzdVBYRmRrWWFjSHh6VEJRek1zNl9JdVRpTWVsZ0haeVItQzQwX2NFU0lneG4zbzlVVzF1Q25NM25jdG1pVF9XdXVDcmlUVnU3RXVYNkdQR1ROZ2E3cnRENHR6WG1hOThpVUllbGtmUXlLMEtKdmZseG1UTUtScEhXZw?oc=5",
+     "source": "Brief IA",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
      "title": "It's Time to Declaude",
      "link": "https://twitter.com/ylecun/status/2134295429923676256",
      "source": "Hacker News",
@@ -38,15 +66,6 @@
       "LLM"
      ],
      "ko_summary": "Claude에서 벗어나야 할 때라는 주장이다."
-    },
-    {
-     "title": "Anthropic says next Claude Opus will block pretraining research requests",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5TVlJfMWJ1XzhuTGFlbWp2SWxaakNkdDFsQlVaUFNPa0hhZEtTV2x5M1dRRWNRclZVR0k1YXRObVM5QURz?oc=5",
-     "source": "www.mltzm.com",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "Anthropic은 다음 Claude Opus가 모델의 기초 학습인 사전학습에 관한 연구 요청을 차단할 것이라고 밝혔다."
     },
     {
      "title": "GPT-6.3 Astra for Developers",
@@ -57,24 +76,6 @@
       "멀티모달"
      ],
      "ko_summary": "OpenAI의 개발자 경험 책임자 로맹 위에가 GPT-6.3 Astra의 코딩·프런트엔드 디자인 기능과 음성·영상 이해를 시연한다. Codex의 새 Persistent 모드는 3D 모델링 같은 큰 프로젝트 수행을 돕는다."
-    },
-    {
-     "title": "Anthropic expands safety measures for Claude model",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLTJyaWV1Q0g5aFQ4alg5WlN3aXZHSVFYYURod3BSWGtibHhqWVFkbndZOWd2XzhVOVF3bzFzeHRkRXBlbUtlajB6N1RydUVHNGJucmNBX0pGeVJlTks4ZnZBNVdEV2dMY3FMVFVnY2xkcnV0cVloN0NxMkdGcm5idWpBdjBDTlg4ZWRGWFVB?oc=5",
-     "source": "Koha Jone",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "Anthropic이 Claude 모델의 안전 조치를 확대한다."
-    },
-    {
-     "title": "Anthropic to restrict pretraining research on new Claude model — Der Spiegel",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDR3LWxnSzVyNXBFQ0pDcEJxMUNhZjRaVktkaTYtSkk1eGJkcUtSN3ZJemlsa0wxYl92ZzJnRkJ2UEFBTmphTTVVVzlCVElmM084MlJQMHpmaENscGNIXzJacEZCQWV2TlFmc0ZZQnFKYmRwTE9DbU8xUjZPOWxsZHhiZkh0V1E4TE1paEpFaFlvMkt6b3JhX0JnYW9wX3NTbURLeHlHQk9yeTBuV3RfZ214OE5IT29YSndETVJ4YVNTUQ?oc=5",
-     "source": "UA.NEWS",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "슈피겔 보도에 따르면 Anthropic이 새 Claude 모델에서 모델의 기초 학습인 사전학습 연구를 제한할 예정이다."
     },
     {
      "title": "[4th리포트] 검색에서 AI 에이전트로…플랫폼 시장의 지배력은 어떻게 바뀌나",
@@ -94,8 +95,8 @@
    "date": "2026-12-20",
    "url": "semi/",
    "counts": {
-    "total": 109,
-    "new": 21
+    "total": 106,
+    "new": 23
    },
    "digest": null,
    "highlights": [],

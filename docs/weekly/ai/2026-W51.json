@@ -102,6 +102,58 @@
      "new": false
     },
     {
+     "id": "85969cddaf63d5a6",
+     "title": "Lukas Schwab argues Claude API users overpay versus OpenAI on cost per task",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3pRQjBCTExHZlpCSXBiTG1iZDZSdmJYeFNQM21qd2g4SE44SlFvaEtYbUZiclZJck54dnVSd1BHRzJJem1sSzd6c0lNWTlyaEJFZlBiRzJSSFRtTEdMR1RGX1RDbzRMNjRhcWFQbm11ek1xS3RIdnhOa0NMNDAxdzQ4dElQeDBSUVhiVG5DVGg2REUzZnBrNW51S0ZzU2hyNkM5NWszaw?oc=5",
+     "summary": "",
+     "published": "2026-12-20T00:16:57+00:00",
+     "source": "news.lavx.hu",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
+     "id": "1011fd3e6524b3b0",
+     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+     "published": "2026-12-19T23:56:01+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
+     "id": "9f63fc629189c965",
+     "title": "Anthropic Restricts Claude for Training Other Models",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUg5T0FaZDVpY0p4QVQyTDlsenEtZFNGX1hSRHlzdVBYRmRrWWFjSHh6VEJRek1zNl9JdVRpTWVsZ0haeVItQzQwX2NFU0lneG4zbzlVVzF1Q25NM25jdG1pVF9XdXVDcmlUVnU3RXVYNkdQR1ROZ2E3cnRENHR6WG1hOThpVUllbGtmUXlLMEtKdmZseG1UTUtScEhXZw?oc=5",
+     "summary": "",
+     "published": "2026-12-19T19:07:02+00:00",
+     "source": "Brief IA",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
      "id": "03cc792f61c43056",
      "title": "Anthropic says next Claude Opus will block pretraining research requests",
      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5TVlJfMWJ1XzhuTGFlbWp2SWxaakNkdDFsQlVaUFNPa0hhZEtTV2x5M1dRRWNRclZVR0k1YXRObVM5QURz?oc=5",
@@ -390,30 +442,6 @@
      ]
     },
     {
-     "id": "4642436004f3f2f7",
-     "title": "Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPam9LTlZWMHFPRlZZMGhxNWJiWk8wdExqZVBrZ0JfZk1nWmVJUUUyTEl0MGJFZkEtNk9ubW5jNnVUcnJqVUhYUXBOaXktcVRYSU9SdDczZy1SWFkyNW9udHBWNHp3eFV0MFRqclIzMjVYWjg3UHRFNnlnREYzd211bGxhM01pTFNqckxjdk8yMEJlLVV0VXg2VnZTX1FRMFRielBZM2d3N2hhakxUMTlObGhRVkpTRWVkVWd5YnJ0NTZYeFpnZkhDMlJyWVhGZ0Y2QUdjVXBLRlRmYnFQRlU5MUVwcnZkTTRQejJoZnlZTQ?oc=5",
-     "summary": "",
-     "published": "2026-12-18T17:12:00+00:00",
-     "source": "Stocktwits",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-20",
-     "new": true,
-     "ko_summary": "구글이 OpenAI·Anthropic과의 가격 경쟁 속에 저비용 AI 모델 ‘Gemini Helium’을 출시했다.",
-     "ko_points": [
-      "구글",
-      "Gemini Helium",
-      "저비용 AI 모델"
-     ]
-    },
-    {
      "id": "307c2149bc0f1aa1",
      "title": "Google launches Gemini Helium with 2x faster coding and 40% fewer tokens",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSEZjWV9vM0lHNjBMdzJBZEJ5NUZXTXVIa01yNGhCdXVZaXFiZm1FSXFoTm5SVU8yRTFfNHJGd2xCNVpLZGRKcTJXZzEyZkFfM2tRdU8ySVlLQVlkV0Y2SEtaUjdDOFZGS2NzcXA2UGo3UnQ0UXZTYllhRFlCcGVSOHBZZ0psaEc5MTMzbTBuTWROcTVyQ2tzbU1WQlV6a3VPUjBBUS1qZ2JlWTFYUTdGSw?oc=5",
@@ -468,30 +496,6 @@
       "value": "2026년",
       "label": "기사에서 다루는 해"
      }
-    },
-    {
-     "id": "db380d6dad5c004d",
-     "title": "Anthropic adds live translation and voice dictation to Claude",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObURWeGlwRzVTQXlmSUhzLUVvY2I0blJaRWRBRExzWDZKTUlPanktZVNzQXZOc0x4NVVjRVM5bHVfRUF6WnhTeUVJUkFramFVTG93QnhFTC1oZFlOSDJWM05SczlTSktiTXRRdzlYZWU4U0tVUjA3dXVoU01xWHV0SFJfN1BtM2p4?oc=5",
-     "summary": "",
-     "published": "2026-12-18T16:11:12+00:00",
-     "source": "UkrMedia News",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-20",
-     "new": true,
-     "ko_summary": "Anthropic이 Claude에 실시간 번역과 음성 받아쓰기 기능을 추가했다.",
-     "ko_points": [
-      "Anthropic",
-      "실시간 번역",
-      "음성 받아쓰기"
-     ]
     },
     {
      "id": "ea79ab18cd0c0a99",
@@ -2108,6 +2112,22 @@
       "AI 연구",
       "보호 조치 확대"
      ]
+    },
+    {
+     "id": "e04b0075016ad464",
+     "title": "Anthropic's 'Terminator' Models Were Built To Save Us",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUXdnc1BhanV1WW93bzh1bVdkLS0zWXR1OXFLdy1QU3RiZXRxUWxVc2xVX0VYbXd0d05lUzIwUlQ0dG1sZEtGREtRN0NHZ0RfT0dCdnBwQXZvbXl5ZElBbmVMSUQtM3B3SS0yZU5mZUUyMjRXRjhUUENtZVdNMnZ6VE9CTWs4WlhwYkJkWnVIaVNKVUVzdlpKM3ZGQkNGUllmY1pTeUJhTzhyQ1gtOUE?oc=5",
+     "summary": "",
+     "published": "2026-12-19T15:44:25+00:00",
+     "source": "Forbes",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
     },
     {
      "id": "a6e3ad48c76fc5ed",
@@ -8540,15 +8560,15 @@
     },
     {
      "id": "78c28bb11b3d7809",
-     "title": "Don't Pay Claude API Rates",
+     "title": "Don't pay Claude API rates",
      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
      "summary": "",
      "published": "2026-12-19T22:47:07+00:00",
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 205,
-      "comments": 79,
+      "points": 355,
+      "comments": 183,
       "discussion": "https://news.ycombinator.com/item?id=50971112"
      },
      "tags": [
@@ -8572,8 +8592,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 191,
-      "comments": 44,
+      "points": 219,
+      "comments": 48,
       "discussion": "https://news.ycombinator.com/item?id=50970379"
      },
      "tags": [
@@ -8597,7 +8617,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 169,
+      "points": 171,
       "comments": 5,
       "discussion": "https://news.ycombinator.com/item?id=50968602"
      },
@@ -8621,8 +8641,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1584,
-      "comments": 396,
+      "points": 1668,
+      "comments": 407,
       "discussion": "https://news.ycombinator.com/item?id=50966598"
      },
      "tags": [
@@ -9020,8 +9040,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1862,
-      "comments": 681,
+      "points": 1996,
+      "comments": 704,
       "discussion": "https://news.ycombinator.com/item?id=50965083"
      },
      "tags": [],
@@ -9043,8 +9063,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 319,
-      "comments": 204,
+      "points": 322,
+      "comments": 206,
       "discussion": "https://news.ycombinator.com/item?id=50964854"
      },
      "tags": [],
@@ -9067,8 +9087,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 398,
-      "comments": 152,
+      "points": 399,
+      "comments": 154,
       "discussion": "https://news.ycombinator.com/item?id=50960937"
      },
      "tags": [],
@@ -9164,7 +9184,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 189,
+      "points": 190,
       "comments": 268,
       "discussion": "https://news.ycombinator.com/item?id=50954030"
      },
@@ -9855,7 +9875,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1187,
+      "stars": 1252,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Bndrwe/bob",
@@ -9885,7 +9905,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 213,
+      "stars": 223,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/JoasASantos/artex-arsenal-kit",
@@ -11675,6 +11695,22 @@
      "new": true
     },
     {
+     "id": "a26a515258e21d6b",
+     "title": "“주말 기차표 예매해줘”···네이버·카카오, 빅테크와 AI 비서 맞대결",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IR2h2X3pUM2l6aW9ZZzJleFIwa0Q4T1NsWEtMcWROMVJLTlA0WWFFNnp0TkFUc1lxWjhvcjR4SmxHSUlnS2ZacktmSW1sNGZMVHNtUF9xbVdscVJsQ1dXN1N5NVJGMFV4cFpnRnJWX0RoQdIBdkFVX3lxTE1hTU9sc3lCWEhZX09rMThHclJLSTc4anhSVHN3QjRvcXNWMDRfdE5tMDVFc1JabDRNUjJOTE1MNWJPSkdiTXp1RWd3dDFJNDJYYmJxOXJZOU1kVTZSMF9fN2FwNm9fTTh4dmV5S25ZS2JicUxrb1E?oc=5",
+     "summary": "",
+     "published": "2026-12-20T00:00:00+00:00",
+     "source": "시사저널e",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
      "id": "dfd5b637aee4c506",
      "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPUzJjNmJqT3RFeldza1lNWDFTZ0JuOEsydGJsdXJwTWpPakxUWGVvazFJZzhmamhqR0NBMjVrOVRpR2dSTjZqVGdLYWxVcGJDWXhmZEdRczlyclFzY3VUUHJFc0RQSkUt0gFsQVVfeXFMT09MSFJibm9LSXFGTW1ZNDFyLVFQR250Y0toemVIS05mUFZVWjdVdGFqNnlFUnBmM05zMnNzVUJ3dDlsMnhSblE4akVTcnMwdmJHZXd1RllLRGw5QXpmN21jdkxUeDBYaUhWQ1Vv?oc=5",
@@ -11694,6 +11730,22 @@
       "AI 사용 증가",
       "소프트웨어 기업 비용"
      ]
+    },
+    {
+     "id": "ef2cdfae51c225ac",
+     "title": "AI 비서 피클에 빗장을 거는 플랫폼 기업들",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WbHBfaVAxWF9vUWJWSFp6TnNudnl5dnhRTVBVV1BQendJSW9icFNjZjZobldINUY1T1pPNThicFUwVGdmdlRwS29YRQ?oc=5",
+     "summary": "",
+     "published": "2026-12-19T04:00:01+00:00",
+     "source": "브런치",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
     },
     {
      "id": "3139420ff96d4121",
@@ -11740,6 +11792,22 @@
      ]
     },
     {
+     "id": "0bc8a45e339d45b8",
+     "title": "메타, 차세대 생성형 AI ‘뮤즈 비디오 2·뮤즈 이미지 2’ 공개",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLU1aa0pHeUoxYUJQS2RNdVBsODFSM2JFRkhkVW1YYU1zNENkcjY5UFAtYXRpdmxaSXFfSVJIZ1JKeTZfRjBCNDZYWC14TmtDRk8xM2NSN2lVd0kyQlBQUXppTGI?oc=5",
+     "summary": "",
+     "published": "2026-12-18T14:43:41+00:00",
+     "source": "위런치",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
+    },
+    {
      "id": "7bc9d21cf5b98c41",
      "title": "[심층분석] '모두의 AI' 주도권 경쟁 본격화…SKT·KT·카카오, 국민 일상 속 AI 플랫폼 선점 승부",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GdktkUHlQWGRGb3RzajhvSHp6b1RIWEhGalhZdmRTalVCU2lXTEY1UDc2TFZQT3NTM0g4ZDdtS1lFLThQRmhiaGNjR19HdmE4eDVoWWJZQks5czVQaDdYVGc4R1ZHTE9SeEE?oc=5",
@@ -11759,6 +11827,22 @@
       "SKT·KT·카카오",
       "일상 속 AI 플랫폼"
      ]
+    },
+    {
+     "id": "4c00cd11e34bbc9f",
+     "title": "개발자 공급에서 AI 솔루션으로… 베트남 IT 기업 소타텍의 대전환",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBZFl6cGExSEFtV080elFhOVNuOE84MXJmNlFCOXI3cFhONUU0XzJtcDNnczY1YmwxTlIySTRudVJkSmczSlh2ZS1pbVF2YjE5VThKZHNfb0FuTmZvNV9hTWhIUnBhdXM?oc=5",
+     "summary": "",
+     "published": "2026-12-18T07:30:44+00:00",
+     "source": "경기핫타임뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-20",
+     "new": true
     },
     {
      "id": "b3e752a27dd7e358",
@@ -11783,12 +11867,12 @@
      ]
     },
     {
-     "id": "7ecac7c73ea1b25d",
-     "title": "개발자 공급에서 AI 솔루션으로… 베트남 IT 기업 소타텍의 대전환",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zaFF3MUZua05xNTZPSjVMVWFQMDROTXg4bnQ1c0xtcXBMZWN1Q2w1X0Y2d1R0QWxJemo0cmU0N183WEZ6a1hHcXVRQQ?oc=5",
+     "id": "f961687a6cdce47b",
+     "title": "[기획]AI 시대, 네이버의 외부 AI 접근 제한… 보호인가 역행인가",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGaGZzNEJBMTkzemxaZXJpZGd0eE92WGYweUlTVDhYMWpZcDVQZ3BXeVkwSFBwOGVxX0FaX2VrTXNtTVJvWS1DWjNvb1hjV19YVkRN?oc=5",
      "summary": "",
-     "published": "2026-12-18T06:45:00+00:00",
-     "source": "더시그널뉴스",
+     "published": "2026-12-18T05:40:45+00:00",
+     "source": "유스연합",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -11796,13 +11880,7 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-20",
-     "new": true,
-     "ko_summary": "베트남 IT 기업 소타텍이 개발자 공급에서 AI 솔루션으로 사업을 전환한다.",
-     "ko_points": [
-      "소타텍",
-      "베트남 IT 기업",
-      "AI 솔루션 전환"
-     ]
+     "new": true
     },
     {
      "id": "0c380137f6b70f0a",
@@ -11824,28 +11902,6 @@
       "하마다랩스",
       "건설사 전사 AI 플랫폼",
       "기술 실증"
-     ]
-    },
-    {
-     "id": "03243df0f37007c7",
-     "title": "경상국립대학교, 지역기업 AI 전환 지원…제1기 AI CEO과정 첫 수료생 배출",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83OHZlUUhpOWUtNURyY29iZy1YM0t3RzlucnpWUjlFNjU4amg3THo4LW85RWxvWmtsUDJiblBDaDYtZUdDa0xHQ1gwZWFfaHlDVHNCaC00TlRVei15Z0xEMTFyZTNXQWY3d3ZFSkQ5eEo?oc=5",
-     "summary": "",
-     "published": "2026-12-18T02:24:00+00:00",
-     "source": "한국강사신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-20",
-     "new": true,
-     "ko_summary": "경상국립대학교가 지역기업의 AI 전환을 지원하는 제1기 AI CEO과정에서 첫 수료생을 배출했다.",
-     "ko_points": [
-      "경상국립대학교",
-      "지역기업 AI 전환",
-      "제1기 AI CEO과정"
      ]
     },
     {
@@ -13195,8 +13251,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 774680,
-      "heat": 24578
+      "views": 781999,
+      "heat": 23642
      },
      "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
      "tags": [
@@ -13227,8 +13283,8 @@
      "source": "Google DeepMind",
      "kind": "video",
      "extra": {
-      "views": 327906,
-      "heat": 3837
+      "views": 328326,
+      "heat": 3773
      },
      "image": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
      "tags": [
@@ -13258,8 +13314,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 148463,
-      "heat": 21693
+      "views": 202942,
+      "heat": 24156
      },
      "image": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
      "tags": [
@@ -13285,8 +13341,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 198173,
-      "heat": 8155
+      "views": 202189,
+      "heat": 7819
      },
      "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
      "tags": [
@@ -13316,8 +13372,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 192079,
-      "heat": 6094
+      "views": 194521,
+      "heat": 5881
      },
      "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
      "tags": [
@@ -13343,8 +13399,8 @@
      "source": "AI Explained",
      "kind": "video",
      "extra": {
-      "views": 268916,
-      "heat": 5048
+      "views": 272766,
+      "heat": 4975
      },
      "image": "https://i4.ytimg.com/vi/7GZkLqD6qJg/hqdefault.jpg",
      "tags": [
@@ -13554,8 +13610,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 345707,
-      "heat": 7680
+      "views": 351615,
+      "heat": 7550
      },
      "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
      "tags": [],
@@ -13839,7 +13895,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 358,
+      "stars": 411,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
@@ -14028,7 +14084,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 164,
+      "stars": 168,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/tonyzedginidze/svgdiagram",
