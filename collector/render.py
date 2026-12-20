@@ -48,6 +48,7 @@ h2{font-size:17px;margin:26px 0 10px;display:flex;align-items:center;gap:8px}h2 
 .it .m{font-size:12.5px;color:var(--muted);margin-top:3px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
 .it .s{font-size:13.5px;color:var(--muted);margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
 .it .s.open{-webkit-line-clamp:unset}.it .ko{font-size:13.5px;margin-top:5px}
+.chip.mi{border-color:var(--acc);font-weight:700}.tag.mi{background:var(--acc);color:#fff}
 .tag{background:var(--chip);border-radius:5px;padding:0 6px;font-size:12px;color:var(--fg)}
 .badge{background:var(--new);color:#fff;border-radius:5px;padding:0 6px;font-size:11px;font-weight:700}
 .kind{border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:11.5px}
@@ -85,6 +86,14 @@ JS = """
 """
 
 
+def mi_chip(sections: list[dict]) -> str:
+    """'계측·검사' 탭: 누르면 계측·검사 관련 기사·논문만 보임 (해당 항목이 있을 때만)."""
+    from . import mi
+    n = len({i["id"] for s in sections for i in s["items"] if mi.is_mi(i)})
+    return (f'<span class="chip mi" data-tag="{mi.LABEL}" title="계측·검사 관련 기사·논문만 보기">{mi.LABEL} 탭<span class="n">{n}</span></span>'
+            if n else "")
+
+
 def _item(it: dict) -> str:
     x = it.get("extra") or {}
     meta = [f'<span class="kind">{e(KIND_LABEL.get(it["kind"], it["kind"]))}</span>', e(it.get("source"))]
@@ -109,11 +118,16 @@ def _item(it: dict) -> str:
         meta.append(e(x["number"]))
     if x.get("applicants"):
         meta.append(e(x["applicants"]))
+    from . import mi
+    tags = list(it.get("tags", []))
+    if mi.is_mi(it):
+        meta.insert(1, f'<span class="tag mi">{mi.LABEL}</span>')
+        tags.append(mi.LABEL)
     meta += [f'<span class="tag">{e(t)}</span>' for t in it.get("tags", [])]
     ko = f'<div class="ko">{e(it["ko_summary"])}</div>' if it.get("ko_summary") else ""
     summ = f'<div class="s" title="눌러서 펼치기">{e(it["summary"])}</div>' if it.get("summary") else ""
     text = e((it["title"] + " " + it.get("summary", "") + " " + (it.get("source") or "")).lower())
-    return (f'<article class="it" data-new="{1 if it.get("new") else 0}" data-tags="{e("|".join(it.get("tags", [])))}" data-text="{text}">'
+    return (f'<article class="it" data-new="{1 if it.get("new") else 0}" data-tags="{e("|".join(tags))}" data-text="{text}">'
             f'<a class="t" href="{safe_url(it.get("link"))}" target="_blank" rel="noopener">{e(it["title"])}</a>'
             f'<div class="m">{" · ".join(meta)}</div>{ko}{summ}</article>')
 
@@ -196,7 +210,7 @@ def app_page(data: dict, dates: list[str], archive: bool = False) -> str:
 {_day_nav(data["date"], dates, base)}</div></header>
 {digest}
 <div class="toolbar"><input id="q" type="search" placeholder="검색 (제목·요약·출처)">
-<span class="chip" id="onlynew">새 항목만</span>{nav}</div>
+<span class="chip" id="onlynew">새 항목만</span>{mi_chip(data["sections"])}{nav}</div>
 <div class="toolbar" style="position:static;border:0;padding-top:0">{tag_chips}</div>
 {"".join(secs)}
 <details class="st"><summary>출처 상태 ({len(data["status"])}개 중 실패 {errs}개)</summary>

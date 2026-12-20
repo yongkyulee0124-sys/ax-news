@@ -16,7 +16,7 @@ from pathlib import Path
 
 from . import cards as cardmod
 from . import images
-from .render import CSS, JS, _item, e
+from .render import CSS, JS, _item, e, mi_chip
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -97,7 +97,7 @@ def page(app: dict, key: str, monday: date, data: dict, weeks: list[tuple[str, d
 <div class="meta"><b>{key}</b> ({rng}) · <b>{total}</b>건 · 수집일 {len(data["dates"])}일<br>
 <span class="arch"><select id="arch" aria-label="주차 선택">{opts}</select> · <a href="cards/{key}.html"><b>카드뉴스로 보기</b></a> · <a href="../../">데일리 홈</a></span></div></header>
 <div class="toolbar"><input id="q" type="search" placeholder="이번 주 검색 (제목·요약·출처)">
-<span class="chip" id="onlynew">처음 본 항목만</span>{nav}</div>
+<span class="chip" id="onlynew">처음 본 항목만</span>{mi_chip(data["sections"])}{nav}</div>
 <div class="toolbar" style="position:static;border:0;padding-top:0">{tags}</div>
 {"".join(secs) or '<div class="empty">이 주에는 모인 항목이 없어요.</div>'}
 <details class="st"><summary>이 주에 합친 날짜</summary><p>{", ".join(data["dates"])}</p>
@@ -151,6 +151,18 @@ def _apply_cache(items: list[dict], cache_file: Path) -> None:
             it["image"] = cache[it["id"]]
 
 
+def mi_html(data: dict, latest: bool, accent: str) -> str:
+    """반도체 덱의 '계측·검사 픽' 장 (모델은 최신 주에만 부름)."""
+    from . import mi
+    news, papers = mi.picks(data)
+    images.apply_links(news + papers)
+    angles = cardmod.enhance_mi(news + papers, EDIT_CACHE, use_model=latest)
+    return cardmod.mi_slide(news, papers, angles, accent)
+
+
+JUMPS = [("AI", "ai"), ("AX 깃허브", "ax"), ("반도체", "semi"), ("계측·검사 픽", "mi")]
+
+
 def build(app_id: str) -> dict:
     """주간 페이지와 카드뉴스를 만들고 {주차: (월요일, 주간데이터)} 를 돌려줌 (월요일 브리핑용)."""
     days = load_days(app_id)
@@ -177,14 +189,16 @@ def build(app_id: str) -> dict:
         cards = pick_with_images(data, i == 0)
         ed = cardmod.enhance(cards, data["app"]["title"], EDIT_CACHE)  # 모델이 있거나 저장된 편집이 있을 때만
         ax = ax_rows(data, i == 0) if app_id == "ai" else []
+        mh = mi_html(data, i == 0, data["app"].get("accent", "#2563eb")) if app_id == "semi" else ""
         total = sum(len(s["items"]) for s in data["sections"])
         slides = cardmod.app_slides(data["app"], k, m, cards, f"../{k}.html", data, flow=ed.get("flow"),
-                                    for_team=ed.get("for_team"), ax=ax)
+                                    for_team=ed.get("for_team"), ax=ax, mi_html=mh,
+                                    team_label=ed.get("team_label") or "우리 팀이 해 볼 것")
         slides.append(cardmod.end_slide("이번 주 더 보기", [(f"이번 주 전체 {total}건 목록", f"../{k}.html"),
                                                          ("AI + 반도체 월요일 브리핑", f"../../brief/{k}.html"),
                                                          ("오늘 데일리", "../../../")], data["app"].get("accent", "#0f766e")))
         name = data["app"]["title"].replace("데일리", "카드뉴스")
-        cpage = cardmod.page(name, k, m, slides, weeks, [("목록", f"../{k}.html"), ("홈", "../../../")])
+        cpage = cardmod.page(name, k, m, slides, weeks, [("목록", f"../{k}.html"), ("홈", "../../../")], JUMPS)
         (out / "cards" / f"{k}.html").write_text(cpage, "utf-8")
         (out / "cards" / f"{k}.json").write_text(json.dumps([{"title": c["item"]["title"], "link": c["item"].get("link"), "source": c["item"].get("source"),
                                                               "section": c["section"]["title"], "sources": c["sources"], "tags": c["tags"]} for c in cards],
@@ -222,12 +236,14 @@ def build_brief(per_app: dict[str, dict]) -> None:
             total = sum(len(s["items"]) for s in data["sections"])
             ed = cardmod.enhance(cs, data["app"]["title"], EDIT_CACHE)
             ax = ax_rows(data, i == 0) if app_id == "ai" else []
+            mh = mi_html(data, i == 0, data["app"].get("accent", "#2563eb")) if app_id == "semi" else ""
             slides += cardmod.app_slides(data["app"], k, m, cs, f"../{app_id}/{k}.html", data, start=n, grand=grand,
-                                         flow=ed.get("flow"), for_team=ed.get("for_team"), ax=ax)
+                                         flow=ed.get("flow"), for_team=ed.get("for_team"), ax=ax, mi_html=mh,
+                                         team_label=ed.get("team_label") or "우리 팀이 해 볼 것")
             n += len(cs)
         slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
                                         + [("오늘 데일리", "../../")]))
-        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("홈", "../../")])
+        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("홈", "../../")], JUMPS)
         (out / f"{k}.html").write_text(html, "utf-8")
         if i == 0:
             (out / "index.html").write_text(html, "utf-8")

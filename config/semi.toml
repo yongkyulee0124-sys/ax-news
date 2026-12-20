@@ -54,6 +54,9 @@ pattern = '\bHBM\b|advanced packaging|hybrid bonding|CoWoS|패키징|하이브�
 name = "장비사"
 pattern = '\bKLA\b|ASML|Applied Materials|어플라이드|Lam Research|램리서치|Onto Innovation|Nova (Ltd|Measuring)|Hitachi High-Tech|히타치|Camtek|Park Systems|파크시스템스|넥스틴|오로스테크|Zeiss|Thermo Fisher'
 [[tag]]
+name = "신공정"
+pattern = 'gate-all-around|\bGAA\b|nanosheet|CFET|backside power|BSPDN|high-?NA|3D DRAM|HBM4|glass (core|substrate)|유리 ?기판|후면 ?전력'
+[[tag]]
 name = "AI·ML"
 pattern = 'machine learning|deep learning|neural network|\bLLM\b|large language model|generative AI|\bAI\b|인공지능|머신러닝|딥러닝'
 
