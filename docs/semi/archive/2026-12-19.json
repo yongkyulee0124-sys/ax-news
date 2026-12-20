@@ -1605,7 +1605,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "경기도가 용인 반도체 방류수의 55개 기준을 강화하고, SK하이닉스는 고삼저수지를 우회한다.",
+     "ko_points": [
+      "방류수 기준 55개",
+      "SK하이닉스",
+      "고삼저수지 우회"
+     ],
+     "ko_big": {
+      "value": "55개",
+      "label": "강화하는 방류수 기준"
+     }
     },
     {
      "id": "c1ccd8ec768702b0",
@@ -1621,7 +1631,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "앰코가 송도에 반도체 테스트동을 준공했다.",
+     "ko_points": [
+      "앰코",
+      "송도",
+      "반도체 테스트동"
+     ]
     },
     {
      "id": "8f7c74b26c22eaac",
@@ -1875,7 +1891,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "충북·SK하이닉스 등 9개 민관 주체가 반도체 클러스터 지정을 위해 공동 대응한다.",
+     "ko_points": [
+      "충북",
+      "SK하이닉스",
+      "클러스터 지정 추진"
+     ],
+     "ko_big": {
+      "value": "9개",
+      "label": "민관 참여 주체"
+     }
     },
     {
      "id": "e715471dfa9a9aa6",
@@ -2733,7 +2759,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "엔비디아의 윈도우 AI 데스크톱 RTX Spark를 ASUS ProArt GR1X로 시험했다. 통합 메모리 128GB와 대역폭 300GB/s 환경에서 1,200억 파라미터 모델을 구동하고, Arm 윈도우 호환성과 API 대비 비용을 살폈다.",
+     "ko_points": [
+      "RTX Spark",
+      "128GB 통합 메모리",
+      "300GB/s 대역폭"
+     ],
+     "ko_big": {
+      "value": "128GB",
+      "label": "통합 메모리 용량"
+     }
     },
     {
      "id": "5c1d6cae1362e1ec",
@@ -2753,7 +2789,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI의 Skydive는 맥용 ChatGPT에서 화면을 보고 마우스·키보드를 조작한다. 화면·음성을 실시간으로 받아 기존 사진 교환 방식보다 반응 속도를 10배 이상 높였으며, AI 전용 API가 없는 앱도 제어한다.",
+     "ko_points": [
+      "OpenAI Skydive",
+      "화면·음성 실시간 입력",
+      "마우스·키보드 제어"
+     ],
+     "ko_big": {
+      "value": "10배 이상",
+      "label": "반응 속도 향상"
+     }
     },
     {
      "id": "5d08d49b4df4e82b",
@@ -2773,7 +2819,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI의 GPT 6.3 Astra는 영상·오디오를 이해하고 작업물을 스스로 검증·수정한다. Persistent Mode로 최대 24시간 자율 작업을 수행하며, 영상은 기존 모델과의 시연 비교와 AI 반도체 최적화에 미칠 영향을 다룬다.",
+     "ko_points": [
+      "GPT 6.3 Astra",
+      "영상·오디오 이해",
+      "작업물 검증·수정"
+     ],
+     "ko_big": {
+      "value": "24시간",
+      "label": "최대 자율 작업 시간"
+     }
     }
    ]
   }

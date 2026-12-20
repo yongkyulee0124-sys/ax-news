@@ -1506,7 +1506,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "GeminiDock은 macOS의 Gemini 앱 작업 모드를 팝업 없는 백그라운드 하위 에이전트로 바꾼다. Antigravity·Codex·Claude Code·Cursor에서 명령줄과 MCP로 직접 호출할 수 있다.",
+     "ko_points": [
+      "macOS Gemini 앱",
+      "팝업 없는 백그라운드",
+      "명령줄·MCP 호출"
+     ]
     },
     {
      "id": "b84cc7c3a81c028a",
@@ -1545,7 +1551,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-15",
-     "new": true
+     "new": true,
+     "ko_summary": "omega는 장시간 실행하며 스스로 개선하는 자율 AI 에이전트와 에이전트 팀을 위한 오픈소스 프레임워크다. 아파치 2.0 라이선스를 사용한다.",
+     "ko_points": [
+      "omega",
+      "장시간 실행·자기 개선",
+      "아파치 2.0"
+     ]
     },
     {
      "id": "37b68e098d2233e0",
@@ -1600,7 +1612,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-15",
-     "new": true
+     "new": true,
+     "ko_summary": "priyankavergadia의 fde-cookbook은 실행 가능한 앱을 곁들인 AI 시스템 설계 예제 30개를 제공한다. 12월 1~30일 하루 하나씩 배우는 구성으로, 코드만으로 익히기 어려운 고객 대응 역량도 다룬다.",
+     "ko_points": [
+      "AI 시스템 설계 30개",
+      "실행 가능한 앱",
+      "고객 대응 역량"
+     ],
+     "ko_big": {
+      "value": "30개",
+      "label": "AI 시스템 설계 예제"
+     }
     },
     {
      "id": "cf47053f99230c98",
@@ -1619,7 +1641,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "MANMAY01-bug의 local-llm-chat-ui는 윈도 실행 파일에서 GGUF 모델을 골라 로컬 브라우저로 대화하는 도구다. 설치·클라우드·API 키 없이 실행하며, 채팅 화면은 내 컴퓨터의 localhost에서 열린다.",
+     "ko_points": [
+      "윈도 실행 파일",
+      "로컬 GGUF 모델",
+      "설치·API 키 불필요"
+     ]
     },
     {
      "id": "54045de3a70939ca",

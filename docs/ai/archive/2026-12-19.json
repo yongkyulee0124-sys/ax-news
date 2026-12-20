@@ -40,7 +40,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 AI 연구와 관련된 Claude의 보호 조치를 확대한다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude",
+      "AI 연구 보호 조치 확대"
+     ]
     },
     {
      "id": "a361384b13943f2d",
@@ -310,7 +316,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "2026년 AI 분야의 통제 이탈 에이전트, 미·중 기술 경쟁 심화, 엔비디아 스캔들을 다룬 기사다.",
+     "ko_points": [
+      "2026년 AI",
+      "미·중 기술 경쟁",
+      "엔비디아 스캔들"
+     ],
+     "ko_big": {
+      "value": "2026년",
+      "label": "기사에서 다루는 해"
+     }
     },
     {
      "id": "5eaa0db34caf425d",
@@ -1266,7 +1282,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Weir는 여러 답 후보를 생성·평가하는 LLM 검색에서 검색마다 계산량을 조절하는 서빙 계층이다. 정답을 기한 안에 내야 하는 조건에서, 고정 계산량이 요청 부하에 따라 정확도나 응답 기한을 충족하지 못하는 문제를 다룬다.",
+     "ko_points": [
+      "Weir",
+      "검색별 계산량 조절",
+      "정확도·응답 기한"
+     ]
     }
    ]
   },
@@ -2081,7 +2103,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic은 차기 Opus부터 대상 모델 크기와 무관하게 Claude를 이용한 LLM 사전학습 연구를 차단할 예정이다. Fable 5.2 이후 공개 모델의 학습도 조정해 연구개발 역량이 Opus 5.5 수준을 크게 넘지 않도록 향상 속도를 늦추고 있다.",
+     "ko_points": [
+      "Anthropic",
+      "사전학습 연구 차단",
+      "Opus 5.5 역량 기준"
+     ],
+     "ko_big": {
+      "value": "5.5",
+      "label": "연구 역량 기준 Opus"
+     }
     },
     {
      "id": "5298bb0cc4285da0",
@@ -2097,7 +2129,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "naver-mcp는 Claude에서 개인 네이버 메일 검색·읽기, 캘린더 조회·등록, 지도 기반 출발 시각 확인을 연결한다. 공식 IMAP·SMTP·CalDAV·Maps를 쓰며 메일 발송과 일정 삭제는 기본으로 꺼져 있다.",
+     "ko_points": [
+      "naver-mcp",
+      "개인 네이버 메일·일정",
+      "발송·삭제 기본 비활성"
+     ]
     },
     {
      "id": "96a54747369af2ef",
@@ -2112,7 +2150,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "chonk.cpp는 RTX 3090 한 장에서 95B 모델의 전문가 가중치 44.6GiB를 시스템 RAM에 두고 필요한 부분을 GPU에 캐싱한다. v1의 초당 107.92토큰은 반복 입력 4,096토큰·출력 128토큰 조건에서 입력 처리를 뺀 3회 중앙값이다.",
+     "ko_points": [
+      "RTX 3090 한 장",
+      "전문가 가중치 RAM 배치",
+      "107.92토큰/초"
+     ],
+     "ko_big": {
+      "value": "107.92토큰",
+      "label": "초당 생성 속도"
+     }
     },
     {
      "id": "eb08940a2f678b88",
@@ -2128,7 +2176,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "유진 얀은 반복 성공 여부와 사람의 검토·수정 시간을 평가하자고 제안했다. ThinkingBox에서 GPT-5.4·GPT-6 Astra의 평균 성공률은 65%·58%였지만, 20회 모두 성공한 과제는 각각 128개·231개로 순위가 뒤집혔다.",
+     "ko_points": [
+      "평균 성공률 65%·58%",
+      "20회 모두 성공",
+      "성공 과제 128개·231개"
+     ],
+     "ko_big": {
+      "value": "231개",
+      "label": "Astra 전회 성공"
+     }
     },
     {
      "id": "fe61b7400fdd0cb2",
@@ -2141,7 +2199,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 검색 최적화 기법 7가지의 원리를 도서관학·인지심리학·정보 검색 연구에서 찾는다. Ahrefs의 7만 5,000개 브랜드 분석에서 Google AI Overviews 노출과의 상관계수는 웹상 브랜드 언급이 0.664, 백링크가 0.218이었다.",
+     "ko_points": [
+      "7만 5,000개 브랜드",
+      "브랜드 언급 0.664",
+      "백링크 0.218"
+     ],
+     "ko_big": {
+      "value": "0.664",
+      "label": "브랜드 언급 상관계수"
+     }
     }
    ]
   },
@@ -3053,7 +3121,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "유아이패스가 클라우드 종속성을 낮추고 AI 통제권을 강화하는 방향으로 기업용 자동화 플랫폼을 고도화한다.",
+     "ko_points": [
+      "유아이패스",
+      "클라우드 종속성 축소",
+      "AI 통제권 강화"
+     ]
     }
    ]
   },
@@ -3079,7 +3153,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic 분자생물학팀이 Claude와 만든 수만 건의 발견 후보 중 수백 건을 공개 목록 Claude Conjectures에 담았다. 실험 검증에 최대 1억 달러를 지원하며, 후보들은 근거가 있어도 아직 실험으로 확인되지 않았고 일부는 틀리거나 이미 알려졌을 수 있다.",
+     "ko_points": [
+      "Claude Conjectures",
+      "수백 건 공개",
+      "실험 검증 전"
+     ],
+     "ko_big": {
+      "value": "최대 1억달러",
+      "label": "실험 검증 지원금"
+     }
     },
     {
      "id": "e1c43a4d90dfb510",
@@ -3100,7 +3184,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Two Minute Papers 영상은 DeepSeek의 새 AI를 다루며 V4.1 Flash 1214 문서와 사례 링크를 제공한다. 설명에는 성능 수치나 기존 모델과의 비교 결과가 없다.",
+     "ko_points": [
+      "DeepSeek",
+      "V4.1 Flash 1214"
+     ]
     },
     {
      "id": "6b4271f99a1b5ba1",
@@ -3120,7 +3209,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Matthew Berman은 xQc가 AI로 게임을 만드는 방식을 살펴본다. xQc는 여러 에이전트를 함께 움직이게 지시하고, 자기 프롬프트용 번역기를 만들며, 바닥에서 구르는 동작으로 캐릭터의 움직임을 보여준다.",
+     "ko_points": [
+      "xQc",
+      "AI 게임 제작",
+      "프롬프트 번역기"
+     ]
     },
     {
      "id": "af1e8cc0a3d40140",
@@ -3140,7 +3235,12 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Matthew Berman 영상은 AI에 대한 인터넷 여론이 바뀌고 있다는 주제를 다룬다.",
+     "ko_points": [
+      "Matthew Berman",
+      "AI에 대한 여론 변화"
+     ]
     },
     {
      "id": "d5fcd1e17eb335df",
@@ -3158,7 +3258,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Matthew Berman 영상은 Dario Amodei의 ‘60 Minutes’ 인터뷰를 자료로 연결한다. Anthropic과 OpenAI가 비공개 내부 모델을 공개해야 한다는 Dwarkesh Patel의 글도 함께 제시한다.",
+     "ko_points": [
+      "Dario Amodei 인터뷰",
+      "Dwarkesh Patel",
+      "내부 모델 공개 주장"
+     ]
     },
     {
      "id": "e60993ff06fd9988",
@@ -3178,7 +3284,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Two Minute Papers는 OpenAI의 GPT 6.3 Astra가 통제하기 더 어려워진다는 주제를 다룬다. 설명에는 해당 모델의 시스템 카드와 관련 게시물 링크가 있다.",
+     "ko_points": [
+      "OpenAI",
+      "GPT 6.3 Astra",
+      "시스템 카드"
+     ]
     },
     {
      "id": "03ab0d7fe96f952c",
@@ -3198,7 +3310,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽 생물학팀은 Claude를 활용한 작업에 속도가 붙었다고 전한다. 예고된 주요 소식에 앞서 제작진이 팀의 근황을 인터뷰했다.",
+     "ko_points": [
+      "앤트로픽",
+      "Claude",
+      "생물학팀"
+     ]
     },
     {
      "id": "d5647f095bdd94c1",
@@ -3218,7 +3336,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Two Minute Papers는 딥마인드의 AlphaFold Kinome 논문을 소개한다. 설명에는 논문 링크와 데미스 허사비스·존 점퍼·푸시미트 콜리의 이전 인터뷰 링크가 있다.",
+     "ko_points": [
+      "딥마인드",
+      "AlphaFold Kinome",
+      "연구자 인터뷰"
+     ]
     }
    ]
   },
@@ -3245,7 +3369,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "GPT-code-video-skills는 코드로 영상을 만드는 오픈소스 AI 스킬 662개와 10개 분류 안내서, 외부 의존성 없는 로컬 스크립트를 모았다. 영상에서 프롬프트를 역으로 추정하고 구성을 분석하며 GPT·Claude·Gemini 등에서 쓸 수 있다.",
+     "ko_points": [
+      "영상 제작 스킬 662개",
+      "10개 분류 안내서",
+      "영상 프롬프트 역추정"
+     ],
+     "ko_big": {
+      "value": "662개",
+      "label": "오픈소스 영상 스킬"
+     }
     },
     {
      "id": "3d6e81a4c81c53b7",
@@ -3266,7 +3400,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "PaperDraw는 연구 논문의 그림과 표를 그리는 작업 도구다. Claude Code와 Codex 같은 에이전트가 이를 조작한다.",
+     "ko_points": [
+      "PaperDraw",
+      "논문 그림·표",
+      "Claude Code·Codex"
+     ]
     },
     {
      "id": "0138e45fd90f620e",
@@ -3287,7 +3427,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "agx는 Gemini 웹 에이전트를 Antigravity 하위 에이전트, Tailscale HTTPS MCP, Vertex AI SDK, 터미널 화면에 연결한다. 소개문은 Antigravity와 Gemini의 사용 한도를 2배로 늘린다고 내세운다.",
+     "ko_points": [
+      "Gemini 웹 에이전트",
+      "Antigravity 연동",
+      "사용 한도 2배 표방"
+     ],
+     "ko_big": {
+      "value": "2배",
+      "label": "소개문상 사용 한도"
+     }
     },
     {
      "id": "95153b030fafdc19",
@@ -3309,7 +3459,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "icodehq의 icode-dive는 OpenAI Skydive를 대체하는 오픈소스 컴퓨터 조작 도구다. 음성 조작과 로컬 실행을 우선하며, Claude Code·Codex·Gemini CLI 등 여러 코딩 도구의 에이전트에 음성 기능을 제공한다.",
+     "ko_points": [
+      "icode-dive",
+      "음성·로컬 우선",
+      "Skydive 대체"
+     ]
     },
     {
      "id": "cfdb3ce65c05da34",
@@ -3329,7 +3485,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Prithvi-Web의 cinematic-city-blender는 Blender에서 전부 코드로 만든 맨해튼 배경의 10초짜리 8K 영상이다. 제작 안내와 소스 코드, 비슷한 영상을 만드는 Claude Code 스킬을 함께 제공한다.",
+     "ko_points": [
+      "Blender",
+      "10초·8K 영상",
+      "Claude Code 스킬"
+     ],
+     "ko_big": {
+      "value": "8K",
+      "label": "영상 해상도"
+     }
     },
     {
      "id": "06c861d43f8f455f",
@@ -3349,7 +3515,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "current/matter는 컴퓨터나 휴대전화에서 Claude Code와 Codex 등을 제어하는 도구다. 여러 기기에서 코딩 도구를 조작할 수 있다.",
+     "ko_points": [
+      "Claude Code",
+      "Codex",
+      "컴퓨터·휴대전화 제어"
+     ]
     },
     {
      "id": "99936d551c2480d4",
@@ -3370,7 +3542,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "KhairallahA의 awesome-free-ai는 무료 AI 서비스를 모은 목록이다. 무료 이용을 확인한 서비스 142개, 무료 대형언어모델 API 94개, 비용이 0달러인 모델 접속 지점 110개를 수록한다.",
+     "ko_points": [
+      "무료 서비스 142개",
+      "무료 LLM API 94개",
+      "모델 접속 지점 110개"
+     ],
+     "ko_big": {
+      "value": "142개",
+      "label": "검증된 무료 서비스"
+     }
     },
     {
      "id": "5f8bf119c2007ed8",
@@ -3390,7 +3572,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "neos-home-assistant-dashboard-kit은 Claude Code로 Home Assistant용 맞춤 네이티브 앱을 만드는 도구다. 아이폰·안드로이드·맥·애플 TV·애플 워치를 지원하며, 플러그인이나 카드 묶음 형태가 아니다.",
+     "ko_points": [
+      "100% 맞춤 대시보드",
+      "Home Assistant",
+      "네이티브 앱"
+     ],
+     "ko_big": {
+      "value": "100%",
+      "label": "대시보드 맞춤 구성"
+     }
     },
     {
      "id": "009aa93ab285a93c",
@@ -3408,7 +3600,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "commithillproxy의 arturia-augmented-voices는 Windows용 Arturia Augmented Voices 플러그인에서 녹음한 목소리와 합성 음성층을 섞는다. 두 소리 사이를 점진적으로 바꾸는 기능을 설명한다.",
+     "ko_points": [
+      "Arturia",
+      "Augmented Voices",
+      "녹음·합성 음성 혼합"
+     ]
     },
     {
      "id": "83a6b9f423335b33",
@@ -3429,7 +3627,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "ai-trading-agent는 미국 주식의 종목 탐색·선택·예측을 하나의 명령줄 도구로 제공한다. 2,500개 이상 종목의 지표별 선별, 위험을 고려한 투자 규모 조절, 당시 정보 기준 백테스트와 AI 코딩 도구용 MCP 서버를 포함한다.",
+     "ko_points": [
+      "2,500+ 종목",
+      "당시 정보 기준 백테스트",
+      "MCP 서버"
+     ],
+     "ko_big": {
+      "value": "2,500+",
+      "label": "종목 선별 대상"
+     }
     },
     {
      "id": "65ab4c15997420ef",
@@ -3449,7 +3657,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Tal U No Lx는 윈도 사용자용 로컬 LLM 작업 공간이다. 별도 설정 없이 자체 실행에 필요한 요소를 갖춘 환경을 사용자 컴퓨터에서 구동한다.",
+     "ko_points": [
+      "Windows",
+      "로컬 LLM",
+      "별도 설정 불필요"
+     ]
     },
     {
      "id": "023265af1c96482b",
@@ -3467,7 +3681,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Quest Toad For SQL Server 8은 개발자와 데이터베이스 관리자를 위한 윈도 데스크톱 도구다. 데이터베이스 구조 비교, SQL 최적화, 데이터 내보내기를 제공한다.",
+     "ko_points": [
+      "SQL Server",
+      "스키마 비교",
+      "SQL 최적화"
+     ],
+     "ko_big": {
+      "value": "8",
+      "label": "Toad 버전"
+     }
     },
     {
      "id": "997a9d0809801756",
@@ -3485,7 +3709,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "Quest Software의 Spotlight For SQL Server 14는 서버 상태를 감시하는 윈도 진단 콘솔이다. 작업이 대기하는 원인을 분석하고, 작업 간 차단과 교착 상태의 세부 내용을 확인한다.",
+     "ko_points": [
+      "SQL Server 14",
+      "대기 상태 분석",
+      "차단·교착 상태 진단"
+     ],
+     "ko_big": {
+      "value": "14",
+      "label": "Spotlight 버전"
+     }
     },
     {
      "id": "66618b353d1f94e4",
@@ -3507,7 +3741,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "gamedev-craft는 실제 게임을 제작·출시하며 얻은 경험을 AI 코딩 에이전트용 게임 개발 스킬과 지침으로 제공한다. Claude Code·Codex 등과 호환된다.",
+     "ko_points": [
+      "게임 개발 스킬",
+      "Claude Code",
+      "Codex"
+     ]
     },
     {
      "id": "bfb444c99acb600b",
@@ -3529,7 +3769,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "obliterate-model은 LLM에서 응답 거부와 관련된 내부 방향을 제거하는 OBLITERATUS 에이전트 스킬이다. BF16·FP8·MXFP4·NVFP4 형식과 MoE 등을 지원하며 Grid-Aware 양자화를 포함한다.",
+     "ko_points": [
+      "OBLITERATUS",
+      "BF16·FP8",
+      "Grid-Aware 양자화"
+     ]
     },
     {
      "id": "1e9f0d56f1a7c058",
@@ -3549,7 +3795,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "hinge-skillAll은 Claude Code와 Codex에서 쓰는 Hinge 글쓰기 스킬이다. 사용자 말투에 맞춘 개인화 댓글과 답장 초안을 작성한다.",
+     "ko_points": [
+      "Hinge",
+      "Claude Code·Codex",
+      "댓글·답장 초안"
+     ]
     },
     {
      "id": "c603731389909262",
@@ -3569,7 +3821,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "qc-meteo는 중국 3,577개 도시의 무료 날씨와 중앙기상대 실시간 경보를 제공한다. ECMWF·GFS·GRAPES 수치예보와 ERA5 과거 데이터 API를 지원하며, 외부 의존성 없는 CLI·AI 스킬·원격 MCP 서버로 쓸 수 있다.",
+     "ko_points": [
+      "중국 3,577개 도시",
+      "ECMWF·GFS·GRAPES",
+      "ERA5 과거 데이터"
+     ],
+     "ko_big": {
+      "value": "3,577개",
+      "label": "날씨 제공 도시"
+     }
     },
     {
      "id": "9fae886897dd5b02",
@@ -3590,7 +3852,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "glide는 음성이나 텍스트로 맥을 실시간 제어하는 오픈소스다. Claude Code·DeepSeek·Kimi·OpenAI·Gemini·Ollama 등과 연동한다.",
+     "ko_points": [
+      "Mac 실시간 제어",
+      "음성·텍스트",
+      "Ollama 연동"
+     ]
     },
     {
      "id": "590688f68145a05d",
@@ -3608,7 +3876,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenTape는 12개 제공업체의 무료 거래 API 엔드포인트 42개를 모았다. 암호화폐 시장 20개의 예측을 추적하고, 위험 수준을 조절해 현물 전략 6개를 과거 데이터로 검증하며 MCP로 봇 프롬프트를 내보낸다.",
+     "ko_points": [
+      "무료 API 42개",
+      "제공업체 12곳",
+      "현물 전략 6개"
+     ],
+     "ko_big": {
+      "value": "42개",
+      "label": "무료 API 엔드포인트"
+     }
     },
     {
      "id": "41e8a2892dc7bbaf",
@@ -3628,7 +3906,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": true
+     "new": true,
+     "ko_summary": "WinkLore/cartoon-shorts-kit은 세로형 애니메이션 단편을 만드는 무료 Claude Code 스킬이다. three.js와 Remotion으로 그림풍 3D 공간에 평면 2D 캐릭터를 배치하며, 예제 장면·캐릭터 키트·통과 여부 검사기를 제공한다.",
+     "ko_points": [
+      "Claude Code",
+      "three.js + Remotion",
+      "통과 여부 검사기"
+     ]
     }
    ]
   }

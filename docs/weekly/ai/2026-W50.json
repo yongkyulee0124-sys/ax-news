@@ -1450,7 +1450,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "GeminiDock은 macOS의 Gemini 앱 작업 모드를 팝업 없는 백그라운드 하위 에이전트로 바꾼다. Antigravity·Codex·Claude Code·Cursor에서 명령줄과 MCP로 직접 호출할 수 있다.",
+     "ko_points": [
+      "macOS Gemini 앱",
+      "팝업 없는 백그라운드",
+      "명령줄·MCP 호출"
+     ]
     },
     {
      "id": "cf47053f99230c98",
@@ -1469,7 +1475,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "MANMAY01-bug의 local-llm-chat-ui는 윈도 실행 파일에서 GGUF 모델을 골라 로컬 브라우저로 대화하는 도구다. 설치·클라우드·API 키 없이 실행하며, 채팅 화면은 내 컴퓨터의 localhost에서 열린다.",
+     "ko_points": [
+      "윈도 실행 파일",
+      "로컬 GGUF 모델",
+      "설치·API 키 불필요"
+     ]
     },
     {
      "id": "b84cc7c3a81c028a",

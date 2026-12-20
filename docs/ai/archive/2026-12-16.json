@@ -413,7 +413,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "킨드릴이 클로드 미토스를 활용해 AI로 강화한 보안·현대화 서비스를 제공한다.",
+     "ko_points": [
+      "킨드릴",
+      "클로드 미토스",
+      "보안·현대화 서비스"
+     ]
     },
     {
      "id": "5dbcd185c6a7552d",
@@ -1461,7 +1467,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 공격 도구가 누적된 기술 부채의 대가를 치르게 한다는 주장이다.",
+     "ko_points": [
+      "AI 공격 도구",
+      "기술 부채"
+     ]
     },
     {
      "id": "a516aceb02618702",
@@ -1590,7 +1601,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "omega는 장시간 실행하며 스스로 개선하는 자율 AI 에이전트와 에이전트 팀을 위한 오픈소스 프레임워크다. 아파치 2.0 라이선스를 사용한다.",
+     "ko_points": [
+      "omega",
+      "장시간 실행·자기 개선",
+      "아파치 2.0"
+     ]
     },
     {
      "id": "241a902fd740df52",
@@ -1610,7 +1627,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "GeminiDock은 macOS의 Gemini 앱 작업 모드를 팝업 없는 백그라운드 하위 에이전트로 바꾼다. Antigravity·Codex·Claude Code·Cursor에서 명령줄과 MCP로 직접 호출할 수 있다.",
+     "ko_points": [
+      "macOS Gemini 앱",
+      "팝업 없는 백그라운드",
+      "명령줄·MCP 호출"
+     ]
     },
     {
      "id": "b84cc7c3a81c028a",
@@ -1665,7 +1688,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "priyankavergadia의 fde-cookbook은 실행 가능한 앱을 곁들인 AI 시스템 설계 예제 30개를 제공한다. 12월 1~30일 하루 하나씩 배우는 구성으로, 코드만으로 익히기 어려운 고객 대응 역량도 다룬다.",
+     "ko_points": [
+      "AI 시스템 설계 30개",
+      "실행 가능한 앱",
+      "고객 대응 역량"
+     ],
+     "ko_big": {
+      "value": "30개",
+      "label": "AI 시스템 설계 예제"
+     }
     },
     {
      "id": "5a54676a229dd5af",
@@ -1711,7 +1744,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "MANMAY01-bug의 local-llm-chat-ui는 윈도 실행 파일에서 GGUF 모델을 골라 로컬 브라우저로 대화하는 도구다. 설치·클라우드·API 키 없이 실행하며, 채팅 화면은 내 컴퓨터의 localhost에서 열린다.",
+     "ko_points": [
+      "윈도 실행 파일",
+      "로컬 GGUF 모델",
+      "설치·API 키 불필요"
+     ]
     },
     {
      "id": "54045de3a70939ca",
@@ -1807,7 +1846,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 한국가스공사의 23억 원 규모 AI 고도화 사업을 수주했다.",
+     "ko_points": [
+      "제논",
+      "한국가스공사",
+      "AI 고도화"
+     ],
+     "ko_big": {
+      "value": "23억원",
+      "label": "수주 사업 규모"
+     }
     },
     {
      "id": "26b1c0b6db2906d0",
@@ -1825,7 +1874,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "네이버 AI 에이전트 ‘버드’로 구매확정부터 지메일 발송까지 사용해 본 체험기다.",
+     "ko_points": [
+      "네이버 버드",
+      "구매확정",
+      "지메일 발송"
+     ]
     },
     {
      "id": "7a6161e8c0ad05db",
@@ -2167,7 +2222,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 한국가스공사의 AI 고도화 사업을 수주하며 에이전트 기반 AI 전환 사업을 넓힌다.",
+     "ko_points": [
+      "제논",
+      "한국가스공사",
+      "에이전트 기반 AX"
+     ]
     },
     {
      "id": "47ab4f110ce407ee",
