@@ -28,7 +28,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "datasette-graphql은 SQLite 데이터를 GraphQL로 조회하는 접점을 Datasette에 추가한다. 최신 버전은 Datasette Agent와 연동해 AI가 GraphQL 쿼리 작성을 돕는다.",
+     "ko_points": [
+      "datasette-graphql",
+      "SQLite 조회",
+      "Datasette Agent"
+     ]
     },
     {
      "id": "ff0581d3a06cadc6",
@@ -46,7 +52,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "GPT-6.3 Astra가 작업당 비용은 Claude Fable 5.2의 4분의 1 수준이면서 성능은 이에 근접한다.",
+     "ko_points": [
+      "GPT-6.3 Astra",
+      "Claude Fable 5.2",
+      "작업당 비용 1/4"
+     ],
+     "ko_big": {
+      "value": "1/4",
+      "label": "비교 모델 대비 비용"
+     }
     },
     {
      "id": "9ec96bfdd8663cd4",
@@ -62,7 +78,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "Datasette용 datasette-auth-atproto 플러그인이 블루스카이와 AT Protocol 계정 로그인을 지원한다. GitHub 인증 플러그인과 달리 외부 서비스에 OAuth 제공자를 미리 설정할 필요 없이 설치 직후 쓸 수 있다.",
+     "ko_points": [
+      "Datasette",
+      "블루스카이 로그인",
+      "OAuth 사전 설정 불필요"
+     ]
     },
     {
      "id": "47611da8338531aa",
@@ -80,7 +102,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "클로드가 제품 업데이트를 한곳에 정리하는 변경 이력을 도입했다.",
+     "ko_points": [
+      "클로드",
+      "제품 업데이트",
+      "변경 이력"
+     ]
     },
     {
      "id": "837ca37bb637fe6f",
@@ -98,7 +126,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈AI가 24시간을 넘겨 작업을 수행할 수 있는 GPT-6.3 Astra를 출시했다.",
+     "ko_points": [
+      "오픈AI",
+      "GPT-6.3 Astra",
+      "24시간 초과 작업"
+     ],
+     "ko_big": {
+      "value": "24시간 초과",
+      "label": "작업 지속 시간"
+     }
     },
     {
      "id": "5577f7caf0e32278",
@@ -116,7 +154,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "다리오 아모데이는 클로드가 사람의 자율성을 빼앗도록 훈련해서는 안 된다는 견해를 밝혔다.",
+     "ko_points": [
+      "다리오 아모데이",
+      "클로드",
+      "사람의 자율성"
+     ]
     },
     {
      "id": "7da7f07716d4aa5c",
@@ -221,7 +265,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI 자체 평가에서 GPT-6.3 Astra는 Terminal-Bench 4.1에서 Gemini 4 Neon과 Claude Fable 5.2보다 점수가 높고, Fable 대비 작업 비용은 10분의 1이었다. Artificial Analysis 평가에서는 Fable 5.2 Max가 1점 앞섰다.",
+     "ko_points": [
+      "GPT-6.3 Astra",
+      "Terminal-Bench 4.1",
+      "작업 비용 10분의 1"
+     ],
+     "ko_big": {
+      "value": "10분의 1",
+      "label": "Fable 대비 작업 비용"
+     }
     },
     {
      "id": "e0ac02cf0e34bf6d",
@@ -237,7 +291,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "datasette-graphql 3.2a0에 Datasette Agent 선택 연동이 추가됐다. 함께 설치하면 에이전트가 GraphQL 쿼리를 작성하고 시험하는 도구를 사용할 수 있다.",
+     "ko_points": [
+      "3.2a0",
+      "Datasette Agent",
+      "GraphQL 작성·시험"
+     ]
     },
     {
      "id": "9071406852cc9068",
@@ -253,7 +313,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "베이스 창시자 제시 폴락이 단일 기업이 전 세계의 지능을 통제해서는 안 된다고 주장했다.",
+     "ko_points": [
+      "베이스",
+      "제시 폴락",
+      "단일 기업 통제 반대"
+     ]
     },
     {
      "id": "a3c17f0a2fb3ee37",
@@ -285,7 +351,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈AI가 확장 리만 가설과 abc 추측의 증명을 주장했지만, 아직 검증되지 않았다.",
+     "ko_points": [
+      "오픈AI",
+      "확장 리만 가설·abc",
+      "증명 미검증"
+     ]
     },
     {
      "id": "028f74e8a6f29c6c",
@@ -300,7 +372,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "datasette-auth-atproto 0.1은 블루스카이 계정이나 호환 AT Protocol 식별자로 Datasette에 로그인하게 해준다. 별도 설정 없이 쓸 수 있으며, URL 형태의 식별자로 로그인을 시작한다.",
+     "ko_points": [
+      "Datasette 인증",
+      "AT Protocol",
+      "별도 설정 불필요"
+     ],
+     "ko_big": {
+      "value": "0.1",
+      "label": "플러그인 버전"
+     }
     },
     {
      "id": "dc584f199b9ad971",
@@ -332,7 +414,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "최신 AI 모델 알림을 12단계, 70분에 만드는 방법을 다룬다.",
+     "ko_points": [
+      "최신 AI 모델 알림",
+      "12단계",
+      "70분"
+     ],
+     "ko_big": {
+      "value": "70분",
+      "label": "제목에 제시된 제작 시간"
+     }
     },
     {
      "id": "f89f9cbf8443ad3d",
@@ -348,7 +440,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈AI와 계약한 뉴스 사이트 12곳이 앤트로픽의 웹 수집 프로그램은 차단하면서 오픈AI의 수집 프로그램은 허용한다.",
+     "ko_points": [
+      "뉴스 사이트 12곳",
+      "앤트로픽 수집 차단",
+      "오픈AI 수집 허용"
+     ],
+     "ko_big": {
+      "value": "12곳",
+      "label": "해당 뉴스 사이트 수"
+     }
     },
     {
      "id": "c94fc90a7bcd9027",
@@ -364,7 +466,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "AI가 과거 인간의 영역이던 수학 문제에 도전하며 수학 연구에 변화를 일으키고 있다.",
+     "ko_points": [
+      "AI",
+      "수학 문제",
+      "수학 연구 변화"
+     ]
     },
     {
      "id": "16ba3c576fa5e8ff",
@@ -380,7 +488,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "발루치스탄이 해외 취업 기회를 알렸다.",
+     "ko_points": [
+      "발루치스탄",
+      "해외 취업"
+     ]
     },
     {
      "id": "a4762fed1cb2648c",
@@ -396,7 +509,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "KP 경찰의 2026년 급여 75% 인상과 새 Shuhada 패키지를 다룬다.",
+     "ko_points": [
+      "KP 경찰",
+      "급여 75% 인상",
+      "Shuhada 패키지"
+     ],
+     "ko_big": {
+      "value": "75%",
+      "label": "급여 인상률"
+     }
     },
     {
      "id": "69595e5ad00cbfcc",
@@ -1550,7 +1673,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": true
+     "new": true,
+     "ko_summary": "AFangTeam의 TriBody-Agents는 여러 에이전트를 관리하는 대시보드와 3D 궤도 화면을 제공한다. Antigravity 사용 한도와 활동·작업 중 여부를 자동으로 추적하고 동기화한다.",
+     "ko_points": [
+      "TriBody-Agents",
+      "3D 궤도",
+      "Antigravity 한도"
+     ]
     },
     {
      "id": "0c93a32ad1891902",

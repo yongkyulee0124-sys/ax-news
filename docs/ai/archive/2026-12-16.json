@@ -1859,7 +1859,11 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "제미나이 에이전트를 다룬 논의다.",
+     "ko_points": [
+      "제미나이 에이전트"
+     ]
     },
     {
      "id": "fc34fd50c788f2da",
@@ -1877,7 +1881,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "공개 모델에 신원 확인을 요구하지 말라고 의회에 촉구하는 글이다.",
+     "ko_points": [
+      "공개 모델",
+      "신원 확인 반대"
+     ]
     },
     {
      "id": "2e8ca152b7f65880",
@@ -1945,7 +1954,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "AI가 인문학·사회과학 논문으로 관심을 돌릴 때를 상정한 논의다.",
+     "ko_points": [
+      "AI",
+      "인문학·사회과학 논문"
+     ]
     },
     {
      "id": "83a63fb0535b9110",
@@ -2039,7 +2053,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "DeepSeek v4.1 Flash 1214를 1시간 사용한 경험을 다룬 글이다.",
+     "ko_points": [
+      "DeepSeek v4.1",
+      "Flash 1214",
+      "1시간 사용"
+     ],
+     "ko_big": {
+      "value": "1시간",
+      "label": "사용 시간"
+     }
     },
     {
      "id": "b2e90a9687a0dd34",
@@ -2059,7 +2083,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "대규모 언어 모델(LLM)의 메모리 사용량 계산기를 다룬 글이다.",
+     "ko_points": [
+      "LLM",
+      "메모리 계산기"
+     ]
     }
    ]
   },
@@ -2316,7 +2345,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-15",
-     "new": false
+     "new": false,
+     "ko_summary": "Generated-Computers의 GCPU는 AI 에이전트용 운영체제다. 전체가 GPU 내부에서 실행된다.",
+     "ko_points": [
+      "GCPU",
+      "AI 에이전트 운영체제",
+      "GPU 내부 실행"
+     ]
     },
     {
      "id": "e2030647383f4750",
@@ -2615,7 +2650,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "네이버가 구글·메타의 공세에 대응해 ‘버드’로 한국형 AI 플랫폼 경쟁에 나선다.",
+     "ko_points": [
+      "네이버",
+      "버드",
+      "구글·메타"
+     ]
     },
     {
      "id": "abd882734e6d9393",
@@ -2633,7 +2674,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 에이전트 보안을 다루는 에임인텔리전스가 파리 스테이션F의 ‘F/ai’에 한국 스타트업 중 유일하게 선정됐다.",
+     "ko_points": [
+      "에임인텔리전스",
+      "스테이션F F/ai",
+      "AI 에이전트 보안"
+     ]
     },
     {
      "id": "767661890d0e5575",
@@ -2649,7 +2696,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 ‘토큰팩토리’를 활용해 기업의 AI 운영 효율을 높이고 비용을 줄이는 방안을 제시했다.",
+     "ko_points": [
+      "KT",
+      "토큰팩토리",
+      "AI 비용 절감"
+     ]
     },
     {
      "id": "36016fcad151d79d",
@@ -2665,7 +2718,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "배경훈이 ‘모두의AI’와 ‘피클’의 연동 검토 및 양자내성암호 조기 도입을 언급했다.",
+     "ko_points": [
+      "모두의AI·피클",
+      "연동 검토",
+      "양자내성암호"
+     ]
     },
     {
      "id": "0e49d1d298e4fb99",
@@ -2681,7 +2740,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 ‘토큰팩토리’로 기업의 AI 운영비 절감을 지원하고 AX 전환 전략을 제시했다.",
+     "ko_points": [
+      "KT",
+      "토큰팩토리",
+      "AX 전환"
+     ]
     },
     {
      "id": "88ebfd18d1792a6b",
@@ -2697,7 +2762,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "클라비와 호두랩스가 공공·교육기관의 AI 전화상담 시장 공략을 위해 협력한다.",
+     "ko_points": [
+      "클라비·호두랩스",
+      "공공·교육기관",
+      "AI 전화상담"
+     ]
     },
     {
      "id": "6797e3a87e0472f7",
@@ -2713,7 +2784,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 기업의 AI 운영비 절감 전략을 제안하고 ‘토큰팩토리’를 통한 AX 지원 방안을 제시했다.",
+     "ko_points": [
+      "KT",
+      "토큰팩토리",
+      "AI 운영비 절감"
+     ]
     },
     {
      "id": "9f7cbce21d38714b",
@@ -2729,7 +2806,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 기업 대상 세미나를 열어 AI 비용 절감 방안을 제시했다.",
+     "ko_points": [
+      "KT",
+      "기업 대상 세미나",
+      "AI 비용 절감"
+     ]
     },
     {
      "id": "8ae7904fa99ac8f8",
@@ -2745,7 +2828,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 기업 고객 대상 ‘AX 인사이트’를 열고 AI 운영 효율화와 비용 최적화 전략을 제시했다.",
+     "ko_points": [
+      "KT",
+      "AX 인사이트",
+      "AI 비용 최적화"
+     ]
     },
     {
      "id": "ab6b12db9d3779f1",
@@ -2761,7 +2850,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 ‘AX 인사이트’ 세미나에서 기업의 AI 비용 절감 전략을 공유했다.",
+     "ko_points": [
+      "KT",
+      "AX 인사이트",
+      "AI 비용 절감"
+     ]
     },
     {
      "id": "363015cd5208b1d4",
@@ -2777,7 +2872,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "KT가 ‘AX 인사이트’ 세미나에서 기업의 AI 비용 최적화 전략을 제시했다.",
+     "ko_points": [
+      "KT",
+      "AX 인사이트",
+      "AI 비용 최적화"
+     ]
     },
     {
      "id": "2fe4485d43aa10a8",
@@ -2793,7 +2894,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "챗GPT를 넘어 ‘AI 가상회사’로 나아가는 4단계 진화 로드맵을 전망하는 글이다.",
+     "ko_points": [
+      "챗GPT",
+      "AI 가상회사",
+      "4단계 진화 로드맵"
+     ],
+     "ko_big": {
+      "value": "4단계",
+      "label": "진화 로드맵"
+     }
     },
     {
      "id": "817c540011c6d949",
@@ -2809,7 +2920,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "클라비와 호두랩스가 공공·교육기관의 전화 민원에 AI 도입을 추진한다.",
+     "ko_points": [
+      "클라비·호두랩스",
+      "공공·교육기관",
+      "전화 민원 AI"
+     ]
     },
     {
      "id": "f8778c4b90a57c9a",
@@ -2849,7 +2966,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-16",
-     "new": true
+     "new": true,
+     "ko_summary": "피클·뮤즈가 돌풍을 일으키는 가운데 배경훈은 ‘모두의 AI’가 안전하며 통제 가능 여부가 중요하다고 말했다.",
+     "ko_points": [
+      "피클·뮤즈",
+      "모두의 AI",
+      "통제 가능 여부"
+     ]
     }
    ]
   }

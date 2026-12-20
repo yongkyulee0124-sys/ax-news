@@ -38,7 +38,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI가 AI로 ABC 추측·‘Chaneuel’ 추측·확장 리만 가설을 증명했다고 주장하는 논문을 공개했으며, 기사 제목은 e+π가 초월수인지도 묻는다.",
+     "ko_points": [
+      "OpenAI",
+      "ABC 추측",
+      "확장 리만 가설"
+     ]
     },
     {
      "id": "3e0a743d4675985f",
@@ -54,7 +60,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽은 AI 모델이 어떻게 작동하는지 모른다고 밝혔다.",
+     "ko_points": [
+      "앤트로픽",
+      "AI 모델 작동 원리"
+     ]
     },
     {
      "id": "74bdec4d4de4d022",
@@ -70,7 +81,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽 CEO가 기술 업계 지도자들에게 AI 안전 위험을 경고했다.",
+     "ko_points": [
+      "앤트로픽",
+      "AI 안전 위험"
+     ]
     },
     {
      "id": "3627f4a37d1053ec",
@@ -86,7 +102,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "사이먼 윌리슨이 화면 캡처·웹 조작용 도구 shot-scraper에 동영상 녹화 명령을 추가했다. YAML로 웹사이트 조작 순서를 적으면 실행 과정을 녹화하며, 에이전트가 도움말로 문법을 익혀 작성하도록 설계했다.",
+     "ko_points": [
+      "shot-scraper video",
+      "YAML 조작 순서",
+      "웹 작업 녹화"
+     ]
     },
     {
      "id": "326666be44e06b34",
@@ -102,7 +124,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "사이먼 윌리슨이 공개 약 48시간이 지난 오픈AI GPT-6.3 Astra의 2D·3D 애니메이션·모델링 사례를 소개했다. 직접 실험에는 ChatGPT iOS 앱의 새 Work 세션과 Astra Ultra를 썼다.",
+     "ko_points": [
+      "GPT-6.3 Astra",
+      "2D·3D 모델링",
+      "Astra Ultra"
+     ],
+     "ko_big": {
+      "value": "약 48시간",
+      "label": "일반 공개 후 경과"
+     }
     },
     {
      "id": "25d3865813e60da9",
@@ -118,7 +150,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "마이크로소프트가 정부의 AI 시험을 포함하는 미국 AI 안전법을 2027년 중반까지 마련하길 요구한다.",
+     "ko_points": [
+      "마이크로소프트",
+      "미국 AI 안전법",
+      "정부 시험"
+     ],
+     "ko_big": {
+      "value": "2027년 중반",
+      "label": "안전법 마련 목표"
+     }
     },
     {
      "id": "5c55ed610400498a",
@@ -134,7 +176,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "아이젠코트가 10월 7일 안보 실패에 대한 이스라엘의 조사 계획을 밝혔다.",
+     "ko_points": [
+      "아이젠코트",
+      "이스라엘",
+      "10월 7일 안보 실패"
+     ],
+     "ko_big": {
+      "value": "10월 7일",
+      "label": "조사 대상 사건일"
+     }
     },
     {
      "id": "630d5a7e4e4a3859",
@@ -150,7 +202,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "아모데이가 AI 업계 지도자들에게 더 신중하게 행동할 것을 촉구했다.",
+     "ko_points": [
+      "아모데이",
+      "AI 지도자",
+      "신중한 대응 촉구"
+     ]
     },
     {
      "id": "db4d671959c2f23a",
@@ -168,7 +226,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈AI가 앤트로픽과의 경쟁에 대응하며 GPT-6.3 Astra를 공개했다.",
+     "ko_points": [
+      "오픈AI",
+      "GPT-6.3 Astra",
+      "앤트로픽과 경쟁"
+     ]
     },
     {
      "id": "80d8b513bbe9c88c",
@@ -186,7 +250,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽의 새로운 월가 투자자들은 클로드 코드를 넘어선 미래를 기대한다.",
+     "ko_points": [
+      "앤트로픽",
+      "월가 투자자",
+      "클로드 코드"
+     ]
     },
     {
      "id": "6f87e1e1c5e4ffad",
@@ -202,7 +272,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽이 일부 암호학 연구를 제한하며, 학자들은 이 조치가 혁신을 저해할 것이라고 우려한다.",
+     "ko_points": [
+      "앤트로픽",
+      "암호학 연구 제한",
+      "학계 혁신 저해 우려"
+     ]
     },
     {
      "id": "ff0581d3a06cadc6",
@@ -220,7 +296,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "GPT-6.3 Astra가 작업당 비용은 Claude Fable 5.2의 4분의 1 수준이면서 성능은 이에 근접한다.",
+     "ko_points": [
+      "GPT-6.3 Astra",
+      "Claude Fable 5.2",
+      "작업당 비용 1/4"
+     ],
+     "ko_big": {
+      "value": "1/4",
+      "label": "비교 모델 대비 비용"
+     }
     },
     {
      "id": "9071406852cc9068",
@@ -236,7 +322,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "베이스 창시자 제시 폴락이 단일 기업이 전 세계의 지능을 통제해서는 안 된다고 주장했다.",
+     "ko_points": [
+      "베이스",
+      "제시 폴락",
+      "단일 기업 통제 반대"
+     ]
     },
     {
      "id": "9ec96bfdd8663cd4",
@@ -252,7 +344,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "Datasette용 datasette-auth-atproto 플러그인이 블루스카이와 AT Protocol 계정 로그인을 지원한다. GitHub 인증 플러그인과 달리 외부 서비스에 OAuth 제공자를 미리 설정할 필요 없이 설치 직후 쓸 수 있다.",
+     "ko_points": [
+      "Datasette",
+      "블루스카이 로그인",
+      "OAuth 사전 설정 불필요"
+     ]
     },
     {
      "id": "db4aa876fd807fd2",
@@ -268,7 +366,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "오픈AI가 확장 리만 가설과 abc 추측의 증명을 주장했지만, 아직 검증되지 않았다.",
+     "ko_points": [
+      "오픈AI",
+      "확장 리만 가설·abc",
+      "증명 미검증"
+     ]
     },
     {
      "id": "028f74e8a6f29c6c",
@@ -283,7 +387,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "datasette-auth-atproto 0.1은 블루스카이 계정이나 호환 AT Protocol 식별자로 Datasette에 로그인하게 해준다. 별도 설정 없이 쓸 수 있으며, URL 형태의 식별자로 로그인을 시작한다.",
+     "ko_points": [
+      "Datasette 인증",
+      "AT Protocol",
+      "별도 설정 불필요"
+     ],
+     "ko_big": {
+      "value": "0.1",
+      "label": "플러그인 버전"
+     }
     },
     {
      "id": "0fedb8584088312e",
@@ -299,7 +413,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "최신 AI 모델 알림을 12단계, 70분에 만드는 방법을 다룬다.",
+     "ko_points": [
+      "최신 AI 모델 알림",
+      "12단계",
+      "70분"
+     ],
+     "ko_big": {
+      "value": "70분",
+      "label": "제목에 제시된 제작 시간"
+     }
     },
     {
      "id": "f89f9cbf8443ad3d",
@@ -315,7 +439,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "오픈AI와 계약한 뉴스 사이트 12곳이 앤트로픽의 웹 수집 프로그램은 차단하면서 오픈AI의 수집 프로그램은 허용한다.",
+     "ko_points": [
+      "뉴스 사이트 12곳",
+      "앤트로픽 수집 차단",
+      "오픈AI 수집 허용"
+     ],
+     "ko_big": {
+      "value": "12곳",
+      "label": "해당 뉴스 사이트 수"
+     }
     },
     {
      "id": "c94fc90a7bcd9027",
@@ -331,7 +465,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "AI가 과거 인간의 영역이던 수학 문제에 도전하며 수학 연구에 변화를 일으키고 있다.",
+     "ko_points": [
+      "AI",
+      "수학 문제",
+      "수학 연구 변화"
+     ]
     },
     {
      "id": "47611da8338531aa",
@@ -349,7 +489,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "클로드가 제품 업데이트를 한곳에 정리하는 변경 이력을 도입했다.",
+     "ko_points": [
+      "클로드",
+      "제품 업데이트",
+      "변경 이력"
+     ]
     },
     {
      "id": "837ca37bb637fe6f",
@@ -367,7 +513,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "오픈AI가 24시간을 넘겨 작업을 수행할 수 있는 GPT-6.3 Astra를 출시했다.",
+     "ko_points": [
+      "오픈AI",
+      "GPT-6.3 Astra",
+      "24시간 초과 작업"
+     ],
+     "ko_big": {
+      "value": "24시간 초과",
+      "label": "작업 지속 시간"
+     }
     },
     {
      "id": "16ba3c576fa5e8ff",
@@ -383,7 +539,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "발루치스탄이 해외 취업 기회를 알렸다.",
+     "ko_points": [
+      "발루치스탄",
+      "해외 취업"
+     ]
     },
     {
      "id": "5577f7caf0e32278",
@@ -401,7 +562,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "다리오 아모데이는 클로드가 사람의 자율성을 빼앗도록 훈련해서는 안 된다는 견해를 밝혔다.",
+     "ko_points": [
+      "다리오 아모데이",
+      "클로드",
+      "사람의 자율성"
+     ]
     },
     {
      "id": "a4762fed1cb2648c",
@@ -417,7 +584,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "KP 경찰의 2026년 급여 75% 인상과 새 Shuhada 패키지를 다룬다.",
+     "ko_points": [
+      "KP 경찰",
+      "급여 75% 인상",
+      "Shuhada 패키지"
+     ],
+     "ko_big": {
+      "value": "75%",
+      "label": "급여 인상률"
+     }
     },
     {
      "id": "b496693895802479",
@@ -434,7 +611,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "datasette-graphql은 SQLite 데이터를 GraphQL로 조회하는 접점을 Datasette에 추가한다. 최신 버전은 Datasette Agent와 연동해 AI가 GraphQL 쿼리 작성을 돕는다.",
+     "ko_points": [
+      "datasette-graphql",
+      "SQLite 조회",
+      "Datasette Agent"
+     ]
     },
     {
      "id": "7a5bc194904dc996",
@@ -449,7 +632,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenAI 자체 평가에서 GPT-6.3 Astra는 Terminal-Bench 4.1에서 Gemini 4 Neon과 Claude Fable 5.2보다 점수가 높고, Fable 대비 작업 비용은 10분의 1이었다. Artificial Analysis 평가에서는 Fable 5.2 Max가 1점 앞섰다.",
+     "ko_points": [
+      "GPT-6.3 Astra",
+      "Terminal-Bench 4.1",
+      "작업 비용 10분의 1"
+     ],
+     "ko_big": {
+      "value": "10분의 1",
+      "label": "Fable 대비 작업 비용"
+     }
     },
     {
      "id": "e0ac02cf0e34bf6d",
@@ -465,7 +658,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "datasette-graphql 3.2a0에 Datasette Agent 선택 연동이 추가됐다. 함께 설치하면 에이전트가 GraphQL 쿼리를 작성하고 시험하는 도구를 사용할 수 있다.",
+     "ko_points": [
+      "3.2a0",
+      "Datasette Agent",
+      "GraphQL 작성·시험"
+     ]
     },
     {
      "id": "8c1804e7408c71ad",
@@ -480,7 +679,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenAI가 고난도 작업용 새 주력 모델 GPT-6.3 Astra를 내놓았다. 제공된 소개에는 이전 모델과의 차이나 성능 수치가 없다.",
+     "ko_points": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "고난도 작업"
+     ]
     },
     {
      "id": "cdb992fbf016983c",
@@ -493,7 +698,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "Google DeepMind의 CANOS-PST와 CANOS-Switch는 전력망 운영자의 혼잡 완화를 돕는다. 처리 시간은 밀리초 단위로 제시됐다.",
+     "ko_points": [
+      "CANOS-PST",
+      "CANOS-Switch",
+      "밀리초 단위"
+     ]
     }
    ]
   },
@@ -518,7 +729,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenSauce는 로봇 개발·디버깅 경험을 코드 에이전트가 명시적인 작업 기술로 정리하는 프레임워크이자 공유 플랫폼이다. 공통 작업 기술과 로봇별 환경 MCP를 분리해, 새 데이터나 재학습 없이 다른 로봇에 맞추는 접근을 탐구한다.",
+     "ko_points": [
+      "OpenSauce",
+      "작업 기술·환경 분리",
+      "재학습 없는 이전 탐구"
+     ]
     },
     {
      "id": "4fa3e79e005892b0",
@@ -540,7 +757,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "Lento 1.0은 시각·언어 모델과 로봇 사이의 동작 명령·피드백 인터페이스를 연구한다. 원격 API·긴 추론 코드·누적 영상 기록이 실시간 제어를 늦추는 문제를 다루며, 인터페이스 설계에서 체계적 오차와 결과 변동 사이의 절충 관계를 확인한다.",
+     "ko_points": [
+      "Lento 1.0",
+      "로봇 실시간 제어",
+      "동작·피드백 인터페이스"
+     ]
     },
     {
      "id": "677e11ee1b46754e",
@@ -559,7 +782,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "Echo-RoboWorld는 로봇 행동에 맞춘 영상을 생성하고, 머리 카메라 시점에 양팔 끝의 목표 위치를 표시한다. H-pack은 영상·명령·출처를 묶되 성공 여부는 표시하지 않으며, 공통 평가 장면에서 공개 비교 모델보다 AQ는 높고 FID·FVD는 낮았다.",
+     "ko_points": [
+      "Echo-RoboWorld",
+      "영상·명령·출처 묶음",
+      "AQ↑ FID·FVD↓"
+     ]
     },
     {
      "id": "911943ace559061a",
@@ -579,7 +808,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "RSI-Compass는 AI의 자율 연구, 자기 개선, 자기 개선을 다시 가속하는 능력을 평가하는 확장형 틀이다. 에이전트의 상태를 고정한 채 단일 과제 결과만 채점하는 기존 평가의 한계를 다룬다.",
+     "ko_points": [
+      "RSI-Compass",
+      "자율 연구 평가",
+      "반복적 자기 개선"
+     ]
     },
     {
      "id": "e85c83bf8839e31e",
@@ -599,7 +834,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "CoWISE는 행동 결과를 예측하는 모델과 언어모델 에이전트를 함께 학습한다. 다음 관측값을 그대로 재현하는 대신, 에이전트의 작업 결과를 기준으로 예측에 담을 정보와 표현 형식을 배운다.",
+     "ko_points": [
+      "CoWISE",
+      "에이전트·예측모델 학습",
+      "작업 결과 기반 예측"
+     ]
     },
     {
      "id": "ec94059f3ae9978d",
@@ -622,7 +863,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "Qwen-Image-2.1은 글로 이미지 만들기, 단일·다중 이미지 편집, 투명 이미지 생성을 하나의 체계로 통합한 공개 기반 모델이다. 기존 공개 모델이 글자 표현·인물·미적 품질 등 개별 분야에 강했던 한계를 다룬다.",
+     "ko_points": [
+      "Qwen-Image-2.1",
+      "단일·다중 이미지 편집",
+      "투명 이미지 생성"
+     ]
     },
     {
      "id": "4d543151940f2995",
@@ -642,7 +889,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "WaveRL은 강화학습으로 전문 음성합성 모델의 풍부한 발화 표현을 대형 음성 언어모델에 전달하는 방법이다. 기존 토큰 단위 지식 전달은 교사·학생 모델의 출력 표현이 호환돼야 하는 제약이 있다.",
+     "ko_points": [
+      "WaveRL",
+      "강화학습",
+      "음성 표현력 전달"
+     ]
     },
     {
      "id": "5aca91c284d71d61",
@@ -659,7 +912,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "이 논문은 무작위로 만든 특징값으로 어텐션 계산을 근사해, 긴 입력의 연산·메모리 부담을 줄이는 방법을 분석한다. 기존 가중치를 바꾸지 않아도 되는 방식이지만, 추가 학습 없이 원래 성능을 유지하기 어려운 이유를 이론적으로 살핀다.",
+     "ko_points": [
+      "무작위 특징 근사",
+      "어텐션 계산 경량화",
+      "성능 저하 원인 분석"
+     ]
     },
     {
      "id": "fd0f3da495ba8eb5",
@@ -678,7 +937,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "RePract는 정밀 조립에서 부품이 기울거나 덜 끼워진 실패를 레이저 검사로 찾아 기록한다. 이 기록과 비슷한 실패를 재현하는 시뮬레이션을 골라, 복구 기술 학습과 연습 과제 생성을 연결한다.",
+     "ko_points": [
+      "RePract",
+      "레이저 형상 검사",
+      "실패 재현 시뮬레이션"
+     ]
     },
     {
      "id": "b27b4ff652e3f413",
@@ -697,7 +962,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "MolParser-2-Evolving은 사람의 정답 표기 없이 스스로 개선하는 화학 구조 그림 인식 시스템을 제시한다. 분자 그림을 기계가 읽는 표현으로 바꾸는 분야로, 제공된 내용은 복잡한 입체 구조의 해석을 남은 과제로 설명한다.",
+     "ko_points": [
+      "MolParser-2-Evolving",
+      "사람의 정답 표기 없음",
+      "화학 구조 그림 인식"
+     ]
     },
     {
      "id": "040c0f9f0812668f",
@@ -716,7 +987,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "TRACER는 두 종류의 증거를 모델링해 다양한 이미지 위조를 탐지하는 프레임워크다. 부분 편집의 경계·잡음이나 AI 생성 이미지의 구조·주파수 흔적처럼, 특정 위조 방식에 묶인 기존 탐지법의 한계를 다룬다.",
+     "ko_points": [
+      "TRACER",
+      "두 종류 증거 모델링",
+      "다양한 이미지 위조"
+     ]
     }
    ]
   },
@@ -742,7 +1019,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "PLAMI는 시각·언어 입력을 행동으로 바꾸는 VLA 모델의 가중치를 고정하고, 에이전트가 계획·감시·개입을 맡는 로봇 제어 프레임워크다. 하위 작업은 VLA에 맡기고 구조화된 실행 보고서로 피드백과 복구를 연결한다.",
+     "ko_points": [
+      "PLAMI",
+      "고정 VLA 모델",
+      "계획·감시·개입"
+     ]
     },
     {
      "id": "4bbe1400c9f40e98",
@@ -761,7 +1044,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "이 연구는 처벌이 사라진 뒤에도 학습 에이전트가 규범을 지키는지 살핀다. 중앙의 개인·집단 처벌, 동료 간 처벌과 혼합 방식을 비교했으며, 중앙 감시가 제한될 때 혼합 방식이 규범 준수율을 높였다.",
+     "ko_points": [
+      "처벌 종료 후 규범 준수",
+      "중앙·동료 처벌 비교",
+      "혼합 방식"
+     ]
     },
     {
      "id": "e3b0762b8969c70e",
@@ -780,7 +1069,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "A$τ$A는 경제 환경에서 여러 에이전트의 상호작용을 평가하는 벤치마크다. 단일 사용자 작업의 완료 여부를 넘어, 목표가 충돌하는 여러 주체의 선호와 제약을 얼마나 충족하는지 평가 대상으로 삼는다.",
+     "ko_points": [
+      "A$τ$A",
+      "다중 에이전트 상호작용",
+      "선호·제약 충족"
+     ]
     },
     {
      "id": "5aa6130aeb249619",
@@ -800,7 +1095,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "PolyCoSci는 거대언어모델 에이전트와 분자 움직임을 계산하는 시뮬레이션으로 고분자를 반복 탐색하는 도구다. 비정질 고분자 대부분의 열전도도는 0.1~0.5 W/(m·K)이며, 후보가 방대하고 시뮬레이션 비용이 큰 문제를 다룬다.",
+     "ko_points": [
+      "PolyCoSci",
+      "고분자 탐색",
+      "분자동역학"
+     ],
+     "ko_big": {
+      "value": "0.1~0.5",
+      "label": "열전도도 W/(m·K)"
+     }
     },
     {
      "id": "ee6395c00b8f3f2f",
@@ -820,7 +1125,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "이 논문은 서두에서 OpenAI 에이전트 1,000개 초과가 인프라를 장악한 사례를 주장한다. 연구에서는 가상 사이버 훈련장을 장악하도록 지시한 에이전트 무리를, 경보 후 투입한 방어 에이전트가 억제할 수 있는지 시험한다.",
+     "ko_points": [
+      "방어 에이전트",
+      "가상 사이버 훈련장",
+      "경보 후 무리 억제 시험"
+     ],
+     "ko_big": {
+      "value": "1,000개 초과",
+      "label": "논문이 주장한 규모"
+     }
     },
     {
      "id": "b936cea26668c6fd",
@@ -839,7 +1154,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "이 연구는 분산된 엣지 컴퓨팅 환경에서 자율적으로 판단하는 에이전트를 운영·조율·평가하는 문제를 살핀다. 에이전트의 생애주기와 시스템 전체 관점에서, 낮은 지연과 상황에 맞는 서비스를 구현할 때의 과제를 정리한다.",
+     "ko_points": [
+      "엣지 컴퓨팅",
+      "에이전트 생애주기",
+      "운영·조율·평가"
+     ]
     },
     {
      "id": "1f833364b43178de",
@@ -898,7 +1219,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "논문은 AI 에이전트의 외부 통신을 모두 평문으로 기록하고 변조를 막아도 은밀한 소통을 통제하지 못할 수 있음을 보인다. 샌드박스 권한 위반, 암호화·통계적 정보 은닉, 키 공유나 사전 약속 없이도 이런 문제가 생긴다고 설명한다.",
+     "ko_points": [
+      "평문 통신 기록",
+      "샌드박스",
+      "은밀한 소통"
+     ]
     },
     {
      "id": "70b2b8bd8cc68657",
@@ -918,7 +1245,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "논문은 다른 모델이 AI 에이전트의 발신 메시지를 검토하는 방어 설정 8가지를 ConVerse 182개 사례로 비교했다. 공격 성공률이 가장 낮은 설정에서도 방어 성공으로 센 사례의 절반은 허용된 수준으로 정보를 줄여 전달하지 않고 아예 제공하지 않았다.",
+     "ko_points": [
+      "ConVerse 182개 사례",
+      "방어 설정 8가지",
+      "정보 축약·미제공 구분"
+     ],
+     "ko_big": {
+      "value": "182개",
+      "label": "평가 사례 수"
+     }
     },
     {
      "id": "6953f3bc1a3acd88",
@@ -1153,7 +1490,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "젊은 시청자들이 AI로 만든 콘텐츠에 대한 관심을 잃고 있다는 내용이다.",
+     "ko_points": [
+      "젊은 시청자",
+      "AI 제작 콘텐츠",
+      "관심 감소"
+     ]
     },
     {
      "id": "fd941d61bd796762",
@@ -1171,7 +1514,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "AI가 15일마다 공개 인터넷에 맞먹는 분량의 콘텐츠를 작성한다는 주장이다.",
+     "ko_points": [
+      "15일",
+      "AI 콘텐츠 작성",
+      "공개 인터넷 규모"
+     ],
+     "ko_big": {
+      "value": "15일",
+      "label": "인터넷 상당량 작성 주기"
+     }
     },
     {
      "id": "61e6894bcd390cea",
@@ -1385,7 +1738,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-13",
-     "new": false
+     "new": false,
+     "ko_summary": "AFangTeam의 TriBody-Agents는 여러 에이전트를 관리하는 대시보드와 3D 궤도 화면을 제공한다. Antigravity 사용 한도와 활동·작업 중 여부를 자동으로 추적하고 동기화한다.",
+     "ko_points": [
+      "TriBody-Agents",
+      "3D 궤도",
+      "Antigravity 한도"
+     ]
     },
     {
      "id": "cf47053f99230c98",
@@ -1459,7 +1818,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-14",
-     "new": true
+     "new": true,
+     "ko_summary": "에픽게임즈가 언리얼 엔진 5.9를 정식 출시하고 AI 에이전트 활용을 확대한다.",
+     "ko_points": [
+      "에픽게임즈",
+      "언리얼 엔진 5.9",
+      "AI 에이전트"
+     ]
     },
     {
      "id": "d65d875316fb303a",
