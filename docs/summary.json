@@ -1,90 +1,95 @@
 {
- "generated_at": "2026-12-20T11:09+09:00",
+ "generated_at": "2026-12-21T08:33+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 44
+    "new": 64
    },
-   "digest": "• Anthropic의 Claude 안전 조치 확대와 차기 Opus의 사전학습 연구 요청 차단 방침 속에, Claude 이용·API 결제 중단과 연구 개방성 유지 주장이 나왔다.\n• OpenAI는 GPT-6.3 Astra의 코딩·프런트엔드 디자인·음성·영상 이해 기능을 시연한다. Codex의 새 Persistent 모드는 대규모 프로젝트 수행을 돕는다.\n• 검색에서 AI 에이전트로의 전환이 플랫폼 시장 지배력에 미치는 영향을 다룬다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "Lukas Schwab argues Claude API users overpay versus OpenAI on cost per task",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3pRQjBCTExHZlpCSXBiTG1iZDZSdmJYeFNQM21qd2g4SE44SlFvaEtYbUZiclZJck54dnVSd1BHRzJJem1sSzd6c0lNWTlyaEJFZlBiRzJSSFRtTEdMR1RGX1RDbzRMNjRhcWFQbm11ek1xS3RIdnhOa0NMNDAxdzQ4dElQeDBSUVhiVG5DVGg2REUzZnBrNW51S0ZzU2hyNkM5NWszaw?oc=5",
-     "source": "news.lavx.hu",
+     "title": "40C3 행사 일정표",
+     "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
      "tags": [
-      "LLM"
+      "에이전트",
+      "LLM",
+      "제조·산업",
+      "오픈모델"
      ],
-     "ko_summary": "루카스 슈바브는 작업당 비용을 기준으로 클로드 API 사용자가 오픈AI 사용자보다 더 많은 비용을 낸다고 주장한다."
+     "ko_summary": null
     },
     {
-     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-     "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+     "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
+     "link": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "JLSteenwyk/iris",
+     "link": "https://github.com/JLSteenwyk/iris",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "The Web Component (Datasette Advent Day 20)",
+     "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
      "source": "Simon Willison",
      "tags": [
-      "LLM",
+      "문서·업무자동화",
       "멀티모달"
      ],
-     "ko_summary": "datasette.io와 어드벤트 달력은 데이터 탐색 도구인 데이터세트 위에서 운영된다. 영상 녹취 페이지를 만드는 데는 맥위스퍼와 클로드 코드를 사용한다."
+     "ko_summary": null
     },
     {
-     "title": "Don't pay Claude API rates",
-     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-     "source": "Hacker News",
+     "title": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D]",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVmh0dlE0NGMwQnhlYUZXejBtTzczMWpJWGpmeE1LSTFldW9YQW9FSml2bjAtcTJYMW1SdzBtQWRIcEJaby1ZSVFBVXBwc3FST0dJRFFB?oc=5",
+     "source": "중앙일보",
      "tags": [
-      "LLM"
+      "제조·산업"
      ],
-     "ko_summary": "Claude API 요금을 내지 말자는 주장이다."
+     "ko_summary": null
     },
     {
-     "title": "Cancel Claude and Keep AI Research Open",
-     "link": "https://dumpclaude.com/",
-     "source": "Hacker News",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "Claude 이용을 중단하고 AI 연구의 개방성을 유지하자는 주장이다."
-    },
-    {
-     "title": "Anthropic Restricts Claude for Training Other Models",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUg5T0FaZDVpY0p4QVQyTDlsenEtZFNGX1hSRHlzdVBYRmRrWWFjSHh6VEJRek1zNl9JdVRpTWVsZ0haeVItQzQwX2NFU0lneG4zbzlVVzF1Q25NM25jdG1pVF9XdXVDcmlUVnU3RXVYNkdQR1ROZ2E3cnRENHR6WG1hOThpVUllbGtmUXlLMEtKdmZseG1UTUtScEhXZw?oc=5",
-     "source": "Brief IA",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "앤트로픽이 다른 모델을 학습시키는 용도로 클로드를 사용하는 것을 제한한다."
-    },
-    {
-     "title": "It's Time to Declaude",
-     "link": "https://twitter.com/ylecun/status/2134295429923676256",
-     "source": "Hacker News",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "Claude에서 벗어나야 할 때라는 주장이다."
-    },
-    {
-     "title": "GPT-6.3 Astra for Developers",
-     "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-     "source": "OpenAI",
-     "tags": [
-      "LLM",
-      "멀티모달"
-     ],
-     "ko_summary": "OpenAI의 개발자 경험 책임자 로맹 위에가 GPT-6.3 Astra의 코딩·프런트엔드 디자인 기능과 음성·영상 이해를 시연한다. Codex의 새 Persistent 모드는 3D 모델링 같은 큰 프로젝트 수행을 돕는다."
-    },
-    {
-     "title": "[4th리포트] 검색에서 AI 에이전트로…플랫폼 시장의 지배력은 어떻게 바뀌나",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95dHFuVHB1SHNDdkNxVjR1RE16anB0RFFOTGFtY1BidlZTUlVGdl9QRExCdzd1dGV6ekdCUTR2b2xMZVRLRW83MlRuYXI5Ymk5bDZqd3RTeE5VNFlBdng3OEtxWUg?oc=5",
-     "source": "포쓰저널",
+     "title": "[2026결산①/AI] 버블론 확산...'에이전트 퍼스트' 열기",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RRjhjbS1qTWxfTWNkQmo0d2I4MVBBQ3FEbFNHenBZcjJ2ZzJKVEFlbkFTTVFMV1BOc1gtcUVhQzRpMlA3NFdIUWRNMzg2aFgwLXFLM21EeXhmMnBzVHBGOWJUTnB1UzNXSVlyeEIxeF81ZlU?oc=5",
+     "source": "디지털투데이",
      "tags": [
       "에이전트"
      ],
-     "ko_summary": "검색에서 AI 에이전트로의 전환이 플랫폼 시장 지배력을 어떻게 바꾸는지 다룬다."
+     "ko_summary": null
+    },
+    {
+     "title": "[열린송현] AI 에이전트 시대의 기업 경쟁력",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrNkZxSlBtbXIwSGE3cEpmbzJsWkxMYlF2X095ckloX0twOXU2S0doMTA2dWk5Z3NkZDd4SDQ0YzVOM1hoakVfQkhqb2EtNkxTemfSAVNBVV95cUxOWUVOZ1Z0MFQ5Snd6YWJsR0hwT2tZUHB4UmtqLUo3c082U24xd3h5NGdMQU1tZWJjQXg5WGEzNTVWZFpFWTJTUk5RdDZIU3NkS0xETQ?oc=5",
+     "source": "서울경제",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "source": "Hacker News",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
     }
    ],
    "errors": 1
@@ -92,14 +97,25 @@
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "url": "semi/",
    "counts": {
-    "total": 106,
-    "new": 23
+    "total": 90,
+    "new": 38
    },
    "digest": null,
-   "highlights": [],
+   "highlights": [
+    {
+     "title": "Onto Innovation's Analyst Day Highlights Broader Process Control Growth Opportunity, Oppenheimer Says",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOS1EbVh0ei1WMUJPemFZaWwtMFZrNUdWbWQzeUdRU1dCcm1zTnUyTE05ZGFqdW5VRVVYUUprbHMyT0ZlczQyM1Y0VGd0cGEzSHNnLTNsbUxvV0w0cG5Da0gyUWtRLUM4NVhodjlVUWR4TDJXN1kxNG1iSDNlX29Ta1hyR19idEdEM3MtZ051UzhKWDF0VXBfaENuVDIwSzN1TS1lNy1GcWRYYUVnZW1VZERwUUxIUQ?oc=5",
+     "source": "Moomoo",
+     "tags": [
+      "계측·검사장비",
+      "장비사"
+     ],
+     "ko_summary": null
+    }
+   ],
    "errors": 0
   }
  ]
