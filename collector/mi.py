@@ -48,6 +48,11 @@ def picks(week: dict, news: int = 6, papers: int = 4) -> tuple[list[dict], list[
                 seen.add(it["id"])
                 items.append(it)
     items.sort(key=lambda i: (len(set(i.get("tags") or []) & TAGS), i.get("published") or ""), reverse=True)
-    ns = [i for i in items if i.get("kind") in ("news", "discussion", "video")][:news]
+    from .cards import _same
+    ns = []
+    for i in items:  # 같은 사건은 한 번만
+        if i.get("kind") in ("news", "discussion", "video") and not any(_same(i["title"], o["title"]) for o in ns):
+            ns.append(i)
+    ns = ns[:news]
     ps = [i for i in items if i.get("kind") in ("paper", "patent")][:papers]
     return ns, ps
