@@ -41,7 +41,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈소스 커뮤니티가 앤트로픽에 반발하며 만든 ‘MIT + No Claude’ 라이선스를 800개 넘는 저장소가 채택했다.",
+     "ko_points": [
+      "MIT + No Claude",
+      "800개 초과 저장소",
+      "앤트로픽"
+     ],
+     "ko_big": {
+      "value": "800개 초과",
+      "label": "라이선스 채택 저장소"
+     }
     },
     {
      "id": "0bc10fd762a06ed5",
@@ -256,7 +266,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽이 AI 모델 개발에 Claude를 사용하는 데 새로운 제한을 뒀다.",
+     "ko_points": [
+      "앤트로픽",
+      "Claude",
+      "AI 모델 개발 제한"
+     ]
     },
     {
      "id": "c6e4b3a123ff70a8",
@@ -342,7 +358,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "미국이 중국의 기술 추격을 막기 위해 AI 알고리즘을 제한한다.",
+     "ko_points": [
+      "미국",
+      "중국",
+      "AI 알고리즘 제한"
+     ]
     },
     {
      "id": "12f0e8e7e5d441a5",
@@ -388,7 +410,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "퀄컴의 스냅드래곤 8 엘리트 Gen 6 칩이 2027년 플래그십 제품 가격을 높일 가능성이 제기됐다.",
+     "ko_points": [
+      "퀄컴",
+      "스냅드래곤 8 엘리트 Gen 6",
+      "2027년 가격 상승 가능성"
+     ],
+     "ko_big": {
+      "value": "2027년",
+      "label": "가격 상승 가능 시점"
+     }
     },
     {
      "id": "83bc90e1895ab5a5",
@@ -2070,7 +2102,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "코딩 에이전트를 함께 쓰는 5가지 패턴을 작업 분리와 자동 검증 가능성에 따라 소개한다. Google·MIT 연구에서 독립 금융 과제 점수는 단일 에이전트보다 최대 80.8% 높았지만, 앞 단계에 의존하는 계획 과제는 39~70% 낮았다.",
+     "ko_points": [
+      "오케스트레이션 5가지",
+      "독립 과제 최대 +80.8%",
+      "계획 과제 -39~70%"
+     ],
+     "ko_big": {
+      "value": "80.8%",
+      "label": "독립 과제 최대 점수 향상"
+     }
     },
     {
      "id": "73d03bcd2a3d7a30",
@@ -2085,7 +2127,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "Will Larson은 AI로 개발 도구가 바뀌어도 20년간 익힌 문제 해결 방식은 유효하다고 설명한다. 리더 역할을 유지하면서 2026년 10월 한 주에 프로덕션 반영 PR 100건을 넘겼고, 직접 작업하며 자동화를 개선하던 방식을 AI 에이전트에 적용했다.",
+     "ko_points": [
+      "Will Larson",
+      "한 주 PR 100건 초과",
+      "AI 에이전트 자동화"
+     ],
+     "ko_big": {
+      "value": "100건 초과",
+      "label": "한 주 프로덕션 반영 PR"
+     }
     },
     {
      "id": "50f7e1f5f4f994f5",
@@ -2101,7 +2153,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈소스 검색 엔진 Luxir는 한 번의 요청으로 검색 결과, 분류별 문서 수, 평균 가격 같은 분석값을 함께 돌려준다. 키워드·벡터 검색 순위를 결합하며, 단일 프로세스가 머신의 모든 코어를 활용한다.",
+     "ko_points": [
+      "Luxir",
+      "키워드·벡터 검색",
+      "검색·분류별 집계·분석"
+     ],
+     "ko_big": {
+      "value": "1회",
+      "label": "검색·분석 통합 요청"
+     }
     },
     {
      "id": "ef6dcc3c9de1346a",
@@ -2117,7 +2179,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "IBM Granite Docling V2 2B는 매개변수 22억 개로 문서 이미지의 내용과 구조를 함께 추출한다. 글을 읽는 순서와 표의 병합 셀을 보존하고, 수식은 LaTeX로 바꾸며 각 요소의 위치와 내용을 DocLang으로 표현한다.",
+     "ko_points": [
+      "매개변수 22억 개",
+      "DocLang",
+      "병합 셀·LaTeX"
+     ],
+     "ko_big": {
+      "value": "22억 개",
+      "label": "모델 매개변수 수"
+     }
     },
     {
      "id": "93cf4478fe261413",
@@ -2134,7 +2206,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "Google의 오픈소스 도구 SpannerCG는 코드 구조와 의존성을 그래프로 저장해 에이전트의 반복 파일 탐색을 줄인다. 대규모 오픈소스 저장소를 대상으로 한 내부 A/B 테스트에서 기존 파일 검색보다 토큰은 최대 50%, 도구 호출은 최대 65% 줄었다.",
+     "ko_points": [
+      "Google SpannerCG",
+      "토큰 최대 50% 감소",
+      "도구 호출 최대 65% 감소"
+     ],
+     "ko_big": {
+      "value": "50%",
+      "label": "최대 토큰 사용량 감소"
+     }
     }
    ]
   },
@@ -2583,7 +2665,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "에쓰오일이 AI 기반 업무혁신 아이디어를 발굴하는 캠프를 열었다.",
+     "ko_points": [
+      "에쓰오일",
+      "AI 업무혁신",
+      "아이디어 발굴 캠프"
+     ]
     },
     {
      "id": "e656efb17fee8e1f",
@@ -2599,7 +2687,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "에쓰오일이 AI 업무혁신 아이디어를 발굴하며 전사 AI 전환을 가속한다.",
+     "ko_points": [
+      "에쓰오일",
+      "AI 업무혁신",
+      "전사 AX"
+     ]
     },
     {
      "id": "69fea64f324d3f1a",
@@ -2615,7 +2709,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "부산을 거점으로 범용 AI의 한계를 넘기 위한 조선 분야 AI를 공동 개발한다.",
+     "ko_points": [
+      "부산 거점",
+      "조선 AI",
+      "공동 개발"
+     ]
     },
     {
      "id": "c8131326b2f2dac1",
@@ -2631,7 +2731,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "에쓰오일이 27개 팀이 참여한 가운데 생산·안전·재무 업무에 AI 도입을 추진한다.",
+     "ko_points": [
+      "에쓰오일",
+      "27개 팀",
+      "생산·안전·재무 AI"
+     ],
+     "ko_big": {
+      "value": "27개 팀",
+      "label": "참여 팀 수"
+     }
     },
     {
      "id": "a5f86c491f7929d3",
@@ -2649,7 +2759,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "코오롱베니트가 스마트홈 플랫폼에 대화형 AI 에이전트를 적용했다.",
+     "ko_points": [
+      "코오롱베니트",
+      "스마트홈",
+      "대화형 AI 에이전트"
+     ]
     },
     {
      "id": "44587e7ba6bb3123",
@@ -2667,7 +2783,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "암스트롱은 코인베이스가 더 이상 단순한 암호화폐 기업이 아니라고 말하며 AI 에이전트에 투자 방향을 뒀다.",
+     "ko_points": [
+      "암스트롱",
+      "코인베이스",
+      "AI 에이전트"
+     ]
     },
     {
      "id": "6f5e69d83ea1c067",
@@ -2683,7 +2805,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "미소정보기술이 에이전틱 AI 기술력을 인정받아 과학기술정보통신부 장관상을 받았다.",
+     "ko_points": [
+      "미소정보기술",
+      "에이전틱 AI",
+      "과기정통부 장관상"
+     ]
     },
     {
      "id": "fb40251d02a314e8",
@@ -2699,7 +2827,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "에쓰오일이 AI 기반 업무혁신을 위한 ‘AX Ideation Camp’를 열었다.",
+     "ko_points": [
+      "에쓰오일",
+      "AX Ideation Camp",
+      "AI 업무혁신"
+     ]
     },
     {
      "id": "a3cc2bc2bc33aff2",
@@ -2715,7 +2849,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
+     "ko_points": [
+      "제논",
+      "NH투자증권",
+      "전사 AI 플랫폼"
+     ],
+     "ko_big": {
+      "value": "약 21억원",
+      "label": "플랫폼 구축 수주 규모"
+     }
     },
     {
      "id": "743e09f1e5ec5c85",
@@ -2731,7 +2875,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "코오롱베니트가 엘리베이터 호출과 소등 같은 요청을 처리하도록 스마트홈에 AI를 접목했다.",
+     "ko_points": [
+      "코오롱베니트",
+      "스마트홈 AI",
+      "엘리베이터 호출·소등"
+     ]
     },
     {
      "id": "26691576150ad8f1",
@@ -2747,7 +2897,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 신뢰성 검증 인재를 키우는 트라이톤에서 6개 팀이 입상했다.",
+     "ko_points": [
+      "AI 신뢰성 검증",
+      "트라이톤",
+      "6개 팀 입상"
+     ],
+     "ko_big": {
+      "value": "6개팀",
+      "label": "입상 팀 수"
+     }
     },
     {
      "id": "e79a9decece18f07",
@@ -2763,7 +2923,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "다쏘시스템과 한화오션이 조선 산업에 특화한 AI 기술의 공동 연구개발을 추진한다.",
+     "ko_points": [
+      "다쏘시스템",
+      "한화오션",
+      "조선 특화 AI"
+     ]
     },
     {
      "id": "83f42601858f64ab",
@@ -2779,7 +2945,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 NH투자증권의 AI 플랫폼을 클라우드로 구축하며, 사업 규모는 21억원이다.",
+     "ko_points": [
+      "제논",
+      "NH투자증권",
+      "클라우드 AI 플랫폼"
+     ],
+     "ko_big": {
+      "value": "21억원",
+      "label": "구축 사업 규모"
+     }
     },
     {
      "id": "f715fb079cb1349b",
@@ -2795,7 +2971,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "아도바와 텐센트 클라우드가 ‘2027 Beyond Your Imagination’ AI 숏폼 콘테스트를 개최한다.",
+     "ko_points": [
+      "아도바",
+      "텐센트 클라우드",
+      "AI 숏폼 콘테스트"
+     ],
+     "ko_big": {
+      "value": "2027",
+      "label": "콘테스트 명칭 속 연도"
+     }
     },
     {
      "id": "14bda424cc2cd289",
@@ -2813,7 +2999,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "피클·닷츠·뮤즈의 ‘고객의 첫 부탁’ 공략과 AI 에이전트의 2027년 승부처를 다룬다.",
+     "ko_points": [
+      "피클·닷츠·뮤즈",
+      "고객의 첫 부탁",
+      "2027년"
+     ],
+     "ko_big": {
+      "value": "2027년",
+      "label": "승부처 논의 시점"
+     }
     },
     {
      "id": "4deca03dc33420ae",
@@ -2829,7 +3025,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "팀스파르타가 개발 조직을 AI 중심으로 재편하고, PE 체제와 시스템형 품질관리로 전환한다.",
+     "ko_points": [
+      "팀스파르타",
+      "PE 체제",
+      "시스템형 품질관리"
+     ]
     },
     {
      "id": "84cbfeb0df0e09d7",
@@ -2845,7 +3047,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "지란지교소프트가 생성형 AI를 통한 정보 유출을 막는 ‘AX필터 2.0’을 조달청에 등록했다.",
+     "ko_points": [
+      "지란지교소프트",
+      "AX필터 2.0",
+      "조달청 등록"
+     ],
+     "ko_big": {
+      "value": "2.0",
+      "label": "AX필터 버전"
+     }
     },
     {
      "id": "06cd5f64675170bb",
@@ -2861,7 +3073,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 공격이 초 단위로 진화한다며 ‘AI SOC’로의 전환을 서둘러야 한다는 주장을 다룬다.",
+     "ko_points": [
+      "AI 공격",
+      "초 단위 진화",
+      "AI SOC"
+     ]
     },
     {
      "id": "684364a0523a6faa",
@@ -2879,7 +3097,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "2026년 반도체·AI 10대 뉴스로 삼성전자·SK하이닉스의 분기 이익 190조와 AI에 따른 반도체 산업 변화를 다룬다.",
+     "ko_points": [
+      "삼성전자",
+      "SK하이닉스",
+      "분기 이익 190조"
+     ],
+     "ko_big": {
+      "value": "190조",
+      "label": "분기 이익"
+     }
     },
     {
      "id": "1278191139a08ec1",
@@ -2895,7 +3123,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "부산진해경자청이 입주기업의 업무현장에 AI 도입을 추진한다.",
+     "ko_points": [
+      "부산진해경자청",
+      "입주기업",
+      "업무현장 AI"
+     ]
     },
     {
      "id": "ae2bf6ee548f1fc5",
@@ -3863,7 +4097,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-19",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenSkydive는 AI 에이전트가 MCP를 통해 백그라운드에서 컴퓨터를 조작하도록 지원한다. macOS에서 사용할 수 있고 Windows 11은 미리보기 단계이며, OpenAI와 무관한 독립 프로젝트다.",
+     "ko_points": [
+      "OpenSkydive",
+      "MCP 컴퓨터 조작",
+      "Windows 11 미리보기"
+     ],
+     "ko_big": {
+      "value": "11",
+      "label": "미리보기 지원 윈도 버전"
+     }
     },
     {
      "id": "dd7fdcd42da7168c",
@@ -3884,7 +4128,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-21",
-     "new": true
+     "new": true,
+     "ko_summary": "Sculta는 Rattle로 만든 오픈소스 3차원 모델링 엔진이다. AI 보조 도구가 MCP로 치수·조건에 따라 부품을 설계하고, 모델 수정과 기계 조립품의 부품 간 충돌 검사를 수행한다.",
+     "ko_points": [
+      "Sculta·Rattle",
+      "MCP 부품 설계",
+      "조립품 간섭 검사"
+     ],
+     "ko_big": {
+      "value": "3차원",
+      "label": "모델링 차원"
+     }
     },
     {
      "id": "f4bee6b49150e34c",
@@ -3904,7 +4158,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-20",
-     "new": false
+     "new": false,
+     "ko_summary": "llm-inference-engineering은 대규모 언어모델의 추론 운영을 기초부터 대규모 환경까지 다루는 자료다. 수학·GPU 원리부터 서빙 엔진, 양자화, 추측 디코딩, CUDA 커널, MoE 클러스터와 단위당 비용을 포괄한다.",
+     "ko_points": [
+      "LLM 추론",
+      "양자화·추측 디코딩",
+      "CUDA·MoE"
+     ]
     }
    ]
   }
