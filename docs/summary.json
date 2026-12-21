@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:29+09:00",
+ "generated_at": "2026-12-21T10:36+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,10 +8,41 @@
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 64
+    "new": 65
    },
    "digest": "• 40C3는 AMD Zen 5 마이크로코드, AI 에이전트 보안, 오픈 칩 제조, FPGA 기반 GPS 신호 처리를 다룬다.\n• 도구 소식은 git-ai-lens의 AI·사람 코드 잔존 비교, Iris의 과학 시각화, datasette-lite의 웹 컴포넌트화다.\n• 2026년 회고는 거품론과 ‘에이전트 우선’ 열기를, 2027년 전망은 반도체·로봇·일하는 AI 등을 다룬다.",
    "highlights": [
+    {
+     "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+     "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+     "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+     "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
     {
      "title": "JLSteenwyk/iris",
      "link": "https://github.com/JLSteenwyk/iris",
@@ -24,8 +55,26 @@
      "ko_summary": "Iris는 Claude Code와 Codex용 과학 시각화 오픈소스 스킬 17개를 제공한다. 데이터 그래프, 과학 도해, 연구 요약 그림과 인포그래픽을 만들고 색상 접근성을 점검한다."
     },
     {
+     "title": "코오롱베니트, 스마트홈 플랫폼에 대화형 AI 에이전트 적용",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91X2VJSzRDYnk2SjJJU3NJNHd1bDNzNU9abFN6U01mbjJyQzN5TzMxM1N2SzRGT09mbGFXWWNTVnlEMmRMMzNyV2k2OGU2RnBaOFZiTzFZSUdXRGpUbW9qOGw1SHpvbFU?oc=5",
+     "source": "아이티비즈",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "암스트롱 \"코인베이스, 더 이상 단순한 암호화폐 기업 아냐\"…AI 에이전트에 베팅",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BaFlNUkd4TF9UN3pmU2dTUkdRcnlYRk9oSTFBMm56TWZwdjlBTGhGVFFhSHZDLWlLam12VFJJVUxwdC1RLUtsY2Rn?oc=5",
+     "source": "코인리더스",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
      "title": "피클·닷츠·뮤즈가 노리는 ‘고객의 첫 부탁’… AI 에이전트, 2027년 승부처는?",
-     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUlZ5cDdUSnBCTEFuTEx4Q2tqQzZJX055RUJBeWJBSzBkZlZuUWNqREhldzR0S2JvclFqbnZoZHdoNnowS21fQlVpSTlRREI5X3llMGNCYWpWYXQ2ZV96V2NLMEtNaHdKVXR4anhQLU1ZWmNjMlNZbkRaSVN4VHp0MFV1M2xkcEhLUDA0cjI1b09qZVJUZ083cjBEODdRQlFqU1V6Mi0ybGQxVm01OHh4dVItVzI2UllxenRxTWFBTkRkTE0zemR6aG9BX0VNMG1UTS1lb0o0bkZYRngtSXZva1lvb1JiblRoT0s3SzRWazFocXllSVV3TU9RR2t1MlJ0djgtUktSRGRhUEduQjExTk1mZXpEQk1HT09wdEk2UTMzZ040bHc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjRoU1lfQzJRZC1MdzR1UmhYQVlfSmFTVE5aamJMaXRXZzBHTUxpNkRMTmh4eWl1TzNvQUVFT0xSLXM3NUlHc1dGSWtJT1M1eWVuazRic1k4RlVfaUhLd29JVkFVR3NFR2VJQ0ttX1dTUV9JV1FBaW9uUVlYTUpDOWxoSkdXMndwX0ZsUS1HRQ?oc=5",
      "source": "테크42",
      "tags": [
       "에이전트"
@@ -35,56 +84,10 @@
     {
      "title": "Open-Source Community Fights Back Against Anthropic: Viral \"MIT + No Claude\" License Adopted by Over 800 Repositories",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSFZHajNoSHZKNGdRLUU3Tk5adDBXRjl2NjJKcjI2amtpaVJVQkdBSWJwSER1V25pUkJpa1kzbUoyMmtEVWp1T3A3T0lwSkdTNjVN?oc=5",
-     "source": "eu.36kr.com",
+     "source": "36Kr",
      "tags": [
       "LLM",
       "오픈모델"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
-     "link": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···AI가 바꾼 반도체 지형",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQm5VLTk1d0U2bFJNVXFzaFlLRHhRZVpkWk12WkRfNkUydXV2eG9jSTFmbnF4bnVCNDBSNHR1OXJpMDAtbzYta09BQnYxVllRclFiZHc0UmZnaGNIZXhsTWZDZU9ZOEtVR2xyLXBn?oc=5",
-     "source": "폴리뉴스 Polinews",
-     "tags": [
-      "제조·산업"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "The Web Component (Datasette Advent Day 20)",
-     "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-     "source": "Simon Willison",
-     "tags": [
-      "문서·업무자동화",
-      "멀티모달"
-     ],
-     "ko_summary": "사이먼 윌리슨이 브라우저에서 Datasette를 실행하는 datasette-lite를 재사용 가능한 웹 컴포넌트로 묶었다. 복잡했던 자체 호스팅을 npm 설치나 CDN 로딩으로 간소화하고 설정 화면을 제공하며, 실행에는 Pyodide와 WebAssembly를 쓴다."
-    },
-    {
-     "title": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D]",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVmh0dlE0NGMwQnhlYUZXejBtTzczMWpJWGpmeE1LSTFldW9YQW9FSml2bjAtcTJYMW1SdzBtQWRIcEJaby1ZSVFBVXBwc3FST0dJRFFB?oc=5",
-     "source": "중앙일보",
-     "tags": [
-      "제조·산업"
-     ],
-     "ko_summary": "반도체·로봇부터 일하는 AI까지, 2027년에 주목할 AI 트렌드 5가지를 다룬다."
-    },
-    {
-     "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
-     "link": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "LLM"
      ],
      "ko_summary": null
     }
@@ -97,15 +100,26 @@
    "date": "2026-12-21",
    "url": "semi/",
    "counts": {
-    "total": 87,
-    "new": 43
+    "total": 88,
+    "new": 52
    },
    "digest": "• 오펜하이머는 온토이노베이션 애널리스트 데이에서 공정 제어 사업의 더 넓은 성장 기회가 제시됐다고 평가했다.",
    "highlights": [
     {
-     "title": "ETRI, 수백억 대 반도체 검사장비 가상 구현…희귀 결함 잡는다",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXVGVOUVFia1NENlRMQ2tuOFVnVjlSOUQxdEsteVNVekVfbHRIM0FKbTVHZ3NFZEZFMVprdVdyTHY4Q01fTG41dVh3V3oyclMtSE9Gc0VpakdzdzF0eGJZUw?oc=5",
-     "source": "뉴스1",
+     "title": "초고가 반도체 검사장비 없이 AI 학습… 국내 연구진, 데이터 확보 장벽 낮춘다.",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQ0FzM2hiMUtKV1ZkNHNyVDhfdldEYTBIbF9wLWs0RnpEWWZLWkNlUUJCSVJTM1RJVXhGRk1aNF9FdzN0QUEzSHI5QjRseVpXVUZpRmJ2ejZXTEFuaXNZUXBiQVVyMVVNSHlj?oc=5",
+     "source": "충청시사신문",
+     "tags": [
+      "결함검사",
+      "계측·검사장비",
+      "AI·ML"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "400억짜리 반도체 검사장비를 컴퓨터 속에… ETRI, 가상 결함검사 기술 개발",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BMVB6N3lsMi12VDdLaWpueHhhdGt1OGdZcjVtLUgtd3NjeUt2TnJIVU5mdnRiX2Y0N29wSWh0NUk3WDJYX1g2SHhjT1RLZzZVT1pMS0ZxemFETHRLcWhHbHp5c1lEcGs0S05J?oc=5",
+     "source": "현대경제",
      "tags": [
       "결함검사",
       "계측·검사장비"
@@ -113,14 +127,14 @@
      "ko_summary": null
     },
     {
-     "title": "Onto Innovation's Analyst Day Highlights Broader Process Control Growth Opportunity, Oppenheimer Says",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOS1EbVh0ei1WMUJPemFZaWwtMFZrNUdWbWQzeUdRU1dCcm1zTnUyTE05ZGFqdW5VRVVYUUprbHMyT0ZlczQyM1Y0VGd0cGEzSHNnLTNsbUxvV0w0cG5Da0gyUWtRLUM4NVhodjlVUWR4TDJXN1kxNG1iSDNlX29Ta1hyR19idEdEM3MtZ051UzhKWDF0VXBfaENuVDIwSzN1TS1lNy1GcWRYYUVnZW1VZERwUUxIUQ?oc=5",
-     "source": "Moomoo",
+     "title": "ETRI \"400억대 반도체 검사장비 가상으로 구현\"",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNUDJHSWxfQ1lIV1VuNUh3WTdvd3dfT1RmeDdqWEdfd0k0WWMwQzdSZXZsWS1GYzVxMUhIRk52Vi1FVWRRTjJfMzZFZw?oc=5",
+     "source": "아이뉴스24",
      "tags": [
-      "계측·검사장비",
-      "장비사"
+      "결함검사",
+      "계측·검사장비"
      ],
-     "ko_summary": "오펜하이머는 온토이노베이션의 애널리스트 데이에서 공정 제어 사업의 더 넓은 성장 기회가 제시됐다고 평가했다."
+     "ko_summary": null
     }
    ],
    "errors": 0
