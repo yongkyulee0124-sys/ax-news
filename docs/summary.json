@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:33+09:00",
+ "generated_at": "2026-12-21T09:29+09:00",
  "apps": [
   {
    "id": "ai",
@@ -13,28 +13,6 @@
    "digest": "• 40C3는 AMD Zen 5 마이크로코드, AI 에이전트 보안, 오픈 칩 제조, FPGA 기반 GPS 신호 처리를 다룬다.\n• 도구 소식은 git-ai-lens의 AI·사람 코드 잔존 비교, Iris의 과학 시각화, datasette-lite의 웹 컴포넌트화다.\n• 2026년 회고는 거품론과 ‘에이전트 우선’ 열기를, 2027년 전망은 반도체·로봇·일하는 AI 등을 다룬다.",
    "highlights": [
     {
-     "title": "40C3 행사 일정표",
-     "link": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "제조·산업",
-      "오픈모델"
-     ],
-     "ko_summary": "40C3는 2026년 12월 27~30일 발표장 5곳에서 프로그램 204개를 진행한다. AMD Zen 5 마이크로코드, AI 에이전트 보안, 오픈 칩 제조, FPGA 기반 GPS 신호 처리 등을 다룬다."
-    },
-    {
-     "title": "Show GN: git-ai-lens - AI가 짠 코드, 2주 뒤에 몇 %나 살아남았을까?",
-     "link": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "git-ai-lens는 Git 기록에서 AI 코딩 에이전트 8개를 감지하고, AI와 사람의 코드가 14일 뒤 얼마나 남는지 비교하는 로컬 분석 도구다. 48시간 내 같은 파일의 반복 수정을 찾으며 외부 패키지와 API 키가 필요 없다."
-    },
-    {
      "title": "JLSteenwyk/iris",
      "link": "https://github.com/JLSteenwyk/iris",
      "source": "GitHub",
@@ -44,6 +22,43 @@
       "오픈모델"
      ],
      "ko_summary": "Iris는 Claude Code와 Codex용 과학 시각화 오픈소스 스킬 17개를 제공한다. 데이터 그래프, 과학 도해, 연구 요약 그림과 인포그래픽을 만들고 색상 접근성을 점검한다."
+    },
+    {
+     "title": "피클·닷츠·뮤즈가 노리는 ‘고객의 첫 부탁’… AI 에이전트, 2027년 승부처는?",
+     "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUlZ5cDdUSnBCTEFuTEx4Q2tqQzZJX055RUJBeWJBSzBkZlZuUWNqREhldzR0S2JvclFqbnZoZHdoNnowS21fQlVpSTlRREI5X3llMGNCYWpWYXQ2ZV96V2NLMEtNaHdKVXR4anhQLU1ZWmNjMlNZbkRaSVN4VHp0MFV1M2xkcEhLUDA0cjI1b09qZVJUZ083cjBEODdRQlFqU1V6Mi0ybGQxVm01OHh4dVItVzI2UllxenRxTWFBTkRkTE0zemR6aG9BX0VNMG1UTS1lb0o0bkZYRngtSXZva1lvb1JiblRoT0s3SzRWazFocXllSVV3TU9RR2t1MlJ0djgtUktSRGRhUEduQjExTk1mZXpEQk1HT09wdEk2UTMzZ040bHc?oc=5",
+     "source": "테크42",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Open-Source Community Fights Back Against Anthropic: Viral \"MIT + No Claude\" License Adopted by Over 800 Repositories",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSFZHajNoSHZKNGdRLUU3Tk5adDBXRjl2NjJKcjI2amtpaVJVQkdBSWJwSER1V25pUkJpa1kzbUoyMmtEVWp1T3A3T0lwSkdTNjVN?oc=5",
+     "source": "eu.36kr.com",
+     "tags": [
+      "LLM",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Show GN: ggrep - Go 1.27 SIMD와 Lazy DFA로 만든 ripgrep 호환 검색 엔진 & regexp 가속 라이브러리",
+     "link": "https://news.hada.io/topic?id=39378&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···AI가 바꾼 반도체 지형",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQm5VLTk1d0U2bFJNVXFzaFlLRHhRZVpkWk12WkRfNkUydXV2eG9jSTFmbnF4bnVCNDBSNHR1OXJpMDAtbzYta09BQnYxVllRclFiZHc0UmZnaGNIZXhsTWZDZU9ZOEtVR2xyLXBn?oc=5",
+     "source": "폴리뉴스 Polinews",
+     "tags": [
+      "제조·산업"
+     ],
+     "ko_summary": null
     },
     {
      "title": "The Web Component (Datasette Advent Day 20)",
@@ -65,34 +80,16 @@
      "ko_summary": "반도체·로봇부터 일하는 AI까지, 2027년에 주목할 AI 트렌드 5가지를 다룬다."
     },
     {
-     "title": "[2026결산①/AI] 버블론 확산...'에이전트 퍼스트' 열기",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RRjhjbS1qTWxfTWNkQmo0d2I4MVBBQ3FEbFNHenBZcjJ2ZzJKVEFlbkFTTVFMV1BOc1gtcUVhQzRpMlA3NFdIUWRNMzg2aFgwLXFLM21EeXhmMnBzVHBGOWJUTnB1UzNXSVlyeEIxeF81ZlU?oc=5",
-     "source": "디지털투데이",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": "2026년 AI 분야를 돌아보며 거품론 확산과 ‘에이전트 우선’ 흐름의 열기를 다룬다."
-    },
-    {
-     "title": "[열린송현] AI 에이전트 시대의 기업 경쟁력",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrNkZxSlBtbXIwSGE3cEpmbzJsWkxMYlF2X095ckloX0twOXU2S0doMTA2dWk5Z3NkZDd4SDQ0YzVOM1hoakVfQkhqb2EtNkxTemfSAVNBVV95cUxOWUVOZ1Z0MFQ5Snd6YWJsR0hwT2tZUHB4UmtqLUo3c082U24xd3h5NGdMQU1tZWJjQXg5WGEzNTVWZFpFWTJTUk5RdDZIU3NkS0xETQ?oc=5",
-     "source": "서울경제",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": "AI 에이전트 시대의 기업 경쟁력을 다룬 글이다."
-    },
-    {
-     "title": "I got a live feed of everyone's Gemini chat titles",
-     "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-     "source": "Hacker News",
+     "title": "모든 사용자의 Gemini 채팅 제목을 실시간 피드로 받아봤다",
+     "link": "https://news.hada.io/topic?id=39375&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
      "tags": [
       "LLM"
      ],
-     "ko_summary": "모든 이용자의 제미나이 대화 제목을 실시간으로 받아봤다고 주장하는 글이다."
+     "ko_summary": null
     }
    ],
-   "errors": 1
+   "errors": 0
   },
   {
    "id": "semi",
@@ -100,11 +97,21 @@
    "date": "2026-12-21",
    "url": "semi/",
    "counts": {
-    "total": 90,
-    "new": 38
+    "total": 87,
+    "new": 43
    },
    "digest": "• 오펜하이머는 온토이노베이션 애널리스트 데이에서 공정 제어 사업의 더 넓은 성장 기회가 제시됐다고 평가했다.",
    "highlights": [
+    {
+     "title": "ETRI, 수백억 대 반도체 검사장비 가상 구현…희귀 결함 잡는다",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXVGVOUVFia1NENlRMQ2tuOFVnVjlSOUQxdEsteVNVekVfbHRIM0FKbTVHZ3NFZEZFMVprdVdyTHY4Q01fTG41dVh3V3oyclMtSE9Gc0VpakdzdzF0eGJZUw?oc=5",
+     "source": "뉴스1",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    },
     {
      "title": "Onto Innovation's Analyst Day Highlights Broader Process Control Growth Opportunity, Oppenheimer Says",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOS1EbVh0ei1WMUJPemFZaWwtMFZrNUdWbWQzeUdRU1dCcm1zTnUyTE05ZGFqdW5VRVVYUUprbHMyT0ZlczQyM1Y0VGd0cGEzSHNnLTNsbUxvV0w0cG5Da0gyUWtRLUM4NVhodjlVUWR4TDJXN1kxNG1iSDNlX29Ta1hyR19idEdEM3MtZ051UzhKWDF0VXBfaENuVDIwSzN1TS1lNy1GcWRYYUVnZW1VZERwUUxIUQ?oc=5",
