@@ -1,5 +1,31 @@
 [
  {
+  "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qV09yblBzYTB4aWhsMVFlUHVWbndZOTRHTjlCMU5PVlRtX1NpOEdjQkxfRWFEYkl6bE9uT0NVZjFDc2pLQ0w4Q1lfTWNKdw?oc=5",
+  "source": "전자신문",
+  "section": "국내 AI 뉴스",
+  "sources": [
+   "전자신문"
+  ],
+  "tags": [
+   "에이전트",
+   "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklKb0pYV01TUUIxU0NJN3prLW03Y19vRnBubGluVU84eTlzZG1sMkF0ZkxDdERpS2Z0NXdaNUhMUFNrQUJETkZlV1Z2bmhSSDlsdWw3SzhHQ0dFTlpIa0FzMklWSFUza2hvVnZCYjFvSElhWW9LaTJPV1lRZjY3amdTaTQ2V01NeC1ZSGprTTIzY19SZ0F5UTlkU2tJWTI5Nkhv?oc=5",
+  "source": "93.3 The Drive",
+  "section": "주요 발표",
+  "sources": [
+   "93.3 The Drive"
+  ],
+  "tags": [
+   "에이전트",
+   "LLM"
+  ]
+ },
+ {
   "title": "코오롱베니트, 스마트홈 플랫폼에 대화형 AI 에이전트 적용",
   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91X2VJSzRDYnk2SjJJU3NJNHd1bDNzNU9abFN6U01mbjJyQzN5TzMxM1N2SzRGT09mbGFXWWNTVnlEMmRMMzNyV2k2OGU2RnBaOFZiTzFZSUdXRGpUbW9qOGw1SHpvbFU?oc=5",
   "source": "아이티비즈",
@@ -24,27 +50,31 @@
   ]
  },
  {
-  "title": "피클·닷츠·뮤즈가 노리는 ‘고객의 첫 부탁’… AI 에이전트, 2027년 승부처는?",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjRoU1lfQzJRZC1MdzR1UmhYQVlfSmFTVE5aamJMaXRXZzBHTUxpNkRMTmh4eWl1TzNvQUVFT0xSLXM3NUlHc1dGSWtJT1M1eWVuazRic1k4RlVfaUhLd29JVkFVR3NFR2VJQ0ttX1dTUV9JV1FBaW9uUVlYTUpDOWxoSkdXMndwX0ZsUS1HRQ?oc=5",
-  "source": "테크42",
-  "section": "국내 AI 뉴스",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "link": "https://commontraces.org/",
+  "source": "Hacker News",
+  "section": "커뮤니티 화제",
   "sources": [
-   "테크42"
+   "Hacker News"
   ],
   "tags": [
-   "에이전트"
+   "에이전트",
+   "LLM",
+   "오픈모델"
   ]
  },
  {
-  "title": "Open-Source Community Fights Back Against Anthropic: Viral \"MIT + No Claude\" License Adopted by Over 800 Repositories",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSFZHajNoSHZKNGdRLUU3Tk5adDBXRjl2NjJKcjI2amtpaVJVQkdBSWJwSER1V25pUkJpa1kzbUoyMmtEVWp1T3A3T0lwSkdTNjVN?oc=5",
-  "source": "36Kr",
-  "section": "주요 발표",
+  "title": "AI뉴스 - Skydive, AI 사다리 걷어차기, Gemini Helium, Meta Video, Kling 4.5, Seedance 2.6, DeepSeek 1214 등",
+  "link": "https://www.youtube.com/watch?v=8oLE9DcGxr8",
+  "source": "조코딩 JoCoding",
+  "section": "화제 영상",
   "sources": [
-   "36Kr"
+   "조코딩 JoCoding"
   ],
   "tags": [
+   "에이전트",
    "LLM",
+   "멀티모달",
    "오픈모델"
   ]
  },
@@ -62,15 +92,15 @@
   ]
  },
  {
-  "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
-  "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-  "source": "GeekNews",
-  "section": "커뮤니티 화제",
+  "title": "yaojingang/AIChat",
+  "link": "https://github.com/yaojingang/AIChat",
+  "source": "GitHub",
+  "section": "AX 도구 깃허브",
   "sources": [
-   "GeekNews"
+   "GitHub"
   ],
   "tags": [
-   "LLM",
+   "에이전트",
    "문서·업무자동화"
   ]
  },
@@ -100,35 +130,6 @@
    "에이전트",
    "LLM",
    "문서·업무자동화"
-  ]
- },
- {
-  "title": "nexu-io/opentv",
-  "link": "https://github.com/nexu-io/opentv",
-  "source": "GitHub",
-  "section": "새 오픈소스",
-  "sources": [
-   "GitHub"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM",
-   "문서·업무자동화",
-   "오픈모델"
-  ]
- },
- {
-  "title": "GPT-Live 1.2 is here",
-  "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-  "source": "OpenAI",
-  "section": "화제 영상",
-  "sources": [
-   "OpenAI"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM",
-   "멀티모달"
   ]
  }
 ]
