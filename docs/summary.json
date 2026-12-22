@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:09+09:00",
+ "generated_at": "2026-12-22T11:43+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,11 +7,23 @@
    "date": "2026-12-22",
    "url": "ai/",
    "counts": {
-    "total": 114,
-    "new": 76
+    "total": 135,
+    "new": 97
    },
    "digest": null,
    "highlights": [
+    {
+     "title": "Rosetta: Natural Language Readout of Vision Specialists",
+     "link": "https://arxiv.org/abs/2612.31730",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화",
+      "멀티모달"
+     ],
+     "ko_summary": null
+    },
     {
      "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qV09yblBzYTB4aWhsMVFlUHVWbndZOTRHTjlCMU5PVlRtX1NpOEdjQkxfRWFEYkl6bE9uT0NVZjFDc2pLQ0w4Q1lfTWNKdw?oc=5",
@@ -66,34 +78,28 @@
      "ko_summary": "yaojingang의 AIChat은 여러 사이트에서 AI 고객상담, 마케팅용 고객정보 수집, 사람과 AI의 협업을 지원하는 기업용 오픈소스다. 팝업 위젯·독립 대화 페이지, 여러 방식을 결합한 문서 검색, FAQ 포털과 명령줄 기반 무중단 배포를 제공한다."
     },
     {
-     "title": "은행원이 직접 AI 에이전트 만든다…하나금융, 독자 기술로 금융 AX 승부수",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMQ094cHFlaTBTSUIwaUxlQW1sWmFUTkdPR19fY21TcGRvX3RGZ0VHS2wxQ1RqLUdSUldSR0RBRXdQc0J5SkI0T1oyWTNYSjlRX01Xa2hrUjk1OFE5VkVMVVNURjJRZ9IBakFVX3lxTE1KRGh4bGVJLS0waTlRZ3lmZXF0a192dVZtYWx6SFBBZWI5aUVfbFAwbi1ERlFjVzgyaGRnWExBLXphNk51Vk5lUVNyM0NybXl3SkY5SXpncWlMMDdHQllhYTZPVVdKVXBocmc?oc=5",
-     "source": "테크M",
+     "title": "Skill2Env: Reinforcing Agents with Collective Skills",
+     "link": "https://arxiv.org/abs/2612.31936",
+     "source": "arXiv",
      "tags": [
-      "에이전트"
+      "에이전트",
+      "문서·업무자동화",
+      "멀티모달"
      ],
-     "ko_summary": "하나금융이 은행원이 직접 AI 에이전트를 만드는 독자 기술로 금융 업무의 AI 전환을 추진한다."
+     "ko_summary": null
     },
     {
-     "title": "유라클, AI 에이전트 내부자 위협 막는다…보안 사업 확대",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vSzUtTFQ5TDNoSUpGcFpMVV8yTU9VejZydGE2NUxhTUFTUDJHUnFyOXpUUl9hRmpTcmZPdnhmcEVIem50Nk01U21Ccy1RSEVQRm5UZk5B?oc=5",
-     "source": "지디넷코리아",
+     "title": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation",
+     "link": "https://arxiv.org/abs/2612.31933",
+     "source": "arXiv",
      "tags": [
-      "에이전트"
-     ],
-     "ko_summary": "유라클이 AI 에이전트의 내부자 위협을 막는 보안 사업을 확대한다."
-    },
-    {
-     "title": "Quoting Artificial Analysis",
-     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-     "source": "Simon Willison",
-     "tags": [
+      "에이전트",
       "LLM"
      ],
-     "ko_summary": "앤트로픽의 오퍼스 5.6이 지능 지수 65점으로 1위에 올랐고, 과제당 비용은 페이블 5.2의 절반 미만이다. 이전 1위보다 3점, 오퍼스 5.5보다 10점 높다. 연산량을 낮게 설정해도 59점으로 오퍼스 5.5의 최대 설정 55점을 넘었다."
+     "ko_summary": null
     }
    ],
-   "errors": 1
+   "errors": 0
   },
   {
    "id": "semi",
@@ -101,8 +107,8 @@
    "date": "2026-12-22",
    "url": "semi/",
    "counts": {
-    "total": 92,
-    "new": 82
+    "total": 106,
+    "new": 84
    },
    "digest": "• ETRI가 400억원대 반도체 검사장비를 가상으로 구현했다.\n• 수백억원짜리 검사장비 없이 반도체 소재의 결함을 찾는 기술이 다뤄졌다.\n• 큐빅셀이 삼성전자와 공동 개발한 홀로그램 검사장비의 양산을 추진한다.",
    "highlights": [
@@ -137,7 +143,7 @@
      "ko_summary": "큐빅셀이 삼성전자와 공동 개발한 홀로그램 검사장비의 양산을 추진한다."
     }
    ],
-   "errors": 1
+   "errors": 0
   }
  ]
 }

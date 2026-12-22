@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-22",
- "generated_at": "2026-12-22T11:09+09:00",
+ "generated_at": "2026-12-22T11:43+09:00",
  "digest": "• ETRI가 400억원대 반도체 검사장비를 가상으로 구현했다.\n• 수백억원짜리 검사장비 없이 반도체 소재의 결함을 찾는 기술이 다뤄졌다.\n• 큐빅셀이 삼성전자와 공동 개발한 홀로그램 검사장비의 양산을 추진한다.",
  "highlights": [
   "b08eea4ba46fd1b1",
@@ -1342,6 +1342,88 @@
    "title": "국내 뉴스",
    "items": [
     {
+     "id": "b1bd26abaeaebd60",
+     "title": "對中 반도체 봉쇄 극대화하는 美, K반도체도 비상[사설]",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMSVRaQXBLYkpaa3hCMVNBUllPelBrUlRoMC1MbmJwUWRQYlI1QndYejhWVHVYMi0tQ1dPNUNtNFFXakFjLUcxcFdSc254OUlO?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:38:56+00:00",
+     "source": "문화일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "932b41e3d278fb58",
+     "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:36:07+00:00",
+     "source": "매일일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "39ff699a78961331",
+     "title": "中에 팔았던 장비, 수리도 美허가 받나…주성엔지니어링 장중 6% 급락",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54cGFSMWd4TGpmWVRRRGk2MVhkS1ZiMUlvNWRaRVlpWFB3TVZHQjVjd3RaQmdOaEZIRXVQNmoyU1N3ZnJZSnBpRDVjR25pSklMSl9qRFB0RkZPZw?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:23:46+00:00",
+     "source": "한국경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "be040fc2c02e83d2",
+     "title": "美 AI 반도체 수출 규제에 일본도 초긴장…도쿄일렉·니콘 '직격' 우려",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaHJKMzF3YmQtaTVFcl8yc0pBU29RdFhsa0h6WWR6VmZrVWFkS1hBdE5pQ1R6SjVvVmdXbmxNTWdoc3BudWREUk1MZUtjZ2ltakRHZ1h0VkZmRW5ZNG1WSHhjZVZYQjlOMzF6Qm9oTHRXbGNQODVCRFpKVHllWWRlQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:20:41+00:00",
+     "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "6a29406ad9ed8483",
+     "title": "美 반도체 수출통제 동맹국 확대…韓 장비업계 긴장",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aa1RWUXkxOFVkYnlVNnN6eUM1dXVrbEx0YWNvek9XQjJjcXpaWTZXN2FuQUxnQjdkcWJ4bHFfYmVRS09XLU9PLVRmbHNLTndrNndxd2tYQ1E4eHdkNmtpcld1d3I5X3ZjQ3BadQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:06:51+00:00",
+     "source": "스페셜경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "8db53fc6383f1e49",
      "title": "[위클리오늘] 미국 의회, 대중 반도체 수출통제 강화 법안 처리…한국 반도체 공급망에도 새로운 규제 압박",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CX3hvSFNiTmpQbEpFN25fdmN0azVZTzlqdXhHQ0REZmZzUWhPNmdLSzNReEdmdEJ3bWFpUmNYSkxCaldGMGI2ZFNkS1ZETFVZcFBkNTBERlBxOFd6QjBiVzVWVUR4OWF3YU5Xckp3?oc=5",
@@ -1386,6 +1468,38 @@
       "메모리반도체 ETF",
       "AI 데이터센터"
      ]
+    },
+    {
+     "id": "b4a1f1f1764ab730",
+     "title": "미래에셋운용, '글로벌메모리반도체TOP10 ETF' 상장…5개국 제조사 투자",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRejFnZVRORzh1OGpDZVJSUkFjMGZuclVOTl83TE9PTEQxbkhXY1ljSTRRNGRTYVVYdVdQbFZ4OUV2S1FnVW1EV00xc1RQcGVCaThpT3dhMm1pc0RuTktmRGRPQUh1QUJEbUE?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:06:00+00:00",
+     "source": "비즈월드",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "af2a4ff2a727b4d5",
+     "title": "삼성전자, 반도체 협력사 임직원·가족 6만 명에 영화 선물",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SZmo0Zm1TNU0wcUJ0TFNRZmZyYnpKSFVnaHJWV2JUWDBTOGo1czUxbm8wMjZJN0NBYWlldm1sb0ZXVUQ3UkQxZ0NjeWt4cE5SUk1HRQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:04:00+00:00",
+     "source": "이투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
     },
     {
      "id": "c2761a8908bb11c4",
@@ -1502,6 +1616,24 @@
      ]
     },
     {
+     "id": "611ef7e3dddd0e17",
+     "title": "美 의회, 대중 AI 반도체 수출통제 강화…中 빅테크·외국계 기업 영향은",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tdTFmbjl6QVpPeTMtbDgybUY5bTdMbW5UN2Qtd1dWSzhGeTZ0YU4xSFRSUE1JcnAxcWtPYUJ0STNyblVFcWhpUXc0ZFk5SGdGN1lhdWp6Z2VvSHNrZU5QVGpmNERjS2tVU1ZEQzMxemc5ams3TjlSbtIBeEFVX3lxTE9tdTFmbjl6QVpPeTMtbDgybUY5bTdMbW5UN2Qtd1dWSzhGeTZ0YU4xSFRSUE1JcnAxcWtPYUJ0STNyblVFcWhpUXc0ZFk5SGdGN1lhdWp6Z2VvSHNrZU5QVGpmNERjS2tVU1ZEQzMxemc5ams3TjlSbg?oc=5",
+     "summary": "",
+     "published": "2026-12-22T01:39:44+00:00",
+     "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "9f904a83214725e5",
      "title": "미래에셋자산운용, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규상장",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vVTd6c1dBNDZIR19PNTRxWmNBcTNiQWwxcHp1WkhDa2FkaG04OHoxaDlwYi1kVlVnVGVEV2hIMXZmaXhweC1XMWlqMElCLU1nekFMOHR2ZzFKd3BNek5hN2FrZ0o?oc=5",
@@ -1526,28 +1658,6 @@
       "value": "TOP10",
       "label": "글로벌 메모리 ETF"
      }
-    },
-    {
-     "id": "970f020c0dbbcb8a",
-     "title": "美 대중 반도체 통제법 트럼프 손에…삼성·SK 기존 공장은 예외 가능성",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtS1Rta2xZd2ttdWM3U0kza05sTzRqSXIzNmh0aS1YLXNhNzBqWUxBWV91bnpWbE1OZzJpc1RFX3FuOWEyb2ZjbGRSalVrQ1h4bnB3MTVmV3VPNkpvUUo2UXo0OHY3UHdYZ0ZLem8wcw?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:33:17+00:00",
-     "source": "마켓잉크",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국의 중국 대상 반도체 통제법이 트럼프의 결정 단계로 넘어갔으며, 삼성과 SK의 기존 공장은 예외가 될 가능성이 있다는 내용이다.",
-     "ko_points": [
-      "대중 반도체 통제법",
-      "트럼프",
-      "삼성·SK 예외 가능성"
-     ]
     },
     {
      "id": "39b99389ab8062c6",
@@ -1642,28 +1752,6 @@
      }
     },
     {
-     "id": "1652c18a08126dc0",
-     "title": "‘매치법’ 공포에 반도체 휘청…조선·방산·보안은 질주",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42U1lBaktnRGpFdTVieElUdndwc0xCdV85d3A1M1lwcmptTmU5ZnVzcEt0MjJYNU1lamg3Yy15dmdGOEJva0I1X1pHdTlaUVNnZ21V?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:15:24+00:00",
-     "source": "경제타임스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "‘매치법’ 우려로 반도체 업종이 흔들리는 가운데 조선·방산·보안 업종은 강세를 보였다.",
-     "ko_points": [
-      "매치법",
-      "반도체 약세",
-      "조선·방산·보안 강세"
-     ]
-    },
-    {
      "id": "d70c9c956f32ac18",
      "title": "미래에셋자산운용, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 상장",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMzEwTDRfRlBVMncwSkQyVXJIWEgzWnhORld5NjhuWFg5Q0VjckZhcHdFTmVBTFEwZnBKRzVSWjhVVUwxcHp4T01ubW9FZG92ek94NVo1N1pTYjRjODBhUzJSa0RDZ2lQVmpVdA?oc=5",
@@ -1686,35 +1774,9 @@
      ]
     },
     {
-     "id": "c675d6a3c151d923",
-     "title": "미래에셋운용, 글로벌 메모리 제조사 10종목 투자 ETF 상장",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uWWpsVHk3Q29BcDhzX00taUx2UXNYT1lqOGl4VTV3VFFoMHB5aUZZUFBjNkdmckRCRWV1MVFJekgwZGVfeWxSNlh3MEZxZE5hLVNBa1RYM0dabGZHX3haeTNnWllMQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:14:39+00:00",
-     "source": "PRESS9",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미래에셋운용이 글로벌 메모리 제조사 10종목에 투자하는 ETF를 상장했다.",
-     "ko_points": [
-      "미래에셋운용",
-      "메모리 제조사 10종목",
-      "ETF 상장"
-     ],
-     "ko_big": {
-      "value": "10종목",
-      "label": "투자 대상 종목 수"
-     }
-    },
-    {
-     "id": "186cc87a107345f5",
+     "id": "b5b29e59c0e72741",
      "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bmZITUpRa0Jid1VuT3hnbXBMVTRDYjJ2VUIwanBfa3huSVFLY3RFcHljcUYtck1kOHpwT1JySGhvMEhjd281aHlOU0ZRVXIyUXp5R0hKcmdGbF9xT1l1OEZRSTVqYlo5RDZxYVAxWTZZckVOZHNLWQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNXgyVG5NamwybFpVYTdJUk84OHlyMVBJUHZJYVY5M0V3NVlNdUIzbWNPcHc4UG5ETV9oZ01OYUlma0dkck5KZlFWbVM4TS1Icl9LdUY1c252c1BkeUdvT2pNbDFaYjhodDNwSGhrZWJEMFBU?oc=5",
      "summary": "",
      "published": "2026-12-22T01:10:26+00:00",
      "source": "부산일보",
@@ -1725,13 +1787,7 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "삼성전자가 AI 반도체 기업 딥엑스와의 협업 사례를 소개했다.",
-     "ko_points": [
-      "삼성전자",
-      "딥엑스",
-      "AI 반도체 협업"
-     ]
+     "new": true
     },
     {
      "id": "43cf1bf8a712d504",
@@ -1824,6 +1880,22 @@
      ]
     },
     {
+     "id": "b7762f97f5fbb887",
+     "title": "삼성전자, 반도체 협력사 가족까지 상생 확대…6만명에 영화 선물",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5COTZXVndmbVVsd1g1amJmWTAtTHhkYzM1ZnNxV21SUGhleXlmYm44TWdXU0pBQ2otaHh0V3M5aE9Temh3NE5sQzFfYXQ3aG5DWWfSAVNBVV95cUxPcGY1ZElJTjB1ZDRnRWlmeWd0emgxNXpYbFVPSm12aFUxb1dxVThLdVpMNF9PMmRUXzBlWGN6TWl4MElkZXU0TjBlbWt1V3hYa1ZsMA?oc=5",
+     "summary": "",
+     "published": "2026-12-22T01:00:14+00:00",
+     "source": "서울경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "31d7e317c0b78d10",
      "title": "코스피, 美 대중 반도체 규제 우려 속 5,230선 후퇴…삼전·하이닉스 동반 약세",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNGNBU2N3RlFwTHhnRklrYWIya0FlZXRfckRqaXlwLXZEN0JqQ0tjOVZDazBKb2ROTDdrdjNFWE1hZGxZdXNRcFdnbXhtWmxPSUZoY0lBTG9LZTZZcmc?oc=5",
@@ -1895,154 +1967,6 @@
       "미국 반도체 규제",
       "코스피 하락 출발",
       "삼성전자 하락 출발"
-     ]
-    },
-    {
-     "id": "5878b307be861500",
-     "title": "목표 대비 135%…건설기계硏, 반도체·모빌리티 인재 297명 양성",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHQ29jU3VUUzF4elNzZkJkRHA1WENxUG9NLUlGYWNvWkkxLV82b3J5VGYzMXBMVUFUUVhrN2pxSTByQjhOSlRyMl9la1hJYjJ2WUE?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:52:34+00:00",
-     "source": "매일경제 마켓",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "건설기계연구원이 반도체·모빌리티 인재 297명을 양성해 목표 대비 135%를 달성했다.",
-     "ko_points": [
-      "건설기계연구원",
-      "반도체·모빌리티",
-      "목표 대비 135%"
-     ],
-     "ko_big": {
-      "value": "297명",
-      "label": "양성 인원"
-     }
-    },
-    {
-     "id": "3bd7220c241f4380",
-     "title": "美 대중 수출규제 우려…삼성전자·SK하이닉스 2% 하락[핫종목]",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BR205eTdRaUx3TjZCOEtQYXNmeHFfNDBnRmVqWlhUZE1WenZ4ZGU3Y01aalJjYWZCdFBlaEpwcFhVZDA5alZYd3owbFFlT3JyZnhKZFFWOG56dVhDR2NV?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:50:33+00:00",
-     "source": "뉴스1",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국의 대중국 수출규제 우려로 삼성전자와 SK하이닉스 주가가 2% 하락했다.",
-     "ko_points": [
-      "미국 대중 수출규제",
-      "삼성전자·SK하이닉스",
-      "주가 2% 하락"
-     ],
-     "ko_big": {
-      "value": "2%",
-      "label": "주가 하락률"
-     }
-    },
-    {
-     "id": "a4f1c2db3e678e76",
-     "title": "코스피, 美 반도체 규제에 1%대 하락…외국인 13거래일째 매도",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPck11eHlqNFZ4S0Ffa2xNOWpsSURLQWI2eE5td2hnNURQQ0tFQUs5R3JSam4wRVZ0dUU4Qy13ZXNGUURTLVMtdkg0WTNGM0VzZTNuWVVSOE1GTmR5S1ZtUFJOZUdyd0JDNGZLTktaZzPSAXRBVV95cUxPdlJuNElaNENtN1ZJckp2dmJUNVlrTHNVRUIwa2t6cGtBRkUxY0tRbzAzN3BmRDAxdGxFckRMdmRGSk5wbkhBS0ZJNm5YOVo4ZXhaVU1zVDd3RkxteEUzeGMzQ0tTYjlfVVhRblJyNlhxbzJ4aw?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:50:26+00:00",
-     "source": "산경투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국의 반도체 규제 여파로 코스피가 1%대 하락하고 외국인은 13거래일째 매도를 이어갔다.",
-     "ko_points": [
-      "미국 반도체 규제",
-      "코스피 1%대 하락",
-      "외국인 13거래일 매도"
-     ],
-     "ko_big": {
-      "value": "13거래일",
-      "label": "외국인 연속 매도"
-     }
-    },
-    {
-     "id": "821c75d38a59d17e",
-     "title": "【기획①】 삼성전자 호황에 화성시 6조 예산…오산은?",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80SjI2dTc2bWpwdkM3QlFEakdULXZ4b0Z6R3oya0hFYVNGQzdNUnhRMnZoQjk2anRIRUZ6SUJTNFVNMDRHd1ZBNGpQTGJtX0Q3T2tBYWd5Yw?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:49:14+00:00",
-     "source": "오산인터넷뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "삼성전자 호황에 따른 화성시의 6조 예산을 다루며 오산의 상황을 묻는 기획 기사다.",
-     "ko_points": [
-      "삼성전자 호황",
-      "화성시 6조 예산",
-      "오산"
-     ],
-     "ko_big": {
-      "value": "6조",
-      "label": "화성시 예산"
-     }
-    },
-    {
-     "id": "98ff5ff39b015fea",
-     "title": "미래에셋자산운용, 글로벌 메모리 반도체 ETF 상장…중국·대만 기업도 편입",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoT1VzNHhXYms0T1BBaUV5bXdiU0duRGktcDhaTmNsYXBkdnZlaXdiZ1E3dW41b3ZUWUlsbmdQTXctMjFETUo5bWNhbnBlTjN6SDhpUFpvY3dxTU93Tkw5S3JRaS1Rb0Z00gFsQVVfeXFMT0FRU2htY2xRc0pFWW5uYktabVNkUzZ1VzgxV2x4cGhIWElTUkZBUFFsc2h2dHgxWFZNVVFXVmtWQzFCbi1feGloRUMyNl84UjlVTzVuRlpOeExXam5kZnQ0blV3RHNlSm5nWUZD?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:49:10+00:00",
-     "source": "직썰",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미래에셋자산운용이 중국·대만 기업도 편입한 글로벌 메모리 반도체 ETF를 상장했다.",
-     "ko_points": [
-      "미래에셋자산운용",
-      "메모리 반도체 ETF",
-      "중국·대만 기업 편입"
-     ]
-    },
-    {
-     "id": "b59e7f79aa66027c",
-     "title": "美 의회, 대중 반도체 수출통제법 만장일치 가결…한국에 미칠 영향은?",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lQjdfek5Md29xdVVjNGw2aVhYNUg4bnhocnE0X3IxOFBGLVNlemdabG1MOXVmSk5BUThEQ1kwQU9naldTQTFlSGppQzQzOWh6WU1BV3JnTTlEb0xMdkxpNGp2LXFjRE8xZlE?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:48:10+00:00",
-     "source": "경북도민일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국 의회가 중국 대상 반도체 수출통제법을 만장일치로 가결했다.",
-     "ko_points": [
-      "미국 의회",
-      "대중 반도체 수출통제",
-      "만장일치 가결"
      ]
     }
    ]
@@ -2157,7 +2081,362 @@
   {
    "id": "ai_semi",
    "title": "AI × 반도체",
-   "items": []
+   "items": [
+    {
+     "id": "e9a4cd84ddaa3736",
+     "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+     "link": "https://arxiv.org/abs/2612.30548",
+     "summary": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation. Yet the key challenge extends beyond code generation: designs must also be reliable, synthesizable, and secure. In cryptographic circuits, even small implementation differences can int…",
+     "published": "2026-12-18T11:35:56+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Tishya Sarma Sarkar, Upasana Mandal, Sarani Bhattacharya, Debdeep Mukhopadhyay",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "b0e1baf35944182a",
+     "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+     "link": "https://arxiv.org/abs/2612.29634",
+     "summary": "Atomic layer deposition (ALD) enables conformal thin film growth in advanced semiconductor fabrication, where equipment monitoring and maintenance ensure atomic-scale precision and consistency. In shared cleanrooms, however, monitoring tool health and predicting outcomes are challenging because single tools run diverse recipes, users, materials, and conditions with scarce fault labels. We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring. It distinguishes intentional recipe-induced chamber conditioning…",
+     "published": "2026-12-17T20:28:58+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jainil Dharmil Shah, Shao-Heng Yang, Xinyu Jia, Rishi Parikh 외",
+      "category": "cs.CE"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "855d0e317ea0dd97",
+     "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
+     "link": "https://arxiv.org/abs/2612.28179",
+     "summary": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. Instead of pixel-wise representations, …",
+     "published": "2026-12-17T08:31:40+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Nanxing Chen, Yuxiang Sun, Shuo Wang, Geyang Qu 외",
+      "category": "physics.optics"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": false,
+     "ko_summary": "빛의 회절로 정보를 처리하는 광학 장치의 설계를 빠르고 효과적으로 최적화하는 방법을 제시했다. 물리 원리에 따라 설계 정보를 압축해, 설계 변수 수를 줄이면서 처리 정확도를 높인다.",
+     "ko_points": [
+      "회절 광학 처리",
+      "물리 기반 설계 압축",
+      "설계 변수 절감"
+     ]
+    },
+    {
+     "id": "2c106b8329e31d61",
+     "title": "AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures",
+     "link": "https://arxiv.org/abs/2612.22502",
+     "summary": "Matrix inversion (INV) is a key primitive in scientific computing, machine learning, and signal processing. Although recent progress has been made toward high-precision and scalable analog matrix inversion, there remains a lack of comprehensive tools for evaluating architectural performance, especially in the presence of hardware non-idealities. We present AMISim, a circuit-to-system modeling framework for high-precision and scalable analog INV architectures. AMISim integrates circuit-level and system-level models to capture the impact of hardware non-idealities on computational accuracy, as …",
+     "published": "2026-12-14T15:31:44+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Junbin Long, Saitao Zhang, Zhong Sun",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "행렬의 역을 구하는 아날로그 계산 회로를 분석하는 AMISim을 제안했다. 회로와 시스템 모델을 연결해 실제 하드웨어의 불완전성이 계산 정확도에 미치는 영향을 평가한다.",
+     "ko_points": [
+      "AMISim",
+      "아날로그 역행렬 계산",
+      "회로·시스템 모델"
+     ]
+    },
+    {
+     "id": "22682cd39eb42015",
+     "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+     "link": "https://arxiv.org/abs/2612.21080",
+     "summary": "Tool-using LLM agents now do open-ended expert work that no trusted verifier can score, and teams using frontier models through an API cannot change the weights; they can change only the agent's package: its prompts, skills, tool grants, approval gates and code. Most self-improving agents keep a package change that scores best on a benchmark or that an LLM judge prefers, so they can keep changes that only look better: a lucky run, or an answer the judge happens to like. We propose Onus, a training-free method that treats every change as guilty until proven better. LLM judges from different ve…",
+     "published": "2026-12-13T19:14:47+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "모델을 추가 학습하지 않고 도구 사용 에이전트를 개선하는 Onus를 제안했다. 프롬프트·도구 권한 등의 변경이 우연히 좋아 보이는 문제를 줄이도록, 개선을 입증해야 변경을 채택한다.",
+     "ko_points": [
+      "Onus",
+      "추가 학습 없음",
+      "에이전트 구성 개선"
+     ]
+    },
+    {
+     "id": "10465e20d1551559",
+     "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+     "link": "https://arxiv.org/abs/2612.20526",
+     "summary": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to…",
+     "published": "2026-12-13T08:10:55+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Shang Liu, Wenji Fang, Jing Wang, Ziyan Guo 외",
+      "category": "cs.AR"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "칩 설계 전반의 에이전트 능력을 평가하는 SILICONBENCH를 공개했다. 실제 공개 저장소 30개에서 뽑은 94개 과제로, 에이전트가 직접 테스트를 만들고 설계 도구의 피드백을 활용하게 한다.",
+     "ko_points": [
+      "SILICONBENCH",
+      "94개 과제",
+      "공개 저장소 30개"
+     ],
+     "ko_big": {
+      "value": "94개",
+      "label": "평가 과제 수"
+     }
+    },
+    {
+     "id": "fb210fbdeb50d515",
+     "title": "Fully autonomous tuning of a modular spin qubit tile",
+     "link": "https://arxiv.org/abs/2612.18874",
+     "summary": "Scaling spin-based quantum processors requires statistical insight into qubit performance. Quantifying this performance, which depends intricately on the host material and fabrication processes, necessitates the measurement of large ensembles of quantum devices. Repeated manual measurements, however, are time-consuming and not amenable to fast feedback cycles. Here, we alleviate this bottleneck by introducing a fully autonomous tuning pipeline for existing crossbar chips designed to benchmark semiconductor spin qubits. Using classical computer vision methods, deep learning, and Bayesian optim…",
+     "published": "2026-12-11T17:26:24+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Cornelius Carlsson, Federico Poggiali, Asser Elsayed, Barnaby van Straaten 외",
+      "category": "cond-mat.mes-hall"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": false,
+     "ko_summary": "반도체 스핀 큐비트의 동작 조건을 완전 자동으로 조정하는 절차를 제안했다. 영상 분석·딥러닝 등을 활용해, 많은 소자를 반복 수동 측정해야 하는 병목을 줄이려는 접근이다.",
+     "ko_points": [
+      "스핀 큐비트",
+      "완전 자동 조정",
+      "영상 분석·딥러닝"
+     ]
+    },
+    {
+     "id": "a82cf505dd9ee3bd",
+     "title": "Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning",
+     "link": "https://arxiv.org/abs/2612.17157",
+     "summary": "Large language models (LLMs) now produce impressive register-transfer level (RTL) designs, and they are being adopted as assistants for nearly every task in chip design, from RTL/testbench generation at the front-end to DRC cleanup at the back-end. Writing RTL, however, is not the same as understanding what that RTL represents and what it becomes after logic synthesis. This report addresses the lack of understanding of how LLMs reason about RTL constructs. We ask four frontier models with different capabilities to reason about four synthesis-relevant properties of common RTL idioms (flip-flop…",
+     "published": "2026-12-10T17:29:08+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Samuel Pagliarini, Mayler Martins",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "LLM이 칩 동작을 기술하는 RTL 코드와 회로 변환 결과를 얼마나 이해하는지 조사했다. 모델 4개에 회로 변환과 관련된 특성 4가지를 물어, 코드 생성과 회로 이해 사이의 간극을 살핀다.",
+     "ko_points": [
+      "RTL 해석",
+      "모델 4개",
+      "회로 합성 추론"
+     ],
+     "ko_big": {
+      "value": "4개",
+      "label": "평가 대상 모델"
+     }
+    },
+    {
+     "id": "906e79a4693f3036",
+     "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+     "link": "https://arxiv.org/abs/2612.15841",
+     "summary": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a determini…",
+     "published": "2026-12-09T22:05:29+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "LLM이 실제 회로로 변환 가능한 RTL 코드를 만들도록 학습 방향을 맞추는 VeriTune을 제안했다. 기능이 맞아도 회로로 변환되지 않아 설계에 쓸 수 없는 문제를 다룬다.",
+     "ko_points": [
+      "VeriTune",
+      "RTL 코드 생성",
+      "합성 기반 학습"
+     ]
+    },
+    {
+     "id": "a3b87af7c2a43592",
+     "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+     "link": "https://arxiv.org/abs/2612.14480",
+     "summary": "Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representation that integrates circuit structure and verification semantics, and formulates testbench generation as a finite-horizon Markov decision process to preserve verified progress during simulator-guided revisions. It further accumulates verification …",
+     "published": "2026-12-09T07:18:21+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jiayi Tu, Jindong Tu, Baofu Han, Meng Zhang 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "회로 구조와 검증 의미를 그래프로 연결해 아날로그 회로의 시험 코드를 만드는 LLM 에이전트를 제안했다. 시뮬레이터 피드백으로 수정하면서 이미 검증한 결과를 유지하도록 설계했다.",
+     "ko_points": [
+      "아날로그 시험 코드",
+      "그래프 기반 LLM",
+      "시뮬레이터 피드백"
+     ]
+    },
+    {
+     "id": "497058692a64f508",
+     "title": "EnMem: Experience as Intuitive Encoder Memory",
+     "link": "https://arxiv.org/abs/2612.13219",
+     "summary": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active experience into a 435M cross-encoder with Brier training, flushing transient patches. In 20-39 ms w…",
+     "published": "2026-12-08T14:04:21+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Tianyi Li, Wenxuan Dong, Nan Wang, Donger Luo 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "에이전트의 경험 수정과 빠른 실행을 분리하는 기억 구조 EnMem을 제안했다. 무효 경험은 비활성화하고 유효 경험을 인코더 모델에 주기적으로 학습시켜, 규칙 변화에 따른 불안정을 다룬다.",
+     "ko_points": [
+      "EnMem",
+      "Explicit Bank",
+      "435M 인코더"
+     ],
+     "ko_big": {
+      "value": "435M",
+      "label": "인코더 규모"
+     }
+    },
+    {
+     "id": "7c114db7fd731c45",
+     "title": "ThermoAgent: Multimodal LLM-Guided 3D Floorplanning with Distilled Thermal Strategies",
+     "link": "https://arxiv.org/abs/2612.09327",
+     "summary": "Thermal-aware floorplanning is a key step to mitigate hotspots in three-dimensional integrated circuits (3D ICs), where vertically stacked dies make heat removal difficult. Existing thermal-aware floorplanners reduce the simulated temperature field to one or a few scalar values, or replace simulation with thermal proxies. Their moves are therefore blind to the cause of a hotspot. The search spends many simulations on ineffective moves and can become trapped in local optima, and the experience gained during search cannot be reused. In this work, we propose ThermoAgent, a multimodal large langu…",
+     "published": "2026-12-06T02:47:34+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yao Lu, Shang Liu, Qijun Zhang, Wenkai Li 외",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "여러 형태의 정보를 읽는 LLM으로 3차원 적층 칩의 배치를 정하는 ThermoAgent를 제안했다. 온도를 몇 개 숫자로만 요약해 국부 과열의 원인을 놓치는 기존 탐색의 한계를 다룬다.",
+     "ko_points": [
+      "ThermoAgent",
+      "3D IC 배치",
+      "국부 과열"
+     ]
+    },
+    {
+     "id": "5da41883082780e7",
+     "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+     "link": "https://arxiv.org/abs/2612.07261",
+     "summary": "Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so far required expert layout designers: drawing new standard cells. We present AION (AI-Optimized Netlist-to-Layout), a fully open-source RTL-to-GDS flow in which an LLM agent extends the standard-cell library of the open IHP SG13G2 130nm PDK with cells derived from the target design. AION keeps deterministic every step that existing tools already solve well and uses …",
+     "published": "2026-12-04T10:45:07+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Filippo Quadri, Davide Schiavone, David Mallasén, David Atienza",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "RTL 코드부터 칩 배치 도면까지 만드는 공개 설계 흐름 AION을 제안했다. LLM이 대상 설계에 맞는 표준 셀을 추가해 IHP SG13G2 130nm 공정 설계 키트의 셀 라이브러리를 확장한다.",
+     "ko_points": [
+      "AION",
+      "IHP SG13G2",
+      "표준 셀 확장"
+     ],
+     "ko_big": {
+      "value": "130nm",
+      "label": "공정 설계 키트"
+     }
+    },
+    {
+     "id": "c59c8bb9c8fc6448",
+     "title": "Artificial Intelligence based Design of Photonic Integrated Directional Couplers",
+     "link": "https://arxiv.org/abs/2612.01214",
+     "summary": "Directional couplers (DCs) are fundamental building blocks in photonic integrated circuits (PICs), yet achieving their efficient and accurate design in high-dimensional structural design parameter (SDP) spaces remains challenging for existing mode simulation approaches. Here, we propose a machine learning (ML) framework that learns from low-resolution three-dimensional (3D) mode-simulation results, allowing accurate prediction of wavelength dependent coupling strengths of DCs with high resolution SDPs across a five dimensional design space. To improve the cost effectiveness of training datase…",
+     "published": "2026-12-01T07:54:28+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "David J. Moss",
+      "category": "physics.optics"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "빛의 결합을 조절하는 광집적회로 부품을 설계하는 머신러닝 방법을 제안했다. 낮은 해상도의 시뮬레이션으로 학습해, 5차원 설계 공간에서 정밀한 구조의 파장별 결합 세기를 예측한다.",
+     "ko_points": [
+      "광집적 방향성 결합기",
+      "저해상도 학습",
+      "5차원 설계 공간"
+     ],
+     "ko_big": {
+      "value": "5차원",
+      "label": "설계 공간"
+     }
+    }
+   ]
   },
   {
    "id": "patents",
@@ -2177,8 +2456,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 116096,
-      "heat": 4276
+      "views": 116869,
+      "heat": 4217
      },
      "image": "https://i1.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
      "tags": [],
@@ -2201,8 +2480,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 179473,
-      "heat": 1810
+      "views": 179542,
+      "heat": 1800
      },
      "image": "https://i1.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
      "tags": [
@@ -2226,8 +2505,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 40307,
-      "heat": 1800
+      "views": 40648,
+      "heat": 1771
      },
      "image": "https://i2.ytimg.com/vi/M_DOYRbP6SQ/hqdefault.jpg",
      "tags": [
@@ -2257,8 +2536,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 216739,
-      "heat": 1535
+      "views": 216798,
+      "heat": 1530
      },
      "image": "https://i3.ytimg.com/vi/j0ffEmTefSs/hqdefault.jpg",
      "tags": [
@@ -2287,8 +2566,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 179875,
-      "heat": 1509
+      "views": 179896,
+      "heat": 1502
      },
      "image": "https://i3.ytimg.com/vi/ryznuN7qLc4/hqdefault.jpg",
      "tags": [
@@ -2317,7 +2596,7 @@
    "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
    "type": "gnews",
    "state": "ok",
-   "note": "32건",
+   "note": "33건",
    "kept": 8
   },
   {
@@ -2325,16 +2604,16 @@
    "source": "gnews: KLA OR \"Onto Innovation\" OR \"Nova Ltd\" O",
    "type": "gnews",
    "state": "ok",
-   "note": "41건",
-   "kept": 14
+   "note": "40건",
+   "kept": 13
   },
   {
    "section": "계측·검사 뉴스",
    "source": "gnews: 반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)",
    "type": "gnews",
    "state": "ok",
-   "note": "55건",
-   "kept": 40
+   "note": "54건",
+   "kept": 39
   },
   {
    "section": "산업 뉴스",
@@ -2390,7 +2669,7 @@
    "type": "gnews",
    "state": "ok",
    "note": "100건",
-   "kept": 90
+   "kept": 91
   },
   {
    "section": "논문",
@@ -2412,9 +2691,9 @@
    "section": "AI × 반도체",
    "source": "arxiv: (abs:\"large language model\" OR abs:LLM O",
    "type": "arxiv",
-   "state": "error",
-   "note": "GET 실패 https://export.arxiv.org/api/query?search_query=%28abs%3A%22large+language+model%22+OR+abs%3ALLM+OR+abs%3A%22deep+learni: The read operation timed out",
-   "kept": 0
+   "state": "ok",
+   "note": "50건",
+   "kept": 50
   },
   {
    "section": "특허 (EPO, 키 설정 시)",
@@ -2442,7 +2721,7 @@
   }
  ],
  "counts": {
-  "total": 92,
-  "new": 82
+  "total": 106,
+  "new": 84
  }
 }
