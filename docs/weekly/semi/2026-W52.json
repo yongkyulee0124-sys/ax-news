@@ -428,35 +428,6 @@
      ]
     },
     {
-     "id": "96a585f48268cb73",
-     "title": "400억 원대 반도체 검사장비 가상 구현…결함 21종 재현",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YaEpGUTZjWFdiS2NwVkxCbEhmNGV5WmZZMXM4c1lVU2g4LUVMbTRma1dIbjVscDFwZHBOeE1JbU1lMXJJTHk1b28yT1FFWWdfSHBDUTNZRzhLdTQ?oc=5",
-     "summary": "",
-     "published": "2026-12-21T01:55:00+00:00",
-     "source": "KBS 뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "400억원대 반도체 검사장비를 가상으로 구현해 결함 21종을 재현했다.",
-     "ko_points": [
-      "400억원대 검사장비",
-      "가상 구현",
-      "결함 21종"
-     ],
-     "ko_big": {
-      "value": "21종",
-      "label": "재현한 결함 종류"
-     }
-    },
-    {
      "id": "d29bd1367c7e394e",
      "title": "초고가 반도체 검사장비 없이 AI 학습… 국내 연구진, 데이터 확보 장벽 낮춘다.",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQ0FzM2hiMUtKV1ZkNHNyVDhfdldEYTBIbF9wLWs0RnpEWWZLWkNlUUJCSVJTM1RJVXhGRk1aNF9FdzN0QUEzSHI5QjRseVpXVUZpRmJ2ejZXTEFuaXNZUXBiQVVyMVVNSHlj?oc=5",
@@ -765,6 +736,25 @@
       "value": "130.4억달러",
       "label": "2036년 시장 규모"
      }
+    },
+    {
+     "id": "e2be9b7bfbb469e8",
+     "title": "Korean Researchers Simulate EUV Mask Defect Inspection Without Costly Equipment",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUU9WR2NELWN5eGR4WElKbjY1WXZrdzB3TDJoRllmSFpFX2NEXzhjajVlNDR5NG1sNXFFQ3JBY3J3dy0zdldLdTBmaHNHV2o5aUZyVzc2OWpVeDVtQTJ5TWtmeHl5ak94NFVoWDloTElXTXRnb0lwNEhkelVrdER0V1NoTnBzN1hnWmRDU05XSHZiUk9wS3p2djlWMlQxQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-21T08:49:52+00:00",
+     "source": "Seoul Economic Daily",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "EUV·리소"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-22",
+     "new": true
     },
     {
      "id": "5efe06ab66fb3ece",
@@ -1379,6 +1369,98 @@
    "title": "산업 뉴스",
    "items": [
     {
+     "id": "aeb1b684973a29b3",
+     "title": "Best Precision accelerates semiconductor pivot with new factory slated for late 2027",
+     "link": "https://www.digitimes.com/news/a20261222PD222/best-precision-industrial-2027-revenue-demand-business.html",
+     "summary": "Best Precision Industrial said at a recent investor conference that weaker-than-expected demand for smartphones, AI glasses, and AR/VR devices weighed on its performance in the first three quarters of 2026.",
+     "published": "2026-12-22T02:45:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261222pd222_files/1_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "b0bc701bc84675a1",
+     "title": "OpenAI gates its chip-designing GPT-Ada model behind invitation-only Voyager program",
+     "link": "https://www.digitimes.com/news/a20261222VL207/openai-design-eda-cpu-amd.html",
+     "summary": "OpenAI's newest model can turn a written specification into a CPU core design, but which chip designers get to use it will now depend on whom OpenAI admits and on what they agree to pay. The company on December 21 launched Voyager, an invitation-only program that gives vetted companies and research organizations access to unreleased models, starting with GPT-Ada, and listed chip design first among the seven capabilities it highlighted. AMD is among the early partners.",
+     "published": "2026-12-22T02:33:08+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261222vl207_files/1_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "c445423c68dba1ff",
+     "title": "TSMC reassures China's automotive chipmakers, targets N3A cooperation in 2027",
+     "link": "https://www.digitimes.com/news/a20261222PD218/tsmc-china-automotive-chipmakers-production-2027.html",
+     "summary": "Amid tightening US semiconductor export controls, TSMC is signaling its commitment to stable supply for Chinese automotive chip customers.",
+     "published": "2026-12-22T02:23:39+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261222pd218_files/2_b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "5b1e255298ba4d10",
+     "title": "Will Chinese memory makers put Huawei first to replace Nvidia? MediaTek, Novatek still fear shortages",
+     "link": "https://www.digitimes.com/news/a20261222PD212/nvidia-huawei-mediatek-novatek-chips.html",
+     "summary": "Nvidia recently told Chinese customers it was suspending shipments of several AI chips designed to comply with US export controls. Market talk has it that Huawei has raised its 2027 AI chip shipment target to more than 2 million units, more than double its 2026 level. For Taiwanese chip designers such as smartphone SoC maker MediaTek and display driver IC (DDI) designer Novatek, the bigger issue lies behind those headlines. China's domestic memory makers will still give priority to Huawei's ecosystem and AI applications, so the cost pressure on Taiwanese smartphone chip suppliers won't ease i…",
+     "published": "2026-12-22T02:19:34+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261222pd212_files/2_2b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "e3ab24a93d3e41d0",
+     "title": "Hybrid bonding may see wider adoption in HBF ahead of HBM",
+     "link": "https://www.digitimes.com/news/a20261222PD219/hbm-hybrid-bonding-adoption-manufacturing.html",
+     "summary": "Memory manufacturers are developing hybrid bonding technology to overcome stacking and thermal constraints in high-bandwidth memory (HBM), but manufacturing yield and production efficiency challenges continue to delay its adoption in mass production. High-bandwidth flash (HBF), which uses high-layer-count 3D NAND architectures, may see wider adoption of the technology ahead of HBM.",
+     "published": "2026-12-22T02:15:17+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261222pd219_files/2_b.jpg",
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "9c79d98a4c1b418d",
+     "title": "AI chip testing is so short of probe card parts that customers are hunting for their own",
+     "link": "https://www.digitimes.com/news/a20261222PD213/probe-card-ai-chip-testing-capacity.html",
+     "summary": "High-end probe cards, test substrates, and sockets are in short supply as AI chip demand surges, with lead times for key components stretching to 18-20 weeks or more and test interface prices rising by double digits. The spread of chiplet architectures is adding to the strain, as AI accelerators and server CPUs require more advanced semiconductor testing.",
+     "published": "2026-12-22T02:07:50+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261222pd213_files/1_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "4962a1f6c5443abc",
      "title": "EU and Netherlands reject US chip tool rules as Japan and South Korea weigh exposure",
      "link": "https://www.digitimes.com/news/a20261222VL205/usa-equipment-exports-regulation-eu-netherlands-business.html",
@@ -1788,28 +1870,6 @@
       "UCIe",
       "칩렛 패키징",
       "다이 재사용"
-     ]
-    },
-    {
-     "id": "6272b9a8da96a58b",
-     "title": "Samsung's US HBM push stops short of DRAM fab",
-     "link": "https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html",
-     "summary": "Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as Washington presses South Korean chipmakers to expand domestic memory production.",
-     "published": "2026-12-21T09:15:27+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261221vl221_files/1_2b.jpg",
-     "tags": [
-      "HBM·패키징"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "삼성전자가 미국 텍사스에서 HBM 베이스 다이를 생산하고 첨단 패키징 역량을 확대할 계획이다. 미국의 메모리 생산 확대 압박 속에서도 이번 투자안에는 DRAM 웨이퍼 공장이 포함되지 않았다.",
-     "ko_points": [
-      "삼성전자·텍사스",
-      "HBM 베이스 다이",
-      "DRAM 공장 미포함"
      ]
     },
     {
@@ -2248,6 +2308,168 @@
    "title": "국내 뉴스",
    "items": [
     {
+     "id": "ca254c6518186d27",
+     "title": "안성시 “반도체 방류수로 인한 농작물 피해, SK하이닉스가 보상”",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80a0tmWW9xdHlwS1RPVU9TcUZqRUNXUkNEdHFGTE91amlaM3phTEs2dnNZRUdlLXl3WmtONGU1TXZQYy1PUVU0X1hvc25tMmx2eWE2TTAxSlVOOG4xWC1ZUG1XX0VYSEdHdGc?oc=5",
+     "summary": "",
+     "published": "2026-12-22T03:13:10+00:00",
+     "source": "천지일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "e756682db751cd93",
+     "title": "美, 中 반도체 규제 확대… 동맹국도 압박",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mdnIyREpId0JqOExZb0VIYnZuRjR4Z2ZNSF9wcEZwRjhQTmItN0xTQWxCcF8yOEVORmRCTnFjM1JueGE4czAyQXZib21nZ0xQczBoSjNDRFRtak1TWkNERnlxbW53V0VMQ1E?oc=5",
+     "summary": "",
+     "published": "2026-12-22T03:04:19+00:00",
+     "source": "천지일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "731e5cfaf6feb7ea",
+     "title": "\"HBM처럼 쌓아 반도체 기능 확장\"…KIST, 새 접합 기술 개발",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWjQ5ZkJwbFNiNkJqeDF5YkI3a0JiUjlyZmN2bGlrWUNjUy16dVhidmVkR0VLTEplRTUxYWE0MFFhMnEzR0pwcVh0NEhiaVlSdnA4TEVNOGJPUzNrVmhrS2l3RmkzSzBlNzVCTVJYRTREUlNIMmJCWnlLQWw4M1pYLQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T03:00:03+00:00",
+     "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "e8b7bb76d7e6b842",
+     "title": "美의회, 반도체 장비 통제법 가결··· '동맹국 동참 요구' 담아",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mYnZFWENDQ1RCdy1pd3NVLXhHYWZ1RzI5TlR2cWZBdzB1MmZWN1JuaTdveDVRWEl2N1RUNUZsUjd0bXpVOWNBcmlWRzRKWVpXWlJFTGo2RGVTeDF0V1QyVUo2a3lMTDMz?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:53:53+00:00",
+     "source": "대경일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "66ef5250db057c4f",
+     "title": "미국 의회 대중 반도체 봉쇄법 가결..삼성·SK하이닉스 장비 수출도 압박",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nZ2xKQ2lrQzFaY042Y2ttbV82Z3pXeW51X1NBaUpZQV80SURiWkVVUVJXckxTRnppSU5HZmN4T213YzQ4RUFKZm5BcEtoR3d3cXc?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:52:19+00:00",
+     "source": "한국정경신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "29fd8afeb5e23b52",
+     "title": "삼성전자·SK하이닉스, 日 반도체 핵심 부품 확보 비상..국내 기업 MKP에 기회 열리나",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUZzRfUDZqNlg5eUx6MU5pMmVGZm5EZE9naExqYTkxd2RjREhwRjA3RDY3OXQ4T3VTVWgxOWZCMUZSUzdPM0J1TDI5Vm91T2F1X3c?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:50:47+00:00",
+     "source": "한국정경신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "14d5b7ffefcf651d",
+     "title": "美, 대중 반도체 수출 통제 강화…삼전·닉스 中공장 투자 전략에도 '변수'",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNEprLVQ5b1piZlp3VThJd2dOZEl1ZzBpb091aS1PcG53YXhiWEVWOWxiWjY3VkUwM0JZRl9yejBzdFMtWEU3aDJWckRnLS1qMnN6VldLZUhvc2FGOUFWTtIBeEFVX3lxTE1wTzhiS09TbEZyV3pDaGltMVpqWUo0dXY3em9QYnVIVmZLSlhPS2R4RENySVRKN0FSNUUzcjdKQWVKWVZnWVRidW9zRjl3aGRxaVhEZVZwNWJ1dWZLc3lWcGdHcVBwb0tVN3ZkaW9XNTl6MVE0WGpKaQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:45:17+00:00",
+     "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "1e8cac9fb9252a93",
+     "title": "美, 동맹국 장비까지 ‘對中 빗장’…삼성 시안·SK 우시 ‘허가 리스크’는",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBud0VZTUdMTmp1Vjl5YjZyNGZZSHhGeFVJRzR5Y0NBZ29ZWGtBTDA3Z21OOW1Va25pbGN5VDJxTkJZdF9SektoeW9yZzhYYm5xbS1QX0t4dllCXzZIQUJPcGJFWlU2Qi1TTjE2V1U2b2VFc3V6?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:44:59+00:00",
+     "source": "대한경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "058d2c7c2bcc98b0",
+     "title": "미래에셋자산운용, 'TIGER 글로벌메모리반도체TOP10 ETF' 신규 상장",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51YXBKcVlfX3pnaldPYWR2SExPQ016MmVyT3AyRGJaRnAtc3JyUThTMVdocUl4Tm9VVjdRMUswQkV6dzJ5VzRQeDgtOG4yemtSdjZkNHpFSVhxSVpHVElNRDBodk9RZTQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:40:34+00:00",
+     "source": "투데이e코노믹",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "c0ef7a7765748157",
+     "title": "미래에셋자산운용, ‘AI 데이터센터 메모리’ 전 영역 투자",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RWEtNSUtDajdrUlE1RTRzTEVFaFNiWlJUeV9MSTR3eXpMVnFseDJOenBvSmVmUDdMckpRZ3A5TUg1eUZNWDdnNnpic2RmZkpZUXlPc0lBUGt0dVpNOE1VcjZacVNMZHRmWG9J?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:39:26+00:00",
+     "source": "백세시대",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "b1bd26abaeaebd60",
      "title": "對中 반도체 봉쇄 극대화하는 美, K반도체도 비상[사설]",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMSVRaQXBLYkpaa3hCMVNBUllPelBrUlRoMC1MbmJwUWRQYlI1QndYejhWVHVYMi0tQ1dPNUNtNFFXakFjLUcxcFdSc254OUlO?oc=5",
@@ -2296,6 +2518,38 @@
      "new": true
     },
     {
+     "id": "29058154aa422867",
+     "title": "[쇼츠] 美 반도체 수출통제 강화…한국도 불똥",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IcG1LVTJ1QVV5aG9QWVZ4T0gzVDN1OGNVNUw0TVp5WHMxaWRGSkNfalM4SmV1ek9QZlJHLWtJcVI0UmlweXo3b2RrTUtRZjRkblFQZTNLMmtGdw?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:22:00+00:00",
+     "source": "브릿지경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "1b93b706d0b3a204",
+     "title": "美, 반도체 中 수출 더 조인다…삼성·SK 영향권",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50eC1na0NLZzZyQ04tM0ZsaUdmVzF5eWpTOF9namVNLWV5SGFFOGdoTkVuRlE3OV9yVWh6aFkyZkgwMGxEX3JRbkJEU1B6NGdaZ0tr0gFYQVVfeXFMTVBpdmVxWjFqWmI3cjhucHFGN3NXb21rNjRCOUlnQ1ZtN3NoUTV4U3BHOGRtMjBNY1VZYkRJdXhELWZPOXpqRk9iSlZGOUJNdTBJM1hwU1RTaw?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:22:00+00:00",
+     "source": "SBS Biz",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "be040fc2c02e83d2",
      "title": "美 AI 반도체 수출 규제에 일본도 초긴장…도쿄일렉·니콘 '직격' 우려",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaHJKMzF3YmQtaTVFcl8yc0pBU29RdFhsa0h6WWR6VmZrVWFkS1hBdE5pQ1R6SjVvVmdXbmxNTWdoc3BudWREUk1MZUtjZ2ltakRHZ1h0VkZmRW5ZNG1WSHhjZVZYQjlOMzF6Qm9oTHRXbGNQODVCRFpKVHllWWRlQQ?oc=5",
@@ -2309,6 +2563,22 @@
      "tags": [
       "AI·ML"
      ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "25fcbcd7b2cc0270",
+     "title": "SK하이닉스, 솔리다임 인수 조건 해제 눈앞…낸드사업 더 유리해진다",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDYnNSQnBuaGxtU0w0S1VyOFV1ODRwN1R3XzFuQkltSzJXa0xYbDFSNGpNWFZKSlpuMmNzb3U5ejdFb0NHUElWdDFfVHo4UTdTUDJjcGNkcjhlY20tcGRER3NMVlhHNjMx0gFsQVVfeXFMTVhId3JubmZONE5lLTJSbGVpSXJJUWJjZkxvM1Fnc1pkT1BOaVQ5Y3hQbzdiVnI2VXdJUEllU21kN29JTHE5ekpVc0FOazZQdUlISTBiZTBTUlExU3JyZGQ1TEk4dHJCMVFRSkcx?oc=5",
+     "summary": "",
+     "published": "2026-12-22T02:09:06+00:00",
+     "source": "블로터",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
      "focus": 0,
      "first_seen": "2026-12-22",
      "new": true
@@ -2328,28 +2598,6 @@
      "focus": 0,
      "first_seen": "2026-12-22",
      "new": true
-    },
-    {
-     "id": "8db53fc6383f1e49",
-     "title": "[위클리오늘] 미국 의회, 대중 반도체 수출통제 강화 법안 처리…한국 반도체 공급망에도 새로운 규제 압박",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CX3hvSFNiTmpQbEpFN25fdmN0azVZTzlqdXhHQ0REZmZzUWhPNmdLSzNReEdmdEJ3bWFpUmNYSkxCaldGMGI2ZFNkS1ZETFVZcFBkNTBERlBxOFd6QjBiVzVWVUR4OWF3YU5Xckp3?oc=5",
-     "summary": "",
-     "published": "2026-12-22T02:06:36+00:00",
-     "source": "위클리오늘",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국 의회가 중국 대상 반도체 수출통제 강화 법안을 처리하면서 한국 반도체 공급망에도 새로운 규제 압박이 생겼다는 내용이다.",
-     "ko_points": [
-      "미국 의회",
-      "대중 반도체 수출통제",
-      "한국 반도체 공급망"
-     ]
     },
     {
      "id": "f3452acc37da014b",
@@ -2376,9 +2624,9 @@
      ]
     },
     {
-     "id": "b4a1f1f1764ab730",
+     "id": "5a8c4e21979b4d28",
      "title": "미래에셋운용, '글로벌메모리반도체TOP10 ETF' 상장…5개국 제조사 투자",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRejFnZVRORzh1OGpDZVJSUkFjMGZuclVOTl83TE9PTEQxbkhXY1ljSTRRNGRTYVVYdVdQbFZ4OUV2S1FnVW1EV00xc1RQcGVCaThpT3dhMm1pc0RuTktmRGRPQUh1QUJEbUE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Jb1YxUnNlOXUtRkhzckgxQWZDOV9HSTcxaUJ1MVVrZDFWTk4zc01DblJOQ1ZnNjA4X3ozVnZJTXpZZUZuRkM5NERpRVFsTTZPbFF1U185TXlVdU54UzlXdGhqUkZ6SFU5Z3BJ?oc=5",
      "summary": "",
      "published": "2026-12-22T02:06:00+00:00",
      "source": "비즈월드",
@@ -2474,6 +2722,54 @@
      ]
     },
     {
+     "id": "09bedfba4b9e3aa1",
+     "title": "삼성전자·딥엑스의 '상생'",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBheElwc0Z2dl9nb1RHc3VpVm1VRFdpM25lejVjUG52WWd3eGd3ZnhEd2RXYnZwNmhFQ3huZF9oQWVVMTIxUFR0MWZiZXlTWHhFSjRON3RQbEhzbEdjRTljWTg4bDluTkpmQkc0WQ?oc=5",
+     "summary": "",
+     "published": "2026-12-22T01:55:39+00:00",
+     "source": "중소기업신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "569c27e9ca1dc9e8",
+     "title": "삼성전자·SK하이닉스, 이달 반도체 장비 3623억 원 발주…증설 본격화",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9td09TWGRPamlIMnlOZ0pCYUxfVEtoR1FaWDA3QlRlcEZ1UzBjZkhXRFVEWWJCV1g3SW9MZUFyN2txWkptWUhMc05DUlMyTG9VVTZqVGNQWktCbThRdmZEWkhpSTBDRmpZenRYTTEtbjBSTy1RbFl3OG00bHFxQlE?oc=5",
+     "summary": "",
+     "published": "2026-12-22T01:50:06+00:00",
+     "source": "스타뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
+     "id": "4e91a11565047ff2",
+     "title": "메모리 제조사만 담았다...미래에셋, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규 상장",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EMmRqNWVhcU9rVGt0dWllUVUwZVllTnRkVXItS2xXNDFuUUd0aG9aOUVaeDFUaXotRTZGcm5PSlJSZ2lkd0xGMFFrRVIwbHFEN090emgxMkllTUJNNUJDbjVqRjVDbndSYndTcVhB0gFuQVVfeXFMT0QyZGo1ZWFxT2tUa3R1aWVRVTBlWWVOdGRVci1LbFc0MW5RR3Rob1o5RVp4MVRpei1FNkZybk9KUlJnaWR3TEYwUWtFUjBscUQ3T3R6aDEySWVNQk01QkNuNWpGNUNud1Jid1NxWEE?oc=5",
+     "summary": "",
+     "published": "2026-12-22T01:48:28+00:00",
+     "source": "파이낸셜투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "d41215f6abd6f210",
      "title": "미래에셋운용, 글로벌 메모리 톱10 ETF 상장…삼성전자·SK하이닉스 등 편입",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90aHZqRFppbHVxUFZvOFFmTml3Q05HQXBSTjRmbVRaakxBNzFraW5LVndjYW9kSFU2MEN4Tm0wN21Hdl80cjRUNXI4SWdLaTJNZGlZMDJiVGthUlp6dkFHeHNwbjlpdTB5NS1yLXljam5QOHJEeGlmQzlpcTk?oc=5",
@@ -2522,9 +2818,9 @@
      ]
     },
     {
-     "id": "611ef7e3dddd0e17",
+     "id": "4fbf67f82fb27c08",
      "title": "美 의회, 대중 AI 반도체 수출통제 강화…中 빅테크·외국계 기업 영향은",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tdTFmbjl6QVpPeTMtbDgybUY5bTdMbW5UN2Qtd1dWSzhGeTZ0YU4xSFRSUE1JcnAxcWtPYUJ0STNyblVFcWhpUXc0ZFk5SGdGN1lhdWp6Z2VvSHNrZU5QVGpmNERjS2tVU1ZEQzMxemc5ams3TjlSbtIBeEFVX3lxTE9tdTFmbjl6QVpPeTMtbDgybUY5bTdMbW5UN2Qtd1dWSzhGeTZ0YU4xSFRSUE1JcnAxcWtPYUJ0STNyblVFcWhpUXc0ZFk5SGdGN1lhdWp6Z2VvSHNrZU5QVGpmNERjS2tVU1ZEQzMxemc5ams3TjlSbg?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2R3lOVmZpTF9IUzAxYXZ1a0RwR3VmYkwtUGN4SFJmZTZfYmN0X1d1M2pNTHppYVIxdzVrS3czRmpieHhUMmVJV0VlUENoa1lfMDdzU3ZTOFY2ak1wQ2o1bNIBeEFVX3lxTE9tdTFmbjl6QVpPeTMtbDgybUY5bTdMbW5UN2Qtd1dWSzhGeTZ0YU4xSFRSUE1JcnAxcWtPYUJ0STNyblVFcWhpUXc0ZFk5SGdGN1lhdWp6Z2VvSHNrZU5QVGpmNERjS2tVU1ZEQzMxemc5ams3TjlSbg?oc=5",
      "summary": "",
      "published": "2026-12-22T01:39:44+00:00",
      "source": "뉴시스",
@@ -2538,342 +2834,6 @@
      "focus": 0,
      "first_seen": "2026-12-22",
      "new": true
-    },
-    {
-     "id": "9f904a83214725e5",
-     "title": "미래에셋자산운용, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규상장",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vVTd6c1dBNDZIR19PNTRxWmNBcTNiQWwxcHp1WkhDa2FkaG04OHoxaDlwYi1kVlVnVGVEV2hIMXZmaXhweC1XMWlqMElCLU1nekFMOHR2ZzFKd3BNek5hN2FrZ0o?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:33:36+00:00",
-     "source": "인더뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미래에셋자산운용이 ‘TIGER 글로벌메모리반도체TOP10 ETF’를 신규 상장했다.",
-     "ko_points": [
-      "미래에셋자산운용",
-      "TIGER",
-      "글로벌메모리반도체TOP10"
-     ],
-     "ko_big": {
-      "value": "TOP10",
-      "label": "글로벌 메모리 ETF"
-     }
-    },
-    {
-     "id": "39b99389ab8062c6",
-     "title": "EU, 美 반도체 장비 통제법에 발끈…\"가까운 동맹에 할 방식 아니다\"",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa3RSRTJJQk9ZZDBGNlNrbTg3STgwbkwxcHBXME5fdEpmSFJmU3dBZEFkRjVubEJJOWpCc2FiQUNTRWoyTVFsc3d0U2NPQVNkUDFFMU10OG1ZbUVSek50UVlYcXFLUmw1N3ZYUXF2MDFheGE5NHVfajNlYTRkc2VLeA?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:32:37+00:00",
-     "source": "이데일리",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "EU가 미국의 반도체 장비 통제법에 대해 가까운 동맹을 대하는 방식이 아니라며 반발했다.",
-     "ko_points": [
-      "EU",
-      "미국",
-      "반도체 장비 통제법"
-     ]
-    },
-    {
-     "id": "5be680d4642650d3",
-     "title": "美 반도체 대중 봉쇄 강화…삼성·SK 중국 공장 불확실성 커졌다",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTkJrcWxyNG5XdjFQUEJvcEhiaWMwUVZUbkl2YWl4OEo3bHRBTHhoUXBFSWYzN3JjYnFTV3pjN3d6MTVoTWd5bXFqZU9pakVnRC03RHM5dEV6WXRoLXlyTEo2dnBrQXdfNGc?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:26:44+00:00",
-     "source": "https://www.sisaworld.kr/",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국이 중국에 대한 반도체 봉쇄를 강화하면서 삼성·SK의 중국 공장 운영 불확실성이 커졌다.",
-     "ko_points": [
-      "미국 대중 반도체 봉쇄",
-      "삼성·SK",
-      "중국 공장 불확실성"
-     ]
-    },
-    {
-     "id": "d4645dc815f97f90",
-     "title": "메모리 제조사만 담았다...미래에셋, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 신규 상장",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4b3E5U2cwd0VPMGprMUppNXVUMzRQMWxaQW5XZTZYX1p5ZGdyTlp4a2plaWNsTkl1WkY2QXNyaUZUSXktMWZDYVd3TzlGblJydXgtdFBsNm45WHppQU90dnAxNEdOdE1LLUHSAW5BVV95cUxPRDJkajVlYXFPa1RrdHVpZVFVMGVZZU50ZFVyLUtsVzQxblFHdGhvWjlFWngxVGl6LUU2RnJuT0pSUmdpZHdMRjBRa0VSMGxxRDdPdHpoMTJJZU1CTTVCQ241akY1Q253UmJ3U3FYQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:26:05+00:00",
-     "source": "파이낸셜투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미래에셋이 메모리 제조사만 담은 ‘TIGER 글로벌메모리반도체TOP10 ETF’를 신규 상장했다.",
-     "ko_points": [
-      "미래에셋",
-      "메모리 제조사",
-      "ETF 신규 상장"
-     ]
-    },
-    {
-     "id": "d6b1d1dba7ac3881",
-     "title": "美 반도체 수출규제 여파…코스피 장 초반 1%대 하락",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVY3djY3p0VXB3WUkzWjd1MjUwS0NPUGh4Zm1xVDRjRjlPbXo4Z21Kb1pJUU5RazZLWWNkemktVVowYW1ISDFuSG5QbTA2bTVEVWlrVVJDSW56UFZRSTFqaXdsTG83cHZOd0Vv?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:16:00+00:00",
-     "source": "애드뉴스인천",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국의 반도체 수출규제 여파로 코스피가 장 초반 1%대 하락했다.",
-     "ko_points": [
-      "미국 반도체 수출규제",
-      "코스피",
-      "장 초반 1%대 하락"
-     ],
-     "ko_big": {
-      "value": "1%대",
-      "label": "코스피 하락률"
-     }
-    },
-    {
-     "id": "d70c9c956f32ac18",
-     "title": "미래에셋자산운용, ‘TIGER 글로벌메모리반도체TOP10 ETF’ 상장",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMzEwTDRfRlBVMncwSkQyVXJIWEgzWnhORld5NjhuWFg5Q0VjckZhcHdFTmVBTFEwZnBKRzVSWjhVVUwxcHp4T01ubW9FZG92ek94NVo1N1pTYjRjODBhUzJSa0RDZ2lQVmpVdA?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:15:02+00:00",
-     "source": "뉴스웰",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미래에셋자산운용이 ‘TIGER 글로벌메모리반도체TOP10 ETF’를 상장했다.",
-     "ko_points": [
-      "미래에셋자산운용",
-      "글로벌 메모리 반도체",
-      "ETF 상장"
-     ]
-    },
-    {
-     "id": "b5b29e59c0e72741",
-     "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNXgyVG5NamwybFpVYTdJUk84OHlyMVBJUHZJYVY5M0V3NVlNdUIzbWNPcHc4UG5ETV9oZ01OYUlma0dkck5KZlFWbVM4TS1Icl9LdUY1c252c1BkeUdvT2pNbDFaYjhodDNwSGhrZWJEMFBU?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:10:26+00:00",
-     "source": "부산일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true
-    },
-    {
-     "id": "43cf1bf8a712d504",
-     "title": "반도체 파운드리처럼 AI도 분업…대만의 기술 자립 전략",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBreUl0eUtJdGpJLW9hVjdEdHl3TkJjbDUySzRVWExDYk8wNGhzSVVJc2ZwbXBFcEdjZHA4ODBpSldtMG0wa3poOEt4YmZWc08xbVhqQmUySjVFNWRyMzIxVTJVanp6UmZ0by1xNl9FWXpubnM?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:04:38+00:00",
-     "source": "디지털투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "대만이 반도체 파운드리처럼 AI 분야에서도 분업을 통한 기술 자립을 추진한다.",
-     "ko_points": [
-      "대만",
-      "AI 분업",
-      "기술 자립"
-     ]
-    },
-    {
-     "id": "287e6a2151690b33",
-     "title": "미래에셋운용, 'TIGER 글로벌메모리반도체TOP10' ETF 상장",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HUHBJRDZKc25YVHNJMGx4amx0a3NvU0dFbjdzYnZlZkFZZ2dVcEZxcld1QjFwMC03S1BhcXA4eEIyRnBGUklZQWwxSWl1bTN5bXJaYUdDbXdhRkFfTjJQdXVfa3c?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:01:39+00:00",
-     "source": "매일일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미래에셋운용이 ‘TIGER 글로벌메모리반도체TOP10’ ETF를 상장했다.",
-     "ko_points": [
-      "미래에셋운용",
-      "글로벌 메모리 반도체",
-      "ETF 상장"
-     ]
-    },
-    {
-     "id": "21a53632179d9745",
-     "title": "EU, 미국 반도체 장비 규제법에 유감…“ASML 예외로 해야”｜Global Money Club",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuUkEtM0lQY1NvaXZ3NFl0NTVKcWtjd29Jc1BvNDRyeVpUQmVJTDNuODc1UW9qUkMxMXNLMS02SlBHRmZld3pKenhKd2IzNGlKdktsblRwa2pqN28?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:01:07+00:00",
-     "source": "중앙일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "EU가 미국의 반도체 장비 규제법에 유감을 표하며 ASML을 예외로 해야 한다고 요구했다.",
-     "ko_points": [
-      "EU",
-      "반도체 장비 규제법",
-      "ASML 예외 요구"
-     ]
-    },
-    {
-     "id": "6ffed8a823e644b2",
-     "title": "美하원도 中 반도체 수출통제법 가결…트럼프 서명만 남아",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qNU1jc2N5WkEzS1loVk01dURnTTZlQ3hMV3N4eU1UaXhaZlhkbkRFZnFrZE50anJqcE1IUDJ0dGxMejJxR2NkUmN4OVlhX2ROelJmdU1XNExZWndiX0RWSXh4VnBWdw?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:00:45+00:00",
-     "source": "디일렉",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국 하원도 대중국 반도체 수출통제법을 가결해 트럼프의 서명만 남았다.",
-     "ko_points": [
-      "미국 하원 가결",
-      "대중 반도체 수출통제",
-      "트럼프 서명만 남음"
-     ]
-    },
-    {
-     "id": "b7762f97f5fbb887",
-     "title": "삼성전자, 반도체 협력사 가족까지 상생 확대…6만명에 영화 선물",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5COTZXVndmbVVsd1g1amJmWTAtTHhkYzM1ZnNxV21SUGhleXlmYm44TWdXU0pBQ2otaHh0V3M5aE9Temh3NE5sQzFfYXQ3aG5DWWfSAVNBVV95cUxPcGY1ZElJTjB1ZDRnRWlmeWd0emgxNXpYbFVPSm12aFUxb1dxVThLdVpMNF9PMmRUXzBlWGN6TWl4MElkZXU0TjBlbWt1V3hYa1ZsMA?oc=5",
-     "summary": "",
-     "published": "2026-12-22T01:00:14+00:00",
-     "source": "서울경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true
-    },
-    {
-     "id": "31d7e317c0b78d10",
-     "title": "코스피, 美 대중 반도체 규제 우려 속 5,230선 후퇴…삼전·하이닉스 동반 약세",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNGNBU2N3RlFwTHhnRklrYWIya0FlZXRfckRqaXlwLXZEN0JqQ0tjOVZDazBKb2ROTDdrdjNFWE1hZGxZdXNRcFdnbXhtWmxPSUZoY0lBTG9LZTZZcmc?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:58:00+00:00",
-     "source": "뉴스투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국의 대중국 반도체 규제 우려 속에 코스피가 5,230선으로 후퇴하고 삼성전자·SK하이닉스가 동반 약세를 보였다.",
-     "ko_points": [
-      "코스피 5,230선",
-      "미국 대중 반도체 규제",
-      "삼성전자·SK하이닉스"
-     ],
-     "ko_big": {
-      "value": "5,230",
-      "label": "코스피 지수 수준"
-     }
-    },
-    {
-     "id": "47f0468ada1d7d32",
-     "title": "삼성전자, 반도체 협력사 임직원·가족 6만명 초청해 '동반 영화관람'",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01S2Izb0NJbGxONzdrb0hXOUI4YlM2REFEQ3Q1QmI5VW5PLUIwcXRfSWU0WVRNX2dGU3VIUTk3ZmlNYS0xN1BEZndHcjhfSE5ZTTRSbkoyMnFXZE5iYUpBUtIBeEFVX3lxTE01cFgyam1md1IwLXpnQ3QxX3JoX2gtcVdON2wxTm5MNUk0Q3Z4cGhVcU02NlE0R2MtWUxSZjY1b3FsVjZHalFXWnVLVVV5Ylo4RENwZnd0UWEzbTI2Z0xkSWF1SFllNDJZdkc2MDVBRVRFQmkwMG9YTQ?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:55:33+00:00",
-     "source": "뉴시스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "삼성전자가 반도체 협력사 임직원과 가족 6만명을 초청해 함께 영화를 관람하는 행사를 마련했다.",
-     "ko_points": [
-      "삼성전자",
-      "협력사 임직원·가족",
-      "6만명 초청"
-     ],
-     "ko_big": {
-      "value": "6만명",
-      "label": "영화관람 초청 인원"
-     }
-    },
-    {
-     "id": "b5d3aa34aaf4c070",
-     "title": "[개장시황] 미 반도체 규제에…코스피·삼성전자 하락 출발",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QS2w1clFlc3dOdk4zcmhzRmhsZC1Rd25Fd0VaSmRPZkJjd1RVWjFEa0MwNjVRay1DU29rMmJULXI5Zk52cm9TeVVDMG9YUTlNLW1uRllYSld0aUlYVDBKUDg2alB0T2Fu?oc=5",
-     "summary": "",
-     "published": "2026-12-22T00:55:00+00:00",
-     "source": "자본시장뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-22",
-     "new": true,
-     "ko_summary": "미국의 반도체 규제 여파로 코스피와 삼성전자가 하락 출발했다.",
-     "ko_points": [
-      "미국 반도체 규제",
-      "코스피 하락 출발",
-      "삼성전자 하락 출발"
-     ]
     },
     {
      "id": "69f33995f944a500",
@@ -3711,6 +3671,23 @@
    "title": "AI × 반도체",
    "items": [
     {
+     "id": "c6feb299471e23c7",
+     "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
+     "link": "https://arxiv.org/abs/2612.32236",
+     "summary": "In industrial transport networks, such as automated material handling systems (AMHS) in modern semiconductor manufacturing, large vehicle fleets must serve uneven, continuously arriving demand while sharing limited track space. In this joint-action Markov decision process (MDP), routing decisions interact with vehicle-following rules, right-of-way mechanisms, and regional admission control. These interactions affect the risk of congestion, deadlock, and throughput collapse. However, comparisons across industrial routing studies are difficult to reproduce when simulator implementations and acc…",
+     "published": "2026-12-19T14:52:36+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Wenyu He, Qiusheng Zhao, Tiancheng Cai, Cheng Gu 외",
+      "category": "cs.AI"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": true
+    },
+    {
      "id": "e9a4cd84ddaa3736",
      "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
      "link": "https://arxiv.org/abs/2612.30548",
@@ -4084,8 +4061,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 40648,
-      "heat": 1771
+      "views": 41420,
+      "heat": 1739
      },
      "image": "https://i2.ytimg.com/vi/M_DOYRbP6SQ/hqdefault.jpg",
      "tags": [
