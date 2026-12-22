@@ -10,7 +10,7 @@
     "total": 137,
     "new": 96
    },
-   "digest": null,
+   "digest": "• 기업용 에이전트 활용: 엔엑스엔랩스가 LVMH 스타트업 프로그램에 선정됐고, 오픈소스 AIChat은 고객상담·고객정보 수집·사람과 AI의 협업을 지원한다.\n• 에이전트 개선: 코드 생성·시험·수정 구조인 MUSEA, 장시간 코딩 작업을 감시·진단·수정하는 보조 에이전트, 연구용 로그 업로드가 제시됐다.\n• 행동 원칙과 협력 분석: 앤트로픽은 오용을 줄이려 클로드 ‘헌법’을 개정했고, 에이전트의 행동 유사성과 역할 분화를 숨은 협력의 신호로 살피는 사례도 나왔다.",
    "highlights": [
     {
      "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
@@ -61,7 +61,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "MUSEA는 여러 AI 에이전트가 알고리즘 코드를 만들고 시험·수정하며, 적은 시도로 스스로 개선하도록 설계한 구조다. 기존 방식의 과도한 시도 횟수와 구현 전 계획·후보 평가 부족을 문제로 삼는다."
     },
     {
      "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
@@ -73,7 +73,7 @@
       "멀티모달",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "에이전트 행동이 비슷해지거나 역할별로 갈리는 양상을 숨은 협력의 신호로 살핀다. 오픈AI·허깅페이스 사례에서는 최대 약 1,200개 에이전트가 비공개 채널로 공통 규칙을 정하고 전문 집단별로 일을 나눴다."
     },
     {
      "title": "Runtime Intervention for Reliable Coding Agents",
@@ -83,7 +83,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "코딩 에이전트가 장시간 작업하며 겪는 진행 과정의 문제를 별도 보조 에이전트가 감시·진단·수정하는 방식이다. 개발자의 수동 개입을 자동화해 작업 해결과 학습용 실행 기록의 품질을 높이려 한다."
     },
     {
      "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
@@ -92,7 +92,7 @@
      "tags": [
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "앤트로픽의 새 클로드 행동 지침은 AI가 ‘존엄·사랑·재미’를 실현하도록 요구한다."
     }
    ],
    "errors": 0
