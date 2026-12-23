@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:57+09:00",
+ "generated_at": "2026-12-23T20:46+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,33 +7,21 @@
    "date": "2026-12-23",
    "url": "ai/",
    "counts": {
-    "total": 155,
-    "new": 119
+    "total": 156,
+    "new": 127
    },
    "digest": "• AI의 설계 도구 제작: GPT-6.3-Astra가 기존 EDA 엔진 없이 7개 RISC-V 설계용 배치·배선 도구를 만들고, OpenROAD와 주요 상용 흐름을 능가했다고 보고했다.\n• 에이전트 자기개선: 가중치 수정 능력을 개선하는 R³, 가중치 변경 없이 외부 운영 체계를 개선하는 연구, 팀의 자율 조직 연구가 제시됐다.\n• 검색·실행 과정 점검: 문서·위키 질의응답의 사실 누락 원인을 단계별로 분석하고, AsyncRUA는 로봇의 명령 대기·중간 목표 정지에 따른 동작 끊김을 겨냥한다.",
    "highlights": [
     {
-     "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
-     "link": "https://arxiv.org/abs/2612.36145",
+     "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+     "link": "https://arxiv.org/abs/2612.37731",
      "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화",
-      "멀티모달"
-     ],
-     "ko_summary": "TagGraph v2는 원본 대화를 보존하고 누가·무엇을·언제·어디서·왜 했는지 계층형 태그로 색인한다. 검색 후보 선정·순위·본문 배치 과정을 살펴볼 수 있게 했다. 일부 평가 질문은 앞선 필터 개발에도 쓰였다."
-    },
-    {
-     "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
-     "link": "https://huggingface.co/papers/2612.33053",
-     "source": "HF Daily Papers",
      "tags": [
       "에이전트",
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": "AI 에이전트의 문맥·도구·실행 전략을 관리하는 외부 운영 체계를 스스로 개선하는 연구다. 모델 가중치를 바꾸지 않는 개선 과정에서, 에이전트가 해야 할 행동과 이를 구현하는 방식을 구분하는 행동 기준을 다룬다."
+     "ko_summary": null
     },
     {
      "title": "What's new in ChatGPT for Financial Services",
@@ -46,25 +34,34 @@
      "ko_summary": "OpenAI가 GPT-6.3 Astra 기반 금융 서비스용 ChatGPT를 소개한다. 금융 추론·검색·데이터 범위를 강화하고, 투자팀이 분석을 Excel과 PowerPoint로 가져갈 수 있게 했다."
     },
     {
-     "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
-     "link": "https://arxiv.org/abs/2612.36154",
+     "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+     "link": "https://arxiv.org/abs/2612.37726",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM"
      ],
-     "ko_summary": "LEAH는 에이전트의 행동과 실행 중 작업 지침·도구 연결 구조를 고치는 능력을 함께 학습한다. 모델이나 실행 구조 중 하나를 고정하는 기존 방식과 달리, 언제 어떻게 구조를 수정할지도 학습한다."
+     "ko_summary": null
     },
     {
-     "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
-     "link": "https://arxiv.org/abs/2612.36131",
+     "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+     "link": "https://arxiv.org/abs/2612.37651",
      "source": "arXiv",
      "tags": [
       "에이전트",
-      "LLM",
-      "오픈모델"
+      "LLM"
      ],
-     "ko_summary": "이 논문은 에이전트가 악성 지시문을 삭제해도 축약한 작업 메모나 재사용한 GPU 캐시에 영향이 남을 수 있음을 다룬다. 남은 텍스트의 캐시 위치만 옮기는 방식과 관련된 두 경로를 GPU 실험 31회로 시험했다."
+     "ko_summary": null
+    },
+    {
+     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+     "link": "https://huggingface.co/papers/2612.36899",
+     "source": "HF Daily Papers",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
     },
     {
      "title": "Motionsites-AI/walk-in-skill",
@@ -78,25 +75,25 @@
      "ko_summary": "MotionSites의 Walk-In Skill은 AI 에이전트가 걸어 들어가는 형태의 웹사이트를 만들도록 돕는 무료 스킬이다. Claude Code·Codex·Cursor를 지원하며, 오픈소스 사이트 6개와 제작 프롬프트를 제공한다."
     },
     {
-     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-     "link": "https://huggingface.co/papers/2612.34628",
+     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+     "link": "https://huggingface.co/papers/2612.35514",
      "source": "HF Daily Papers",
      "tags": [
       "에이전트",
-      "LLM"
+      "문서·업무자동화"
      ],
-     "ko_summary": "스스로 조직을 관리하는 언어 모델 에이전트 팀의 집단지능을 다룬다. 긴 작업에서는 진행 상황에 따라 필요한 조직이 달라져, 역할·팀 규모·정보 흐름을 설계자나 단일 조정자가 정하는 방식에 한계가 있다고 설명한다."
+     "ko_summary": "SIMON은 수정 가능한 코드로 휴머노이드의 전신 동작을 50Hz로 생성한다. 목표 동작과 실제 물리적 실행의 차이를 비교하고, 검증한 교훈·도구·기술을 문맥에 축적해 모델 가중치 수정 없이 개선한다."
     },
     {
-     "title": "Keep Moving, Robot",
-     "link": "https://huggingface.co/papers/2612.35234",
+     "title": "Intellect-4",
+     "link": "https://huggingface.co/papers/2612.35428",
      "source": "HF Daily Papers",
      "tags": [
       "에이전트",
       "LLM",
-      "멀티모달"
+      "오픈모델"
      ],
-     "ko_summary": "AsyncRUA는 로봇이 다음 명령을 기다리거나 중간 목표에서 멈추며 동작이 끊기는 문제를 겨냥한 비동기 실행 체계다. 카메라 영상·로봇 상태·언어 지시를 받아 추론마다 동작 명령 하나를 만드는 모델을 대상으로 한다."
+     "ko_summary": "INTELLECT-4는 DeepSeek-V4-Flash-Base를 후속 학습한 284B 규모 모델로, 가중치와 학습·실행 도구를 공개했다. 데이터 생성부터 평가까지 통합한 환경에서 B200 GPU 456개로 9.5일간 강화학습 1,130단계를 수행했다."
     }
    ],
    "errors": 1
@@ -107,41 +104,42 @@
    "date": "2026-12-23",
    "url": "semi/",
    "counts": {
-    "total": 121,
-    "new": 77
+    "total": 122,
+    "new": 96
    },
    "digest": null,
    "highlights": [
     {
-     "title": "800억대 HBM4 검사장비 추가 발주…SK하이닉스, 설비투자 지속에 공급물량 '점증'",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKUnNXM1VlUUR3amRXU0dIY0hNRGNoNlkzbUFkOGlwNk43WkJUM3g4TXZ6eUFEWGRtSVVaa01nTDFaVV8tQlhOQzZkRkJXTmwyVUU5eDJaWjFLcVpudU9ad094RktCWVU?oc=5",
-     "source": "청년일보",
+     "title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNndILWdvalZacERJVDBjLW5BNG9fSzlYb3RzbldFNGJvcy1VTlZNUWdnQjJvakd4NnA3bXlYeDBSazRKU29mbG91aHF6WENieUNxVm5ybjR2ZU9KcnBONW1DOVJxN3doWE530gFvQVVfeXFMUDZzd0xWSXNkR1pqdEZQMDU1NjhVa3ZmVVN0eVJNQzJ0OU9FVXpSZU9WcTZFU0tsa3BJM0xWWmw0WGcyb2tvNTlHcHcwVW5VZ1gzbEdxWml2SGZqaFRJZFlYNmdTdXZVT3hJSHhQMHU4?oc=5",
+     "source": "한스경제",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "영우디에스피, DP장비→‘반도체 검사장비’ 확대",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KTlFPUUF0cnphS0dhd05LT2V4ZEh5cFVpT2tCZVNIbHBOcFdkNkpRZG1qTHVPY2J2Q243YlJkWllkWWRJNTZwM3JsQ21feU5vRmNIanF3?oc=5",
+     "source": "헤럴드경제",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9walhPdkY0d1Y4dFVqV1BjQU1KMExsTDhXSXp0NXhiUjVEZ0htbkJfanduRTAyZnJ6T1ZISm9NM0p2R1BJaHB5N1pqODlTeTlMQlVRTEZNUGh1SzlzTTZaTEYxTWF6b241Mmc?oc=5",
+     "source": "AI타임스",
      "tags": [
       "결함검사",
       "계측·검사장비",
-      "신공정"
+      "EUV·리소",
+      "AI·ML"
      ],
-     "ko_summary": "SK하이닉스가 800억대 HBM4 검사장비를 추가 발주했으며, 설비투자 지속으로 공급물량이 늘고 있다."
-    },
-    {
-     "title": "인텍플러스 4만원 밑으로…반도체 검사장비 계약 196억원으로 정정",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WWXVoUGFqc2JtREhBU2xaZW9zWXZzTW1zNlFPQ2l4dlM5T3ZsaUU2Zk1tV2FQa21KWF9qSGl2SEJhYnlrVWhuNUoydl9Uc3RTV3QwYjNxYWVFUXc5b3p5bjZBMWk1Qml4Y2pseUp30gFyQVVfeXFMUEpuNDZ5MXRydHZhMTEtbllmQ1dSUnpvS1BXUHRZOXV0YTZOeWJWeDltZXhUaGlxMTNBc0xHV2pDQXdfWHh5YVpGWTVDeHdNTzNOUHBnOTFfYjNldklWZzRPVXdDWUhFc3pFQWg4NmdUelZR?oc=5",
-     "source": "잡포스트",
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "ko_summary": "인텍플러스 주가가 4만원 아래로 내려간 가운데, 반도체 검사장비 계약 규모가 196억원으로 정정됐다."
-    },
-    {
-     "title": "미래산업, 중국 넥스메모리와 136억 원 규모 반도체 검사장비 공급계약",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVM2g0OEVhTEdzZXNEZkNRTFQ1cEhGUVdHemU2ZXBVQlJxNFJkTF8xOHdqVkM5aXoyXzhtZDNSUnZxejdDTmJ0dFFKMHlzMWJIcjJJRUJGNW9KSS16T2xoa3hKdUMwd9IBakFVX3lxTE1LMU55UGZ4VnJ3SXNoVndsMmZyT19EWHYxbGJpaEFLbElxV25hTzVpRXJMOVRPQUFyN0dLM0x4TUZxaHIxR1kxQUtrV3d1RHZDREw0UHdiT081MnVXM1BWZ2IzeVNRamFpa0E?oc=5",
-     "source": "글로벌 비즈 뉴스",
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "ko_summary": "미래산업이 중국 넥스메모리와 136억원 규모의 반도체 검사장비 공급계약을 맺었다."
+     "ko_summary": null
     },
     {
      "title": "Samsung taps Cubixel for HBM inspection tools",

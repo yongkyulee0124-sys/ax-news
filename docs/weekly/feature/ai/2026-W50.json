@@ -1,0 +1,53 @@
+{
+ "week": "2026-W50",
+ "title": "GPT-6.3 Astra nears Claude Fable 5.2 at a quarter of the cost per task",
+ "link": "https://www.actuia.com/en/news/gpt-63-astra-nears-claude-fable-52-at-a-quarter-of-the-cost-per-task/",
+ "sources": [
+  "ActuIA"
+ ],
+ "kicker": "주요 발표",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "아스트라, 과제 비용 줄고 오답 증가",
+   "sub": "낮은 과제 비용과 오답 증가를 함께 봐야 한다."
+  },
+  {
+   "type": "compare",
+   "items": [
+    {
+     "label": "아스트라 지수 과제당",
+     "value": "6.13달러"
+    },
+    {
+     "label": "페이블 지수 과제당",
+     "value": "26.54달러"
+    }
+   ],
+   "caption": ""
+  },
+  {
+   "type": "points",
+   "title": "무슨 일인가",
+   "items": [
+    "GPT-6.3 아스트라는 아티피셜 애널리시스 지수에서 최대 추론 설정으로 64점을 받아 클로드 페이블 5.2보다",
+    "1점 낮았다.",
+    "지수 과제당 비용은 6.13달러로 페이블의 26.54달러보다"
+   ]
+  },
+  {
+   "type": "points",
+   "title": "핵심",
+   "items": [
+    "지수 64점",
+    "과제당 6.13달러",
+    "환각률 5%p 상승"
+   ]
+  },
+  {
+   "type": "insight",
+   "label": "우리 팀에게",
+   "text": "보고서 작성·위키 검색 과제로 모델별 비용과 오답률을 함께 비교하자. 긴 문서 입력은 요금 경계도 확인하자."
+  }
+ ]
+}

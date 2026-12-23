@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이번 주 AI·AX 하이라이트 · 2026-W52</title>
+<meta name="claude:search" content="한 주의 AI·AX 뉴스 중 한 이야기를 짧은 영상처럼 보여 주는 모션그래픽 페이지. 장면마다 큰 글자가 튀어나오고 숫자가 세어지며 막대와 단계 도식이 그려지고, 마지막에 팀에게 주는 시사점과 원문 링크가 나온다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+:root{color-scheme:dark;--ink:#f2f6ff;--mute:#9fb0c8;--acc:#22d3ee;--warm:#ff7a1a;--bg1:#0b1f4d;--bg2:#03060d}
+.ai{--acc:#a5b4fc;--bg1:#1f1b4d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;color:var(--ink);background:radial-gradient(120% 100% at 15% 0%,var(--bg1),var(--bg2) 65%);
+ font:17px/1.6 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
+a{color:inherit}
+.bg{position:fixed;inset:-15%;width:130%;height:130%;opacity:.35;pointer-events:none}
+.playing .bg{animation:spin 90s linear infinite}
+.beam{position:fixed;top:0;bottom:0;width:18%;left:-25%;background:linear-gradient(90deg,transparent,rgba(34,211,238,.22),transparent);pointer-events:none}
+.playing .beam{animation:scan 6s cubic-bezier(.6,0,.3,1) infinite}
+.top{position:fixed;inset:0 0 auto;z-index:3;padding:12px 18px}
+.prog{display:flex;gap:4px;height:3px}.prog i{flex:1;background:rgba(255,255,255,.2);border-radius:2px;overflow:hidden}
+.prog i b{display:block;height:100%;width:0;background:#fff}.prog i.done b{width:100%}
+.row{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.row .ttl{margin-right:auto;font-weight:700;color:var(--ink)}
+.btn{font:inherit;font-size:13px;font-weight:600;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:var(--ink);border-radius:999px;padding:6px 12px;min-height:34px;cursor:pointer;text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.stage{position:fixed;inset:0;display:grid;place-items:center;padding:96px 6vw 70px}
+.sc{position:absolute;inset:96px 6vw 70px;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
+.sc.on{opacity:1;visibility:visible;transition:opacity .5s}
+.kick{font-size:14px;font-weight:700;color:var(--acc);letter-spacing:.02em}
+.w{display:inline-block;opacity:0;transform:translateY(.6em) scale(.96);transition:opacity .45s,transform .6s cubic-bezier(.2,1.4,.4,1)}
+.on .w{opacity:1;transform:none}
+.hook{font-size:clamp(40px,7.5vw,104px);font-weight:900;line-height:1.05;letter-spacing:-.04em;margin:14px 0;word-break:keep-all}
+.sub{font-size:clamp(18px,2.2vw,26px);color:var(--mute);max-width:42ch;line-height:1.5}
+.up{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
+.on .up{opacity:1;transform:none}
+.big{font-size:clamp(72px,15vw,200px);font-weight:900;line-height:.95;letter-spacing:-.05em;background:linear-gradient(180deg,#fff,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lab{font-size:clamp(20px,2.6vw,30px);font-weight:700;margin-top:10px}
+.cap{font-size:clamp(16px,1.9vw,21px);color:var(--mute);margin-top:18px;max-width:46ch}
+.bars{display:grid;gap:18px;max-width:900px;width:100%}
+.bars .r{display:grid;grid-template-columns:minmax(5em,9em) minmax(0,1fr) auto;align-items:center;gap:14px;font-size:clamp(15px,1.8vw,20px);font-weight:600}
+.bars .tr{height:22px;border-radius:11px;background:rgba(255,255,255,.1);overflow:hidden}
+.bars .tr b{display:block;height:100%;width:0;border-radius:11px;background:linear-gradient(90deg,var(--acc),#fff);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bars .v{font-size:clamp(20px,2.8vw,32px);font-weight:900}
+.steps{display:flex;gap:0;width:100%;max-width:1000px}
+.steps .n{flex:1;position:relative;text-align:center;padding-top:58px;font-size:clamp(15px,1.9vw,22px);font-weight:800;opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
+.steps .n::before{content:attr(data-i);position:absolute;top:0;left:50%;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:var(--acc);color:#04111c;font-size:17px;line-height:40px;font-weight:900}
+.steps .n::after{content:"";position:absolute;top:19px;left:calc(50% + 26px);right:calc(-50% + 26px);height:3px;background:rgba(255,255,255,.5);transform-origin:left;transform:scaleX(0);transition:transform .5s}
+.steps .n:last-child::after{display:none}
+.on .steps .n{opacity:1;transform:none}.on .steps .n::after{transform:scaleX(1)}
+.pts h3{font-size:clamp(18px,2vw,22px);color:var(--acc);margin:0 0 16px}
+.pts li{list-style:none;font-size:clamp(20px,2.7vw,32px);font-weight:750;line-height:1.35;padding:10px 0 10px 26px;position:relative;max-width:40ch}
+.pts li::before{content:"";position:absolute;left:0;top:.75em;width:12px;height:12px;border-radius:3px;background:var(--warm)}
+.ins{border-left:6px solid var(--warm);padding:8px 0 8px 24px;max-width:44ch}
+.ins b{display:block;font-size:16px;color:var(--warm);margin-bottom:8px}
+.ins p{margin:0;font-size:clamp(24px,3.2vw,40px);font-weight:800;line-height:1.35;word-break:keep-all}
+.end h2{font-size:clamp(28px,4vw,48px);margin:10px 0 18px;line-height:1.15;word-break:keep-all}
+.end .src{color:var(--mute);font-size:15px;margin-bottom:20px}
+.end .links{display:flex;gap:10px;flex-wrap:wrap}
+.tap{position:fixed;top:90px;bottom:60px;width:30%;z-index:2;cursor:pointer}.tap.l{left:0}.tap.r{right:0}
+.foot{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-size:12.5px;color:var(--mute)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scan{0%{left:-25%}55%,100%{left:110%}}
+@media(max-width:700px){.stage,.sc{inset:110px 22px 60px}.steps{flex-direction:column;gap:14px}.steps .n{text-align:left;padding:4px 0 4px 56px}
+ .steps .n::before{left:0;margin:0;top:-4px}.steps .n::after{display:none}.tap{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
+ .w,.up,.steps .n{opacity:1!important;transform:none!important}.bars .tr b{width:var(--w)!important}.steps .n::after{transform:none!important}}
+</style></head><body class="ai">
+<svg class="bg" viewBox="-260 -260 520 520" aria-hidden="true"><g stroke="#fff" stroke-opacity=".25"><line x1="-32" y1="-94" x2="-111" y2="-104"/><line x1="-32" y1="-94" x2="-52" y2="-37"/><line x1="-111" y1="-104" x2="-52" y2="-37"/><line x1="-111" y1="-104" x2="72" y2="159"/><line x1="-52" y1="-37" x2="72" y2="159"/><line x1="-52" y1="-37" x2="-186" y2="6"/><line x1="72" y1="159" x2="-186" y2="6"/><line x1="72" y1="159" x2="-195" y2="5"/><line x1="-186" y1="6" x2="-195" y2="5"/><line x1="-186" y1="6" x2="15" y2="91"/><line x1="-195" y1="5" x2="15" y2="91"/><line x1="-195" y1="5" x2="170" y2="-129"/><line x1="15" y1="91" x2="170" y2="-129"/><line x1="15" y1="91" x2="-54" y2="23"/><line x1="170" y1="-129" x2="-54" y2="23"/><line x1="170" y1="-129" x2="-74" y2="140"/><line x1="-54" y1="23" x2="-74" y2="140"/><line x1="-54" y1="23" x2="233" y2="59"/><line x1="-74" y1="140" x2="233" y2="59"/><line x1="-74" y1="140" x2="198" y2="-6"/><line x1="233" y1="59" x2="198" y2="-6"/><line x1="233" y1="59" x2="-226" y2="-119"/><line x1="198" y1="-6" x2="-226" y2="-119"/><line x1="198" y1="-6" x2="97" y2="162"/><line x1="-226" y1="-119" x2="97" y2="162"/><line x1="-226" y1="-119" x2="-155" y2="70"/><line x1="97" y1="162" x2="-155" y2="70"/><line x1="97" y1="162" x2="139" y2="167"/><line x1="-155" y1="70" x2="139" y2="167"/><line x1="-155" y1="70" x2="205" y2="55"/><line x1="139" y1="167" x2="205" y2="55"/><line x1="139" y1="167" x2="138" y2="227"/><line x1="205" y1="55" x2="138" y2="227"/></g><g fill="#a5b4fc"><circle cx="-32" cy="-94" r="5"/><circle cx="-111" cy="-104" r="5"/><circle cx="-52" cy="-37" r="5"/><circle cx="72" cy="159" r="5"/><circle cx="-186" cy="6" r="5"/><circle cx="-195" cy="5" r="5"/><circle cx="15" cy="91" r="5"/><circle cx="170" cy="-129" r="5"/><circle cx="-54" cy="23" r="5"/><circle cx="-74" cy="140" r="5"/><circle cx="233" cy="59" r="5"/><circle cx="198" cy="-6" r="5"/><circle cx="-226" cy="-119" r="5"/><circle cx="97" cy="162" r="5"/><circle cx="-155" cy="70" r="5"/><circle cx="139" cy="167" r="5"/><circle cx="205" cy="55" r="5"/><circle cx="138" cy="227" r="5"/></g></svg><div class="beam"></div>
+<div class="top"><div class="prog" id="prog"></div><div class="row"><span class="ttl">이번 주 AI·AX 하이라이트 · 국내 AI 뉴스</span>
+<span>2026-W52 · 12.21 ~ 12.27</span><button class="btn" id="prev" aria-label="이전 장면">‹</button><button class="btn" id="play">멈춤</button>
+<button class="btn" id="next" aria-label="다음 장면">›</button><select class="btn" aria-label="주차" onchange="location.href=this.value"><option value="2026-W52.html" selected>2026-W52</option><option value="2026-W51.html">2026-W51</option><option value="2026-W50.html">2026-W50</option></select></div></div>
+<div class="tap l" aria-hidden="true"></div><div class="tap r" aria-hidden="true"></div>
+<main class="stage"><section class="sc" data-d="3.5"><div class="kick up">2026-W52 · 12.21 ~ 12.27 · 이번 주 AI·AX</div>
+<div class="hook" style="font-size:clamp(34px,6vw,80px)"><span class="w" style="transition-delay:300ms">이번</span> <span class="w" style="transition-delay:390ms">주</span> <span class="w" style="transition-delay:480ms">꼭</span> <span class="w" style="transition-delay:570ms">볼</span> <span class="w" style="transition-delay:660ms">이야기</span></div></section><section class="sc" data-d="4.5"><div class="hook"><span class="w" style="transition-delay:150ms">검수</span> <span class="w" style="transition-delay:240ms">판단을</span> <span class="w" style="transition-delay:330ms">쌓는</span> <span class="w" style="transition-delay:420ms">업무</span> <span class="w" style="transition-delay:510ms">자동화</span></div><div class="up" style="transition-delay:700ms"><div class="sub">기업 고유의 판단 기준을 반복 업무에 반영하는 사례다.</div></div></section><section class="sc" data-d="5"><div class="up" style="transition-delay:100ms"><div class="big cnt" data-to="약 97%">약 97%</div></div><div class="up" style="transition-delay:500ms"><div class="lab">약 2개월 후 사람 검수 판단과 일치율</div></div><div class="up" style="transition-delay:900ms"><div class="cap"></div></div></section><section class="sc pts" data-d="9"><div class="up" style="transition-delay:100ms"><h3>무슨 일인가</h3></div><ul style="padding:0;margin:0"><li class="up" style="transition-delay:300ms">엔엑스엔랩스가 엘브이엠에이치 스타트업 프로그램의 파일럿 트랙에 선정됐다.</li><li class="up" style="transition-delay:750ms">약 1,800개 지원사 중 11개가 뽑혔다.</li><li class="up" style="transition-delay:1200ms">아르덴은 생성형 인공지능·대규모 언어모델·에이전트를 결합해 제작부터 검수·승인까지 자동화한다.</li></ul></section><section class="sc pts" data-d="9"><div class="up" style="transition-delay:100ms"><h3>핵심</h3></div><ul style="padding:0;margin:0"><li class="up" style="transition-delay:300ms">약 1,800개 중 11개</li><li class="up" style="transition-delay:750ms">사람 판단과 약 97%</li><li class="up" style="transition-delay:1200ms">검수·승인 판단 축적</li></ul></section><section class="sc" data-d="7"><div class="ins up"><b>우리 팀에게</b><p><span class="w" style="transition-delay:400ms">검사</span> <span class="w" style="transition-delay:460ms">보고서의</span> <span class="w" style="transition-delay:520ms">승인·수정</span> <span class="w" style="transition-delay:580ms">사유를</span> <span class="w" style="transition-delay:640ms">모아</span> <span class="w" style="transition-delay:700ms">사내</span> <span class="w" style="transition-delay:760ms">에이전트의</span> <span class="w" style="transition-delay:820ms">검수</span> <span class="w" style="transition-delay:880ms">기준으로</span> <span class="w" style="transition-delay:940ms">활용하는</span> <span class="w" style="transition-delay:1000ms">실험을</span> <span class="w" style="transition-delay:1060ms">해</span> <span class="w" style="transition-delay:1120ms">볼</span> <span class="w" style="transition-delay:1180ms">만하다.</span></p></div></section><section class="sc end" data-d="20"><div class="kick up">원문과 더 보기</div><h2 class="up" style="transition-delay:150ms">엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화</h2><div class="src up" style="transition-delay:300ms">전자신문</div><div class="links up" style="transition-delay:450ms"><a class="btn" href="https://www.etnews.com/20261221000370" target="_blank" rel="noopener">원문 보기 ↗</a><a class="btn" href="../../ai/cards/2026-W52.html">이번 주 카드뉴스</a><a class="btn" href="../../brief/2026-W52.html">월요일 브리핑</a><a class="btn" href="../semi/2026-W52.html">반도체 하이라이트</a></div><div class="src" style="margin-top:22px">대본은 기사와 카드에 있는 사실로 자동 작성돼 틀릴 수 있어요. 원문으로 확인해 주세요.</div></section></main>
+<div class="foot">스페이스 멈춤 · ← → 장면 넘기기 · 화면 양옆 누르기</div>
+<script>
+{
+const scs=[...document.querySelectorAll('.sc')],prog=document.getElementById('prog'),pb=document.getElementById('play'),
+ still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=0,playing=!still,t0=performance.now();
+prog.innerHTML=scs.map(()=>'<i><b></b></i>').join('');
+const dur=s=>(+s.dataset.d||5)*1000;
+function count(el){const to=el.dataset.to,m=to.match(/^(\D*)([\d,]+(?:\.\d+)?)(.*)$/);if(!m||still){el.textContent=to;return}
+ const n=parseFloat(m[2].replace(/,/g,'')),dec=(m[2].split('.')[1]||'').length,st=performance.now();
+ (function f(now){const p=Math.min(1,(now-st)/1300),v=n*(1-Math.pow(1-p,4));
+  el.textContent=m[1]+v.toLocaleString('ko-KR',{minimumFractionDigits:dec,maximumFractionDigits:dec})+m[3];if(p<1)requestAnimationFrame(f)})(st)}
+function show(i){cur=Math.max(0,Math.min(scs.length-1,i));scs.forEach((s,k)=>s.classList.toggle('on',k===cur));const s=scs[cur];
+ s.querySelectorAll('.cnt').forEach(count);
+ s.querySelectorAll('.bars .tr b').forEach(b=>{b.style.width='0';requestAnimationFrame(()=>requestAnimationFrame(()=>b.style.width=b.dataset.w))});
+ [...prog.children].forEach((x,k)=>{x.classList.toggle('done',k<cur);x.firstChild.style.width=k<cur?'100%':'0'});t0=performance.now()}
+function setPlay(){pb.textContent=playing?'멈춤':'재생';document.body.classList.toggle('playing',playing);t0=performance.now()}
+(function tick(now){if(playing){const s=scs[cur],p=Math.min(1,(now-t0)/dur(s));prog.children[cur].firstChild.style.width=(p*100)+'%';
+ if(p>=1){if(cur<scs.length-1)show(cur+1);else{playing=false;setPlay()}}}requestAnimationFrame(tick)})(performance.now());
+pb.onclick=()=>{playing=!playing;if(playing&&cur===scs.length-1)show(0);setPlay()};
+document.getElementById('prev').onclick=()=>show(cur-1);document.getElementById('next').onclick=()=>show(cur+1);
+document.querySelector('.tap.l').onclick=()=>show(cur-1);document.querySelector('.tap.r').onclick=()=>show(cur+1);
+addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'){ev.preventDefault();show(cur+1)}if(ev.key==='ArrowLeft'){ev.preventDefault();show(cur-1)}
+ if(ev.key===' '){ev.preventDefault();pb.click()}});
+let x0=null;addEventListener('touchstart',ev=>{x0=ev.touches[0].clientX},{passive:true});
+addEventListener('touchend',ev=>{if(x0===null)return;const dx=ev.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));x0=null},{passive:true});
+setPlay();show(0);
+}
+</script></body></html>
