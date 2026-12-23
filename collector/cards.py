@@ -66,7 +66,14 @@ def _related(a: str, b: str) -> bool:
     na, nb = _norm(a), _norm(b)
     ka = {w for w in re.findall(r"[가-힣a-z0-9]{3,}", na) if re.search(r"[가-힣]", w) and w not in KO_STOP}
     kb = {w for w in re.findall(r"[가-힣a-z0-9]{3,}", nb) if re.search(r"[가-힣]", w) and w not in KO_STOP}
-    return bool(ka & kb) and _jac(_bigrams(na), _bigrams(nb)) >= 0.2
+    if ka & kb and _jac(_bigrams(na), _bigrams(nb)) >= 0.2:
+        return True
+    # 같은 기관 약어(ETRI)·같은 숫자(400억)를 두 가지 이상 나눠 가지면 같은 이야기 (표현만 다른 같은 보도)
+    def marks(t):
+        t = re.sub(r"(\d)\s+(?=[억만원조%])", r"\1", t or "")
+        return ({m for m in re.findall(r"\b[A-Z][A-Z0-9]{2,}\b", t) if m not in ("HBM", "AI", "SK", "US", "DRAM", "NAND", "ETF")}
+                | set(re.findall(r"\d[\d,.]*\s?(?:억|조|만|%|nm|원|GB|TB)", t)))
+    return len(marks(a) & marks(b)) >= 2
 
 
 def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
@@ -210,6 +217,23 @@ def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
     semi = "반도체" in (app_title or "")
     key = EDIT_VERSION + ("s3" if semi else "") + ":" + hashlib.sha1("|".join(c["item"]["id"] for c in cards).encode()).hexdigest()[:16]
     cache, res = _cache_get(cache_file, key)
+    ids = [c["item"]["id"] for c in cards]
+    if res is None:
+        # 카드 구성이 조금 바뀌었으면, 같은 판의 예전 편집에서 같은 기사 것을 찾아 씀 (모델 호출·빈 카드 줄이기)
+        prefix = key.split(":")[0] + ":"
+        known, flow0 = {}, None
+        for k2, v2 in cache.items():
+            if k2.startswith(prefix) and isinstance(v2, dict) and isinstance(v2.get("ids"), list):
+                for row in v2.get("cards") or []:
+                    try:
+                        known[v2["ids"][int(row.get("n")) - 1]] = row
+                    except (TypeError, ValueError, IndexError, AttributeError):
+                        pass
+                flow0 = v2
+        hit = [known.get(i) for i in ids]
+        if all(hit) or (any(hit) and not summarize.enabled()):
+            res = {"flow": (flow0 or {}).get("flow"), "for_team": (flow0 or {}).get("for_team"),
+                   "cards": [dict(r, n=n) for n, r in enumerate(hit, 1) if r]}
     if res is None and not summarize.enabled():
         return {}  # 모델이 없으면 저장된 편집만 씀 (GitHub 수집 때)
     if res is None:
@@ -232,6 +256,8 @@ def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
         except Exception as ex:  # noqa: BLE001
             print(f"  [카드 편집 실패] {ex}")
             return {}
+        if isinstance(res, dict):
+            res["ids"] = ids  # 다음에 카드 구성이 바뀌어도 기사별로 다시 쓸 수 있게
         _cache_put(cache_file, cache, key, res)
     for row in (res.get("cards") or []) if isinstance(res, dict) else []:
         try:

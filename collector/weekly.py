@@ -151,13 +151,40 @@ def _apply_cache(items: list[dict], cache_file: Path) -> None:
             it["image"] = cache[it["id"]]
 
 
-def mi_html(data: dict, latest: bool, accent: str) -> str:
-    """반도체 덱의 '계측·검사 픽' 장 (모델은 최신 주에만 부름)."""
+def mi_parts(data: dict, latest: bool) -> tuple[list[dict], list[dict], dict]:
     from . import mi
     news, papers = mi.picks(data)
     images.apply_links(news + papers)
-    angles = cardmod.enhance_mi(news + papers, EDIT_CACHE, use_model=latest)
+    return news, papers, cardmod.enhance_mi(news + papers, EDIT_CACHE, use_model=latest)
+
+
+def mi_html(data: dict, latest: bool, accent: str) -> str:
+    """반도체 덱의 '계측·검사 픽' 장 (모델은 최신 주에만 부름)."""
+    news, papers, angles = mi_parts(data, latest)
     return cardmod.mi_slide(news, papers, angles, accent)
+
+
+def feature_page(app_id: str, data: dict, k: str, m: date, cards: list[dict], weeks: list, latest: bool) -> None:
+    """주간 하이라이트 (영상처럼 넘어가는 모션 페이지): 이번 주 이야기 하나. 대본은 최신 주에만 모델로 씀."""
+    from . import feature
+    semi = app_id == "semi"
+    got = feature.script(cards, data["app"]["title"], EDIT_CACHE, cardmod.READER_SEMI if semi else cardmod.READER,
+                         "계측·검사 관점" if semi else "우리 팀에게", use_model=latest)
+    if not got:
+        return
+    pick, sc = got
+    out = DOCS / "weekly" / "feature" / app_id
+    out.mkdir(parents=True, exist_ok=True)
+    links = [("이번 주 카드뉴스", f"../../{app_id}/cards/{k}.html"), ("월요일 브리핑", f"../../brief/{k}.html")]
+    other = "ai" if semi else "semi"
+    links.append(("AI·AX 하이라이트" if semi else "반도체 하이라이트", f"../{other}/{k}.html"))
+    html = feature.page(data["app"], k, cardmod.week_range(m), pick, sc, links, [w for w, _ in weeks], semi)
+    (out / f"{k}.html").write_text(html, "utf-8")
+    (out / f"{k}.json").write_text(json.dumps({"week": k, "title": pick["item"]["title"], "link": pick["item"].get("orig") or pick["item"].get("link"),
+                                               "sources": pick.get("sources"), **{x: sc.get(x) for x in ("kicker", "scenes")}},
+                                              ensure_ascii=False, indent=1), "utf-8")
+    if latest:
+        (out / "index.html").write_text(html, "utf-8")
 
 
 JUMPS = [("AI", "ai"), ("AX 깃허브", "ax"), ("반도체", "semi"), ("계측·검사 픽", "mi")]
@@ -198,11 +225,21 @@ def build(app_id: str) -> dict:
                                                          ("AI + 반도체 월요일 브리핑", f"../../brief/{k}.html"),
                                                          ("오늘 데일리", "../../../")], data["app"].get("accent", "#0f766e")))
         name = data["app"]["title"].replace("데일리", "카드뉴스")
-        cpage = cardmod.page(name, k, m, slides, weeks, [("목록", f"../{k}.html"), ("홈", "../../../")], JUMPS)
+        cpage = cardmod.page(name, k, m, slides, weeks, [("하이라이트 영상", f"../../feature/{app_id}/{k}.html"), ("목록", f"../{k}.html"), ("홈", "../../../")], JUMPS)
         (out / "cards" / f"{k}.html").write_text(cpage, "utf-8")
         (out / "cards" / f"{k}.json").write_text(json.dumps([{"title": c["item"]["title"], "link": c["item"].get("link"), "source": c["item"].get("source"),
                                                               "section": c["section"]["title"], "sources": c["sources"], "tags": c["tags"]} for c in cards],
                                                              ensure_ascii=False, indent=1), "utf-8")
+        feature_page(app_id, data, k, m, cards, weeks, i == 0)
+        if app_id == "semi":  # 모션 시안 (기존 카드는 그대로)
+            from . import motion
+            news, papers, angles = mi_parts(data, False)
+            mpage = motion.page(data["app"], k, m, cards, data, weeks, ed.get("flow"), ed.get("for_team"),
+                                ed.get("team_label") or "계측·검사 팀이 볼 것", news, papers, angles, f"../cards/{k}.html")
+            (out / "motion").mkdir(exist_ok=True)
+            (out / "motion" / f"{k}.html").write_text(mpage, "utf-8")
+            if i == 0:
+                (out / "motion" / "index.html").write_text(mpage, "utf-8")
         if i == 0:  # 가장 최근 주 = index.html
             (out / "index.html").write_text(html, "utf-8")
             (out / "cards" / "index.html").write_text(cpage, "utf-8")
@@ -243,7 +280,8 @@ def build_brief(per_app: dict[str, dict]) -> None:
             n += len(cs)
         slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
                                         + [("오늘 데일리", "../../")]))
-        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("홈", "../../")], JUMPS)
+        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("AI 하이라이트", f"../feature/ai/{k}.html"),
+                                                                  ("반도체 하이라이트", f"../feature/semi/{k}.html"), ("홈", "../../")], JUMPS)
         (out / f"{k}.html").write_text(html, "utf-8")
         if i == 0:
             (out / "index.html").write_text(html, "utf-8")

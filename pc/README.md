@@ -37,6 +37,12 @@ GitHub Actions 가 새벽에 뉴스를 모으고, 내 PC가 아침에 **Codex(Ch
 - Codex 는 빈 임시 폴더에서 기본(읽기 전용) 샌드박스로 실행합니다.
 - 뉴스 글에 섞인 지시문을 대비해, 결과에 경로·키처럼 보이는 문자열이 있으면 버리고 올리지 않습니다.
 
+## AI 폴더에 쌓기
+매 실행 끝에 주간 결과를 `C:\Users\<계정>\AI\ax-news-weekly` 에 복사합니다 (바꾸려면 환경 변수 `AX_AI_DIR`).
+- `highlight\` 주간 하이라이트 모션 페이지(`ai`, `semi`)와 장면 대본 JSON
+- `brief\` 월요일 브리핑, `semi-motion\` 반도체 카드 모션 시안, `ai-cards\`, `semi-cards\` 카드뉴스
+페이지는 인터넷이 되면 브라우저로 바로 열립니다 (글씨체만 인터넷에서 받음).
+
 ## 기록과 끄기
 - 실행 기록: `pc\logs\enrich-날짜.log`
 - 끄기: `Unregister-ScheduledTask -TaskName "ax-news-enrich" -Confirm:$false`
