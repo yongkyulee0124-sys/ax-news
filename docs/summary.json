@@ -22,7 +22,7 @@
       "문서·업무자동화",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "TagGraph v2는 원본 대화를 보존하고 누가·무엇을·언제·어디서·왜 했는지 계층형 태그로 색인한다. 검색 후보 선정·순위·본문 배치 과정을 살펴볼 수 있게 했다. 일부 평가 질문은 앞선 필터 개발에도 쓰였다."
     },
     {
      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
@@ -53,7 +53,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "LEAH는 에이전트의 행동과 실행 중 작업 지침·도구 연결 구조를 고치는 능력을 함께 학습한다. 모델이나 실행 구조 중 하나를 고정하는 기존 방식과 달리, 언제 어떻게 구조를 수정할지도 학습한다."
     },
     {
      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
@@ -64,7 +64,7 @@
       "LLM",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "이 논문은 에이전트가 악성 지시문을 삭제해도 축약한 작업 메모나 재사용한 GPU 캐시에 영향이 남을 수 있음을 다룬다. 남은 텍스트의 캐시 위치만 옮기는 방식과 관련된 두 경로를 GPU 실험 31회로 시험했다."
     },
     {
      "title": "Motionsites-AI/walk-in-skill",
