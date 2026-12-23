@@ -8,6 +8,9 @@
 html,body{margin:0;height:100%;overflow:hidden;color:var(--ink);background:radial-gradient(120% 100% at 15% 0%,var(--bg1),var(--bg2) 65%);
  font:17px/1.6 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
 a{color:inherit}
+.hero{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34;pointer-events:none}
+.playing .hero{animation:kb 40s ease-in-out infinite alternate}
+.veil{position:fixed;inset:0;background:linear-gradient(180deg,rgba(3,6,13,.35),rgba(3,6,13,.85));pointer-events:none}
 .bg{position:fixed;inset:-15%;width:130%;height:130%;opacity:.35;pointer-events:none}
 .playing .bg{animation:spin 90s linear infinite}
 .beam{position:fixed;top:0;bottom:0;width:18%;left:-25%;background:linear-gradient(90deg,transparent,rgba(34,211,238,.22),transparent);pointer-events:none}
@@ -56,6 +59,7 @@ a{color:inherit}
 .foot{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-size:12.5px;color:var(--mute)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes scan{0%{left:-25%}55%,100%{left:110%}}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
 @media(max-width:700px){.stage,.sc{inset:110px 22px 60px}.steps{flex-direction:column;gap:14px}.steps .n{text-align:left;padding:4px 0 4px 56px}
  .steps .n::before{left:0;margin:0;top:-4px}.steps .n::after{display:none}.tap{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}

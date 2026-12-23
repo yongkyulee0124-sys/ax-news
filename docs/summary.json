@@ -21,7 +21,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "FARM은 AI의 추론과 CPU 자원 공동 배분을 결합한 컴파일러 오류 탐지 연구다. 단순 CPU 작업 이관은 검사 후보를 3.6배 늘렸지만 유효 비율을 68%에서 22%로 낮춰, 단독 Claude Code보다 서로 다른 유효 버그를 적게 찾았다."
     },
     {
      "title": "What's new in ChatGPT for Financial Services",
@@ -41,7 +41,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "2017~2027년 ICLR 제출 논문 10만 편에서 문제·방법·평가 방식을 추출해 AI가 연구 설계에 미친 영향을 추적했다. 여러 통계 검정을 할 때 오판을 줄이는 오래된 방법인 Holm 보정의 사용이 2027년 급증했다."
     },
     {
      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
@@ -51,7 +51,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "PurpAgent Harness는 코딩 에이전트의 개발 과정에 보안 검토를 통합한다. 저장소에서 찾은 근거를 명시적인 보안 준수 조건으로 바꿔, 제한된 실행 예산 안에서 기존 작업 흐름을 따라 검증과 수정을 유도한다."
     },
     {
      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
@@ -61,7 +61,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "WorkX는 기기 내부 모델과 클라우드 모델을 함께 쓰는 데스크톱 AI 에이전트다. 매 단계의 추론 난도와 예상 도구 사용에 따라 모델을 고르고, 모델별 작업 맥락을 따로 유지해 개인정보 보호와 비용 효율을 추구한다."
     },
     {
      "title": "Motionsites-AI/walk-in-skill",
@@ -107,7 +107,7 @@
     "total": 122,
     "new": 96
    },
-   "digest": null,
+   "digest": "• 영우디에스피가 웨이퍼 검사장비를 처음 출하하며 디스플레이에서 반도체 검사로 사업을 확대했다.\n• ETRI는 400억원이 넘는 EUV 마스크 검사장비를 가상 구현해 AI 학습데이터를 생성했다.\n• HBM 패키지 복잡화로 첨단 검사장비 수요가 커지는 가운데, 삼성전자는 큐빅셀과 공동 개발한 홀로그래픽 검사 시스템을 양산 라인용으로 인수했다.",
    "highlights": [
     {
      "title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
@@ -117,7 +117,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "영우디에스피가 반도체 웨이퍼 검사장비를 처음 출하하며 신사업을 확장했다."
     },
     {
      "title": "영우디에스피, DP장비→‘반도체 검사장비’ 확대",
@@ -127,7 +127,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "영우디에스피가 디스플레이 장비에서 반도체 검사장비로 사업 영역을 확대했다."
     },
     {
      "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
@@ -139,7 +139,7 @@
       "EUV·리소",
       "AI·ML"
      ],
-     "ko_summary": null
+     "ko_summary": "ETRI가 400억원이 넘는 EUV 마스크 검사장비를 가상으로 구현해 AI 학습데이터를 생성했다."
     },
     {
      "title": "Samsung taps Cubixel for HBM inspection tools",
