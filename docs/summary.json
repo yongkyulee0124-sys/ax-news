@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:27+09:00",
+ "generated_at": "2026-12-23T11:57+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,43 +7,22 @@
    "date": "2026-12-23",
    "url": "ai/",
    "counts": {
-    "total": 156,
-    "new": 118
+    "total": 155,
+    "new": 119
    },
    "digest": "• AI의 설계 도구 제작: GPT-6.3-Astra가 기존 EDA 엔진 없이 7개 RISC-V 설계용 배치·배선 도구를 만들고, OpenROAD와 주요 상용 흐름을 능가했다고 보고했다.\n• 에이전트 자기개선: 가중치 수정 능력을 개선하는 R³, 가중치 변경 없이 외부 운영 체계를 개선하는 연구, 팀의 자율 조직 연구가 제시됐다.\n• 검색·실행 과정 점검: 문서·위키 질의응답의 사실 누락 원인을 단계별로 분석하고, AsyncRUA는 로봇의 명령 대기·중간 목표 정지에 따른 동작 끊김을 겨냥한다.",
    "highlights": [
     {
-     "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-     "link": "https://arxiv.org/abs/2612.35488",
+     "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+     "link": "https://arxiv.org/abs/2612.36145",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
-      "문서·업무자동화"
+      "문서·업무자동화",
+      "멀티모달"
      ],
-     "ko_summary": "GPT-6.3-Astra가 기존 EDA 엔진 없이 7개 RISC-V 설계용 C++ 배치·배선 도구를 만들었다. 전력·성능·면적과 검증 결과만 피드백으로 받아, OpenROAD와 주요 상용 설계 흐름을 능가했다고 보고한다."
-    },
-    {
-     "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-     "link": "https://arxiv.org/abs/2612.35479",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "R³는 한 모델이 문제 풀이, 풀이 모델 개선, 개선 담당 모델의 개선까지 세 역할을 맡는 자기개선 체계다. 신경망 가중치를 고치는 능력 자체를 개선 대상으로 삼는다."
-    },
-    {
-     "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
-     "link": "https://arxiv.org/abs/2612.35420",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "문서 원문과 AI가 문서를 주제별로 엮은 위키에서 정보를 찾아 답하는 방식을 비교했다. 150~600개 문서로 만든 위키마다 100개 질문을 풀고, 정답 사실의 누락 원인을 원문·위키 작성·검색·답변 생성 단계로 나눴다."
+     "ko_summary": null
     },
     {
      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
@@ -65,6 +44,27 @@
       "문서·업무자동화"
      ],
      "ko_summary": "OpenAI가 GPT-6.3 Astra 기반 금융 서비스용 ChatGPT를 소개한다. 금융 추론·검색·데이터 범위를 강화하고, 투자팀이 분석을 Excel과 PowerPoint로 가져갈 수 있게 했다."
+    },
+    {
+     "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+     "link": "https://arxiv.org/abs/2612.36154",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+     "link": "https://arxiv.org/abs/2612.36131",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "ko_summary": null
     },
     {
      "title": "Motionsites-AI/walk-in-skill",
@@ -99,7 +99,7 @@
      "ko_summary": "AsyncRUA는 로봇이 다음 명령을 기다리거나 중간 목표에서 멈추며 동작이 끊기는 문제를 겨냥한 비동기 실행 체계다. 카메라 영상·로봇 상태·언어 지시를 받아 추론마다 동작 명령 하나를 만드는 모델을 대상으로 한다."
     }
    ],
-   "errors": 0
+   "errors": 1
   },
   {
    "id": "semi",
@@ -108,7 +108,7 @@
    "url": "semi/",
    "counts": {
     "total": 121,
-    "new": 74
+    "new": 77
    },
    "digest": null,
    "highlights": [
