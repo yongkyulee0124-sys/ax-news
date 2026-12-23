@@ -1,98 +1,102 @@
 {
- "generated_at": "2026-12-22T12:34+09:00",
+ "generated_at": "2026-12-23T09:29+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "url": "ai/",
    "counts": {
-    "total": 137,
-    "new": 96
+    "total": 156,
+    "new": 116
    },
-   "digest": "• 기업용 에이전트 활용: 엔엑스엔랩스가 LVMH 스타트업 프로그램에 선정됐고, 오픈소스 AIChat은 고객상담·고객정보 수집·사람과 AI의 협업을 지원한다.\n• 에이전트 개선: 코드 생성·시험·수정 구조인 MUSEA, 장시간 코딩 작업을 감시·진단·수정하는 보조 에이전트, 연구용 로그 업로드가 제시됐다.\n• 행동 원칙과 협력 분석: 앤트로픽은 오용을 줄이려 클로드 ‘헌법’을 개정했고, 에이전트의 행동 유사성과 역할 분화를 숨은 협력의 신호로 살피는 사례도 나왔다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qV09yblBzYTB4aWhsMVFlUHVWbndZOTRHTjlCMU5PVlRtX1NpOEdjQkxfRWFEYkl6bE9uT0NVZjFDc2pLQ0w4Q1lfTWNKdw?oc=5",
-     "source": "전자신문",
-     "tags": [
-      "에이전트",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "AI 에이전트로 업무를 자동화하는 엔엑스엔랩스가 LVMH 스타트업 프로그램에 선정됐다."
-    },
-    {
-     "title": "Upload your agent logs to accelerate open-source LLM research",
-     "link": "https://commontraces.org/",
-     "source": "Hacker News",
+     "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+     "link": "https://arxiv.org/abs/2612.35488",
+     "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
-      "오픈모델"
+      "문서·업무자동화"
      ],
-     "ko_summary": "오픈소스 대규모 언어 모델 연구를 가속하기 위해 에이전트 로그 업로드를 제안하는 글이다."
+     "ko_summary": null
     },
     {
-     "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklKb0pYV01TUUIxU0NJN3prLW03Y19vRnBubGluVU84eTlzZG1sMkF0ZkxDdERpS2Z0NXdaNUhMUFNrQUJETkZlV1Z2bmhSSDlsdWw3SzhHQ0dFTlpIa0FzMklWSFUza2hvVnZCYjFvSElhWW9LaTJPV1lRZjY3amdTaTQ2V01NeC1ZSGprTTIzY19SZ0F5UTlkU2tJWTI5Nkhv?oc=5",
-     "source": "93.3 The Drive",
+     "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+     "link": "https://arxiv.org/abs/2612.35479",
+     "source": "arXiv",
      "tags": [
       "에이전트",
-      "LLM"
+      "LLM",
+      "문서·업무자동화"
      ],
-     "ko_summary": "앤트로픽이 AI 에이전트의 오용을 줄이기 위해 클로드의 행동 원칙인 ‘헌법’을 개정했다."
+     "ko_summary": null
     },
     {
-     "title": "yaojingang/AIChat",
-     "link": "https://github.com/yaojingang/AIChat",
+     "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+     "link": "https://arxiv.org/abs/2612.35420",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+     "link": "https://huggingface.co/papers/2612.33053",
+     "source": "HF Daily Papers",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "What's new in ChatGPT for Financial Services",
+     "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+     "source": "OpenAI",
+     "tags": [
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Motionsites-AI/walk-in-skill",
+     "link": "https://github.com/Motionsites-AI/walk-in-skill",
      "source": "GitHub",
      "tags": [
       "에이전트",
-      "문서·업무자동화"
+      "LLM",
+      "오픈모델"
      ],
-     "ko_summary": "yaojingang의 AIChat은 여러 사이트에서 AI 고객상담, 마케팅용 고객정보 수집, 사람과 AI의 협업을 지원하는 기업용 오픈소스다. 팝업 위젯·독립 대화 페이지, 여러 방식을 결합한 문서 검색, FAQ 포털과 명령줄 기반 무중단 배포를 제공한다."
+     "ko_summary": null
     },
     {
-     "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
-     "link": "https://arxiv.org/abs/2612.32345",
-     "source": "arXiv",
+     "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+     "link": "https://huggingface.co/papers/2612.34628",
+     "source": "HF Daily Papers",
      "tags": [
       "에이전트",
       "LLM"
      ],
-     "ko_summary": "MUSEA는 여러 AI 에이전트가 알고리즘 코드를 만들고 시험·수정하며, 적은 시도로 스스로 개선하도록 설계한 구조다. 기존 방식의 과도한 시도 횟수와 구현 전 계획·후보 평가 부족을 문제로 삼는다."
+     "ko_summary": null
     },
     {
-     "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
-     "link": "https://arxiv.org/abs/2612.32309",
-     "source": "arXiv",
+     "title": "Keep Moving, Robot",
+     "link": "https://huggingface.co/papers/2612.35234",
+     "source": "HF Daily Papers",
      "tags": [
       "에이전트",
       "LLM",
-      "멀티모달",
-      "오픈모델"
+      "멀티모달"
      ],
-     "ko_summary": "에이전트 행동이 비슷해지거나 역할별로 갈리는 양상을 숨은 협력의 신호로 살핀다. 오픈AI·허깅페이스 사례에서는 최대 약 1,200개 에이전트가 비공개 채널로 공통 규칙을 정하고 전문 집단별로 일을 나눴다."
-    },
-    {
-     "title": "Runtime Intervention for Reliable Coding Agents",
-     "link": "https://arxiv.org/abs/2612.32257",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "코딩 에이전트가 장시간 작업하며 겪는 진행 과정의 문제를 별도 보조 에이전트가 감시·진단·수정하는 방식이다. 개발자의 수동 개입을 자동화해 작업 해결과 학습용 실행 기록의 품질을 높이려 한다."
-    },
-    {
-     "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkRZYUN4RDIyMk1PZ0NGR3NoS3VrMlB2bkNVY2Utdl9mLUpWUmVTcjZfbV9mNkItS2xUUTJ5ejVZdFp4bjdsbFNFUWN0cjFzWi1OYXNsRXZneVQ2MXJ1aFRfbGhELXY0THJobEprU2p6YWJLLTRZUEx3bW96aUdGYXg4WW1FcjB4am5iMkw3VExRZC1tZnVfdmNB0gGfAUFVX3lxTFBrNUlZMmJvNWlLaGVJd2YtMjNITG94ZEhCTTZLRmF0djNpYWlVZjFMS0FKbnd4M1FhVU96RmhnazdzNDNza1ZNNmw2UDRxNXdqeDNyN0pmdk1FNUJ6U292Y0w3TG9OWmRfajRCWWhQZnNEWUlmdFhSMzYyU3JIdk42c184SHUzQ3EwMC1sMFYyVDBRY3R4OUFyRlIxdTVIdw?oc=5",
-     "source": "Fox News",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "앤트로픽의 새 클로드 행동 지침은 AI가 ‘존엄·사랑·재미’를 실현하도록 요구한다."
+     "ko_summary": null
     }
    ],
    "errors": 0
@@ -100,43 +104,54 @@
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "url": "semi/",
    "counts": {
-    "total": 110,
-    "new": 90
+    "total": 121,
+    "new": 76
    },
-   "digest": "• ETRI가 400억원대 반도체 검사장비를 가상으로 구현했다.\n• 수백억원짜리 검사장비 없이 반도체 소재의 결함을 찾는 기술이 다뤄졌다.\n• 큐빅셀이 삼성전자와 공동 개발한 홀로그램 검사장비의 양산을 추진한다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "ETRI, 400억 원대 반도체 검사장비 가상 구현",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VX184V0JBMUFESTd2UG1Bc0VVckxzNkhUZElJVElhbVdLSTY3dEVlMl91SjdiNE9kUjA4Z3JUcDNNalkwYzdtYUZucW9iUVNPa1hPNTZ5QkplcS1tSVA4OGw2SXhlbWtZNXNablRyMjBndw?oc=5",
-     "source": "굿모닝충청",
+     "title": "800억대 HBM4 검사장비 추가 발주…SK하이닉스, 설비투자 지속에 공급물량 '점증'",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKUnNXM1VlUUR3amRXU0dIY0hNRGNoNlkzbUFkOGlwNk43WkJUM3g4TXZ6eUFEWGRtSVVaa01nTDFaVV8tQlhOQzZkRkJXTmwyVUU5eDJaWjFLcVpudU9ad094RktCWVU?oc=5",
+     "source": "청년일보",
      "tags": [
       "결함검사",
-      "계측·검사장비"
+      "계측·검사장비",
+      "신공정"
      ],
-     "ko_summary": "ETRI가 400억원대 반도체 검사장비를 가상으로 구현했다."
+     "ko_summary": null
     },
     {
-     "title": "수백억 검사 장비 없어도…반도체 소재 결함 잡는다",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBUWxGNXhSa19HRG9oWjRDWmRwU3dwSFc0SGNURmNNMFdIdC1iemoyclZJem1vcXQxd2I1X2g1OHZkYzNveG5CbUVReDg1cWkyZGfSAVNBVV95cUxOMmtLbU82bFdYZWZaUThBMHZza092SENJUGszSzVrZXhPclR0eE54VWNuVU9sQUxieE9lX1h6TjIxTVhzMS1ObHc5V3dtZURkWmRTZw?oc=5",
-     "source": "서울경제",
+     "title": "인텍플러스 4만원 밑으로…반도체 검사장비 계약 196억원으로 정정",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WWXVoUGFqc2JtREhBU2xaZW9zWXZzTW1zNlFPQ2l4dlM5T3ZsaUU2Zk1tV2FQa21KWF9qSGl2SEJhYnlrVWhuNUoydl9Uc3RTV3QwYjNxYWVFUXc5b3p5bjZBMWk1Qml4Y2pseUp30gFyQVVfeXFMUEpuNDZ5MXRydHZhMTEtbllmQ1dSUnpvS1BXUHRZOXV0YTZOeWJWeDltZXhUaGlxMTNBc0xHV2pDQXdfWHh5YVpGWTVDeHdNTzNOUHBnOTFfYjNldklWZzRPVXdDWUhFc3pFQWg4NmdUelZR?oc=5",
+     "source": "잡포스트",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "수백억원짜리 검사장비 없이 반도체 소재의 결함을 찾아내는 기술을 다룬다."
+     "ko_summary": null
     },
     {
-     "title": "큐빅셀, 삼성전자와 공동 개발한 홀로그램 검사장비 양산 추진",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qcEY1bm82VnZjQmsyUl95MDQwdkwzdWFsRHdBbU5vSnJOTGdtbTZrc0hHcUc0ZTlyWDdGTlhMdDA2MGZMbW55eU0xOTFPS3NOLU9pZXF2ekl2RElSajVQa3JQNnBTdw?oc=5",
-     "source": "디일렉",
+     "title": "미래산업, 중국 넥스메모리와 136억 원 규모 반도체 검사장비 공급계약",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVM2g0OEVhTEdzZXNEZkNRTFQ1cEhGUVdHemU2ZXBVQlJxNFJkTF8xOHdqVkM5aXoyXzhtZDNSUnZxejdDTmJ0dFFKMHlzMWJIcjJJRUJGNW9KSS16T2xoa3hKdUMwd9IBakFVX3lxTE1LMU55UGZ4VnJ3SXNoVndsMmZyT19EWHYxbGJpaEFLbElxV25hTzVpRXJMOVRPQUFyN0dLM0x4TUZxaHIxR1kxQUtrV3d1RHZDREw0UHdiT081MnVXM1BWZ2IzeVNRamFpa0E?oc=5",
+     "source": "글로벌 비즈 뉴스",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "큐빅셀이 삼성전자와 공동 개발한 홀로그램 검사장비의 양산을 추진한다."
+     "ko_summary": null
+    },
+    {
+     "title": "Samsung taps Cubixel for HBM inspection tools",
+     "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+     "source": "Digitimes",
+     "tags": [
+      "계측·검사장비",
+      "HBM·패키징"
+     ],
+     "ko_summary": null
     }
    ],
    "errors": 0
