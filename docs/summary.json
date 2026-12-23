@@ -10,7 +10,7 @@
     "total": 156,
     "new": 118
    },
-   "digest": null,
+   "digest": "• AI의 설계 도구 제작: GPT-6.3-Astra가 기존 EDA 엔진 없이 7개 RISC-V 설계용 배치·배선 도구를 만들고, OpenROAD와 주요 상용 흐름을 능가했다고 보고했다.\n• 에이전트 자기개선: 가중치 수정 능력을 개선하는 R³, 가중치 변경 없이 외부 운영 체계를 개선하는 연구, 팀의 자율 조직 연구가 제시됐다.\n• 검색·실행 과정 점검: 문서·위키 질의응답의 사실 누락 원인을 단계별로 분석하고, AsyncRUA는 로봇의 명령 대기·중간 목표 정지에 따른 동작 끊김을 겨냥한다.",
    "highlights": [
     {
      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
@@ -21,7 +21,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "GPT-6.3-Astra가 기존 EDA 엔진 없이 7개 RISC-V 설계용 C++ 배치·배선 도구를 만들었다. 전력·성능·면적과 검증 결과만 피드백으로 받아, OpenROAD와 주요 상용 설계 흐름을 능가했다고 보고한다."
     },
     {
      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
@@ -32,7 +32,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "R³는 한 모델이 문제 풀이, 풀이 모델 개선, 개선 담당 모델의 개선까지 세 역할을 맡는 자기개선 체계다. 신경망 가중치를 고치는 능력 자체를 개선 대상으로 삼는다."
     },
     {
      "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
@@ -43,7 +43,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "문서 원문과 AI가 문서를 주제별로 엮은 위키에서 정보를 찾아 답하는 방식을 비교했다. 150~600개 문서로 만든 위키마다 100개 질문을 풀고, 정답 사실의 누락 원인을 원문·위키 작성·검색·답변 생성 단계로 나눴다."
     },
     {
      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
@@ -54,7 +54,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "AI 에이전트의 문맥·도구·실행 전략을 관리하는 외부 운영 체계를 스스로 개선하는 연구다. 모델 가중치를 바꾸지 않는 개선 과정에서, 에이전트가 해야 할 행동과 이를 구현하는 방식을 구분하는 행동 기준을 다룬다."
     },
     {
      "title": "What's new in ChatGPT for Financial Services",
@@ -64,7 +64,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "OpenAI가 GPT-6.3 Astra 기반 금융 서비스용 ChatGPT를 소개한다. 금융 추론·검색·데이터 범위를 강화하고, 투자팀이 분석을 Excel과 PowerPoint로 가져갈 수 있게 했다."
     },
     {
      "title": "Motionsites-AI/walk-in-skill",
@@ -75,7 +75,7 @@
       "LLM",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "MotionSites의 Walk-In Skill은 AI 에이전트가 걸어 들어가는 형태의 웹사이트를 만들도록 돕는 무료 스킬이다. Claude Code·Codex·Cursor를 지원하며, 오픈소스 사이트 6개와 제작 프롬프트를 제공한다."
     },
     {
      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
@@ -85,7 +85,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "스스로 조직을 관리하는 언어 모델 에이전트 팀의 집단지능을 다룬다. 긴 작업에서는 진행 상황에 따라 필요한 조직이 달라져, 역할·팀 규모·정보 흐름을 설계자나 단일 조정자가 정하는 방식에 한계가 있다고 설명한다."
     },
     {
      "title": "Keep Moving, Robot",
@@ -96,7 +96,7 @@
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "AsyncRUA는 로봇이 다음 명령을 기다리거나 중간 목표에서 멈추며 동작이 끊기는 문제를 겨냥한 비동기 실행 체계다. 카메라 영상·로봇 상태·언어 지시를 받아 추론마다 동작 명령 하나를 만드는 모델을 대상으로 한다."
     }
    ],
    "errors": 0
@@ -121,7 +121,7 @@
       "계측·검사장비",
       "신공정"
      ],
-     "ko_summary": null
+     "ko_summary": "SK하이닉스가 800억대 HBM4 검사장비를 추가 발주했으며, 설비투자 지속으로 공급물량이 늘고 있다."
     },
     {
      "title": "인텍플러스 4만원 밑으로…반도체 검사장비 계약 196억원으로 정정",
@@ -131,7 +131,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "인텍플러스 주가가 4만원 아래로 내려간 가운데, 반도체 검사장비 계약 규모가 196억원으로 정정됐다."
     },
     {
      "title": "미래산업, 중국 넥스메모리와 136억 원 규모 반도체 검사장비 공급계약",
@@ -141,7 +141,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "미래산업이 중국 넥스메모리와 136억원 규모의 반도체 검사장비 공급계약을 맺었다."
     },
     {
      "title": "Samsung taps Cubixel for HBM inspection tools",
@@ -151,7 +151,7 @@
       "계측·검사장비",
       "HBM·패키징"
      ],
-     "ko_summary": null
+     "ko_summary": "삼성전자가 큐빅셀과 공동 개발한 홀로그래픽 검사 시스템을 양산 라인용으로 인수했다. HBM 패키지 구조가 복잡해지면서 고도화된 검사 장비 수요가 커지고 있다."
     }
    ],
    "errors": 0
