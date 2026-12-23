@@ -48,19 +48,63 @@ def enabled() -> bool:
     return backend() is not None
 
 
+def agy_exe() -> str | None:
+    """PC의 agy(Gemini, Antigravity CLI). AGY_EXE 로 경로를 줄 수도 있음. AGY_OFF=1 이면 쓰지 않음."""
+    if os.environ.get("AGY_OFF"):
+        return None
+    exe = os.environ.get("AGY_EXE") or shutil.which("agy")
+    if not exe:
+        cand = os.path.join(os.environ.get("LOCALAPPDATA", ""), "agy", "bin", "agy.exe")
+        exe = cand if os.path.exists(cand) else None
+    return exe
+
+
+def agy_run(prompt: str, mode: str = "plan", cwd: str | None = None, timeout: int = 900) -> dict:
+    """agy 를 한 번 부름 (프롬프트는 표준입력, 결과는 JSON 하나). status 가 SUCCESS 이고 거절된 동작이 없을 때만 결과를 돌려줌.
+    --dangerously-skip-permissions 는 절대 쓰지 않음."""
+    exe = agy_exe()
+    if not exe:
+        raise RuntimeError("agy 없음")
+    cmd = [exe, "--model", os.environ.get("AGY_MODEL", "gemini-4-neon-medium"), "--mode", mode, "--output-format", "json"]
+    with tempfile.TemporaryDirectory() as tmp:
+        r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                           timeout=timeout, cwd=cwd or tmp)
+    m = re.search(r"\{.*\}", r.stdout or "", re.S)
+    if r.returncode != 0 or not m:
+        raise RuntimeError(f"agy 실패 ({r.returncode}): {(r.stderr or r.stdout)[-300:]}")
+    out = json.loads(m.group(0))
+    if str(out.get("status", "")).upper() != "SUCCESS" or out.get("denied_actions"):
+        raise RuntimeError(f"agy 결과 확인 실패: status={out.get('status')} denied={out.get('denied_actions')}")
+    return out
+
+
 def _chat(prompt: str, max_tokens: int = 4000) -> str:
     be = backend()
     if be == "codex":
-        exe = shutil.which("codex")
-        with tempfile.TemporaryDirectory() as tmp:  # 빈 폴더에서 실행 (기본은 읽기 전용 샌드박스)
-            out_file = os.path.join(tmp, "last.txt")
-            r = subprocess.run([exe, "exec", "--skip-git-repo-check", "--ephemeral", "-o", out_file, "-"],
-                               input=SYSTEM + "\n\n" + prompt, capture_output=True, text=True, encoding="utf-8",
-                               errors="replace", timeout=900, cwd=tmp)
-            if r.returncode != 0:
-                raise RuntimeError(f"codex exec 실패 ({r.returncode}): {(r.stderr or r.stdout)[-300:]}")
-            with open(out_file, encoding="utf-8", errors="replace") as f:
-                return f.read().strip()
+        try:
+            return _codex(prompt)
+        except Exception as ex:  # noqa: BLE001  Codex 가 안 되면 PC의 agy(Gemini)로 한 번 더
+            if not agy_exe():
+                raise
+            print(f"  [Codex 실패 → agy 로 다시] {str(ex)[:120]}")
+            return str(agy_run(SYSTEM + "\n\n도구나 명령은 쓰지 말고 답만 써.\n\n" + prompt, mode="plan").get("response") or "").strip()
+    return _chat_other(be, prompt, max_tokens)
+
+
+def _codex(prompt: str) -> str:
+    exe = shutil.which("codex")
+    with tempfile.TemporaryDirectory() as tmp:  # 빈 폴더에서 실행 (기본은 읽기 전용 샌드박스)
+        out_file = os.path.join(tmp, "last.txt")
+        r = subprocess.run([exe, "exec", "--skip-git-repo-check", "--ephemeral", "-o", out_file, "-"],
+                           input=SYSTEM + "\n\n" + prompt, capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=900, cwd=tmp)
+        if r.returncode != 0:
+            raise RuntimeError(f"codex exec 실패 ({r.returncode}): {(r.stderr or r.stdout)[-300:]}")
+        with open(out_file, encoding="utf-8", errors="replace") as f:
+            return f.read().strip()
+
+
+def _chat_other(be: str | None, prompt: str, max_tokens: int) -> str:
     if be == "claude":
         cmd = ["claude", "-p", "--output-format", "json", "--max-turns", "1",
                "--append-system-prompt", SYSTEM,

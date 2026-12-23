@@ -9,7 +9,12 @@ New-Item -ItemType Directory -Force $LogDir | Out-Null
 $Log = Join-Path $LogDir ("enrich-" + (Get-Date -Format "yyyyMMdd") + ".log")
 Start-Transcript -Path $Log -Append | Out-Null
 try {
-    $env:SUMMARY_BACKEND = "codex"
+    # 예약 작업에서도 새로 깐 프로그램(agy 등)을 찾도록 PATH 새로 읽기, 한글이 깨지지 않게 UTF-8
+    $env:Path = [Environment]::GetEnvironmentVariable("Path", "User") + ";" + [Environment]::GetEnvironmentVariable("Path", "Machine")
+    $OutputEncoding = [Text.UTF8Encoding]::new($false)
+    [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+    $env:SUMMARY_BACKEND = "codex"   # 정리·카드 편집·하이라이트 대본은 Codex. 실패하면 agy(Gemini)로 한 번 더
+    # 하이라이트 대표 그림은 agy(Gemini, Nano Banana)로 만듦. 끄려면 $env:FEATURE_IMAGES = "0", agy 를 아예 안 쓰려면 $env:AGY_OFF = "1"
     $env:PYTHONUTF8 = "1"
     if (-not (Get-Command git -ErrorAction SilentlyContinue)) { throw "git 명령을 찾을 수 없어요. 'winget install --id Git.Git -e' 후 PowerShell 을 새로 열어 주세요." }
     $py = Get-Command python -ErrorAction SilentlyContinue

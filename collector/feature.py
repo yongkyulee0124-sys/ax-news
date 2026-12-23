@@ -113,6 +113,43 @@ def script(cards: list[dict], app_title: str, cache_file, reader: str, insight_l
     return cands[0], _fallback(cands[0], insight_label)
 
 
+# ---------------------------------------------------------------- 대표 그림 (PC의 agy = Gemini 이미지 생성)
+IMG_PROMPT = """이미지 생성 도구(Nano Banana)로 그림 한 장만 만들어. 파일 읽기·쓰기, 셸 명령, 웹 검색 같은 다른 도구는 쓰지 마.
+아래 주제를 상징하는 16:9 가로 일러스트. 글자·숫자·로고·실존 인물·회사 상표는 넣지 마.
+스타일: 어두운 {bg} 배경, 청록과 주황 포인트 조명, 깔끔한 3D 렌더, {motif}, 가운데는 비워 두고 아래쪽이 어둡게 (위에 큰 글자가 올라감).
+주제: {topic}"""
+
+
+def hero_image(sc: dict, semi: bool, dest) -> bool:
+    """agy(Gemini, Nano Banana)로 대표 그림을 만들어 dest(파일 경로)에 복사. 이미 있으면 그대로. 실패하면 False (그림 없이 진행)."""
+    import os
+    import shutil
+    from pathlib import Path
+    from . import summarize
+    if dest.exists():
+        return True
+    if os.environ.get("FEATURE_IMAGES", "1") == "0" or not summarize.agy_exe():
+        return False
+    hook = next((x for x in sc.get("scenes", []) if isinstance(x, dict) and x.get("type") == "hook"), {})
+    topic = f"{hook.get('text') or ''} — {hook.get('sub') or ''} ({sc.get('kicker') or ''})"
+    prompt = IMG_PROMPT.format(bg="남색" if semi else "남보라", topic=topic[:200],
+                               motif="반도체 웨이퍼와 검사 빛줄기 모티프" if semi else "신경망 노드와 업무 문서 흐름 모티프")
+    try:
+        out = summarize.agy_run(prompt, mode="auto", timeout=600)
+        brain = Path.home() / ".gemini" / "antigravity-cli" / "brain" / str(out.get("conversation_id") or "")
+        pics = sorted([p for p in brain.glob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")], key=lambda p: p.stat().st_mtime)
+        if not pics:
+            print("  [하이라이트 그림] agy 는 성공했지만 그림 파일을 못 찾음")
+            return False
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(pics[-1], dest)  # 원본은 그대로 두고 복사
+        print(f"  [하이라이트 그림] agy 로 만듦 → {dest.name}")
+        return True
+    except Exception as ex:  # noqa: BLE001
+        print(f"  [하이라이트 그림 실패] {str(ex)[:160]}")
+        return False
+
+
 # ---------------------------------------------------------------- 화면
 CSS = r"""
 :root{color-scheme:dark;--ink:#f2f6ff;--mute:#9fb0c8;--acc:#22d3ee;--warm:#ff7a1a;--bg1:#0b1f4d;--bg2:#03060d}
@@ -121,6 +158,9 @@ CSS = r"""
 html,body{margin:0;height:100%;overflow:hidden;color:var(--ink);background:radial-gradient(120% 100% at 15% 0%,var(--bg1),var(--bg2) 65%);
  font:17px/1.6 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1}
 a{color:inherit}
+.hero{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34;pointer-events:none}
+.playing .hero{animation:kb 40s ease-in-out infinite alternate}
+.veil{position:fixed;inset:0;background:linear-gradient(180deg,rgba(3,6,13,.35),rgba(3,6,13,.85));pointer-events:none}
 .bg{position:fixed;inset:-15%;width:130%;height:130%;opacity:.35;pointer-events:none}
 .playing .bg{animation:spin 90s linear infinite}
 .beam{position:fixed;top:0;bottom:0;width:18%;left:-25%;background:linear-gradient(90deg,transparent,rgba(34,211,238,.22),transparent);pointer-events:none}
@@ -169,6 +209,7 @@ a{color:inherit}
 .foot{position:fixed;bottom:14px;left:0;right:0;text-align:center;font-size:12.5px;color:var(--mute)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes scan{0%{left:-25%}55%,100%{left:110%}}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
 @media(max-width:700px){.stage,.sc{inset:110px 22px 60px}.steps{flex-direction:column;gap:14px}.steps .n{text-align:left;padding:4px 0 4px 56px}
  .steps .n::before{left:0;margin:0;top:-4px}.steps .n::after{display:none}.tap{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
@@ -248,7 +289,8 @@ def _scene(s: dict) -> str:
     return ""
 
 
-def page(app: dict, week: str, rng: str, pick: dict, sc: dict, links: list[tuple[str, str]], weeks: list[str], semi: bool) -> str:
+def page(app: dict, week: str, rng: str, pick: dict, sc: dict, links: list[tuple[str, str]], weeks: list[str], semi: bool,
+         hero: str | None = None) -> str:
     it = pick["item"]
     scenes = "".join(_scene(s) for s in sc.get("scenes", []) if isinstance(s, dict))
     srcs = ", ".join(pick.get("sources", [])[:4])
@@ -257,7 +299,8 @@ def page(app: dict, week: str, rng: str, pick: dict, sc: dict, links: list[tuple
            f'<div class="src up" style="transition-delay:300ms">{e(srcs)}{" 외" if len(pick.get("sources", [])) > 4 else ""}</div>'
            f'<div class="links up" style="transition-delay:450ms"><a class="btn" href="{safe_url(it.get("orig") or it.get("link"))}" target="_blank" rel="noopener">원문 보기 ↗</a>'
            + "".join(f'<a class="btn" href="{e(u)}">{e(n)}</a>' for n, u in links)
-           + '</div><div class="src" style="margin-top:22px">대본은 기사와 카드에 있는 사실로 자동 작성돼 틀릴 수 있어요. 원문으로 확인해 주세요.</div></section>')
+           + '</div><div class="src" style="margin-top:22px">대본은 기사와 카드에 있는 사실로 자동 작성돼 틀릴 수 있어요. 원문으로 확인해 주세요.'
+           + (' 배경 그림은 AI(Gemini)로 만든 그림이에요.' if hero else '') + '</div></section>')
     bg = _bg(week + app["id"], semi)
     opts = "".join(f'<option value="{k}.html"{" selected" if k == week else ""}>{k}</option>' for k in weeks)
     name = "반도체" if semi else "AI·AX"
@@ -265,7 +308,7 @@ def page(app: dict, week: str, rng: str, pick: dict, sc: dict, links: list[tuple
 <title>이번 주 {name} 하이라이트 · {e(week)}</title>
 <meta name="claude:search" content="한 주의 {name} 뉴스 중 한 이야기를 짧은 영상처럼 보여 주는 모션그래픽 페이지. 장면마다 큰 글자가 튀어나오고 숫자가 세어지며 막대와 단계 도식이 그려지고, 마지막에 팀에게 주는 시사점과 원문 링크가 나온다.">
 <link rel="stylesheet" href="{FONT}"><style>{CSS}</style></head><body class="{'' if semi else 'ai'}">
-{bg}<div class="beam"></div>
+{bg}{f'<img class="hero" src="{e(hero)}" alt="" onerror="this.remove()"><div class="veil"></div>' if hero else ""}<div class="beam"></div>
 <div class="top"><div class="prog" id="prog"></div><div class="row"><span class="ttl">이번 주 {name} 하이라이트 · {e(sc.get("kicker") or "")}</span>
 <span>{e(week)} · {e(rng)}</span><button class="btn" id="prev" aria-label="이전 장면">‹</button><button class="btn" id="play">멈춤</button>
 <button class="btn" id="next" aria-label="다음 장면">›</button><select class="btn" aria-label="주차" onchange="location.href=this.value">{opts}</select></div></div>

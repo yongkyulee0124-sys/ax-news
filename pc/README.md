@@ -37,6 +37,14 @@ GitHub Actions 가 새벽에 뉴스를 모으고, 내 PC가 아침에 **Codex(Ch
 - Codex 는 빈 임시 폴더에서 기본(읽기 전용) 샌드박스로 실행합니다.
 - 뉴스 글에 섞인 지시문을 대비해, 결과에 경로·키처럼 보이는 문자열이 있으면 버리고 올리지 않습니다.
 
+## agy(Gemini) 함께 쓰기
+PC에 agy 가 있으면 (`%LOCALAPPDATA%\agy\bin\agy.exe` 또는 PATH) 자동으로 씁니다. 따로 설정할 건 없어요.
+- 주간 하이라이트 대표 그림: 이야기마다 한 장, `agy --model gemini-4-neon-medium --mode auto --output-format json` (Nano Banana).
+  그림은 `~\.gemini\antigravity-cli\brain\<대화ID>\` 에서 `docs\weekly\feature\<앱>\img\` 로 복사합니다 (원본은 그대로).
+- Codex 가 실패하면 같은 일을 agy(plan 모드)로 한 번 더 시도합니다.
+- 결과 JSON 의 status 가 SUCCESS 이고 거절된 동작이 없을 때만 씁니다. `--dangerously-skip-permissions` 는 쓰지 않습니다.
+- 끄기: 그림만 `FEATURE_IMAGES=0`, agy 전체 `AGY_OFF=1`. 남은 사용량은 `agy usage`.
+
 ## AI 폴더에 쌓기
 매 실행 끝에 주간 결과를 `C:\Users\<계정>\AI\ax-news-weekly` 에 복사합니다 (바꾸려면 환경 변수 `AX_AI_DIR`).
 - `highlight\` 주간 하이라이트 모션 페이지(`ai`, `semi`)와 장면 대본 JSON

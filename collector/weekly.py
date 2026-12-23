@@ -178,7 +178,11 @@ def feature_page(app_id: str, data: dict, k: str, m: date, cards: list[dict], we
     links = [("이번 주 카드뉴스", f"../../{app_id}/cards/{k}.html"), ("월요일 브리핑", f"../../brief/{k}.html")]
     other = "ai" if semi else "semi"
     links.append(("AI·AX 하이라이트" if semi else "반도체 하이라이트", f"../{other}/{k}.html"))
-    html = feature.page(data["app"], k, cardmod.week_range(m), pick, sc, links, [w for w, _ in weeks], semi)
+    img = out / "img" / f"{k}-{pick['item']['id'][:8]}.jpg"  # 이야기가 바뀌면 새 그림
+    if latest:
+        feature.hero_image(sc, semi, img)  # PC에 agy 가 있을 때만 (없으면 그림 없이)
+    html = feature.page(data["app"], k, cardmod.week_range(m), pick, sc, links, [w for w, _ in weeks], semi,
+                        hero=f"img/{img.name}" if img.exists() else None)
     (out / f"{k}.html").write_text(html, "utf-8")
     (out / f"{k}.json").write_text(json.dumps({"week": k, "title": pick["item"]["title"], "link": pick["item"].get("orig") or pick["item"].get("link"),
                                                "sources": pick.get("sources"), **{x: sc.get(x) for x in ("kicker", "scenes")}},
