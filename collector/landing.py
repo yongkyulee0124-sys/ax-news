@@ -129,7 +129,7 @@ def _rest(data: dict, app_id: str, shown: set[str]) -> list[dict]:
     return out
 
 
-def collect_app(per_app: dict[str, dict], app_id: str, key: str) -> dict | None:
+def collect_app(per_app: dict[str, dict], app_id: str, key: str, latest: bool = False) -> dict | None:
     from . import mi, weekly
     from . import cards as cardmod
     from .feature import key_numbers
@@ -172,6 +172,15 @@ def collect_app(per_app: dict[str, dict], app_id: str, key: str) -> dict | None:
         if not hid:
             ents.append({"id": h["id"], "title": h.get("story") or "", "orig_title": h.get("story") or "", "link": h.get("orig"), "kind": "news",
                          "query": _query(h.get("story") or "")})
+    # 영상 리뷰 대상 (이번 주 AI 페이지만): 하이라이트 → 새 모델 소식 → AX 깃허브 상위 3개
+    if latest and app_id == "ai":
+        for en in ents:
+            if h and en["id"] == h["id"]:
+                en["video"], en["video_rank"] = True, 0
+            elif en.get("cat") == AX_LABEL.get("model"):
+                en["video"], en["video_rank"] = True, 1
+        for en in (d.get("ax") or [])[:3]:
+            en["video"], en["video_rank"] = True, 2
     try:
         reactions.attach(ents, cardmod.READER_SEMI if app_id == "semi" else cardmod.READER)
     except Exception as ex:  # noqa: BLE001
@@ -242,6 +251,7 @@ h3.sec span{font-size:13px;color:var(--mute);font-weight:600;margin-left:8px}
 .rc:hover{border-color:var(--acc)}
 .react .r1{font-weight:700}
 .react .rl b{margin-right:6px;font-weight:800}.react .rl.u b{color:var(--acc)}.react .rl.p b{color:#86efac}.react .rl.n b{color:#fca5a5}
+.react .yv{display:grid;gap:2px;padding-top:4px;border-top:1px solid rgba(255,255,255,.08)}.react .yv>a{font-weight:800;color:#fca5a5}.react .yv .s{color:var(--mute);font-size:11.5px}
 .cat{display:inline-block;font-size:11.5px;font-weight:800;color:#05101f;background:var(--acc);border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:2px}
 .ax td,.mi td{vertical-align:top}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
@@ -338,6 +348,11 @@ def _react_html(rc: dict | None, full: bool = True) -> str:
         for key, lab, cls in (("uses", "활용", "u"), ("pos", "좋은 점", "p"), ("neg", "아쉬운 점", "n")):
             if s.get(key):
                 parts.append(f'<div class="rl {cls}"><b>{lab}</b>{" · ".join(e(x) for x in s[key])}</div>')
+    for v in (rc.get("yt_reviews") or [])[:2]:
+        lines = "".join(f'<div class="rl {cls}"><b>{lab}</b>{" · ".join(e(x) for x in v[key])}</div>'
+                        for key, lab, cls in (("how", "써 보니", "u"), ("pros", "장점", "p"), ("cons", "단점", "n")) if v.get(key))
+        parts.append(f'<div class="yv"><a href="{safe_url(v["url"])}" target="_blank" rel="noopener">▶ {e(_clip(v.get("title"), 70))}</a>'
+                     f'<span class="s">{e(v.get("channel") or "")}{(" · " + e(v["what"])) if v.get("what") else ""}</span>{lines if full else ""}</div>')
     if not ch and not parts:
         return ""
     return f'<div class="react"><div class="rh">반응·활용 {ch}</div>{"".join(parts)}</div>'
@@ -451,7 +466,7 @@ def build(per_app: dict[str, dict]) -> None:
     if not keys:
         return
     OUT.mkdir(parents=True, exist_ok=True)
-    per_week = {k: {a: collect_app(per_app, a, k) for a in ("ai", "semi")} for k in keys}
+    per_week = {k: {a: collect_app(per_app, a, k, k == keys[0]) for a in ("ai", "semi")} for k in keys}
     for app_id in ("ai", "semi"):
         aw = [(k, per_week[k][app_id]["range"]) for k in keys if per_week[k].get(app_id)]
         out = OUT / "home" / app_id

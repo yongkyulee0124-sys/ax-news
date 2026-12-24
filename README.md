@@ -59,6 +59,13 @@ OpenAI API 키도 같은 방식으로 됩니다 (`SUMMARY_API_BASE=https://api.o
 - 요약(좋은 점·아쉬운 점·활용): PC의 Codex 가 모은 댓글만 근거로 씀. 근거가 부족하면 빈칸, 모델이 없으면 숫자와 링크만. 댓글 원문은 저장하지 않음
 - 끄기: `REACTIONS_OFF=1`
 
+### 영상 리뷰 (collector/videos.py, 집 PC)
+- 대상: 이번 주 AI 페이지의 하이라이트, 새 모델 소식, AX 깃허브 상위 3개. 한 번 실행에 4개까지(`VIDEO_REVIEWS_MAX`), 7일마다 다시.
+- agy(Gemini)가 리뷰·시연 영상 1~2편을 찾아 보고 `써 보니 / 장점 / 단점`을 정리. 영상에서 확인 못 한 칸은 비움.
+- 돌려받은 주소는 YouTube oEmbed(키 없음)로 실제 영상인지 확인하고, 제목·채널은 oEmbed 값으로 바꿈. 확인 안 되면 버림.
+- 자막·영상은 내려받거나 저장하지 않음. 저장소에는 영상 주소·제목·채널·짧은 정리만.
+- `YOUTUBE_API_KEY`가 PC 환경변수에 있으면 Data API 검색 결과를 후보로 먼저 넘김(선택). 끄려면 `VIDEO_REVIEWS_OFF=1`.
+
 ## 카드뉴스 고르는 기준
 
 `collector/cards.py` 에서 정합니다.

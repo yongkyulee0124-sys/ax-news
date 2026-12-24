@@ -366,6 +366,9 @@ def page(app: dict, week: str, rng: str, pick: dict, sc: dict, links: list[tuple
         ch = " ".join(f'<a class="btn rcb" href="{safe_url(u)}" target="_blank" rel="noopener">{e(t)}</a>' for t, u in reactions.chips(rc))
         sm = rc.get("summary") or {}
         lines = "".join(f'<li><b>{lab}</b> {" · ".join(e(x) for x in sm.get(k) or [])}</li>' for k, lab in (("uses", "활용"), ("pos", "좋은 점"), ("neg", "아쉬운 점")) if sm.get(k))
+        for v in (rc.get("yt_reviews") or [])[:2]:
+            lines += (f'<li><b>▶ 영상</b> <a href="{safe_url(v["url"])}" target="_blank" rel="noopener">{e(str(v.get("title") or "")[:60])}</a> · {e(v.get("channel") or "")}</li>'
+                      + "".join(f'<li><b>{lab}</b> {" · ".join(e(x) for x in v.get(k) or [])}</li>' for k, lab in (("how", "써 보니"), ("pros", "장점"), ("cons", "단점")) if v.get(k)))
         rc_html = (f'<div class="rcx"><div class="kick">커뮤니티 반응·활용</div>{("<p>" + e(sm["one"]) + "</p>") if sm.get("one") else ""}'
                    + (f"<ul>{lines}</ul>" if lines else "") + f'<div class="links">{ch}</div></div>')
     side = (f'<aside class="side on"><div class="kick">{e(week)} · {e(rng)} · {e(sc.get("kicker") or "")}</div>'
