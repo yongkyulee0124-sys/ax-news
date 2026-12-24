@@ -49,6 +49,16 @@ OpenAI API 키도 같은 방식으로 됩니다 (`SUMMARY_API_BASE=https://api.o
 - 특허: `EPO_OPS_KEY`, `EPO_OPS_SECRET` — https://developers.epo.org 무료 키
 - 한국어 요약: `SUMMARY_API_BASE`, `SUMMARY_API_KEY`, `SUMMARY_MODEL` — OpenAI 호환 `/chat/completions` 엔드포인트
 
+## 반응·활용 (커뮤니티 반응과 실제 활용처)
+
+주간 페이지의 하이라이트·핵심 10·AX 깃허브, 1분 하이라이트 왼쪽 패널에 붙습니다 (`collector/reactions.py`, 저장 `docs/weekly/reaction_cache.json`).
+- Hacker News (Algolia API, 키 없음): 원문 주소나 영어 제목·모델 이름으로 최근 2주 글을 찾아 점수·댓글 수, 상위 댓글
+- GitHub: 별·포크·처음 본 뒤 늘어난 별, 최근 30일 댓글 많은 이슈·PR
+- Reddit: GitHub 서버에서는 막혀서 PC 실행 때만 (끄기 `REACTIONS_REDDIT=0`)
+- YouTube: 검색 API 키(`YOUTUBE_API_KEY`)가 있을 때만
+- 요약(좋은 점·아쉬운 점·활용): PC의 Codex 가 모은 댓글만 근거로 씀. 근거가 부족하면 빈칸, 모델이 없으면 숫자와 링크만. 댓글 원문은 저장하지 않음
+- 끄기: `REACTIONS_OFF=1`
+
 ## 카드뉴스 고르는 기준
 
 `collector/cards.py` 에서 정합니다.

@@ -138,8 +138,11 @@ def main(argv=None) -> int:
         enrich_app(app, a.days)
     rebuild_hub()
     _merge_local(weekly.EDIT_CACHE, "edit.json")
-    weekly.main_args(a.apps)  # 주간 목록·카드뉴스 (카드 편집 포함)
+    from . import reactions
+    reactions.merge_local(LOCAL / "reactions.json")  # 반응 요약(Reddit 포함)은 PC에서만 만드니 사본을 합침
+    weekly.main_args(a.apps)  # 주간 목록·카드뉴스 (카드 편집 포함) + 이번 주 한눈에 (반응·활용 포함)
     _keep_local(weekly.EDIT_CACHE, "edit.json")
+    _keep_local(reactions.CACHE, "reactions.json")
     return 0
 
 

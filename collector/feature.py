@@ -359,10 +359,19 @@ def page(app: dict, week: str, rng: str, pick: dict, sc: dict, links: list[tuple
     pts_html = ("<ul class='kp'>" + "".join(f"<li>{e(x)}</li>" for x in pts) + "</ul>") if pts else ""
     us = ins.get("text") or pick.get("for_us")
     us_html = f'<div class="ins sm"><b>{e(ins.get("label") or ("계측·검사 관점" if semi else "우리 팀에게"))}</b><p>{e(str(us)[:180])}</p></div>' if us else ""
+    from . import reactions
+    rc = reactions.cached(it["id"]) or reactions.cached("hl:" + hashlib.sha1(str(it.get("orig") or it.get("link") or it["title"]).encode()).hexdigest()[:16])
+    rc_html = ""
+    if rc:
+        ch = " ".join(f'<a class="btn rcb" href="{safe_url(u)}" target="_blank" rel="noopener">{e(t)}</a>' for t, u in reactions.chips(rc))
+        sm = rc.get("summary") or {}
+        lines = "".join(f'<li><b>{lab}</b> {" · ".join(e(x) for x in sm.get(k) or [])}</li>' for k, lab in (("uses", "활용"), ("pos", "좋은 점"), ("neg", "아쉬운 점")) if sm.get(k))
+        rc_html = (f'<div class="rcx"><div class="kick">커뮤니티 반응·활용</div>{("<p>" + e(sm["one"]) + "</p>") if sm.get("one") else ""}'
+                   + (f"<ul>{lines}</ul>" if lines else "") + f'<div class="links">{ch}</div></div>')
     side = (f'<aside class="side on"><div class="kick">{e(week)} · {e(rng)} · {e(sc.get("kicker") or "")}</div>'
             f'<h1>{e(str(hook.get("text") or it["title"])[:60])}</h1>'
             f'<p class="sum">{e(_summary(sc, pick))}</p>'
-            + (f'<div class="kn">{kn}</div>' if kn else "") + pts_html + us_html
+            + (f'<div class="kn">{kn}</div>' if kn else "") + pts_html + us_html + rc_html
             + f'<div class="src">원문: {e(it["title"][:110])}<br>{e(srcs)}</div>'
             f'<div class="links"><a class="btn" href="{safe_url(it.get("orig") or it.get("link"))}" target="_blank" rel="noopener">원문 보기 ↗</a>'
             + "".join(f'<a class="btn" href="{e(u)}">{e(n)}</a>' for n, u in links)
@@ -398,6 +407,9 @@ CSS2 = r"""
 .ins.sm{padding:4px 0 4px 14px;border-left-width:4px;max-width:none}.ins.sm b{font-size:12.5px;margin-bottom:2px}.ins.sm p{font-size:15px;font-weight:700;line-height:1.5}
 .side .src{color:var(--mute);font-size:12.5px;line-height:1.5}
 .side .links{display:flex;gap:8px;flex-wrap:wrap}
+.rcx{border:1px dashed rgba(255,255,255,.2);border-radius:12px;padding:10px 12px;display:grid;gap:6px}
+.rcx p{margin:0;font-weight:700;font-size:14.5px}.rcx ul{margin:0;padding:0;list-style:none;display:grid;gap:3px;font-size:13.5px}
+.rcx li b{color:var(--acc);margin-right:4px}.rcb{font-size:12px;min-height:28px;padding:3px 10px}
 .board .stage{position:relative;inset:auto;padding:0;display:block;border-radius:20px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
 .board .sc{inset:0;padding:5% 6%}
 .board .tap{position:absolute;top:0;bottom:0;width:22%}

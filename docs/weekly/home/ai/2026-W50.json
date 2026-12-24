@@ -29,7 +29,9 @@
    "Breakingthenews.net"
   ],
   "numbers": [],
-  "summary": "업무 입력이 텍스트에서 음성·영상으로 넓어진다."
+  "summary": "업무 입력이 텍스트에서 음성·영상으로 넓어진다.",
+  "id": "493adc86d1522982",
+  "react": null
  },
  "top": [
   {
@@ -46,7 +48,8 @@
    ],
    "link": "https://www.techloy.com/brief/openai-releases-gpt-6-3-astra-as-new-chatgpt-flagship-y4oyvj/",
    "kind": "news",
-   "cat": "새 모델"
+   "cat": "새 모델",
+   "query": "GPT-6.3"
   },
   {
    "id": "80878c451656bcd2",
@@ -62,7 +65,8 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMOW1UVHc0b0ZvR25hUUZCY0JhaEVQeXliUWY3ZUxaTnlYX1lnMlNaX3djR0FoeHk2M2ZETjJsT1lDMlVTMjIzQkdBU1lBY1pzeG5kWS1OZEF5cGxNWW1lZm1CWTBhUFFqdVFlenRGRdIBc0FVX3lxTE0yTkRKT0JmejdnSjZ1Tk9pV0NuSDJ6dV9HLXpSUWpFNmRONmFGVjIxY0ZSVDYxcE9nS01uV3RPTHJxc1NORTRBNndmRk9ySl84ODU2N3ZWS1FNMWxOeGpCN0hMVmdGV1RxZUtfaTBkWndTNWs?oc=5",
    "kind": "news",
-   "cat": "새 모델"
+   "cat": "새 모델",
+   "query": null
   },
   {
    "id": "b496693895802479",
@@ -80,7 +84,8 @@
    ],
    "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
    "kind": "news",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "ac847f51ea1d5f0c",
@@ -96,7 +101,8 @@
    ],
    "link": "https://zdnet.co.kr/view/?no=20261213112319",
    "kind": "news",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "e5bcf551afd431ea",
@@ -112,7 +118,8 @@
    ],
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pQlVOUmNRZm9nMmpVQkkxYUpPQVNBeUlPTjBVNlVlV2d5LTlYNHRBa1ZGRHZsQ0hqX0ZNZGxiX2pFMDhpeHE0dUZiQlJOQThTS0hzU3Vn?oc=5",
    "kind": "news",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "7f013debc5a48a1f",
@@ -130,7 +137,8 @@
    ],
    "link": "https://arxiv.org/abs/2612.17347",
    "kind": "paper",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "f8a4806f44a5aec8",
@@ -148,7 +156,8 @@
    ],
    "link": "https://arxiv.org/abs/2612.17231",
    "kind": "paper",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "283c62c6c8b55f7f",
@@ -166,7 +175,8 @@
    ],
    "link": "https://arxiv.org/abs/2612.17228",
    "kind": "paper",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "868953583226b73f",
@@ -184,7 +194,8 @@
    ],
    "link": "https://huggingface.co/papers/2612.16400",
    "kind": "paper",
-   "cat": null
+   "cat": null,
+   "query": null
   },
   {
    "id": "241a902fd740df52",
@@ -201,11 +212,15 @@
    ],
    "link": "https://github.com/hejingzhouai/geminidock",
    "kind": "repo",
-   "cat": null
+   "cat": null,
+   "query": null
   }
  ],
  "ax": [
   {
+   "id": "d5ff682231182663",
+   "kind": "repo",
+   "orig_title": "liebridunin1973/meshmuse",
    "title": "liebridunin1973/meshmuse",
    "what": "meshmuse는 블렌더용 AI 비서이자 MCP 연결 도구다. 로컬·클라우드 모델과 대화해 장면의 물체·재질·조명을 만들고, 외부 AI 클라이언트도 연결할 수…",
    "use": "",
@@ -214,6 +229,9 @@
    "link": "https://github.com/liebridunin1973/meshmuse"
   },
   {
+   "id": "ced071788ba25550",
+   "kind": "repo",
+   "orig_title": "warpdotdev/open-factory-spec",
    "title": "warpdotdev/open-factory-spec",
    "what": "warpdotdev의 Open Factory Spec은 소프트웨어 팩토리를 구축하기 위한 공개 명세다. 원하는 구성을 선언하는 방식으로 소프트웨어 제작 체계를…",
    "use": "",
@@ -222,6 +240,9 @@
    "link": "https://github.com/warpdotdev/open-factory-spec"
   },
   {
+   "id": "56490730edfa16e3",
+   "kind": "repo",
+   "orig_title": "erkamyaman/sleepytoken",
    "title": "erkamyaman/sleepytoken",
    "what": "sleepytoken은 메모 속 아이디어를 프로젝트로 만드는 도구다. 사용자가 자는 동안 남은 AI 토큰을 작업에 쓴다.",
    "use": "",
@@ -230,6 +251,9 @@
    "link": "https://github.com/erkamyaman/sleepytoken"
   },
   {
+   "id": "241a902fd740df52",
+   "kind": "repo",
+   "orig_title": "hejingzhouai/geminidock",
    "title": "hejingzhouai/geminidock",
    "what": "GeminiDock은 macOS의 Gemini 앱 작업 모드를 팝업 없는 백그라운드 하위 에이전트로 바꾼다. Antigravity·Codex·Claude Cod…",
    "use": "",
@@ -238,6 +262,9 @@
    "link": "https://github.com/hejingzhouai/geminidock"
   },
   {
+   "id": "0c93a32ad1891902",
+   "kind": "repo",
+   "orig_title": "ThinkOffApp/tensorfold-iphone",
    "title": "ThinkOffApp/tensorfold-iphone",
    "what": "TensorFold 아이폰 미리보기 버전은 8GB 아이폰에서 Qwen4-35B-A3B로 오프라인 음성·텍스트 대화를 지원한다. 앱에는 AGPL-3.0, 엔진에는…",
    "use": "",
@@ -246,6 +273,9 @@
    "link": "https://github.com/ThinkOffApp/tensorfold-iphone"
   },
   {
+   "id": "0ba4903aa279a741",
+   "kind": "repo",
+   "orig_title": "machina-exm/machinas-ugc-studio",
    "title": "machina-exm/machinas-ugc-studio",
    "what": "Machina의 UGC Studio는 로컬에서 AI로 사용자 제작 콘텐츠를 만드는 오픈소스 스튜디오다. 콘텐츠 분석, 참고 자료의 프롬프트 변환, 대본 작성,…",
    "use": "",

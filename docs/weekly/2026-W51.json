@@ -32,7 +32,9 @@
     "livesnews.com"
    ],
    "numbers": [],
-   "summary": ""
+   "summary": "",
+   "id": "c5d88f4b9cb6efee",
+   "react": null
   },
   "top": [
    {
@@ -49,7 +51,8 @@
     ],
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNXdyZWtDSHVOZG1lLUNuNXlLLUFvNWtVUnhpVFA3VEVXMXZyQUx5amNmdGVGQmh5MGV3T0VZSkNqZkhOVGlnR3R2OW1YZlBUNVBINDdaWGw2U2djOFRlbGl0NHNDRkhMQkM3ZmRpN09aSmQ3dThJ?oc=5",
     "kind": "news",
-    "cat": "반도체 AX"
+    "cat": "반도체 AX",
+    "query": null
    },
    {
     "id": "b303780f955a4d45",
@@ -65,7 +68,8 @@
     ],
     "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
     "kind": "news",
-    "cat": "새 모델"
+    "cat": "새 모델",
+    "query": null
    },
    {
     "id": "1768ac628cf6eb00",
@@ -81,7 +85,8 @@
     ],
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGw3UFZ0ZUxYWk1VSm9nMXJUNkVIamQxQ1VsVlMtOElpV3ozckEwRWRlVkdrZUdDSkZwV1ZpODQtV1RYR2MxM0Z1UUo1LW9fSXBtZ3RJZ1RkT2hJRnJMQU5KRVZiQ3ZVSFBvM09sNG4taThSb3VKcjdiaEtGTWRDXw?oc=5",
     "kind": "news",
-    "cat": "새 모델"
+    "cat": "새 모델",
+    "query": "Claude 5.2"
    },
    {
     "id": "f9219953b9460880",
@@ -97,7 +102,8 @@
     ],
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
     "kind": "news",
-    "cat": "새 모델"
+    "cat": "새 모델",
+    "query": "Gemini 4"
    },
    {
     "id": "5d3481486ff58315",
@@ -113,7 +119,8 @@
     ],
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12a2NmR2hvVzEwa2JOUzBBTjhha3V1bF80OUU0MVZaZS1udmV2RUtNazY5bHZVQkYweEhZZ01EdkJWN3psVjMzdUtvNW1iVnJJTEMzTDBwZERUZWQxREp6UlI5cEhXTGZv?oc=5",
     "kind": "news",
-    "cat": "반도체 AX"
+    "cat": "반도체 AX",
+    "query": null
    },
    {
     "id": "9349ef227b152a24",
@@ -127,7 +134,8 @@
     "tags": [],
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTWhJaXBOT0RBdW95LVNicFczanVTcmQzVDh5Wm4xTUtfRE5wZHVuNFV3OC1jNWpnMHpteXB3UmRTOGZjWmRnMGd1OG5vQjFjOGRfUkExVHJVbm9hYzhhbGpFdUlzMGtWaEhJV1AxdnRNUG_SAXdBVV95cUxNMmVpMEhvTTNPUjQwUmxFWUs2TC04QVlWcHZMMm5fRzVINzF5S2VJZVZVelJXN3RhNXNYOE51X3V6aVZpd2lQQzR3dVpnTFRtUXNkUWxib19PN3lHTmVTby01Mk5hMlQzOVJiSDhvNnpON1Y3N0k5Zw?oc=5",
     "kind": "news",
-    "cat": "대기업 AX"
+    "cat": "대기업 AX",
+    "query": null
    },
    {
     "id": "e9ce2e6e8e496514",
@@ -143,7 +151,8 @@
     ],
     "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "kind": "discussion",
-    "cat": "새 모델"
+    "cat": "새 모델",
+    "query": null
    },
    {
     "id": "898dbee7038793cc",
@@ -161,7 +170,8 @@
     ],
     "link": "https://arxiv.org/abs/2612.27067",
     "kind": "paper",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "dd1eafc06151dd20",
@@ -179,7 +189,8 @@
     ],
     "link": "https://arxiv.org/abs/2612.25781",
     "kind": "paper",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "cb0db2bf4e8d1681",
@@ -197,11 +208,15 @@
     ],
     "link": "https://arxiv.org/abs/2612.25687",
     "kind": "paper",
-    "cat": null
+    "cat": null,
+    "query": null
    }
   ],
   "ax": [
    {
+    "id": "ced071788ba25550",
+    "kind": "repo",
+    "orig_title": "warpdotdev/open-factory-spec",
     "title": "warpdotdev/open-factory-spec",
     "what": "에이전트 기반 소프트웨어 제작 체계를 정의하는 공개 명세다.",
     "use": "사내 자동화 에이전트의 역할·실행 정책·평가를 공통 관리한다.",
@@ -210,6 +225,9 @@
     "link": "https://github.com/warpdotdev/open-factory-spec"
    },
    {
+    "id": "d2b54b1dfdf108cf",
+    "kind": "repo",
+    "orig_title": "future-agi/omega",
     "title": "future-agi/omega",
     "what": "장시간 실행과 상태 지속을 지원하는 에이전트 팀 프레임워크다.",
     "use": "장비 데이터 분석·보고서 생성 에이전트를 일정과 이벤트로 실행한다.",
@@ -218,6 +236,9 @@
     "link": "https://github.com/future-agi/omega"
    },
    {
+    "id": "9460c70d11d1f87c",
+    "kind": "repo",
+    "orig_title": "walidboulanouar/freefall",
     "title": "walidboulanouar/freefall",
     "what": "음성 지시와 화면 인식으로 PC를 조작하는 에이전트다.",
     "use": "로컬 모델을 연결해 보고서 작성용 화면 조작을 시험한다.",
@@ -226,6 +247,9 @@
     "link": "https://github.com/walidboulanouar/freefall"
    },
    {
+    "id": "d44f7a70086d940a",
+    "kind": "repo",
+    "orig_title": "lymvista/DeskDive",
     "title": "lymvista/DeskDive",
     "what": "AI 모델에 화면 관찰과 마우스·키보드 제어를 제공한다.",
     "use": "로컬 승인 절차를 두고 레시피 셋업 화면 조작 보조를 시험한다.",
@@ -234,6 +258,9 @@
     "link": "https://github.com/lymvista/DeskDive"
    },
    {
+    "id": "3d6e81a4c81c53b7",
+    "kind": "repo",
+    "orig_title": "xzx34/PaperDraw",
     "title": "xzx34/PaperDraw",
     "what": "에이전트가 논문 그림·표의 제작과 수정을 조율하는 도구다.",
     "use": "계측·검사 연구 보고서의 그림·표 초안과 교정 작업에 활용한다.",
@@ -242,6 +269,9 @@
     "link": "https://github.com/xzx34/PaperDraw"
    },
    {
+    "id": "ddb62d9e6dfbb53b",
+    "kind": "repo",
+    "orig_title": "web-casa/divemakeup",
     "title": "web-casa/divemakeup",
     "what": "실시간 음성과 화면 주석을 지원하는 데스크톱 AI 도구다.",
     "use": "기본 읽기 전용 모드로 장비 분석 화면의 설명 보조를 시험한다.",
@@ -7241,7 +7271,9 @@
      "label": "기판 검사장비 공급계약"
     }
    ],
-   "summary": "단일 기판 검사장비 계약이 지난해 연간 매출을 넘었다."
+   "summary": "단일 기판 검사장비 계약이 지난해 연간 매출을 넘었다.",
+   "id": "455fb08413497811",
+   "react": null
   },
   "top": [
    {
@@ -7259,7 +7291,8 @@
     ],
     "link": "https://www.fajournal.com/news/articleView.html?idxno=21642",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "d0f78de89d48a015",
@@ -7276,7 +7309,8 @@
     ],
     "link": "http://www.knpnews.com/news/articleView.html?idxno=34988",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "57c7f8ce391f8d2f",
@@ -7293,7 +7327,8 @@
     ],
     "link": "https://www.fajournal.com/news/articleView.html?idxno=21664",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "849745191487aa5f",
@@ -7307,7 +7342,8 @@
     "tags": [],
     "link": "http://www.paxetv.com/news/articleView.html?idxno=289763",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "ab1b1c76a0df583a",
@@ -7321,7 +7357,8 @@
     "tags": [],
     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332270",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "5846ffc1aa9709f2",
@@ -7335,7 +7372,8 @@
     "tags": [],
     "link": "https://www.e-focus.co.kr/news/articleView.html?idxno=3003498",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "00b417c56cd0ac5c",
@@ -7351,7 +7389,8 @@
     ],
     "link": "https://www.digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging-investment-manufacturing.html",
     "kind": "news",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "b94e4788669bfcab",
@@ -7368,7 +7407,8 @@
     ],
     "link": "https://arxiv.org/abs/2612.15882",
     "kind": "paper",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "eebd3423fd7730b0",
@@ -7384,7 +7424,8 @@
     ],
     "link": "https://arxiv.org/abs/2612.06659",
     "kind": "paper",
-    "cat": null
+    "cat": null,
+    "query": null
    },
    {
     "id": "984e5d0019d5902e",
@@ -7400,7 +7441,8 @@
     ],
     "link": "https://arxiv.org/abs/2612.03835",
     "kind": "paper",
-    "cat": null
+    "cat": null,
+    "query": null
    }
   ],
   "mi": [

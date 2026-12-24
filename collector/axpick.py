@@ -77,3 +77,18 @@ def model_key(title: str) -> str | None:
         return None
     name = m.group(1).lower()
     return _MK_NORM.get(name, name) + m.group(2)
+
+
+_MK_EN = {"claude": "Claude", "gpt": "GPT-", "gemini": "Gemini", "gemma": "Gemma", "llama": "Llama", "qwen": "Qwen", "deepseek": "DeepSeek",
+          "grok": "Grok", "mistral": "Mistral", "exaone": "EXAONE", "hyperclova": "HyperCLOVA"}
+
+
+def query(title: str) -> str | None:
+    """커뮤니티 검색어: '클로드 5.6 출시' → 'Claude 5.6'."""
+    k = model_key(title)
+    if not k:
+        return None
+    name = re.match(r"[a-z]+", k).group(0)
+    num = k[len(name):]
+    base = _MK_EN.get(name, name.title())
+    return f"{base}{num}" if base.endswith("-") else f"{base} {num}"

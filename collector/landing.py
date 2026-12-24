@@ -77,7 +77,13 @@ def card_row(c: dict) -> dict:
             "line": _clip(c.get("ko") or c.get("summary") or c.get("why"), 110), "for_us": _clip(c.get("for_us"), 120),
             "source": it.get("source"), "n_sources": len(c.get("sources") or []), "date": (it.get("published") or "")[:10],
             "tags": (c.get("tags") or [])[:3], "link": it.get("orig") or it.get("link"), "kind": it.get("kind"),
-            "cat": AX_LABEL.get(c.get("ax_cat")) if c.get("ax_cat") else None}
+            "cat": AX_LABEL.get(c.get("ax_cat")) if c.get("ax_cat") else None,
+            "query": _query(it["title"])}
+
+
+def _query(title: str) -> str | None:
+    from .axpick import query
+    return query(title)
 
 
 def _lead(t: str) -> str:
@@ -146,7 +152,7 @@ def collect_app(per_app: dict[str, dict], app_id: str, key: str) -> dict | None:
     shown = {r["id"] for r in d["top"]}
     if app_id == "ai":
         rows = weekly.ax_rows(data, False)
-        d["ax"] = [{"title": r["item"]["title"], "what": _clip(r.get("what") or r["item"].get("ko_summary") or r["item"].get("summary"), 90),
+        d["ax"] = [{"id": r["item"]["id"], "kind": r["item"].get("kind"), "orig_title": r["item"]["title"], "title": r["item"]["title"], "what": _clip(r.get("what") or r["item"].get("ko_summary") or r["item"].get("summary"), 90),
                     "use": _clip(r.get("use"), 100), "stars": (r["item"].get("extra") or {}).get("stars"),
                     "source": r["item"].get("source"), "link": r["item"].get("link")} for r in rows]
         shown |= {r["item"]["id"] for r in rows}
@@ -155,6 +161,23 @@ def collect_app(per_app: dict[str, dict], app_id: str, key: str) -> dict | None:
         d["mi"] = mi_rows(news, papers, angles, [r["orig_title"] for r in d["top"][:5]])
         d["mi_count"] = len({it["id"] for s in data["sections"] for it in s["items"] if mi.is_mi(it)})
         shown |= {r["id"] for r in d["mi"]}
+    # 반응·활용 (상위 항목만): Hacker News·GitHub 는 어디서나, Reddit·요약은 PC에서 (reactions.py)
+    from . import reactions
+    ents = list(d["top"])
+    if d.get("ax"):
+        ents += d["ax"]
+    if h:
+        hid = next((r["id"] for r in d["top"] if r["orig_title"] == h.get("story")), None)
+        h["id"] = hid or "hl:" + __import__("hashlib").sha1(str(h.get("orig") or h.get("story")).encode()).hexdigest()[:16]
+        if not hid:
+            ents.append({"id": h["id"], "title": h.get("story") or "", "orig_title": h.get("story") or "", "link": h.get("orig"), "kind": "news",
+                         "query": _query(h.get("story") or "")})
+    try:
+        reactions.attach(ents, cardmod.READER_SEMI if app_id == "semi" else cardmod.READER)
+    except Exception as ex:  # noqa: BLE001
+        print(f"  [반응·활용 실패] {str(ex)[:120]}")
+    if h:
+        h["react"] = next((en.get("react") for en in ents if en["id"] == h["id"]), None)
     d["rest"] = _rest(data, app_id, shown)
     return d
 
@@ -206,11 +229,19 @@ h3.sec span{font-size:13px;color:var(--mute);font-weight:600;margin-left:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:8px}
 .it{display:grid;grid-template-columns:26px minmax(0,1fr);gap:2px 8px;padding:11px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);text-decoration:none}
 .it:hover{border-color:rgba(255,255,255,.32)}
-.it em{grid-row:span 4;font-style:normal;font-weight:900;font-size:18px;line-height:1.2;color:var(--acc)}
+.it em{grid-row:span 6;font-style:normal;font-weight:900;font-size:18px;line-height:1.2;color:var(--acc)}
 .it h4{margin:0;font-size:15px;line-height:1.35;font-weight:800;word-break:keep-all}
 .it p{margin:0;color:#c3cde0;font-size:13.5px}
 .it .us{font-size:13px;margin-top:2px}
 .it .m{font-size:12px;color:var(--mute)}
+.it h4 a{text-decoration:none}.it h4 a:hover{text-decoration:underline}.hl h2 a{text-decoration:none}
+.hl .go a.b{background:var(--acc);color:#05101f;border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:800;text-decoration:none}
+.react{margin-top:6px;padding:7px 9px;border-radius:10px;background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.16);font-size:12.5px;display:grid;gap:3px}
+.react .rh{color:var(--mute);font-weight:800;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.rc{font-weight:700;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:11.5px}
+.rc:hover{border-color:var(--acc)}
+.react .r1{font-weight:700}
+.react .rl b{margin-right:6px;font-weight:800}.react .rl.u b{color:var(--acc)}.react .rl.p b{color:#86efac}.react .rl.n b{color:#fca5a5}
 .cat{display:inline-block;font-size:11.5px;font-weight:800;color:#05101f;background:var(--acc);border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:2px}
 .ax td,.mi td{vertical-align:top}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
@@ -287,10 +318,29 @@ def _hl_html(h: dict | None, root: str) -> str:
     us = f'<div class="us"><i>{e(h.get("for_us_label") or "우리에게")}</i>{e(h["for_us"])}</div>' if h.get("for_us") else ""
     go = "1분 하이라이트 →" if "feature/" in h["href"] else "카드뉴스로 보기 →"
     srcs = ", ".join(h.get("sources", [])[:2])
-    return (f'<a class="hl up" href="{root}{e(h["href"])}"><div class="k">이번 주 하이라이트{(" · " + e(h["kicker"])) if h.get("kicker") else ""}</div>'
-            f'<h2>{e(_clip(h["title"], 60))}</h2><p class="sum">{e(h.get("summary") or "")}</p>'
-            + (f'<div class="kn">{kn}</div>' if kn else "") + us
-            + f'<div class="go"><span>{e(_clip(h.get("story"), 80))}{(" · " + e(srcs)) if srcs else ""}</span><b>{go}</b></div></a>')
+    return (f'<div class="hl up"><div class="k">이번 주 하이라이트{(" · " + e(h["kicker"])) if h.get("kicker") else ""}</div>'
+            f'<h2><a href="{root}{e(h["href"])}">{e(_clip(h["title"], 60))}</a></h2><p class="sum">{e(h.get("summary") or "")}</p>'
+            + (f'<div class="kn">{kn}</div>' if kn else "") + us + _react_html(h.get("react"))
+            + f'<div class="go"><span>{e(_clip(h.get("story"), 80))}{(" · " + e(srcs)) if srcs else ""}</span><a class="b" href="{root}{e(h["href"])}">{go}</a></div></div>')
+
+
+def _react_html(rc: dict | None, full: bool = True) -> str:
+    """반응·활용 칸: 언급량 칩 + (요약이 있으면) 좋은 점·아쉬운 점·활용."""
+    from .reactions import chips
+    if not rc:
+        return ""
+    ch = "".join(f'<a class="rc" href="{safe_url(u)}" target="_blank" rel="noopener">{e(t)}</a>' for t, u in chips(rc))
+    s = rc.get("summary") or {}
+    parts = []
+    if s.get("one"):
+        parts.append(f'<div class="r1">{e(s["one"])}</div>')
+    if full:
+        for key, lab, cls in (("uses", "활용", "u"), ("pos", "좋은 점", "p"), ("neg", "아쉬운 점", "n")):
+            if s.get(key):
+                parts.append(f'<div class="rl {cls}"><b>{lab}</b>{" · ".join(e(x) for x in s[key])}</div>')
+    if not ch and not parts:
+        return ""
+    return f'<div class="react"><div class="rh">반응·활용 {ch}</div>{"".join(parts)}</div>'
 
 
 def _row_html(r: dict, n: int) -> str:
@@ -298,8 +348,9 @@ def _row_html(r: dict, n: int) -> str:
                                   r.get("date") or "", " ".join("#" + t for t in r.get("tags", []))] if x)
     us = f'<div class="us">{e(r["for_us"])}</div>' if r.get("for_us") else ""
     line = f'<p>{e(r["line"])}</p>' if r.get("line") and r["line"] != r["title"] else ""
-    return (f'<a class="it up" style="--i:{n}" href="{safe_url(r.get("link"))}" target="_blank" rel="noopener" title="{e(r.get("orig_title"))}">'
-            f'<em>{n}</em><h4>{("<span class=cat>" + e(r["cat"]) + "</span>") if r.get("cat") else ""}{e(_clip(r["title"], 80))}</h4>{line}{us}<div class="m">{e(meta)} ↗</div></a>')
+    return (f'<div class="it up" style="--i:{n}"><em>{n}</em>'
+            f'<h4>{("<span class=cat>" + e(r["cat"]) + "</span>") if r.get("cat") else ""}<a href="{safe_url(r.get("link"))}" target="_blank" rel="noopener" title="{e(r.get("orig_title"))}">{e(_clip(r["title"], 80))}</a></h4>'
+            f'{line}{us}<div class="m">{e(meta)}</div>{_react_html(r.get("react"))}</div>')
 
 
 def page_app(d: dict, weeks: list[tuple[str, str]], other: str | None) -> str:
@@ -320,7 +371,7 @@ def page_app(d: dict, weeks: list[tuple[str, str]], other: str | None) -> str:
     if app_id == "ai" and d.get("ax"):
         rows = "".join(f'<tr><td><a href="{safe_url(r["link"])}" target="_blank" rel="noopener">{e(_clip(r["title"], 60))}</a>'
                        f'<span class="s">{e(r.get("source") or "")}{(" · ★" + e(r["stars"])) if r.get("stars") else ""}</span>'
-                       f'<span class="u">{e(r["what"])}</span>{("<span class=u><b>우리 팀</b>" + e(r["use"]) + "</span>") if r.get("use") else ""}</td></tr>'
+                       f'<span class="u">{e(r["what"])}</span>{("<span class=u><b>우리 팀</b>" + e(r["use"]) + "</span>") if r.get("use") else ""}{_react_html(r.get("react"))}</td></tr>'
                        for r in d["ax"])
         extra = f'<h3 class="sec">써 볼 만한 AX 깃허브<span>{len(d["ax"])}개 · 업무 자동화·에이전트·MCP</span></h3><div class="panel ax reveal"><table><tbody>{rows}</tbody></table></div>'
     if app_id == "semi" and d.get("mi"):
