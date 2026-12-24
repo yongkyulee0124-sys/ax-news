@@ -1,99 +1,91 @@
 {
- "generated_at": "2026-12-23T20:46+09:00",
+ "generated_at": "2026-12-24T09:21+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "url": "ai/",
    "counts": {
-    "total": 156,
-    "new": 127
+    "total": 157,
+    "new": 24
    },
-   "digest": "• AI의 설계 도구 제작: GPT-6.3-Astra가 기존 EDA 엔진 없이 7개 RISC-V 설계용 배치·배선 도구를 만들고, OpenROAD와 주요 상용 흐름을 능가했다고 보고했다.\n• 에이전트 자기개선: 가중치 수정 능력을 개선하는 R³, 가중치 변경 없이 외부 운영 체계를 개선하는 연구, 팀의 자율 조직 연구가 제시됐다.\n• 검색·실행 과정 점검: 문서·위키 질의응답의 사실 누락 원인을 단계별로 분석하고, AsyncRUA는 로봇의 명령 대기·중간 목표 정지에 따른 동작 끊김을 겨냥한다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-     "link": "https://arxiv.org/abs/2612.37731",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "FARM은 AI의 추론과 CPU 자원 공동 배분을 결합한 컴파일러 오류 탐지 연구다. 단순 CPU 작업 이관은 검사 후보를 3.6배 늘렸지만 유효 비율을 68%에서 22%로 낮춰, 단독 Claude Code보다 서로 다른 유효 버그를 적게 찾았다."
-    },
-    {
-     "title": "What's new in ChatGPT for Financial Services",
-     "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-     "source": "OpenAI",
-     "tags": [
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "OpenAI가 GPT-6.3 Astra 기반 금융 서비스용 ChatGPT를 소개한다. 금융 추론·검색·데이터 범위를 강화하고, 투자팀이 분석을 Excel과 PowerPoint로 가져갈 수 있게 했다."
-    },
-    {
-     "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-     "link": "https://arxiv.org/abs/2612.37726",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "2017~2027년 ICLR 제출 논문 10만 편에서 문제·방법·평가 방식을 추출해 AI가 연구 설계에 미친 영향을 추적했다. 여러 통계 검정을 할 때 오판을 줄이는 오래된 방법인 Holm 보정의 사용이 2027년 급증했다."
-    },
-    {
-     "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
-     "link": "https://arxiv.org/abs/2612.37651",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "PurpAgent Harness는 코딩 에이전트의 개발 과정에 보안 검토를 통합한다. 저장소에서 찾은 근거를 명시적인 보안 준수 조건으로 바꿔, 제한된 실행 예산 안에서 기존 작업 흐름을 따라 검증과 수정을 유도한다."
-    },
-    {
-     "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-     "link": "https://huggingface.co/papers/2612.36899",
-     "source": "HF Daily Papers",
-     "tags": [
-      "에이전트",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "WorkX는 기기 내부 모델과 클라우드 모델을 함께 쓰는 데스크톱 AI 에이전트다. 매 단계의 추론 난도와 예상 도구 사용에 따라 모델을 고르고, 모델별 작업 맥락을 따로 유지해 개인정보 보호와 비용 효율을 추구한다."
-    },
-    {
-     "title": "Motionsites-AI/walk-in-skill",
-     "link": "https://github.com/Motionsites-AI/walk-in-skill",
+     "title": "suoha888/muse-swap",
+     "link": "https://github.com/suoha888/muse-swap",
      "source": "GitHub",
      "tags": [
       "에이전트",
       "LLM",
-      "오픈모델"
+      "멀티모달"
      ],
-     "ko_summary": "MotionSites의 Walk-In Skill은 AI 에이전트가 걸어 들어가는 형태의 웹사이트를 만들도록 돕는 무료 스킬이다. Claude Code·Codex·Cursor를 지원하며, 오픈소스 사이트 6개와 제작 프롬프트를 제공한다."
+     "ko_summary": null
     },
     {
-     "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-     "link": "https://huggingface.co/papers/2612.35514",
-     "source": "HF Daily Papers",
+     "title": "j3lte/dutch-data",
+     "link": "https://github.com/j3lte/dutch-data",
+     "source": "GitHub",
      "tags": [
       "에이전트",
-      "문서·업무자동화"
+      "LLM"
      ],
-     "ko_summary": "SIMON은 수정 가능한 코드로 휴머노이드의 전신 동작을 50Hz로 생성한다. 목표 동작과 실제 물리적 실행의 차이를 비교하고, 검증한 교훈·도구·기술을 문맥에 축적해 모델 가중치 수정 없이 개선한다."
+     "ko_summary": null
     },
     {
-     "title": "Intellect-4",
-     "link": "https://huggingface.co/papers/2612.35428",
-     "source": "HF Daily Papers",
+     "title": "2시간 걸리던 설계사 교육자료 제작, 이제 13분 걸려요! 임직원이 직접 만든 AI 에이전트가 바꾼 일터",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZSncyN3RiTG5CMFBvNjBXQldJWWxkdVpaRE9tV3QyaVJ1T1Z2M1A0NDFZdmxCdzBOVmZ6ZFZhdk95U0Zad2RLbThlM3N5QXVDU000X0VQaVFSeHpzcVZ1ZGh6dTRubXNFeTZoQTFxdw?oc=5",
+     "source": "내외일보",
      "tags": [
-      "에이전트",
-      "LLM",
-      "오픈모델"
+      "에이전트"
      ],
-     "ko_summary": "INTELLECT-4는 DeepSeek-V4-Flash-Base를 후속 학습한 284B 규모 모델로, 가중치와 학습·실행 도구를 공개했다. 데이터 생성부터 평가까지 통합한 환경에서 B200 GPU 456개로 9.5일간 강화학습 1,130단계를 수행했다."
+     "ko_summary": null
+    },
+    {
+     "title": "\"내년엔 기업 업무 흐름에\"… 권한 다 내주는 AI 에이전트, `통제` 경고등",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVUTZXRkVPcVN0VFdzTEtGWlNONnpfaTdJWFNrdnVIWEcyalh2TkUwQ0FwdDZ6UHpKZW1yVmFwTVV6V1JGZ1VJZnJoU3ZNYmxKeXFicDBTTjJMZm95dEg4bnJR?oc=5",
+     "source": "디지털데일리",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Claude 5.6 JSON outputs can now fail to match the schema, and still bill",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHJsN21sWFJVa1JlcGVOVU1PQk5fOWdha2N3LVBIS1BqTTQ5M2xIMkpKZ0w2QXRlbVFBYmlicVh4YXBkLUd0cWxUWEdGODctYzhGLUxkQ0xBQmw4OUMzNlBjVEY4OXMzb0dGNFl5d1RLcGFqNW5ZMWFXYUkzc2VZc1BqSE9tQWZGdi01bjFST3lsdU81aXc?oc=5",
+     "source": "MLQ.ai",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+     "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "source": "Hacker News",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "[1분영상] ‘코스닥 입성’ 제논, AI 에이전트 마켓플레이스 추진…내년엔 개인 비서도",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WVhLemNMUl9SYlRSY0NoVDV3XzdGZ2FGNG10UXhnOXZLdDd0QXd1R3JMNTM1ZDhZQWx1YmdtamtrTExUZHotaGJaU0FXRlFuSkoyeV9rQ29IZGtGMWp6RmlsYmlYOGdh?oc=5",
+     "source": "팍스경제TV",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "erfanzar/inferrax",
+     "link": "https://github.com/erfanzar/inferrax",
+     "source": "GitHub",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
     }
    ],
    "errors": 1
@@ -101,55 +93,32 @@
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "url": "semi/",
    "counts": {
-    "total": 122,
-    "new": 96
+    "total": 120,
+    "new": 44
    },
-   "digest": "• 영우디에스피가 웨이퍼 검사장비를 처음 출하하며 디스플레이에서 반도체 검사로 사업을 확대했다.\n• ETRI는 400억원이 넘는 EUV 마스크 검사장비를 가상 구현해 AI 학습데이터를 생성했다.\n• HBM 패키지 복잡화로 첨단 검사장비 수요가 커지는 가운데, 삼성전자는 큐빅셀과 공동 개발한 홀로그래픽 검사 시스템을 양산 라인용으로 인수했다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNndILWdvalZacERJVDBjLW5BNG9fSzlYb3RzbldFNGJvcy1VTlZNUWdnQjJvakd4NnA3bXlYeDBSazRKU29mbG91aHF6WENieUNxVm5ybjR2ZU9KcnBONW1DOVJxN3doWE530gFvQVVfeXFMUDZzd0xWSXNkR1pqdEZQMDU1NjhVa3ZmVVN0eVJNQzJ0OU9FVXpSZU9WcTZFU0tsa3BJM0xWWmw0WGcyb2tvNTlHcHcwVW5VZ1gzbEdxWml2SGZqaFRJZFlYNmdTdXZVT3hJSHhQMHU4?oc=5",
-     "source": "한스경제",
+     "title": "Youngwoo DSP Ships First Semiconductor Wafer Inspection System",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDl3NlFCcXl4S001Z3pmRldoZWVVZ2VMdHVBak1JNmh1WjVrZFZLY1drYkRsWUZyLTE1SWx6VktJcmc2VFBPY01ZNHRRUmFfVW16cjRDUE9OTEl1TWRnVFptNkxPbmQ5cGRUT3lSendNaXgyNUV1WHNYNHN0YXp0ZUN1TkVGc3JIX2otcmtsSFhETEw1NkZFQ1lPUFZvaTg?oc=5",
+     "source": "Seoul Economic Daily",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "영우디에스피가 반도체 웨이퍼 검사장비를 처음 출하하며 신사업을 확장했다."
+     "ko_summary": null
     },
     {
-     "title": "영우디에스피, DP장비→‘반도체 검사장비’ 확대",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KTlFPUUF0cnphS0dhd05LT2V4ZEh5cFVpT2tCZVNIbHBOcFdkNkpRZG1qTHVPY2J2Q243YlJkWllkWWRJNTZwM3JsQ21feU5vRmNIanF3?oc=5",
-     "source": "헤럴드경제",
+     "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1waHdwa3lhaWZINU5KV01UOHFoVDRsUTE0SS1JZmJkUnRod3QzMDVvVU1TRDhxejhaMGFfRTFtQ19tb0ctc1psQQ?oc=5",
+     "source": "특허뉴스",
      "tags": [
-      "결함검사",
-      "계측·검사장비"
+      "결함검사"
      ],
-     "ko_summary": "영우디에스피가 디스플레이 장비에서 반도체 검사장비로 사업 영역을 확대했다."
-    },
-    {
-     "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9walhPdkY0d1Y4dFVqV1BjQU1KMExsTDhXSXp0NXhiUjVEZ0htbkJfanduRTAyZnJ6T1ZISm9NM0p2R1BJaHB5N1pqODlTeTlMQlVRTEZNUGh1SzlzTTZaTEYxTWF6b241Mmc?oc=5",
-     "source": "AI타임스",
-     "tags": [
-      "결함검사",
-      "계측·검사장비",
-      "EUV·리소",
-      "AI·ML"
-     ],
-     "ko_summary": "ETRI가 400억원이 넘는 EUV 마스크 검사장비를 가상으로 구현해 AI 학습데이터를 생성했다."
-    },
-    {
-     "title": "Samsung taps Cubixel for HBM inspection tools",
-     "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
-     "source": "Digitimes",
-     "tags": [
-      "계측·검사장비",
-      "HBM·패키징"
-     ],
-     "ko_summary": "삼성전자가 큐빅셀과 공동 개발한 홀로그래픽 검사 시스템을 양산 라인용으로 인수했다. HBM 패키지 구조가 복잡해지면서 고도화된 검사 장비 수요가 커지고 있다."
+     "ko_summary": null
     }
    ],
    "errors": 0
