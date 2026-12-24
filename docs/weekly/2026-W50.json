@@ -9,55 +9,63 @@
   "range": "2026.12.07 ~ 12.13",
   "count": 111,
   "flow": [
-   "에이전트 구축과 데이터 질의 지원이 구체화",
-   "모델 선택은 성능·비용·오답을 함께 비교",
-   "다중 이미지 추론과 절차 적용의 한계 점검"
+   "업무 기준을 반영하는 에이전트 자동화 확대",
+   "병렬화는 처리량보다 유효 결과로 평가",
+   "실행 로그와 시각화로 검증 과정 구체화"
   ],
-  "for_team": "장비 로그 조사 업무에서 역할별 모델 비용과 정답률을 비교해 보자.",
+  "for_team": "보고서 자동화에 독립 검토자를 붙이고, 계측 그래프의 수치·누락을 함께 점검해 보자.",
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
    "kicker": "주요 발표",
-   "title": "아스트라, 과제 비용 줄고 오답 증가",
-   "sub": "낮은 과제 비용과 오답 증가를 함께 봐야 한다.",
-   "story": "GPT-6.3 Astra nears Claude Fable 5.2 at a quarter of the cost per task",
-   "num": "26.54달러",
-   "num_label": "페이블 지수 과제당",
-   "for_us": "보고서 작성·위키 검색 과제로 모델별 비용과 오답률을 함께 비교하자. 긴 문서 입력은 요금 경계도 확인하자.",
+   "title": "아스트라, 음성·영상 직접 처리",
+   "sub": "업무 입력이 텍스트에서 음성·영상으로 넓어진다.",
+   "story": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship",
+   "num": null,
+   "num_label": "",
+   "for_us": "장비 작업 영상과 설명 음성을 함께 해석하는 보조 업무를 검토할 만하다. 계측·검사 성능은 별도 확인이 필요하다.",
    "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W50.html",
-   "orig": "https://www.actuia.com/en/news/gpt-63-astra-nears-claude-fable-52-at-a-quarter-of-the-cost-per-task/",
+   "orig": "https://www.techloy.com/brief/openai-releases-gpt-6-3-astra-as-new-chatgpt-flagship-y4oyvj/",
    "sources": [
-    "ActuIA"
+    "Techloy",
+    "Breakingthenews.net"
    ],
-   "numbers": [
-    {
-     "value": "6.13달러",
-     "label": "아스트라 지수 과제당"
-    },
-    {
-     "value": "26.54달러",
-     "label": "페이블 지수 과제당"
-    }
-   ],
-   "summary": "낮은 과제 비용과 오답 증가를 함께 봐야 한다."
+   "numbers": [],
+   "summary": "업무 입력이 텍스트에서 음성·영상으로 넓어진다."
   },
   "top": [
    {
-    "id": "463c37894d3450f8",
-    "title": "37분으로 배우는 업무 에이전트",
-    "orig_title": "앤트로픽, 기업 업무 자동화용 AI 에이전트 구축 37분 무료 가이드 공개",
-    "line": "앤트로픽이 기업 업무 자동화용 AI 에이전트 구축을 다루는 37분 무료 가이드를 공개했다.",
-    "for_us": "장비 로그와 변경 이력을 함께 보는 조사 에이전트 설계에 참고하자. 사내 LLM에서도 세션 복구 구조를 검토할 만하다.",
-    "source": "위런치",
+    "id": "493adc86d1522982",
+    "title": "아스트라, 음성·영상 직접 처리",
+    "orig_title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship",
+    "line": "오픈AI가 GPT-6.3 Astra를 챗GPT의 새 주력 모델로 출시했다.",
+    "for_us": "장비 작업 영상과 설명 음성을 함께 해석하는 보조 업무를 검토할 만하다. 계측·검사 성능은 별도 확인이 필요하다.",
+    "source": "Techloy",
+    "n_sources": 2,
+    "date": "2026-12-12",
+    "tags": [
+     "LLM"
+    ],
+    "link": "https://www.techloy.com/brief/openai-releases-gpt-6-3-astra-as-new-chatgpt-flagship-y4oyvj/",
+    "kind": "news",
+    "cat": "새 모델"
+   },
+   {
+    "id": "80878c451656bcd2",
+    "title": "오픈AI·앤트로픽·메타, 새 모델·AI 에이전트 잇따라 공개",
+    "orig_title": "오픈AI·앤트로픽·메타, 새 모델·AI 에이전트 잇따라 공개",
+    "line": "오픈AI·앤트로픽·메타가 새 모델과 AI 에이전트를 잇따라 공개했다.",
+    "for_us": "",
+    "source": "뉴스웍스",
     "n_sources": 1,
     "date": "2026-12-12",
     "tags": [
-     "에이전트",
-     "문서·업무자동화"
+     "에이전트"
     ],
-    "link": "https://welaunch.kr/post/welaunch/U3jsVolSDQ7ehxEfGHvu",
-    "kind": "news"
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMOW1UVHc0b0ZvR25hUUZCY0JhaEVQeXliUWY3ZUxaTnlYX1lnMlNaX3djR0FoeHk2M2ZETjJsT1lDMlVTMjIzQkdBU1lBY1pzeG5kWS1OZEF5cGxNWW1lZm1CWTBhUFFqdVFlenRGRdIBc0FVX3lxTE0yTkRKT0JmejdnSjZ1Tk9pV0NuSDJ6dV9HLXpSUWpFNmRONmFGVjIxY0ZSVDYxcE9nS01uV3RPTHJxc1NORTRBNndmRk9ySl84ODU2N3ZWS1FNMWxOeGpCN0hMVmdGV1RxZUtfaTBkWndTNWs?oc=5",
+    "kind": "news",
+    "cat": "새 모델"
    },
    {
     "id": "b496693895802479",
@@ -74,7 +82,8 @@
      "멀티모달"
     ],
     "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "ac847f51ea1d5f0c",
@@ -89,37 +98,24 @@
      "에이전트"
     ],
     "link": "https://zdnet.co.kr/view/?no=20261213112319",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
-    "id": "493adc86d1522982",
-    "title": "아스트라, 음성·영상 직접 처리",
-    "orig_title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship",
-    "line": "오픈AI가 GPT-6.3 Astra를 챗GPT의 새 주력 모델로 출시했다.",
-    "for_us": "장비 작업 영상과 설명 음성을 함께 해석하는 보조 업무를 검토할 만하다. 계측·검사 성능은 별도 확인이 필요하다.",
-    "source": "Techloy",
-    "n_sources": 2,
-    "date": "2026-12-12",
-    "tags": [
-     "LLM"
-    ],
-    "link": "https://www.techloy.com/brief/openai-releases-gpt-6-3-astra-as-new-chatgpt-flagship-y4oyvj/",
-    "kind": "news"
-   },
-   {
-    "id": "ff0581d3a06cadc6",
-    "title": "아스트라, 과제 비용 줄고 오답 증가",
-    "orig_title": "GPT-6.3 Astra nears Claude Fable 5.2 at a quarter of the cost per task",
-    "line": "GPT-6.3 Astra가 작업당 비용은 Claude Fable 5.2의 4분의 1 수준이면서 성능은 이에 근접한다.",
-    "for_us": "보고서 작성·위키 검색 과제로 모델별 비용과 오답률을 함께 비교하자. 긴 문서 입력은 요금 경계도 확인하자.",
-    "source": "ActuIA",
+    "id": "e5bcf551afd431ea",
+    "title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
+    "orig_title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
+    "line": "2026년 에이전트 코딩을 결산하고 2027년에 풀어야 할 과제를 다룬다.",
+    "for_us": "",
+    "source": "지디넷코리아",
     "n_sources": 1,
     "date": "2026-12-13",
     "tags": [
-     "LLM"
+     "에이전트"
     ],
-    "link": "https://www.actuia.com/en/news/gpt-63-astra-nears-claude-fable-52-at-a-quarter-of-the-cost-per-task/",
-    "kind": "news"
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pQlVOUmNRZm9nMmpVQkkxYUpPQVNBeUlPTjBVNlVlV2d5LTlYNHRBa1ZGRHZsQ0hqX0ZNZGxiX2pFMDhpeHE0dUZiQlJOQThTS0hzU3Vn?oc=5",
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "7f013debc5a48a1f",
@@ -136,7 +132,8 @@
      "문서·업무자동화"
     ],
     "link": "https://arxiv.org/abs/2612.17347",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "f8a4806f44a5aec8",
@@ -153,7 +150,8 @@
      "문서·업무자동화"
     ],
     "link": "https://arxiv.org/abs/2612.17231",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "283c62c6c8b55f7f",
@@ -170,7 +168,8 @@
      "문서·업무자동화"
     ],
     "link": "https://arxiv.org/abs/2612.17228",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "868953583226b73f",
@@ -187,7 +186,8 @@
      "문서·업무자동화"
     ],
     "link": "https://huggingface.co/papers/2612.16400",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "241a902fd740df52",
@@ -203,7 +203,8 @@
      "LLM"
     ],
     "link": "https://github.com/hejingzhouai/geminidock",
-    "kind": "repo"
+    "kind": "repo",
+    "cat": null
    }
   ],
   "ax": [
@@ -257,6 +258,18 @@
    }
   ],
   "rest": [
+   {
+    "section": "국내 AI 뉴스",
+    "title": "앤트로픽, 기업 업무 자동화용 AI 에이전트 구축 37분 무료 가이드 공개",
+    "source": "위런치",
+    "date": "2026-12-12",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtbWxTdS1RaHI2LTB1a2MzY05NeXBEOVFRS3BUYkNILUQ5WGRRTERvcExTMlBlMGNLOWltMTZ5cUZ4ZWZZWXBpb18zRVhmTHNHSWpSUGNsV2piTno4Z2hXMm9Dbks?oc=5"
+   },
    {
     "section": "에이전트·업무자동화 논문",
     "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
@@ -369,15 +382,15 @@
     "link": "https://huggingface.co/papers/2612.16321"
    },
    {
-    "section": "국내 AI 뉴스",
-    "title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
-    "source": "지디넷코리아",
+    "section": "주요 발표",
+    "title": "GPT-6.3 Astra nears Claude Fable 5.2 at a quarter of the cost per task",
+    "source": "ActuIA",
     "date": "2026-12-13",
     "tags": [
-     "에이전트"
+     "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pQlVOUmNRZm9nMmpVQkkxYUpPQVNBeUlPTjBVNlVlV2d5LTlYNHRBa1ZGRHZsQ0hqX0ZNZGxiX2pFMDhpeHE0dUZiQlJOQThTS0hzU3Vn?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGU5QnB4TGxKaFlrTllGTTdNTDFJbUp3WU92c3RIWUpjdkVYMzh5Q0FhNkk0UHVERmMtVXVaS3MtUHlJdm9naWxBSUVyVkUzS1NUUlhOUzZFMXpYTUVqczZ1ZHpJQTdVVzJoandDTV9JcTlpNWVQLTQxOFNOYy15QlVTT1VCclFHNFRZT2tsQmc5d1ZMaDd0VGNNMXJqSGN0NlE?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -511,17 +524,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SNWNFYXJ3OTlkMWw2RGlrYUlyM2hMSWkwYTFGOTkwcUl1TmF3S09ULXJ2anJkSjdIV3oyTy1MQ0Y5cGpnTFR4RHdUSFJDN3o4Y3FWeGNB?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "오픈AI·앤트로픽·메타, 새 모델·AI 에이전트 잇따라 공개",
-    "source": "뉴스웍스",
-    "date": "2026-12-12",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMOW1UVHc0b0ZvR25hUUZCY0JhaEVQeXliUWY3ZUxaTnlYX1lnMlNaX3djR0FoeHk2M2ZETjJsT1lDMlVTMjIzQkdBU1lBY1pzeG5kWS1OZEF5cGxNWW1lZm1CWTBhUFFqdVFlenRGRdIBc0FVX3lxTE0yTkRKT0JmejdnSjZ1Tk9pV0NuSDJ6dV9HLXpSUWpFNmRONmFGVjIxY0ZSVDYxcE9nS01uV3RPTHJxc1NORTRBNndmRk9ySl84ODU2N3ZWS1FNMWxOeGpCN0hMVmdGV1RxZUtfaTBkWndTNWs?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -1321,7 +1323,8 @@
      "계측·검사장비"
     ],
     "link": "https://www.the-today.com/news/articleView.html?idxno=94868",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "a50e1bb5f51f97c6",
@@ -1338,7 +1341,8 @@
      "HBM·패키징"
     ],
     "link": "https://www.etoday.co.kr/news/view/2659036",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "a64a9947050bee88",
@@ -1353,7 +1357,8 @@
      "AI·ML"
     ],
     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "5e21d2b387410984",
@@ -1368,7 +1373,8 @@
      "AI·ML"
     ],
     "link": "https://www.seoul.co.kr/news/economy/2026/12/13/20261213500097",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "0798ecfcb33b9e9f",
@@ -1384,7 +1390,8 @@
      "AI·ML"
     ],
     "link": "https://biz.chosun.com/en/en-industry/2026/12/12/IAGUIINYKFEKPBL6YX5UW6HZHU/",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "c2b5cb2eff4bf7c5",
@@ -1397,7 +1404,8 @@
     "date": "2026-12-13",
     "tags": [],
     "link": "https://www.mk.co.kr/news/business/12232969",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "b94e4788669bfcab",
@@ -1413,7 +1421,8 @@
      "EUV·리소"
     ],
     "link": "https://arxiv.org/abs/2612.15882",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "eebd3423fd7730b0",
@@ -1428,7 +1437,8 @@
      "가상계측"
     ],
     "link": "https://arxiv.org/abs/2612.06659",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "984e5d0019d5902e",
@@ -1443,7 +1453,8 @@
      "다크필드"
     ],
     "link": "https://arxiv.org/abs/2612.03835",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    }
   ],
   "mi": [

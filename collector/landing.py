@@ -19,6 +19,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
+from .axpick import LABEL as AX_LABEL
 from .render import e, fmt_date, safe_url
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,7 +76,8 @@ def card_row(c: dict) -> dict:
     return {"id": it["id"], "title": c.get("headline") or it["title"], "orig_title": it["title"],
             "line": _clip(c.get("ko") or c.get("summary") or c.get("why"), 110), "for_us": _clip(c.get("for_us"), 120),
             "source": it.get("source"), "n_sources": len(c.get("sources") or []), "date": (it.get("published") or "")[:10],
-            "tags": (c.get("tags") or [])[:3], "link": it.get("orig") or it.get("link"), "kind": it.get("kind")}
+            "tags": (c.get("tags") or [])[:3], "link": it.get("orig") or it.get("link"), "kind": it.get("kind"),
+            "cat": AX_LABEL.get(c.get("ax_cat")) if c.get("ax_cat") else None}
 
 
 def _lead(t: str) -> str:
@@ -209,6 +211,7 @@ h3.sec span{font-size:13px;color:var(--mute);font-weight:600;margin-left:8px}
 .it p{margin:0;color:#c3cde0;font-size:13.5px}
 .it .us{font-size:13px;margin-top:2px}
 .it .m{font-size:12px;color:var(--mute)}
+.cat{display:inline-block;font-size:11.5px;font-weight:800;color:#05101f;background:var(--acc);border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:2px}
 .ax td,.mi td{vertical-align:top}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 td{padding:7px 8px 7px 0;border-bottom:1px solid var(--line)}
@@ -296,7 +299,7 @@ def _row_html(r: dict, n: int) -> str:
     us = f'<div class="us">{e(r["for_us"])}</div>' if r.get("for_us") else ""
     line = f'<p>{e(r["line"])}</p>' if r.get("line") and r["line"] != r["title"] else ""
     return (f'<a class="it up" style="--i:{n}" href="{safe_url(r.get("link"))}" target="_blank" rel="noopener" title="{e(r.get("orig_title"))}">'
-            f'<em>{n}</em><h4>{e(_clip(r["title"], 80))}</h4>{line}{us}<div class="m">{e(meta)} ↗</div></a>')
+            f'<em>{n}</em><h4>{("<span class=cat>" + e(r["cat"]) + "</span>") if r.get("cat") else ""}{e(_clip(r["title"], 80))}</h4>{line}{us}<div class="m">{e(meta)} ↗</div></a>')
 
 
 def page_app(d: dict, weeks: list[tuple[str, str]], other: str | None) -> str:
@@ -350,7 +353,7 @@ def page_app(d: dict, weeks: list[tuple[str, str]], other: str | None) -> str:
             f'<div class="ctl"><select id="wk" aria-label="주차 선택">{opts}</select>{other_btn}'
             f'<a class="btn" href="{up2}{app_id}/cards/{e(key)}.html">카드뉴스</a><a class="btn" href="{up2}brief/{e(key)}.html">월요일 브리핑</a></div></header>'
             f'<section class="top reveal">{_hl_html(d.get("highlight"), up2)}{side}</section>'
-            f'<h3 class="sec">이번 주 핵심 {len(d["top"])}<span>누르면 원문이 새 창으로 열려요</span></h3><section class="grid reveal">{top}</section>'
+            f'<h3 class="sec">이번 주 핵심 {len(d["top"])}<span>{"새 모델 · 대기업 AX 사례 · 반도체 AX 사례를 먼저 골라요. " if app_id == "ai" else ""}누르면 원문이 새 창으로 열려요</span></h3><section class="grid reveal">{top}</section>'
             + extra
             + f'<h3 class="sec">나머지 목록<span>{len(d["rest"])}건</span></h3>'
             f'<details class="rest" id="rest"><summary>나머지 {len(d["rest"])}건 펼쳐 보기 (검색·섹션·태그로 거르기)</summary>'

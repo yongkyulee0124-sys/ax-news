@@ -1,28 +1,24 @@
 {
  "week": "2026-W50",
- "title": "GPT-6.3 Astra nears Claude Fable 5.2 at a quarter of the cost per task",
- "link": "https://www.actuia.com/en/news/gpt-63-astra-nears-claude-fable-52-at-a-quarter-of-the-cost-per-task/",
+ "title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship",
+ "link": "https://www.techloy.com/brief/openai-releases-gpt-6-3-astra-as-new-chatgpt-flagship-y4oyvj/",
  "sources": [
-  "ActuIA"
+  "Techloy",
+  "Breakingthenews.net"
  ],
  "kicker": "주요 발표",
  "scenes": [
   {
    "type": "hook",
-   "text": "아스트라, 과제 비용 줄고 오답 증가",
-   "sub": "낮은 과제 비용과 오답 증가를 함께 봐야 한다."
+   "text": "아스트라, 음성·영상 직접 처리",
+   "sub": "업무 입력이 텍스트에서 음성·영상으로 넓어진다."
   },
   {
-   "type": "compare",
+   "type": "steps",
    "items": [
-    {
-     "label": "아스트라 지수 과제당",
-     "value": "6.13달러"
-    },
-    {
-     "label": "페이블 지수 과제당",
-     "value": "26.54달러"
-    }
+    "음성·영상 입력",
+    "직접 처리",
+    "어조·맥락 이해"
    ],
    "caption": ""
   },
@@ -30,24 +26,24 @@
    "type": "points",
    "title": "무슨 일인가",
    "items": [
-    "GPT-6.3 아스트라는 아티피셜 애널리시스 지수에서 최대 추론 설정으로 64점을 받아 클로드 페이블 5.2보다",
-    "1점 낮았다.",
-    "지수 과제당 비용은 6.13달러로 페이블의 26.54달러보다"
+    "오픈AI가 챗GPT와 코덱스의 새 주력 모델 GPT-6.3 아스트라를 출시했다.",
+    "소리와 영상을 직접 처리해 어조와 맥락을 이해하는 기능을 제공한다.",
+    "음성·영상 업로드에 대한 안전성 평가도 강화했다."
    ]
   },
   {
    "type": "points",
    "title": "핵심",
    "items": [
-    "지수 64점",
-    "과제당 6.13달러",
-    "환각률 5%p 상승"
+    "GPT-6.3 아스트라",
+    "음성·영상 직접 처리",
+    "업로드 안전성 평가"
    ]
   },
   {
    "type": "insight",
    "label": "우리 팀에게",
-   "text": "보고서 작성·위키 검색 과제로 모델별 비용과 오답률을 함께 비교하자. 긴 문서 입력은 요금 경계도 확인하자."
+   "text": "장비 작업 영상과 설명 음성을 함께 해석하는 보조 업무를 검토할 만하다. 계측·검사 성능은 별도 확인이 필요하다."
   }
  ]
 }

@@ -79,9 +79,11 @@ def _related(a: str, b: str) -> bool:
 def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
     """주간 데이터(merge_week 결과) → 카드 목록. 카드 = {item, section, related:[item...], score}."""
     hl = set(week.get("highlights", []))
+    from . import axpick
+    is_ai = (week.get("app") or {}).get("id") == "ai"  # AI·AX: 새 모델·대기업 AX 사례·반도체 AX 사례를 먼저 (axpick.py)
 
     def item_score(it):
-        return (it.get("focus") or 0) * 3 + (5 if it["id"] in hl else 0)
+        return (it.get("focus") or 0) * 3 + (5 if it["id"] in hl else 0) + (axpick.boost(it) if is_ai else 0)
 
     entries = [(s, it) for s in week["sections"] for it in s["items"]]
     entries.sort(key=lambda en: (item_score(en[1]), en[1].get("published") or ""), reverse=True)
@@ -94,9 +96,6 @@ def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
                 break
         else:
             groups.append([en])
-
-    def item_score(it):
-        return (it.get("focus") or 0) * 3 + (5 if it["id"] in hl else 0)
 
     cards = []
     for members in groups:
@@ -117,7 +116,8 @@ def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
         image = rep.get("image") or next((m.get("image") for _, m in members if m.get("image")), None)
         big = rep.get("ko_big") or next((m.get("ko_big") for _, m in members if m.get("ko_big")), None)
         cards.append({"item": rep, "section": sec, "related": [m for _, m in members[1:]], "sources": sources,
-                      "summary": summary, "ko": ko, "points": points, "image": image, "big": big, "tags": tags[:4], "score": score})
+                      "summary": summary, "ko": ko, "points": points, "image": image, "big": big, "tags": tags[:4], "score": score,
+                      "ax_cat": axpick.category(rep) if is_ai else None})
     cards.sort(key=lambda c: (c["score"], c["item"].get("published") or ""), reverse=True)
     out, per = [], {}
     for c in cards:
@@ -130,6 +130,9 @@ def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
         if kind in KIND_CAP and sum(1 for o in out if o["item"].get("kind") == kind) >= KIND_CAP[kind]:
             continue
         if any(_related(c["item"]["title"], o["item"]["title"]) for o in out):
+            continue
+        mk = axpick.model_key(c["item"]["title"]) if is_ai else None
+        if mk and any(axpick.model_key(o["item"]["title"]) == mk for o in out):  # 같은 모델 소식 (한글·영어)
             continue
         per[sid] = per.get(sid, 0) + 1
         out.append(c)

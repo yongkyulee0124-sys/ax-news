@@ -17,72 +17,34 @@
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
-   "kicker": "검수 에이전트",
-   "title": "검수 판단을 쌓는 업무 에이전트",
-   "sub": "엔엑스엔랩스가 LVMH 스타트업 파일럿 트랙에 선정됐습니다.",
-   "story": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
-   "num": "약 97%",
-   "num_label": "사람 판단과의 일치율",
-   "for_us": "계측 보고서의 승인·수정 사유를 축적해 검토 보조에 활용해 봅시다. 패션 검수의 일치율을 계측 성능으로 일반화하지는 맙시다.",
+   "kicker": "주요 발표",
+   "title": "클로드 5.6 출시, 코딩 점수 상승",
+   "sub": "코딩 성능과 업무 자동화 성능을 나눠 볼 자료다.",
+   "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
+   "num": "52.1%",
+   "num_label": "소넷 5.6 코딩",
+   "for_us": "장비 데이터 분석 코드 수정과 보고서 작성 과제로 비교해 보자. 코딩 점수만으로 자동화 모델을 정하지 말자.",
    "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W52.html",
-   "orig": "https://www.etnews.com/20261221000370",
+   "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
    "sources": [
-    "전자신문"
+    "mobidevices.com",
+    "news.lavx.hu",
+    "Seeking Alpha"
    ],
    "numbers": [
     {
-     "value": "약 1,800개",
-     "label": "지원사"
+     "value": "42.2%",
+     "label": "소넷 5.5 코딩"
     },
     {
-     "value": "11개",
-     "label": "선정사"
-    },
-    {
-     "value": "약 97%",
-     "label": "사람 판단과의 일치율"
-    },
-    {
-     "value": "약 2개월",
-     "label": "일치율 기록까지 기간"
+     "value": "52.1%",
+     "label": "소넷 5.6 코딩"
     }
    ],
-   "summary": "엔엑스엔랩스가 LVMH 스타트업 파일럿 트랙에 선정됐습니다."
+   "summary": "코딩 성능과 업무 자동화 성능을 나눠 볼 자료다."
   },
   "top": [
-   {
-    "id": "a1330524e9fa4910",
-    "title": "검수 판단을 쌓는 업무 에이전트",
-    "orig_title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
-    "line": "AI 에이전트로 업무를 자동화하는 엔엑스엔랩스가 LVMH 스타트업 프로그램에 선정됐다.",
-    "for_us": "계측 보고서의 승인·수정 사유를 축적해 검토 보조에 활용해 보자. 패션 검수의 일치율을 계측 성능으로 일반화하지는 말자.",
-    "source": "전자신문",
-    "n_sources": 1,
-    "date": "2026-12-22",
-    "tags": [
-     "에이전트",
-     "문서·업무자동화"
-    ],
-    "link": "https://www.etnews.com/20261221000370",
-    "kind": "news"
-   },
-   {
-    "id": "d8e8a1b6418b418c",
-    "title": "클로드, 에이전트 행동 원칙 개정",
-    "orig_title": "Anthropic revises Claude Constitution to curb AI agent misuse",
-    "line": "앤트로픽이 AI 에이전트의 오용을 줄이기 위해 클로드의 행동 원칙인 ‘헌법’을 개정했다.",
-    "for_us": "사내 에이전트의 허용 작업과 승인 기준을 점검하는 계기로 삼자.",
-    "source": "93.3 The Drive",
-    "n_sources": 1,
-    "date": "2026-12-21",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "link": "https://www.933thedrive.com/2026/12/21/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse/",
-    "kind": "news"
-   },
    {
     "id": "216256f2598b2451",
     "title": "클로드 5.6 출시, 코딩 점수 상승",
@@ -96,7 +58,84 @@
      "LLM"
     ],
     "link": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
-    "kind": "news"
+    "kind": "news",
+    "cat": "새 모델"
+   },
+   {
+    "id": "151acc440352f05a",
+    "title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
+    "orig_title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
+    "line": "금융 서비스용 ChatGPT가 GPT-6.3 Astra를 기반으로 출시됐다.",
+    "for_us": "",
+    "source": "Emergent",
+    "n_sources": 2,
+    "date": "2026-12-23",
+    "tags": [
+     "LLM"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVbHgyOVRlZGJVazZ4VzFiaEVZTE5JaFA2VWlLalFtbG9PNGw0cHRBenV0WUNtekFLcm9xcTVsNy1wTlBXVXdFVkVXeUd4QWlqOHVTdndYWGM2VHhybXZ0NnpwcS1mMk1MalZaQjVaZWRCdnM?oc=5",
+    "kind": "news",
+    "cat": "새 모델"
+   },
+   {
+    "id": "9234cc5135efb67f",
+    "title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
+    "orig_title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
+    "line": "KB국민카드가 생성형 AI 마케팅 시스템 ‘AIMs 2.0’을 도입했다.",
+    "for_us": "",
+    "source": "스포츠한국",
+    "n_sources": 4,
+    "date": "2026-12-23",
+    "tags": [],
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zZWhDMzRQeDBtMGlJa0JmUFBXUFh1UnFOeFF3ZnFiS3MtNEUxMnlLVXFKODRGbVMzcXlBc1JraVJvRFdLR3BkMEptNFc3TFdCWEN1Z0hOdnBlN3ZqaHc4N1FWMXF4bnB5WXR0aW5HOTTSAXRBVV95cUxOMDEtYzBhU1BzdWI3Z0NDci13TUNUeU9oU1dpQy13dEhWTndOa2hMcVZZVk4zWUFPV2g0QUR1dS03ZUhvVm1EMEFsemJsQUV1VEhRY0xLZ1lUcmducjBhQW1lNUJSWmJ5N0dZRGFNa0V5Z012WQ?oc=5",
+    "kind": "news",
+    "cat": "대기업 AX"
+   },
+   {
+    "id": "d41a1d532eadbe46",
+    "title": "OpenAI launches GPT-6.2 Cyber, beats Google and Anthropic models in cybersecurity benchmark | Hindustan Times",
+    "orig_title": "OpenAI launches GPT-6.2 Cyber, beats Google and Anthropic models in cybersecurity benchmark | Hindustan Times",
+    "line": "오픈AI는 사이버보안 성능 평가에서 구글·앤트로픽 모델을 앞선 GPT-6.2 Cyber를 내놓았다.",
+    "for_us": "",
+    "source": "Hindustan Times",
+    "n_sources": 1,
+    "date": "2026-12-22",
+    "tags": [
+     "LLM"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS2JsNzVON2R4LXd5LXNkQ0pYak5GT2U3Sm1DUVZwY0RsZFgxMVhKV2tLUFZ1dHB5UEhlVkUyb0FhcXFwbkhGaHU5OHFuZUNmQXZjXzhMVVI2Q0FQeHdUQjMzT2RWVy0wNW1qUGIwdTJBX3VWWlV0ODM2aVJtVWdHSTQxS2J0RlYxSFRzTEtRMUxUM0pnejVrWk11aGpwNUhFQXM4U3pqMmY2Vl9EckZhemtiQUx3U3dMaWpVVlJSbVRZLTdVcjk2OVU1X3MtanZ3ZHA3Z3djSzhDX00yempXZUR5Mk9CblV3NE9aQmpJOE1RQnPSAfgBQVVfeXFMTWRGZ1JveXNEX0hKV1kza3BoeWN0QXdUMGh0OXNoZFR5NVQ4YUhqdFV2b0Q1dmZaZXFWeDFxVUttcTh0dVlFQjIwT0ZITW5TOHc5c3pmX1NTQzZtUFAyRERVYUlNMDJGZjYtbklWVVVoRVFlaDRrNGZIWkttOFRLNlI0NWtpMjZBMEE5MGdnUXh2TWZUWW02a0swTnVZRWNoN2phOTh0MWh4d1pldWRpeFkwRGNSWUdQeDVoREtBZVNfZVNZbWowNm1vQXZzNnFibWJ6Y3FPUTE1aEk0aEpWRno4WEdCTVUxaVcydGtPVThVSWlKd29wNHI?oc=5",
+    "kind": "news",
+    "cat": "새 모델"
+   },
+   {
+    "id": "a3cc2bc2bc33aff2",
+    "title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
+    "orig_title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
+    "line": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
+    "for_us": "",
+    "source": "메트로신문",
+    "n_sources": 3,
+    "date": "2026-12-21",
+    "tags": [],
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5feGJqR0lzT09ERjgzUnNPMUh1MWdFU3VEUzlkdWlPcHVBTFU0eERFWHFRWGxBN2pGQXNXU1VUc3FsRlBXeVZHRjN2a3dTTkVGN2wzWE9kYjE1YjdualpiVQ?oc=5",
+    "kind": "news",
+    "cat": "대기업 AX"
+   },
+   {
+    "id": "387a80af946339c4",
+    "title": "금융권, AI 에이전트로 업무 혁신…그룹 차원 AX 경쟁 본격화",
+    "orig_title": "금융권, AI 에이전트로 업무 혁신…그룹 차원 AX 경쟁 본격화",
+    "line": "금융권이 AI 에이전트로 업무 혁신을 추진하며 금융그룹 차원의 AI 전환 경쟁을 본격화한다.",
+    "for_us": "",
+    "source": "데일리e뉴스",
+    "n_sources": 1,
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트"
+    ],
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPX0FxOHZuUUFfUWNxazdzakZ6M0RraXZ1ejZ4ejM3ZTkxeUY0bkZZb1htVm1xNU5LMDQ5ekxlS191UnZlRldUVURPaU1JNnJIYWxBaGd3YkZSUzRpMUU3MmNwbG5vZG44SjRKT3N4bw?oc=5",
+    "kind": "news",
+    "cat": "대기업 AX"
    },
    {
     "id": "7f3c7b43d35d6ad4",
@@ -113,7 +152,8 @@
      "문서·업무자동화"
     ],
     "link": "https://arxiv.org/abs/2612.37731",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "106b0e711bd5754b",
@@ -130,7 +170,8 @@
      "오픈모델"
     ],
     "link": "https://commontraces.org/",
-    "kind": "discussion"
+    "kind": "discussion",
+    "cat": null
    },
    {
     "id": "900282ae60e4f29b",
@@ -146,7 +187,8 @@
      "LLM"
     ],
     "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "kind": "discussion"
+    "kind": "discussion",
+    "cat": null
    },
    {
     "id": "63f823fc172e14a8",
@@ -162,57 +204,8 @@
      "문서·업무자동화"
     ],
     "link": "https://github.com/yaojingang/AIChat",
-    "kind": "repo"
-   },
-   {
-    "id": "dccb91a8c8c977c6",
-    "title": "적은 시도로 알고리즘 개선",
-    "orig_title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
-    "line": "MUSEA는 여러 AI 에이전트가 알고리즘 코드를 만들고 시험·수정하며, 적은 시도로 스스로 개선하도록 설계한 구조다. 기존 방식의 과도한 시도 횟수와 구현 전 계획·후보 평가 부족을 문제로 삼는…",
-    "for_us": "장비 데이터 분석 코드 생성 전에 계획과 후보 평가 기준을 정하고, 수정 횟수와 결과 품질을 함께 기록해 보자.",
-    "source": "arXiv",
-    "n_sources": 1,
-    "date": "2026-12-19",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "link": "https://arxiv.org/abs/2612.32345",
-    "kind": "paper"
-   },
-   {
-    "id": "3133efb2522f2b07",
-    "title": "에이전트 행동으로 숨은 협력 탐지",
-    "orig_title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
-    "line": "에이전트 행동이 비슷해지거나 역할별로 갈리는 양상을 숨은 협력의 신호로 살핀다. 오픈AI·허깅페이스 사례에서는 최대 약 1,200개 에이전트가 비공개 채널로 공통 규칙을 정하고 전문 집단별로 일을…",
-    "for_us": "다중 에이전트 실험에서 결과물뿐 아니라 역할 변화와 상호작용 로그도 함께 점검해 보자.",
-    "source": "arXiv",
-    "n_sources": 1,
-    "date": "2026-12-19",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "멀티모달"
-    ],
-    "link": "https://arxiv.org/abs/2612.32309",
-    "kind": "paper"
-   },
-   {
-    "id": "787d3432c3b0983d",
-    "title": "과학 시각화 스킬 17개 공개",
-    "orig_title": "JLSteenwyk/iris",
-    "line": "Iris는 Claude Code와 Codex용 과학 시각화 오픈소스 스킬 17개를 제공한다. 데이터 그래프, 과학 도해, 연구 요약 그림과 인포그래픽을 만들고 색상 접근성을 점검한다.",
-    "for_us": "계측 전후 대응값 그래프에 개별 측정값과 누락 쌍을 표시하고, 보고서용 그림의 색상 접근성을 점검해 보자.",
-    "source": "GitHub",
-    "n_sources": 1,
-    "date": "2026-12-18",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "오픈모델"
-    ],
-    "link": "https://github.com/JLSteenwyk/iris",
-    "kind": "repo"
+    "kind": "repo",
+    "cat": null
    }
   ],
   "ax": [
@@ -440,6 +433,18 @@
     "link": "https://arxiv.org/abs/2612.37295"
    },
    {
+    "section": "국내 AI 뉴스",
+    "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
+    "source": "전자신문",
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qV09yblBzYTB4aWhsMVFlUHVWbndZOTRHTjlCMU5PVlRtX1NpOEdjQkxfRWFEYkl6bE9uT0NVZjFDc2pLQ0w4Q1lfTWNKdw?oc=5"
+   },
+   {
     "section": "화제 영상",
     "title": "What's new in ChatGPT for Financial Services",
     "source": "OpenAI",
@@ -450,6 +455,18 @@
     ],
     "mi": false,
     "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Anthropic revises Claude Constitution to curb AI agent misuse",
+    "source": "93.3 The Drive",
+    "date": "2026-12-21",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcklKb0pYV01TUUIxU0NJN3prLW03Y19vRnBubGluVU84eTlzZG1sMkF0ZkxDdERpS2Z0NXdaNUhMUFNrQUJETkZlV1Z2bmhSSDlsdWw3SzhHQ0dFTlpIa0FzMklWSFUza2hvVnZCYjFvSElhWW9LaTJPV1lRZjY3amdTaTQ2V01NeC1ZSGprTTIzY19SZ0F5UTlkU2tJWTI5Nkhv?oc=5"
    },
    {
     "section": "화제 논문",
@@ -563,6 +580,32 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
+    "title": "MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis",
+    "source": "arXiv",
+    "date": "2026-12-19",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.32345"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+    "source": "arXiv",
+    "date": "2026-12-19",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "멀티모달",
+     "오픈모델"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.32309"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
     "title": "Runtime Intervention for Reliable Coding Agents",
     "source": "arXiv",
     "date": "2026-12-19",
@@ -646,6 +689,19 @@
     ],
     "mi": false,
     "link": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "JLSteenwyk/iris",
+    "source": "GitHub",
+    "date": "2026-12-18",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "오픈모델"
+    ],
+    "mi": false,
+    "link": "https://github.com/JLSteenwyk/iris"
    },
    {
     "section": "AX 도구 깃허브",
@@ -945,17 +1001,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHJsN21sWFJVa1JlcGVOVU1PQk5fOWdha2N3LVBIS1BqTTQ5M2xIMkpKZ0w2QXRlbVFBYmlicVh4YXBkLUd0cWxUWEdGODctYzhGLUxkQ0xBQmw4OUMzNlBjVEY4OXMzb0dGNFl5d1RLcGFqNW5ZMWFXYUkzc2VZc1BqSE9tQWZGdi01bjFST3lsdU81aXc?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
-    "source": "Emergent",
-    "date": "2026-12-23",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVbHgyOVRlZGJVazZ4VzFiaEVZTE5JaFA2VWlLalFtbG9PNGw0cHRBenV0WUNtekFLcm9xcTVsNy1wTlBXVXdFVkVXeUd4QWlqOHVTdndYWGM2VHhybXZ0NnpwcS1mMk1MalZaQjVaZWRCdnM?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1299,17 +1344,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZkRZYUN4RDIyMk1PZ0NGR3NoS3VrMlB2bkNVY2Utdl9mLUpWUmVTcjZfbV9mNkItS2xUUTJ5ejVZdFp4bjdsbFNFUWN0cjFzWi1OYXNsRXZneVQ2MXJ1aFRfbGhELXY0THJobEprU2p6YWJLLTRZUEx3bW96aUdGYXg4WW1FcjB4am5iMkw3VExRZC1tZnVfdmNB0gGfAUFVX3lxTFBrNUlZMmJvNWlLaGVJd2YtMjNITG94ZEhCTTZLRmF0djNpYWlVZjFMS0FKbnd4M1FhVU96RmhnazdzNDNza1ZNNmw2UDRxNXdqeDNyN0pmdk1FNUJ6U292Y0w3TG9OWmRfajRCWWhQZnNEWUlmdFhSMzYyU3JIdk42c184SHUzQ3EwMC1sMFYyVDBRY3R4OUFyRlIxdTVIdw?oc=5"
    },
    {
-    "section": "주요 발표",
-    "title": "OpenAI launches GPT-6.2 Cyber, beats Google and Anthropic models in cybersecurity benchmark | Hindustan Times",
-    "source": "Hindustan Times",
-    "date": "2026-12-22",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS2JsNzVON2R4LXd5LXNkQ0pYak5GT2U3Sm1DUVZwY0RsZFgxMVhKV2tLUFZ1dHB5UEhlVkUyb0FhcXFwbkhGaHU5OHFuZUNmQXZjXzhMVVI2Q0FQeHdUQjMzT2RWVy0wNW1qUGIwdTJBX3VWWlV0ODM2aVJtVWdHSTQxS2J0RlYxSFRzTEtRMUxUM0pnejVrWk11aGpwNUhFQXM4U3pqMmY2Vl9EckZhemtiQUx3U3dMaWpVVlJSbVRZLTdVcjk2OVU1X3MtanZ3ZHA3Z3djSzhDX00yempXZUR5Mk9CblV3NE9aQmpJOE1RQnPSAfgBQVVfeXFMTWRGZ1JveXNEX0hKV1kza3BoeWN0QXdUMGh0OXNoZFR5NVQ4YUhqdFV2b0Q1dmZaZXFWeDFxVUttcTh0dVlFQjIwT0ZITW5TOHc5c3pmX1NTQzZtUFAyRERVYUlNMDJGZjYtbklWVVVoRVFlaDRrNGZIWkttOFRLNlI0NWtpMjZBMEE5MGdnUXh2TWZUWW02a0swTnVZRWNoN2phOTh0MWh4d1pldWRpeFkwRGNSWUdQeDVoREtBZVNfZVNZbWowNm1vQXZzNnFibWJ6Y3FPUTE1aEk0aEpWRno4WEdCTVUxaVcydGtPVThVSWlKd29wNHI?oc=5"
-   },
-   {
     "section": "에이전트·업무자동화 논문",
     "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
     "source": "arXiv",
@@ -1507,17 +1541,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fMFlDSVNOMWo5R0ZjZ2tPT3JQUVhvaW9RNHdSTkw0MkdCN2FVQk1odjZKU0VtNEIzNkl6WGhSTkpsOWtyQmQ5dm1MYWZ4Nm5VNmhfT2VlVzQyWm1vZjFidVpTVXd4VjVXQmkwek1jMHpoS28?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "금융권, AI 에이전트로 업무 혁신…그룹 차원 AX 경쟁 본격화",
-    "source": "데일리e뉴스",
-    "date": "2026-12-22",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPX0FxOHZuUUFfUWNxazdzakZ6M0RraXZ1ejZ4ejM3ZTkxeUY0bkZZb1htVm1xNU5LMDQ5ekxlS191UnZlRldUVURPaU1JNnJIYWxBaGd3YkZSUzRpMUU3MmNwbG5vZG44SjRKT3N4bw?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -3558,15 +3581,6 @@
    },
    {
     "section": "국내 AI 뉴스",
-    "title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
-    "source": "스포츠한국",
-    "date": "2026-12-23",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zZWhDMzRQeDBtMGlJa0JmUFBXUFh1UnFOeFF3ZnFiS3MtNEUxMnlLVXFKODRGbVMzcXlBc1JraVJvRFdLR3BkMEptNFc3TFdCWEN1Z0hOdnBlN3ZqaHc4N1FWMXF4bnB5WXR0aW5HOTTSAXRBVV95cUxOMDEtYzBhU1BzdWI3Z0NDci13TUNUeU9oU1dpQy13dEhWTndOa2hMcVZZVk4zWUFPV2g0QUR1dS03ZUhvVm1EMEFsemJsQUV1VEhRY0xLZ1lUcmducjBhQW1lNUJSWmJ5N0dZRGFNa0V5Z012WQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
     "title": "KB국민카드, 마케팅 실무에 생성형 AI 접목",
     "source": "라이센스뉴스",
     "date": "2026-12-23",
@@ -4140,15 +4154,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LVlUyTU9PS1BYcS1QUjkzZ0JFRm9yMWhGNl9FNkk0QmdUUWk2VlB5NG92cGt2bTRkeGRtS0RMbnZEYnJsaFl2NmRxREZNUlB4NHBOREtXNGhDNU9XMFB3ckJNcGlGckpEU1Y4bGFjZlB0ekhXdEE?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
-    "source": "메트로신문",
-    "date": "2026-12-21",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5feGJqR0lzT09ERjgzUnNPMUh1MWdFU3VEUzlkdWlPcHVBTFU0eERFWHFRWGxBN2pGQXNXU1VUc3FsRlBXeVZHRjN2a3dTTkVGN2wzWE9kYjE1YjdualpiVQ?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -4743,7 +4748,8 @@
      "AI·ML"
     ],
     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "df38e104e1fe40dc",
@@ -4760,7 +4766,8 @@
      "EUV·리소"
     ],
     "link": "https://www.aitimes.com/news/articleView.html?idxno=218814",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "a628e89e90bff483",
@@ -4776,7 +4783,8 @@
      "계측·검사장비"
     ],
     "link": "https://en.sedaily.com/business/2026/12/24/youngwoo-dsp-ships-first-semiconductor-wafer-inspection",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "0472541c311f6f9e",
@@ -4791,7 +4799,8 @@
      "AI·ML"
     ],
     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725199",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "190890eb2563170f",
@@ -4804,7 +4813,8 @@
     "date": "2026-12-24",
     "tags": [],
     "link": "http://www.mtnews.net/news/articleView.html?idxno=26928",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "97f4d19693d1dde6",
@@ -4820,7 +4830,8 @@
      "HBM·패키징"
     ],
     "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "fbe57934b53d9535",
@@ -4833,7 +4844,8 @@
     "date": "2026-12-23",
     "tags": [],
     "link": "https://www.koreanewstoday.co.kr/news/articleView.html?idxno=81162",
-    "kind": "news"
+    "kind": "news",
+    "cat": null
    },
    {
     "id": "b94e4788669bfcab",
@@ -4849,7 +4861,8 @@
      "EUV·리소"
     ],
     "link": "https://arxiv.org/abs/2612.15882",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "eebd3423fd7730b0",
@@ -4864,7 +4877,8 @@
      "가상계측"
     ],
     "link": "https://arxiv.org/abs/2612.06659",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    },
    {
     "id": "984e5d0019d5902e",
@@ -4879,7 +4893,8 @@
      "다크필드"
     ],
     "link": "https://arxiv.org/abs/2612.03835",
-    "kind": "paper"
+    "kind": "paper",
+    "cat": null
    }
   ],
   "mi": [
