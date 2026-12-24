@@ -33,7 +33,6 @@ try {
         if ($LASTEXITCODE -eq 0) { Write-Output "ax-news 에 올림"; break }
         Write-Output "GitHub 쪽에 새 커밋이 있어 다시 받아서 재시도 ($try/3)"
     }
-}
     # AI 폴더에 주간 결과 쌓기 (하이라이트 모션 페이지·대본, 월요일 브리핑, 카드뉴스 데이터). 바꾸려면 환경 변수 AX_AI_DIR
     $AiDir = if ($env:AX_AI_DIR) { $env:AX_AI_DIR } else { Join-Path $HOME "AI\ax-news-weekly" }
     foreach ($pair in @(@("docs\weekly\feature", "highlight"), @("docs\weekly\brief", "brief"), @("docs\weekly\semi\motion", "semi-motion"),
