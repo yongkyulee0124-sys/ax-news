@@ -236,14 +236,14 @@ def hub_page(summary: dict) -> str:
 <header class="top"><div><h1>AX 데일리</h1><div class="sub">매일 아침 자동 갱신되는 AI·반도체 동향</div></div>
 <div class="meta">갱신 {e(summary["generated_at"].replace("T", " "))} KST</div></header>
 <a class="it" href="weekly/" style="display:block;text-decoration:none;margin-bottom:10px;border-left:6px solid #22d3ee">
-<b style="font-size:18px">이번 주 한눈에 · 하이라이트와 핵심 5 →</b><div class="m">이번 주 AI·AX, 반도체 하이라이트를 크게 보고, 분야별 핵심 5개와 나머지 목록까지 한 페이지에서 골라 봐요.</div></a>
+<b style="font-size:18px">이번 주 한눈에 · AI·AX / 반도체 →</b><div class="m">분야를 골라 이번 주 하이라이트, 핵심 10개, AX 깃허브나 계측·검사 픽, 나머지 목록까지 한 페이지에서 봐요.</div></a>
 <a class="it" href="weekly/brief/" style="display:block;text-decoration:none;margin-bottom:14px;border-left:6px solid #0f766e">
 <b style="font-size:18px">월요일 브리핑 · 이번 주 핵심 카드뉴스 →</b><div class="m">AI와 반도체 이번 주 핵심을 한 장씩 넘겨 보고, 궁금한 카드는 원문이나 주간 목록으로 들어가요.</div></a>
 <div class="hl" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">{"".join(cards)}</div>
 <details class="st"><summary>대시보드 연동용 주소</summary><ul>
 <li>요약 JSON: <code>summary.json</code></li><li>앱별 전체 JSON: <code>ai/latest.json</code>, <code>semi/latest.json</code></li>
 <li>iframe용: <code>ai/?embed=1</code>, <code>semi/?embed=1</code></li><li>날짜별 기록: <code>ai/archive/index.json</code></li>
-<li>이번 주 한눈에: <code>weekly/</code> (데이터 <code>weekly/latest.json</code>, 주차별 <code>weekly/2026-W52.json</code> 형식, iframe은 <code>?embed=1</code>)</li>
+<li>이번 주 한눈에: <code>weekly/</code> (분야 고르기), <code>weekly/home/ai/</code>, <code>weekly/home/semi/</code> (데이터 <code>latest.json</code>, iframe은 <code>?embed=1</code>)</li>
 <li>주간 묶음: <code>weekly/ai/</code>, <code>weekly/semi/</code> (주차 목록 <code>weekly/ai/weeks.json</code>)</li>
 <li>카드뉴스: <code>weekly/brief/</code> (AI+반도체), <code>weekly/ai/cards/</code>, <code>weekly/semi/cards/</code>, iframe은 <code>?embed=1</code></li></ul></details>
 </div><script>if(new URLSearchParams(location.search).get('embed')==='1')document.body.classList.add('embed');</script></body></html>"""

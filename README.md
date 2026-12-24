@@ -13,9 +13,9 @@ GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
 | 경로 | 내용 |
 |---|---|
 | `/` | 두 앱 허브 (앱별 오늘의 핵심 5개, 주간 묶음 링크) |
-| `/weekly/` | **이번 주 한눈에**: 사내 링크로 여는 주간 첫 화면. 맨 위 하이라이트 2개(AI·AX, 반도체, 누르면 모션 페이지), 탭별 핵심 5개(AI·AX, 반도체, 계측·검사), 나머지 목록(접힘, 검색·태그 필터), 주차 선택. 데이터 `weekly/latest.json` (`collector/landing.py`) |
+| `/weekly/` | **이번 주 한눈에**: 사내 링크로 여는 주간 페이지. 첫 화면에서 분야를 고르면 `/weekly/home/ai/`(AI·AX: 하이라이트, 이번 주 흐름, 핵심 10, AX 깃허브, 나머지 목록) 또는 `/weekly/home/semi/`(반도체: 하이라이트, 흐름, 핵심 10, 계측·검사 픽, 나머지 목록). 데이터는 각 폴더의 `latest.json` (`collector/landing.py`) |
 | `/ai/`, `/semi/` | 오늘 데이터. `?embed=1` 을 붙이면 머리말·하단이 빠진 iframe용 화면 |
-| `/weekly/feature/ai/`, `/weekly/feature/semi/` | **주간 하이라이트**: 이번 주 이야기 하나를 영상처럼 넘어가는 모션그래픽으로 (PC의 Codex가 장면 대본 작성) |
+| `/weekly/feature/ai/`, `/weekly/feature/semi/` | **주간 하이라이트**: 이번 주 이야기 하나를 한 화면 브리핑으로. 왼쪽에 요약·핵심 숫자·시사점, 오른쪽에서 장면이 근거 줄과 함께 넘어감 (PC의 Codex가 대본 작성) |
 | `/weekly/semi/motion/` | 반도체 카드뉴스 모션 시안 (기존 카드와 같은 내용) |
 | `/weekly/brief/` | **월요일 브리핑**: AI·반도체 이번 주 핵심을 카드뉴스처럼 한 장씩 넘겨 보기 |
 | `/weekly/ai/cards/`, `/weekly/semi/cards/` | 앱별 카드뉴스 (카드마다 원문 링크, 주간 목록 링크) |

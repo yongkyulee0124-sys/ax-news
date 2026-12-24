@@ -49,6 +49,7 @@ try {
     $land = Join-Path $AiDir "landing"
     New-Item -ItemType Directory -Force $land | Out-Null
     Copy-Item -Path (Join-Path $Repo "docs\weekly\*.html"), (Join-Path $Repo "docs\weekly\*-W*.json"), (Join-Path $Repo "docs\weekly\latest.json") -Destination $land -Force -ErrorAction SilentlyContinue
+    if (Test-Path (Join-Path $Repo "docs\weekly\home")) { Copy-Item -Path (Join-Path $Repo "docs\weekly\home") -Destination $land -Recurse -Force }
     Write-Output "AI 폴더에 저장: $AiDir"
 }
 finally {
