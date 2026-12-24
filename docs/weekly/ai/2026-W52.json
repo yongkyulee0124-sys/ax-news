@@ -39,6 +39,39 @@
      ]
     },
     {
+     "id": "4dcb1936056f879b",
+     "title": "Datasette Edit (Datasette Advent Day 23)",
+     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+     "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , you…",
+     "published": "2026-12-23T23:55:15+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "30bf492547a39ffa",
+     "title": "Anthropic Launches Claude Opus 5.6 with Enhanced Restrictions",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTdhWlRMWWI0dkdEd2xHSkEtT1hhVWRjenpXd2d2LVpnbzUxdjBLQ2FGQmdGNkhEb3B4eGFiMmtkdFhZZDM1RnE3VW12MHR4aTlQQ0xfcGpyb0VkNnp5eHVCSlljYzk3TE9MR1d5Rjhob0hFX243M1JCMVJqdXQ1WGpvbzZTbXI5M3VHc3Z3ZWZrelhLZUZZU0ZQMEx0ZEU?oc=5",
+     "summary": "",
+     "published": "2026-12-23T20:07:05+00:00",
+     "source": "Brief IA",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
      "id": "ffe7f8a0db800ce7",
      "title": "Claude 5.6 JSON outputs can now fail to match the schema, and still bill",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHJsN21sWFJVa1JlcGVOVU1PQk5fOWdha2N3LVBIS1BqTTQ5M2xIMkpKZ0w2QXRlbVFBYmlicVh4YXBkLUd0cWxUWEdGODctYzhGLUxkQ0xBQmw4OUMzNlBjVEY4OXMzb0dGNFl5d1RLcGFqNW5ZMWFXYUkzc2VZc1BqSE9tQWZGdi01bjFST3lsdU81aXc?oc=5",
@@ -1143,6 +1176,48 @@
      "new": true
     },
     {
+     "id": "0e13b1e0f9f97d5e",
+     "title": "Anthropic announces price of $83 per share for IPO",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+     "summary": "",
+     "published": "2026-12-23T19:38:18+00:00",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "앤트로픽이 기업공개(IPO) 주당 공모가를 83달러로 정했다.",
+     "ko_points": [
+      "앤트로픽",
+      "IPO",
+      "주당 83달러"
+     ],
+     "ko_big": {
+      "value": "83달러",
+      "label": "주당 공모가"
+     }
+    },
+    {
+     "id": "0b329998a825bf31",
+     "title": "Anthropic to Open Applied AI Research Lab in India in Early 2027",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOekRSeUlOZEptR2dZSTk1b2phdHByOVNOVGItaGVRekxzQ1pBcFNhQ0ZHbmVFNnEyOVhITW1KNnRiNjZOeHJuVHVtZEZVZ0R2Q2hZZVhYenY5Mkpaa3UzZUNTWTRwQktnTHlGbE1UQThobkFxdkxkTXJENHRWLXZLOXU2QUp4V04xRXBEaTd2enVjWFYxVVVGbw?oc=5",
+     "summary": "",
+     "published": "2026-12-23T16:22:36+00:00",
+     "source": "INDIA New England News",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-23",
+     "new": false
+    },
+    {
      "id": "f5fb3078977ce8c5",
      "title": "Jefferies reiterates its 'top pick' status on Anthropic after 5.6 launch",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUllM0xsX2ZDZEtvZDR6TmFuV0kzS214UENYbXBoeEpYUXJySkg4UWR6SU1GbHN3Z0xFSEF4TGxGN1lDbkd4OGFxOV9SMV81YnY5WVQ3SGlsVjVxZGcwemJCTlllNU9LSzZSaF9Eai1jMlo5Z1JrUHJzOHhDYjV3VmQ5dnc2bXE4NC05ZUh1Y1k3OWo5SGI0WHJvcUFpeDZkUVdjSFVxZjV5cjZs?oc=5",
@@ -1386,27 +1461,6 @@
      }
     },
     {
-     "id": "184c82cdd0ced6e0",
-     "title": "Anthropic: Wall Street Is Thinking Too Small (NASDAQ:ANT)",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOWVuWnZtQ2N5dHdTR2VxM2lab1Zwa05tVXJPbmpGcThWRS1BZ3lINnVRS2tTZW9ueWlkMElMNFhNUTVZVjAxR0M2dUNFSV91YTY2dW9nc3k0cVJzb3A4bzljaW1HR01aZWNMay1TZUJXRHFMcEEtekdTb3gyTWdvb0FveHZ4MC1weDdIeA?oc=5",
-     "summary": "",
-     "published": "2026-12-22T21:55:52+00:00",
-     "source": "Seeking Alpha",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-23",
-     "new": false,
-     "ko_summary": "Seeking Alpha의 글은 월가가 Anthropic을 바라보는 시야가 너무 좁다는 주장을 담고 있다.",
-     "ko_points": [
-      "Anthropic",
-      "월가"
-     ]
-    },
-    {
      "id": "0f24776336d4a936",
      "title": "Stocks to watch after hours: AMAT, STRL, ANT (ANT)",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkZubVUtaGZiMXItbEw5YndfUW1YbXU1RzJ2NGNMU0lsbVFaVlpWVUFNMFBaY1RyRG45SElfSjlLTjRaT05zcDhoODRFUFBZN3AtMkVxRS1Xc005U1dZc3V0Y2txVVh5S3FuNHBIS19xNEJ0eUU5eVJRM3R0cDlOdDFnUzI4QQ?oc=5",
@@ -1545,22 +1599,6 @@
       "value": "14일",
       "label": "모델 일시 중단 기간"
      }
-    },
-    {
-     "id": "1401f0cf2db8e679",
-     "title": "Mistral announces Voxtral 3.1 and claims a transcription win over ElevenLabs",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9aSnExd3ktWm1PeHJTQldhdGZINEd6TFVycXFnRFc2Mzd4Y0M1YlV0dHI1NVFqNjlYWkxPQ2JhZGdqdw?oc=5",
-     "summary": "",
-     "published": "2026-12-22T14:44:41+00:00",
-     "source": "Digg",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
     },
     {
      "id": "44402aafdd65dbe9",
@@ -5238,7 +5276,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 566,
+      "points": 567,
       "comments": 185,
       "discussion": "https://news.ycombinator.com/item?id=51022703"
      },
@@ -5258,8 +5296,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1577,
-      "comments": 706,
+      "points": 1581,
+      "comments": 708,
       "discussion": "https://news.ycombinator.com/item?id=51019938"
      },
      "tags": [
@@ -5738,8 +5776,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 512,
-      "comments": 417,
+      "points": 513,
+      "comments": 418,
       "discussion": "https://news.ycombinator.com/item?id=51020354"
      },
      "tags": [],
@@ -6443,7 +6481,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 345,
+      "stars": 369,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/erfanzar/inferrax",
@@ -6997,6 +7035,25 @@
    "title": "국내 AI 뉴스",
    "items": [
     {
+     "id": "e1f3f27f419bcf98",
+     "title": "솔트웨어, 제조 AI 에이전트 21종 개발… AX 사업 확대",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xUl9DOERxU1pRZExsa1diYTdQWnAxM01YNTN1cDlLZGh5bjk0dkNDUUxEbmtITW5aVWp4UGlwQVVsTldrUUtRaGp3OWZzZzR6ZDh4bzUtUUl1VkdYck1TQ2t6c1pVWVlaQXlV0gFvQVVfeXFMTThVbEtrSVVmbTBFTFlVN2llcE0yUkM1TjNsYV9PWVg1SDVQOGpncUhPemtsNHczdzQzZGVJRWd6Mk14b0QyMzI3TEFsQ04zUzFFaHE3dWNpNGRJdFNIZkpnTFB6Sm5KYzY1bTlBLTdv?oc=5",
+     "summary": "",
+     "published": "2026-12-23T07:45:48+00:00",
+     "source": "한스경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트",
+      "제조·산업"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
      "id": "a1330524e9fa4910",
      "title": "엔엑스엔랩스, LVMH 스타트업 프로그램 선정…AI 에이전트로 업무 자동화",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qV09yblBzYTB4aWhsMVFlUHVWbndZOTRHTjlCMU5PVlRtX1NpOEdjQkxfRWFEYkl6bE9uT0NVZjFDc2pLQ0w4Q1lfTWNKdw?oc=5",
@@ -7020,6 +7077,42 @@
       "LVMH",
       "AI 에이전트"
      ]
+    },
+    {
+     "id": "934a9d29349e3904",
+     "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hjMEoya25HcmRUZXRHVy1hYnBzMkxfOUVqZEwxT2tEUWtHUkJpS0JpQ2JlcG5FMmY2VUxIWU05cWhoTUdKcjJDWVljNFJKdUxsWFdBY2NsU1RVN2hzZWJEWnAyeGp3MzlHU2JQMFBXVGFVQ3hzZ3lUWEsyYzBpbQ?oc=5",
+     "summary": "",
+     "published": "2026-12-24T00:23:42+00:00",
+     "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "e6eed9025129f061",
+     "title": "설계사 교육자료 제작 2시간→13분…한화생명 임직원 63% AI 에이전트 제작",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WSEc4cHc1dzdWdUlhMHBrUmE5MVFGTXVzcmNwMlh3WDYtQXRMWmlvWldMRmFYbzRLQjFSZ3NCalFrWWY2eTFTeld1MHhSTVBzRWNYekZIb1B4RC1VakhGaA?oc=5",
+     "summary": "",
+     "published": "2026-12-24T00:19:59+00:00",
+     "source": "뉴스1",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": true
     },
     {
      "id": "f3b6156987fa1075",
@@ -8035,6 +8128,54 @@
      }
     },
     {
+     "id": "c77fb2e7cea825d6",
+     "title": "한화생명, 업무용 생성형 AI 도입 후 누적 활용률 85.1%...보험 업무 전반 확산",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wa3RHMG5UdTBJeFEtNThhalBIbzZiaTNpdWRwa0ZlaFF2d3kxbkRadlkxbTNkN0JJY25iY3k1OVJxTDdyM3Z0ZE5CcXJHczVya2pBNXppVENvemg2cmVRSkJRRHB1dmlHMnk4T0lkaW1vUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-24T00:56:18+00:00",
+     "source": "중앙이코노미뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "b43ef227a54307e2",
+     "title": "제논, ‘제6회 AIXperience Day’서 기업 AX 전략 제시",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aVmFhd2RxQWtPN29mSURkQXNyeWFOWTU4dVZreHI3R0NJY1FtTWtheUZmaHcxNDY2RWdZTmRUcnBOT2tfVVptMjBYWFQ1dnBpSXRGRUJORGZnR3lZZ1BJS1NEa190WGhSbXp6N0ln?oc=5",
+     "summary": "",
+     "published": "2026-12-24T00:46:23+00:00",
+     "source": "elec4",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "a2f7e652ae366e7a",
+     "title": "배터와이, 팀 협업형 AI 비서 '마루온AI'로 기업 AX 시장 공략",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MbE9oN3JTRmdtVXJrTkRiNnRsZFVoenY4WXdCbXNRRzdoVEZJeENZZFdZUW5FREFpTVVmVnNVUzFLTl9xRDd3WDlENFphQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-24T00:19:47+00:00",
+     "source": "전자신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
      "id": "44b93cda668e4f5f",
      "title": "'생성형 AI 솔루션 전문' 제논, 코스닥 데뷔[오늘상장]",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWjUxSVpJREpHTXUtRGQxVjhIb2FfczZodDhPbkxOak92OXJGOHZaRWNRaUViQVowTldHMDZlRlBYdXE4N3B6T0VEbkNBLWwycFlmTV9CQ0YwWTNkX0VUNTRpMWV6VzhzR1FlVGVEX2NBZ0NVaDdGcElwb1Zia2xsbQ?oc=5",
@@ -8149,22 +8290,6 @@
      ]
     },
     {
-     "id": "3427ad6373e0db43",
-     "title": "제논, ‘AIXperience Day’서 기업 AX 전략 공개",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5X2hPM0UzYWU2UnlDZnZKY1ZDQ3RfZlJYZjJrZFVpMmJMSm5nU19rcWpMejhCZFBBS2xuWF9feTNQdXZEYi1paV9hU282cGZ3QmdXT1BBdUgyUnJ1b01vVDNPdldPZi0wZjNF0gFvQVVfeXFMTmRBT3RGbE9rSXVGRWpwRW90SU1yT0xMT1pQcWRlMGhVc3VIbS1WTTg0QmdQX3g0NzMzRmwxWG0wX21QYVZLNGZjNzZ6Mzl4eHNtc00xb1UzSDhWeURWdnpHSW9NV2tNYkZHdnlFQ2s0?oc=5",
-     "summary": "",
-     "published": "2026-12-23T08:33:23+00:00",
-     "source": "한스경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
      "id": "362166261eb60ed0",
      "title": "씨에스리, 공공 AX 성과공유회서 조세심판 AI 구축 성과 발표",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WUWNwMUpsWDM2cFFUODBLeGFYRWVMVGNtVzdNLXE1MDUwMlR0UVhmMVF2Tjc5UEp4SUY5bGRyX3JCSTZiOEI5TXVUSUhLUQ?oc=5",
@@ -8255,22 +8380,6 @@
       "AI 네이티브 기업",
       "기업 간 격차 확대"
      ]
-    },
-    {
-     "id": "24a50e363b28d429",
-     "title": "제논, 상장 앞두고 AI 비서 출격…보안·비용 관건",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SQzJhS0pHQ3lQWFVTTWdlajEzbzJ6UkZ0eGJ2MG4tN3NQTDZ1ZGViQl93UGhkVUJCV3Y1Y2FOZzBqX2hpcTJ5bHRqZzhMZVo3QlJJVXFtRmduUDN5Wlk1UUk5VTlsMVNNZWVpdEJBTEgtXzA?oc=5",
-     "summary": "",
-     "published": "2026-12-23T06:50:32+00:00",
-     "source": "디지털투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
     },
     {
      "id": "24bff82a3865c27f",
@@ -9064,27 +9173,6 @@
      }
     },
     {
-     "id": "468c3fdb7c4b0555",
-     "title": "A look back at AI in 2026 with Hannah Fry",
-     "link": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-     "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science have reshaped what’s possible. In this episode, Hannah revisits conversations with: • Koray Kavukcuoglu on recursive self-improvement, agentic research loops, and building the next generation of Gemini • …",
-     "published": "2026-12-17T18:00:28+00:00",
-     "source": "Google DeepMind",
-     "kind": "video",
-     "extra": {
-      "views": 238213,
-      "heat": 1584
-     },
-     "image": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-19",
-     "new": false
-    },
-    {
      "id": "9af5122827ec93a9",
      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
      "link": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
@@ -9425,6 +9513,24 @@
       "AI 게임 제작",
       "프롬프트 번역기"
      ]
+    },
+    {
+     "id": "03ec75fe6a31bc0f",
+     "title": "Holiday Fireplace with dots",
+     "link": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+     "summary": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+     "published": "2026-12-23T20:25:21+00:00",
+     "source": "OpenAI",
+     "kind": "video",
+     "extra": {
+      "views": 10315,
+      "heat": 1719
+     },
+     "image": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
     },
     {
      "id": "95118ad23c8aefd9",
@@ -9811,27 +9917,6 @@
      }
     },
     {
-     "id": "13eb4e68473331de",
-     "title": "j3lte/dutch-data",
-     "link": "https://github.com/j3lte/dutch-data",
-     "summary": "Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills",
-     "published": "2026-12-17T16:07:46+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 82,
-      "language": "TypeScript"
-     },
-     "image": "https://opengraph.githubassets.com/1/j3lte/dutch-data",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
      "id": "21ac245705b1fe54",
      "title": "Jingran96/jr-agent",
      "link": "https://github.com/Jingran96/jr-agent",
@@ -10013,6 +10098,26 @@
       "LLM 거래 에이전트",
       "분 단위 뉴스 재생"
      ]
+    },
+    {
+     "id": "f17cbb7211754e4d",
+     "title": "Celiknaledi1987/phidata",
+     "link": "https://github.com/Celiknaledi1987/phidata",
+     "summary": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+     "published": "2026-12-22T23:31:33+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 87,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Celiknaledi1987/phidata",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": true
     },
     {
      "id": "3af4363bddbc9bff",
@@ -10307,7 +10412,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 111,
+      "stars": 112,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/khangvicky/Ui_Nexus_Agent",

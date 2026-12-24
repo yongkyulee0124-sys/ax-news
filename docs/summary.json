@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:21+09:00",
+ "generated_at": "2026-12-24T10:32+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,10 +8,20 @@
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 24
+    "new": 30
    },
    "digest": null,
    "highlights": [
+    {
+     "title": "솔트웨어, 제조 AI 에이전트 21종 개발… AX 사업 확대",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xUl9DOERxU1pRZExsa1diYTdQWnAxM01YNTN1cDlLZGh5bjk0dkNDUUxEbmtITW5aVWp4UGlwQVVsTldrUUtRaGp3OWZzZzR6ZDh4bzUtUUl1VkdYck1TQ2t6c1pVWVlaQXlV0gFvQVVfeXFMTThVbEtrSVVmbTBFTFlVN2llcE0yUkM1TjNsYV9PWVg1SDVQOGpncUhPemtsNHczdzQzZGVJRWd6Mk14b0QyMzI3TEFsQ04zUzFFaHE3dWNpNGRJdFNIZkpnTFB6Sm5KYzY1bTlBLTdv?oc=5",
+     "source": "한스경제",
+     "tags": [
+      "에이전트",
+      "제조·산업"
+     ],
+     "ko_summary": null
+    },
     {
      "title": "suoha888/muse-swap",
      "link": "https://github.com/suoha888/muse-swap",
@@ -24,30 +34,38 @@
      "ko_summary": null
     },
     {
-     "title": "j3lte/dutch-data",
-     "link": "https://github.com/j3lte/dutch-data",
-     "source": "GitHub",
+     "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hjMEoya25HcmRUZXRHVy1hYnBzMkxfOUVqZEwxT2tEUWtHUkJpS0JpQ2JlcG5FMmY2VUxIWU05cWhoTUdKcjJDWVljNFJKdUxsWFdBY2NsU1RVN2hzZWJEWnAyeGp3MzlHU2JQMFBXVGFVQ3hzZ3lUWEsyYzBpbQ?oc=5",
+     "source": "이데일리",
      "tags": [
-      "에이전트",
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "설계사 교육자료 제작 2시간→13분…한화생명 임직원 63% AI 에이전트 제작",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WSEc4cHc1dzdWdUlhMHBrUmE5MVFGTXVzcmNwMlh3WDYtQXRMWmlvWldMRmFYbzRLQjFSZ3NCalFrWWY2eTFTeld1MHhSTVBzRWNYekZIb1B4RC1VakhGaA?oc=5",
+     "source": "뉴스1",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Datasette Edit (Datasette Advent Day 23)",
+     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+     "source": "Simon Willison",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Anthropic Launches Claude Opus 5.6 with Enhanced Restrictions",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTdhWlRMWWI0dkdEd2xHSkEtT1hhVWRjenpXd2d2LVpnbzUxdjBLQ2FGQmdGNkhEb3B4eGFiMmtkdFhZZDM1RnE3VW12MHR4aTlQQ0xfcGpyb0VkNnp5eHVCSlljYzk3TE9MR1d5Rjhob0hFX243M1JCMVJqdXQ1WGpvbzZTbXI5M3VHc3Z3ZWZrelhLZUZZU0ZQMEx0ZEU?oc=5",
+     "source": "Brief IA",
+     "tags": [
       "LLM"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "2시간 걸리던 설계사 교육자료 제작, 이제 13분 걸려요! 임직원이 직접 만든 AI 에이전트가 바꾼 일터",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZSncyN3RiTG5CMFBvNjBXQldJWWxkdVpaRE9tV3QyaVJ1T1Z2M1A0NDFZdmxCdzBOVmZ6ZFZhdk95U0Zad2RLbThlM3N5QXVDU000X0VQaVFSeHpzcVZ1ZGh6dTRubXNFeTZoQTFxdw?oc=5",
-     "source": "내외일보",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "\"내년엔 기업 업무 흐름에\"… 권한 다 내주는 AI 에이전트, `통제` 경고등",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVUTZXRkVPcVN0VFdzTEtGWlNONnpfaTdJWFNrdnVIWEcyalh2TkUwQ0FwdDZ6UHpKZW1yVmFwTVV6V1JGZ1VJZnJoU3ZNYmxKeXFicDBTTjJMZm95dEg4bnJR?oc=5",
-     "source": "디지털데일리",
-     "tags": [
-      "에이전트"
      ],
      "ko_summary": null
     },
@@ -68,27 +86,9 @@
       "LLM"
      ],
      "ko_summary": null
-    },
-    {
-     "title": "[1분영상] ‘코스닥 입성’ 제논, AI 에이전트 마켓플레이스 추진…내년엔 개인 비서도",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WVhLemNMUl9SYlRSY0NoVDV3XzdGZ2FGNG10UXhnOXZLdDd0QXd1R3JMNTM1ZDhZQWx1YmdtamtrTExUZHotaGJaU0FXRlFuSkoyeV9rQ29IZGtGMWp6RmlsYmlYOGdh?oc=5",
-     "source": "팍스경제TV",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "erfanzar/inferrax",
-     "link": "https://github.com/erfanzar/inferrax",
-     "source": "GitHub",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": null
     }
    ],
-   "errors": 1
+   "errors": 0
   },
   {
    "id": "semi",
@@ -97,7 +97,7 @@
    "url": "semi/",
    "counts": {
     "total": 120,
-    "new": 44
+    "new": 52
    },
    "digest": null,
    "highlights": [
@@ -108,6 +108,17 @@
      "tags": [
       "결함검사",
       "계측·검사장비"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41Y0FZc05aS054dGVhcF9UT2xobHhjTUFPdXlya1UzY2hINFNFanFVV3lITmYtckU1RHBOQVJ6Y2g0YnlrMWV3TUFKR2w3VVZlazBrTWxOdXhIc3dnNWYw?oc=5",
+     "source": "note",
+     "tags": [
+      "결함검사",
+      "계측·검사장비",
+      "HBM·패키징"
      ],
      "ko_summary": null
     },
