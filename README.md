@@ -13,6 +13,7 @@ GitHub Pages 주소: `https://yongkyulee0124-sys.github.io/ax-news/`
 | 경로 | 내용 |
 |---|---|
 | `/` | 두 앱 허브 (앱별 오늘의 핵심 5개, 주간 묶음 링크) |
+| `/weekly/` | **이번 주 한눈에**: 사내 링크로 여는 주간 첫 화면. 맨 위 하이라이트 2개(AI·AX, 반도체, 누르면 모션 페이지), 탭별 핵심 5개(AI·AX, 반도체, 계측·검사), 나머지 목록(접힘, 검색·태그 필터), 주차 선택. 데이터 `weekly/latest.json` (`collector/landing.py`) |
 | `/ai/`, `/semi/` | 오늘 데이터. `?embed=1` 을 붙이면 머리말·하단이 빠진 iframe용 화면 |
 | `/weekly/feature/ai/`, `/weekly/feature/semi/` | **주간 하이라이트**: 이번 주 이야기 하나를 영상처럼 넘어가는 모션그래픽으로 (PC의 Codex가 장면 대본 작성) |
 | `/weekly/semi/motion/` | 반도체 카드뉴스 모션 시안 (기존 카드와 같은 내용) |

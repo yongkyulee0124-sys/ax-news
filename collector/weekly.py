@@ -284,7 +284,7 @@ def build_brief(per_app: dict[str, dict]) -> None:
             n += len(cs)
         slides.append(cardmod.end_slide("이번 주 브리핑 끝", [(f'{d["app"]["title"].replace("데일리", "위클리")} 전체 목록', f"../{a}/{k}.html") for a, d, _ in decks]
                                         + [("오늘 데일리", "../../")]))
-        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("AI 하이라이트", f"../feature/ai/{k}.html"),
+        html = cardmod.page("월요일 브리핑", k, m, slides, weeks, [("이번 주 한눈에", f"../{k}.html"), ("AI 하이라이트", f"../feature/ai/{k}.html"),
                                                                   ("반도체 하이라이트", f"../feature/semi/{k}.html"), ("홈", "../../")], JUMPS)
         (out / f"{k}.html").write_text(html, "utf-8")
         if i == 0:
@@ -295,6 +295,11 @@ def build_brief(per_app: dict[str, dict]) -> None:
 def main_args(apps: list[str]) -> None:
     per_app = {a: build(a) for a in apps}
     build_brief({a: r for a, r in per_app.items() if r})
+    from . import landing  # 이번 주 한눈에 (사내 링크용 첫 화면): docs/weekly/index.html
+    try:
+        landing.build({a: r for a, r in per_app.items() if r})
+    except Exception as ex:  # noqa: BLE001  첫 화면이 실패해도 나머지 주간 결과는 그대로 둠
+        print(f"[이번 주 한눈에] 실패: {ex}")
 
 
 def main() -> None:
