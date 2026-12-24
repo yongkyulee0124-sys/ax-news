@@ -56,7 +56,7 @@ def find(target: str, cand_urls: list[str]) -> list[dict]:
     from . import summarize
     cands = ("후보 영상 (이 중 리뷰·시연인 것을 먼저 봐):\n" + "\n".join(cand_urls[:5]) + "\n") if cand_urls else ""
     try:
-        out = summarize.agy_run(PROMPT.format(target=target[:300], cands=cands), mode="auto", timeout=900)
+        out = summarize.agy_run(PROMPT.format(target=target[:300], cands=cands), mode="auto", timeout=int(os.environ.get("VIDEO_AGY_TIMEOUT", "420")))
     except Exception as ex:  # noqa: BLE001
         print(f"  [영상 리뷰] agy 실패: {str(ex)[:160]}")
         return []

@@ -283,8 +283,9 @@ def attach(entries: list[dict], reader: str = "") -> None:
     from . import videos
     if videos.enabled():
         budget = int(os.environ.get("VIDEO_REVIEWS_MAX", "4"))
+        t_end = time.time() + int(os.environ.get("VIDEO_REVIEWS_SECONDS", "1200"))  # 영상 단계 전체 20분 안쪽
         for en in sorted([x for x in entries if x.get("video")], key=lambda x: x.get("video_rank", 9)):
-            if budget <= 0:
+            if budget <= 0 or time.time() > t_end:
                 break
             c = cache.get(en["id"]) or {}
             if now - c.get("yt_fetched", 0) < videos.REFRESH_D * 86400:
