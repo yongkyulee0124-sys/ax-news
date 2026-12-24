@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:32+09:00",
+ "generated_at": "2026-12-24T11:07+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,18 +7,30 @@
    "date": "2026-12-24",
    "url": "ai/",
    "counts": {
-    "total": 157,
-    "new": 30
+    "total": 137,
+    "new": 34
    },
    "digest": null,
    "highlights": [
     {
-     "title": "솔트웨어, 제조 AI 에이전트 21종 개발… AX 사업 확대",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xUl9DOERxU1pRZExsa1diYTdQWnAxM01YNTN1cDlLZGh5bjk0dkNDUUxEbmtITW5aVWp4UGlwQVVsTldrUUtRaGp3OWZzZzR6ZDh4bzUtUUl1VkdYck1TQ2t6c1pVWVlaQXlV0gFvQVVfeXFMTThVbEtrSVVmbTBFTFlVN2llcE0yUkM1TjNsYV9PWVg1SDVQOGpncUhPemtsNHczdzQzZGVJRWd6Mk14b0QyMzI3TEFsQ04zUzFFaHE3dWNpNGRJdFNIZkpnTFB6Sm5KYzY1bTlBLTdv?oc=5",
-     "source": "한스경제",
+     "title": "ramonw18/llama-stack",
+     "link": "https://github.com/ramonw18/llama-stack",
+     "source": "GitHub",
      "tags": [
       "에이전트",
-      "제조·산업"
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "RAG를 처음 접한 대학생이 오픈소스 해커톤에서 대상을 받기까지 | AutoRAG Open-source Conference 2026 | 이태규 발표📁",
+     "link": "https://www.youtube.com/watch?v=PYVtWR4FBms",
+     "source": "테디노트 TeddyNote",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화",
+      "오픈모델"
      ],
      "ko_summary": null
     },
@@ -34,18 +46,27 @@
      "ko_summary": null
     },
     {
-     "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hjMEoya25HcmRUZXRHVy1hYnBzMkxfOUVqZEwxT2tEUWtHUkJpS0JpQ2JlcG5FMmY2VUxIWU05cWhoTUdKcjJDWVljNFJKdUxsWFdBY2NsU1RVN2hzZWJEWnAyeGp3MzlHU2JQMFBXVGFVQ3hzZ3lUWEsyYzBpbQ?oc=5",
-     "source": "이데일리",
+     "title": "한화생명 임직원 62.8%, AI 에이전트 3415개 제작",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52LXE0NVJzZW1ZYVhxMk9JNDItYTlCX3RjSVdvTFQ2YTY1WmRkM0ZUS3R1VjQtUG9XTjh1LWtpTEpqbUZHVERlUUNVdTQtQ2VfY1dZ?oc=5",
+     "source": "경제타임스",
      "tags": [
       "에이전트"
      ],
      "ko_summary": null
     },
     {
-     "title": "설계사 교육자료 제작 2시간→13분…한화생명 임직원 63% AI 에이전트 제작",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WSEc4cHc1dzdWdUlhMHBrUmE5MVFGTXVzcmNwMlh3WDYtQXRMWmlvWldMRmFYbzRLQjFSZ3NCalFrWWY2eTFTeld1MHhSTVBzRWNYekZIb1B4RC1VakhGaA?oc=5",
-     "source": "뉴스1",
+     "title": "기업용 AI 에이전트 시장 커진다…챗봇 관련주 '왕성한 식욕'",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOcnNBclZ3OVN6SDhaNEZDd21kZV9lMktnWnFhRFlua2lHY2FrVm1aZ3VlUWw3ajV5Q3h2bk5mVVFpc1VoRzM2R3JPQ3FQb0FIMXdfekkteFN3OWVLMmlNWXBPeGdqNDEydTktRTRzdFRSUWvSAXdBVV95cUxONTV4bWQxUGJkY3BsY3lZUWtFSC10aHMyZ2dKS2xFemJhVHY1dzBQUm5zVXFyRTQ2UDA1M3QxZTQtUzlQaGJQOEZleDQxY1pGLTNjSzlQM0lRaTRTZ3dzaExFQVpIdWR6QzF4OUN1RHlESDZpSFJyTQ?oc=5",
+     "source": "핀포인트뉴스",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hjMEoya25HcmRUZXRHVy1hYnBzMkxfOUVqZEwxT2tEUWtHUkJpS0JpQ2JlcG5FMmY2VUxIWU05cWhoTUdKcjJDWVljNFJKdUxsWFdBY2NsU1RVN2hzZWJEWnAyeGp3MzlHU2JQMFBXVGFVQ3hzZ3lUWEsyYzBpbQ?oc=5",
+     "source": "이데일리",
      "tags": [
       "에이전트"
      ],
@@ -68,27 +89,9 @@
       "LLM"
      ],
      "ko_summary": null
-    },
-    {
-     "title": "Claude 5.6 JSON outputs can now fail to match the schema, and still bill",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSHJsN21sWFJVa1JlcGVOVU1PQk5fOWdha2N3LVBIS1BqTTQ5M2xIMkpKZ0w2QXRlbVFBYmlicVh4YXBkLUd0cWxUWEdGODctYzhGLUxkQ0xBQmw4OUMzNlBjVEY4OXMzb0dGNFl5d1RLcGFqNW5ZMWFXYUkzc2VZc1BqSE9tQWZGdi01bjFST3lsdU81aXc?oc=5",
-     "source": "MLQ.ai",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-     "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-     "source": "Hacker News",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": null
     }
    ],
-   "errors": 0
+   "errors": 2
   },
   {
    "id": "semi",
@@ -96,8 +99,8 @@
    "date": "2026-12-24",
    "url": "semi/",
    "counts": {
-    "total": 120,
-    "new": 52
+    "total": 121,
+    "new": 55
    },
    "digest": null,
    "highlights": [
@@ -108,17 +111,6 @@
      "tags": [
       "결함검사",
       "계측·검사장비"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41Y0FZc05aS054dGVhcF9UT2xobHhjTUFPdXlya1UzY2hINFNFanFVV3lITmYtckU1RHBOQVJ6Y2g0YnlrMWV3TUFKR2w3VVZlazBrTWxOdXhIc3dnNWYw?oc=5",
-     "source": "note",
-     "tags": [
-      "결함검사",
-      "계측·검사장비",
-      "HBM·패키징"
      ],
      "ko_summary": null
     },

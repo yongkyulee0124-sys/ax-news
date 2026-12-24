@@ -7,11 +7,10 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-24",
- "generated_at": "2026-12-24T10:32+09:00",
+ "generated_at": "2026-12-24T11:07+09:00",
  "digest": null,
  "highlights": [
   "a628e89e90bff483",
-  "06f64ef4907ac716",
   "6c597cd2c1374b28"
  ],
  "sections": [
@@ -53,26 +52,6 @@
       "결함검사"
      ],
      "focus": 1,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "06f64ef4907ac716",
-     "title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41Y0FZc05aS054dGVhcF9UT2xobHhjTUFPdXlya1UzY2hINFNFanFVV3lITmYtckU1RHBOQVJ6Y2g0YnlrMWV3TUFKR2w3VVZlazBrTWxOdXhIc3dnNWYw?oc=5",
-     "summary": "",
-     "published": "2026-12-23T10:00:00+00:00",
-     "source": "note",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비",
-      "HBM·패키징"
-     ],
-     "focus": 2,
      "first_seen": "2026-12-24",
      "new": true
     },
@@ -658,6 +637,29 @@
       "value": "5% 초과",
       "label": "KLA 주가 하락률"
      }
+    },
+    {
+     "id": "abfe1565c3613ada",
+     "title": "KLA Corporation Shares Decline Amid Broad Market Volatility in New York",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxblk0MHNiV1dCZ1ZkcHZydzU4bVhNRFdLX1NGd3JlZEMzTXhHQ2pockdmWDRYaXczVEhfaXplVlNlUnFlalJqZENVbTdrQ01NSDNOX1hMMzNyNWl3N0tHVzFR?oc=5",
+     "summary": "",
+     "published": "2026-12-21T15:15:00+00:00",
+     "source": "재경일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": false,
+     "ko_summary": "뉴욕 증시 전반의 변동성 속에서 KLA 주가가 하락했다.",
+     "ko_points": [
+      "KLA 주가 하락",
+      "뉴욕 증시 변동성"
+     ]
     }
    ]
   },
@@ -665,6 +667,64 @@
    "id": "industry",
    "title": "산업 뉴스",
    "items": [
+    {
+     "id": "5b43480844b10772",
+     "title": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
+     "link": "https://www.digitimes.com/news/a20261224VL205/cxl-switch-amd-production-data-center.html",
+     "summary": "South Korean chip designer Panmnesia will work with AMD on expanding AI data center memory over Compute Express Link (CXL). The work centers on Panmnesia's PCIe 6.4-CXL 3.2 Fusion Switch and AMD's EPYC server processors.",
+     "published": "2026-12-24T01:55:38+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261224vl205_files/5_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "8a72f8fc2e804c53",
+     "title": "Tata chairman calls for homegrown chip capabilities as first fab waits until 2028",
+     "link": "https://www.digitimes.com/news/a20261224VL204/fab-chairman-tata-group-2028-chips.html",
+     "summary": "Tata Group's drive to develop its own chip technology is entering a more demanding phase. Its chairman has named specialized chips as a pillar of the group's resilience, but its first wafer fab is not due to start production until 2028 and its electronics arm is posting wider losses.",
+     "published": "2026-12-24T01:30:32+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261224vl204_files/1_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "528328377224f3be",
+     "title": "Analysis: Trump's veto power faces new test as Congress closes ranks on China chip curbs",
+     "link": "https://www.digitimes.com/news/a20261224PD215/president-donald-trump-technology.html",
+     "summary": "US President Donald Trump could face a second showdown with Congress in a matter of weeks, this time over a bill to tighten controls on semiconductor exports to China that cleared both chambers without a recorded vote against it.",
+     "published": "2026-12-24T01:30:15+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261224pd215_files/1_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "4456065efb250f6c",
+     "title": "Trump warns China chip bill could trigger trade war as truce is extended",
+     "link": "https://www.digitimes.com/news/a20261224VL201/donald-trump-war-equipment.html",
+     "summary": "US President Donald Trump's criticism of a bill tightening chip export controls on China has raised the prospect of a veto that could delay the measures without necessarily stopping them. For chipmakers and equipment suppliers, the immediate question is whether the rules take effect now or have to pass through a new Congress in 2027.",
+     "published": "2026-12-24T01:27:24+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261224vl201_files/1_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
     {
      "id": "68e6c08cd2e9c8d4",
      "title": "Samsung holds off on India export expansion despite trade deals",
@@ -1059,54 +1119,6 @@
      ]
     },
     {
-     "id": "fdcba8aeaf3a9c06",
-     "title": "US intelligence agencies share economic intelligence with OpenAI, Anthropic",
-     "link": "https://www.digitimes.com/news/a20261223PD228/openai-anthropic-technology-competition-government.html",
-     "summary": "US intelligence agencies are sharing economic intelligence with OpenAI, Anthropic and other companies to help them maintain an advantage over China in artificial intelligence (AI). However, the practice of sharing intelligence with private companies may violate longstanding US rules.",
-     "published": "2026-12-23T07:55:00+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261223pd228_files/2_2b.jpg",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-23",
-     "new": false,
-     "ko_summary": "미 정보기관이 오픈AI·앤트로픽 등에 경제 정보를 제공해 AI 분야에서 중국에 대한 우위 유지를 돕고 있다. 민간 기업과의 정보 공유는 미국의 오랜 규정을 위반할 소지가 있다.",
-     "ko_points": [
-      "오픈AI·앤트로픽",
-      "경제 정보 공유",
-      "미 규정 위반 소지"
-     ]
-    },
-    {
-     "id": "cd0757fc3b463b48",
-     "title": "Samsung targets HBM lead, foundry profit in 2027",
-     "link": "https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html",
-     "summary": "Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives gather on December 23 to review the company's plans for the coming year.",
-     "published": "2026-12-23T07:27:38+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261223vl216_files/3_b.jpg",
-     "tags": [
-      "HBM·패키징"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-23",
-     "new": false,
-     "ko_summary": "삼성전자가 2027년 HBM 출하량 세계 1위와 파운드리 흑자 전환을 목표로 한다는 한국 언론 보도가 나왔다. 반도체 경영진은 12월 23일 모여 이듬해 계획을 검토한다.",
-     "ko_points": [
-      "삼성전자",
-      "HBM 출하량 1위 목표",
-      "파운드리 흑자 전환"
-     ],
-     "ko_big": {
-      "value": "2027년",
-      "label": "목표 달성 시점"
-     }
-    },
-    {
      "id": "bdecf857c7f027d1",
      "title": "CTO Interview with Dr. Farimah Farahmandi of Caspia Technologies",
      "link": "https://semiwiki.com/ceo-interviews/377482-cto-interview-with-dr-far/",
@@ -1362,26 +1374,6 @@
       "스케일업·스케일아웃",
       "가속기 간 연결"
      ]
-    },
-    {
-     "id": "5da666d4c08f6743",
-     "title": "Designing Quieter Ships With Acoustic Simulation Software",
-     "link": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
-     "summary": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical methods is essential. The post Designing Quieter Ships With Acoustic Simulation Software appeared first on Semiconductor Engineering .",
-     "published": "2026-12-22T08:01:14+00:00",
-     "source": "Semiconductor Engineering",
-     "kind": "news",
-     "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Keysight_Quieter-Ships-Acoustic-Simulation-fig1.webp?resize=459%2C534&ssl=1",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-23",
-     "new": false,
-     "ko_summary": "선박 소음을 해석할 때는 단일 계산법으로 전체 주파수 범위를 다룰 수 없다. 더 조용한 선박을 설계하려면 물리 관계를 직접 계산하는 방법과 통계적 방법을 결합해야 한다.",
-     "ko_points": [
-      "선박 음향 시뮬레이션",
-      "전체 주파수 범위",
-      "결정론·통계 방법 결합"
-     ]
     }
    ]
   },
@@ -1389,6 +1381,232 @@
    "id": "korea",
    "title": "국내 뉴스",
    "items": [
+    {
+     "id": "55e3f33e981913e9",
+     "title": "중국 반도체 '합종연횡' 속도전…올해 M&A 187건·28조원 규모로 팽창",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03NkF2cmt2QWc4RjhiSFpOaU9qOGtDZnhoUUw3MHZkWEFOZVd6bE04UGxUX2JWTERnWmF5ejIyN2w5UlJjWF9CQ2FwMm9BOGprZ091TUd4S1RwZ25sMFZmT3JzQXRfdw?oc=5",
+     "summary": "",
+     "published": "2026-12-24T02:03:39+00:00",
+     "source": "더구루",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "637f4f5d820e16d7",
+     "title": "2027 글로벌 반도체 공급망, 美 중심으로 재편…반도체 생산기지 확보 속도",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnZpc3liSFcwaWtaanFiMXJ6anFrenpvSU85NjJMRlhVZjdoSUJxRGlkTWFtZ01hTGFHd2NQVVpCSnVDMERwVTlCYm9LT0N4Nzdxd0hWSGVQQjRjWUFqN1FMTFY2N0pu?oc=5",
+     "summary": "",
+     "published": "2026-12-24T02:00:00+00:00",
+     "source": "테크월드",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "e2901dfb7938fd50",
+     "title": "[Gen Z 인사이트] 반도체 타고 도약한 파크시스템스, 한국판 ‘슈퍼 을’ 될까",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY2lldEJ5WGVIcW5saWFZZTg1ZDdXUDNBckNDczJ1eWpZYUdURkJzSm9xZnZRc0ZDcC0zRDdBLVp2TVdsRjFGaHhzSkdPbThHMHRSWFd3a2ZnVkF0V0d6QUJYNUFmVzJXOE5vWnNSbWZEcVp6SmV1NEpVWXFuRWtGTA?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:57:03+00:00",
+     "source": "비즈한국",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "1a04acecdb68d6a6",
+     "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…투자 성과·재무관리 주목",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DakZTRGxGS1ZRWkFjUUxseE40bmM3eUNDZl81d2RzQWJZTFdLcnAwdTNNZk9ORHQwQmhDQkN0VjVwb0NpbnRLZWZYTDIzVERaMFg0SHY2UV9XandnR0xiQUloRkF0YXpvb1c4?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:56:15+00:00",
+     "source": "충청시사신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "18a4e22216a80510",
+     "title": "SK하이닉스, AI·반도체에 13조4000억원 베팅…글로벌 성장동력 확보 나선다.",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yb1JHVjctY2tXYVdaYVhrZWwyTlItOXI5RlBQRHlMNG91ZVByd29ndXpwU0cwWWJmOWk0OElxNXkxNUUyUkc4N1BzNWJpNndQS0RvZ1o4NEJmWXpKN055NmhESGxWTzBjMTMw?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:54:27+00:00",
+     "source": "현대경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "72e3f7dd5e899791",
+     "title": "중국서 \"美반도체법은 AI 신냉전\" 비판…美동맹국 선택도 주목",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NeDVJRDRISjUtLUJJbTZWX1QxaWY5Mmk4UVJocldMOFBPbkpZQkZqbEZpa2tNLXNmaGQ2aTl3Tnh4M1l1SDEzSGx0N2FGQkVERWJLYWt5Z2NuVGvSAWBBVV95cUxOS3RXLTJjc0kyWUFuMTZyMlJSODhxT2dGM0REUGtDamFFQ3FUTW5DYzV0SGIyVGVULXBwakVnWWU0cHpMV0dzSFpKRzJyRTF0OHBJZjJ4cGxiNktHYm9hc2s?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:49:04+00:00",
+     "source": "연합뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "f5d5ee17ef900e97",
+     "title": "[Biz 포커스] 13.4조 곳간 채운 SK하이닉스, ‘AI·반도체 펀드’ 승부수",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tRUg5eHN5WWZFQU5CbmpfZmN1bmZES0ZBX2NtdU1oSTlObmpGYlJrcTlqeElQR0pTT1NScllPeE9fU3dnMW5Yek5mcFlOU0c4SGwzMnUzaVhEOVdJb3BzcVRrdTZxODlfT21XZA?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:46:43+00:00",
+     "source": "뉴시안",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "8d4e406fa62789d9",
+     "title": "서울대도 반도체 계약학과 추진⋯삼성전자·SK하이닉스 채용 연계",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xSHVhV09OdDd6ZGZoRW4tVUtWdXJrU2g1cGlCbGFyb0NmZ2tCc0gwYUZ2N21xdDBMVS1UbkFuVy1RdDNPRmdaTmhzOA?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:40:46+00:00",
+     "source": "아이뉴스24",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "b50b8e88c2c28cbe",
+     "title": "SK하이닉스, AI·반도체에 13조4000억원 베팅… 미래 성장판 넓힌다",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBISGo5S24xanBuUERwSEJvTVlsUlJzejBSY0ZCdmwxQTN6bmpjMlNsTHJTeGdfLUJiNzdrNjgwVGl0WGppcUxYSUY0ekRkd0xodEFEYUVpMzlpWUpHTHZxSG1CeVdQS0ZweHRVUUtfdng?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:37:02+00:00",
+     "source": "Korea IT Times",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "ec66629dfd4722a2",
+     "title": "현금 98.7조 쥔 SK하이닉스..인공지능·반도체 펀드에 13.4조 출자",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZZndIV1c2RUFrNHlubUtibE5USGJuc1d0aGJwc3RtZjN5d2gyVU14T0I3dHNvcEdqaEFCUC1QQ0NFYUlhcUpIZUplcS1PRDFqNWc?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:33:26+00:00",
+     "source": "한국정경신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "868ee208fc344683",
+     "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…반도체 호황에 투자 영역 확대",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hd2ZCM2tSRGZfVnZ4MmMweE5UQ0toblNGMF8tcGs3STFjOHM4TC1NamRYN1RsSHV3TnVwVHE1Y3BjcWcxbDgtT0Q3b3F1allSRkxkS3ZaMm0?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:31:47+00:00",
+     "source": "더트래커",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "dc401a42ea963b24",
+     "title": "SK하이닉스, AI·반도체펀드에 100억 달러 출자",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2NUdteE1TRmkxX1ZTVWlNU3lmYWh4b2FiVzNjaktvV05uOURpc1FPRlBCU2tVaF8yX3RxSUpET3lzVXNjekxKX0pTa3N3NHk1dkNTV2d5M3dYWEVRYXM2Sjc5c2JmRzF4amc?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:30:00+00:00",
+     "source": "금융소비자뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "9f1331330934ea6b",
+     "title": "중국, 미국 반도체 압박에 희토류 수출통제 확대 검토…첨단산업 공급망 재위기",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xYW1FQXVWbXFwaTd0SHo3dEJsaWM3ZEoxVVJ6VzYyZGFfSnk4aHFvbTlrMGVTakJ1aEw2ZVhVZWR1TnVCTGtwMFVRRDl1MUxqOWdET0MzYzllS3BDUUV1T2RySGRHc2dvTmhidGJB?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:24:38+00:00",
+     "source": "아시아투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
     {
      "id": "e93d96a3b2e18820",
      "title": "SK하이닉스 AI 펀드에 100억달러…투자처는 외부 선정",
@@ -1442,6 +1660,42 @@
      "new": true
     },
     {
+     "id": "152881e57fec0e08",
+     "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…중장기 투자 확대",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcmQtNGpRTktHSHZHTzRMRU9SYVRNMm90Qjd1U0pHTS1XYjJSQjJEUWtWZjdDVTJQWkc3QU5rWXhOZWtFTlZuUUFpZ1FhandyNmFsUVllT1YyQjVWTUg0cA?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:14:04+00:00",
+     "source": "아시아경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "c4a72fff125c0963",
+     "title": "현금 쌓인 SK하이닉스, AI·반도체 펀드에 13조원 푼다",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yVXIzMVI1RTMzZHU2LXg5RnRnVmlnZkdybzlId1hlZjlTRGhLYk0wZmlnQ3c4R3h0WEo4eGVkYnZScG55U1BXMXZ6WEF4QWU5bENld0EzS0trUUJQMWJ4bm0weDVuMFM1OUE?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:13:03+00:00",
+     "source": "뉴스웨이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
      "id": "4b0937a5c15310ce",
      "title": "엔비디아 하루 만에 4.36% 급반등…삼성전자·SK하이닉스 오늘 다시 날아오를까",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsdnI5VmJLajJzT2pYRHc4bzFyU3hzSFBidjV4dmhMNjBYZWFoNldSSW1Zck8tR1BiRng4RDl2WjlHWjZnSEwwREdYWkFHMlVVcFZYR3hxT0RoNm9GTDRQMHRWZG1ISFdYSDJvMVVR?oc=5",
@@ -1482,6 +1736,24 @@
      "summary": "",
      "published": "2026-12-24T01:05:54+00:00",
      "source": "조세일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": true
+    },
+    {
+     "id": "62661011061428de",
+     "title": "반도체 넘어 AI 성장 기회 모색…SK하이닉스, 13.4조원 펀드 출자",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnUTQzalNNT19JNm5Bd0FWcExZUEtWTHhNeWN3NHV1enEyLTFlTEFxQmNBNm9XNmhzTTV1cklKQTgtTnVuRzlrVjV1cGNhTHVLbGdWb1hxVVJVcFg0QmlHRUs4NjByS3RUR1FQT2RNYmQ?oc=5",
+     "summary": "",
+     "published": "2026-12-24T01:03:00+00:00",
+     "source": "리더스팩트",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -1582,37 +1854,17 @@
      "new": true
     },
     {
-     "id": "2c9054d5b46606cd",
-     "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…산업 생태계 육성",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02YW9TeEoxaUY1cmRNanliQlVWdWtZOWEzWk1QXzRpSUNPbzE1c2p1UjFENGZMZXV6VXRDZFVaOEFyWXhIZVJSWDJoSXpRdGJjbndSM3EzTlZWbkpYVm53bU9LSDBRR0g2UVdpMA?oc=5",
+     "id": "aea235c56d02e932",
+     "title": "中, 희토류 수출통제 확대 검토…외국산 반도체 장비까지 거론",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16UkJ3NXRWcTV3N0Rib0pUNWRUbmVMcTFsb1ZjU08xN1Z4RENtNFd1UkI5T3ZuWk1SU1RLbXNDZHQ0bUdsbkhfc0RQUkp5ekxicVpEWVI3eDMxUkR6ZmZWb0VPM3Y5cnQ2ai1RcQ?oc=5",
      "summary": "",
-     "published": "2026-12-24T00:45:55+00:00",
-     "source": "ER 이코노믹리뷰",
+     "published": "2026-12-24T00:38:52+00:00",
+     "source": "머니앤로",
      "kind": "news",
      "extra": {
       "via": "Google News"
      },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "0084efd56d6b63cc",
-     "title": "SK하이닉스 \"내년 AI·반도체 펀드에 13조 출자\"",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VWtsdkRxRW5YODZtUzJvV1UwZ1g4WlVCWEZvenl1RFF2RlpxZDB0ZzhVc3BfQTVQV1F0OTBZaVZZREpYT3RpVFBDMXhWOGMtcjBFcF9TbzdMc1p2ZHhkTlR5RVJhVGwwamN4cFlEMA?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:45:55+00:00",
-     "source": "엠투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
+     "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
      "new": true
@@ -1642,268 +1894,6 @@
      "summary": "",
      "published": "2026-12-24T00:30:00+00:00",
      "source": "이코노미트리뷴",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "bac9e875357d2dd1",
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNWZqY2xTd2NYeW9HRERtekVST3V4dldkemo0eFQ0S184TXhET0xDb0N3Ym45LWl1Zlh5SDVIOU5wZmozbThHZUEwYkRUSm5ZaTlGaVlGeTRwY2o0RlVQdQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:28:54+00:00",
-     "source": "뉴스토마토",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "dfff8cebd6a23e18",
-     "title": "구미에 5000억 반도체 파운드리 짓는다",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wRkVSckpIcVZfU3hQY2NuVDRKQjBrRVZ6cDBKZVFIdU9fblFTejdobVlDeFBPcW9sMXc0NmhLOGRDbE9aeDJwZmNBNzN3MTNRejNXU0ZzdHA4cVBvR0YtcHlpOTEydw?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:26:32+00:00",
-     "source": "디일렉",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "6316402d8051b2ba",
-     "title": "SK하이닉스, AI·반도체 펀드에 13.4兆 출자···중장기 투자",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhQlBtS3lscGJwNFRQWFJhNE9jTllfUndWQlBFUGpVRlQxNXZpWk90ZnAxUTV2QzN4emFEUDNiZEQtenJuYnhFaVZ6dGg2ZUw5WEROVWdFejJ6Rzc3XzZ3UlRUMVFwQm9fUVE?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:26:11+00:00",
-     "source": "서울파이낸스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "cc2fa63bca17e4de",
-     "title": "미중 갈등 숨 고르자 반도체株 반등…장비·소재주로 러브콜 확산",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMeS1Kd2NBeUlqWXduZVhRRUNCRTlEZDk5M3RYU0tXV3poRDhHcXI3NThLa3E5UENvdXZybjlQc3RvS2kwdWVuT2dCU0ZpZ0VrNmlscXkwNVYydDNCYjNCZjZNeHZsMnJSVnVSS0JIbFV3aUnSAXdBVV95cUxQWHdjRER4QTFyVktGTG1Ka1ZOOFRUOEtoVEdIVW9fLWZWSmZUT1hKdUdXd1lsemFGcnVsenFMbEZfSmYwalFSZHk0V3h4TjRVNndtMllZR0JZeWxURTkzWm4tNktmYjB5TXcwa0dtUEluaFZ6M0lJVQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:25:29+00:00",
-     "source": "핀포인트뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "f3f2ee7570e680e6",
-     "title": "SK하이닉스, AI·반도체 펀드에 13.4조원 출자",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DT1BxbkZHbTZGQlNmYzlRUm03c3VqejlxTzl4MFFnSmNyUFlGYVN4ZDkwSXlyU0tMRHpxVEVHTmZZWHV3T1F6QWtIWTZjRHY4aG9vVENpaXFvanEyUDBRd2VOZDBNb1ZQU25ycQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:21:57+00:00",
-     "source": "스마트비즈",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "e50b3f041a787228",
-     "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자 결정",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjAwR3FuV0VOSEtPUDVKaEZWdTkwODZWR2tZOTU2UmgyN2xhYjVxUV9SMTROMXhGOFJTTl8zRFg1RFR1bi1QSk9fUTNsRjRTakFodG9NUUFIN181VkJYZ1Jhdmk5MnJQYl9WM2QybE9zbTFfSExPWTJOUXZma1E4VzlQQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:21:00+00:00",
-     "source": "인베스트조선",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "d6424ea1fc055d97",
-     "title": "SK하이닉스, 13.4조 규모 'AI·반도체 펀드' 조성…로봇 등 산업 전반 중장기 투자",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XcGdIVVRXaUFiT2ZRbjVxejhma2pwcDlrZUpQUlpnV3M1M3l3M0hxYktFU2dHbzFPbDQzQ3gwZ1VTN2NybkpvOE9PQnZNRk9RMUF4bGNfcE9pS2RCSW5MSHRGcGg5N0Fuanh5TQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:19:38+00:00",
-     "source": "생생비즈플러스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "c7194a8931ff2d04",
-     "title": "[특징주] 삼성전자·SK하이닉스, 미중 무역휴전 연장에 동반 강세",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pSWE0RmVkZGtrZE1BRDloZTI2czZVaG9wblZGSzZ3S2NSRHZhUmFqVnQzeExaTXp3bmwzcERmeVRHaU5TVmVOQTlKdHBEekp2TGs0WUNBdVBZQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:16:00+00:00",
-     "source": "브릿지경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "d188337ecfac5e3c",
-     "title": "SK하이닉스,AI·반도체 현금 100억 달러 출자 결정",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MR04tQjBtTEVXdXNkLTRwdVl5V0wzQWNhRzJpV2NHX1N6dk8tZU8tcG1jU080ZmRGcmZuRXNNMDdnMGZMd2ZJZHdHOG9mSjF2V2JGRGVOTUxmRkJzU2pOYVhOYWt5ajFwTjh0UlFR0gFzQVVfeXFMTjAteWhZNWlZVmZKeXdndDFHWmliZEFhTTJTMFpFLUFCemIxRzdSTF9Ycjk3NUlPaVBqWnRQbVZmbUxubHBiZFFVcmRvMmRFekt3cko2eDNuOWFsTEdBcjQySUhBbHIxZFdobzVBU0lwaHpwSQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:11:00+00:00",
-     "source": "한국일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "e4d48daea6c95935",
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자…중장기 투자 '잰걸음'",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fRmNOaFFvTTdhZGwtZk5LSTJUeUhfZzAtdmdva2FpN0dseGRHd0RTeFFnalVEQTZuckhXYnB1eE40Z0pWYUQ4Yk8yZkVnOXVjRW1DX0pZdkt6QXNIeGh1QS1NZGVUNUFiaHRTemhMRdIBc0FVX3lxTE5mS1c0WkRxS0tYRTgtUUhram5YMmtLRjE1MzAtOUUxMTJEY0NTQkxGNzBHNTJYRlZremozcDhaVkpxSGxnbzY4NjQzVzAyX0VGclNTeDIyUE93SkVJU2EyY0F3bzZvWDB1RGpGNVhSalpMb0E?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:10:35+00:00",
-     "source": "뉴스웍스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "dd2226f9c0ec0d68",
-     "title": "구미시, 최대 5000억원 규모 비메모리반도체 파운드리 구축 추진",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMa1NmM3F0RF81TGg5WnpNbURKaFhpVFN1THUwNWp5NzlPMDlHcmg0MG1zQUdrRDg1TWI5c3VXeTdZLW9lQ1F3ckZXYk4tZkY3d0NPMy1RMnlUdm12T0RBR3JHU3k?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:04:29+00:00",
-     "source": "매일일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "81034aebc1709092",
-     "title": "SK하이닉스, AI·반도체 펀드에 13조4천억원 투자",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qa1BsSUdMRmFCNm5yMXdncllPMDVEUk00N1c4SFpEWkV4b05Td1dNX1N6d0txaUU2enVIdkJBRUdMY25kWjJ6VzVTU2MxS0wyOVJSczJlZEhiRmRMa0k1UGpja3BNd0xNc3NJ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:02:26+00:00",
-     "source": "BBS불교방송",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "e157efec43790fb7",
-     "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4TWsyLUszUTFaN3ozY2lTOG9URDVWVVNlaDRkdGFGNGJkMXpTQXFzcHNUczZCRC1EUW5RaU0tVzNTVDFRZFZhZkV4Y3BoZ0htVk9WMHhIdDRMc3N6?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:02:00+00:00",
-     "source": "뉴스핌",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "152881e57fec0e08",
-     "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…중장기 투자 확대",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcmQtNGpRTktHSHZHTzRMRU9SYVRNMm90Qjd1U0pHTS1XYjJSQjJEUWtWZjdDVTJQWkc3QU5rWXhOZWtFTlZuUUFpZ1FhandyNmFsUVllT1YyQjVWTUg0cA?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:01:54+00:00",
-     "source": "아시아경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": true
-    },
-    {
-     "id": "046f96c6caa4603e",
-     "title": "SK하이닉스, AI로 번 돈 AI·반도체에 재투자…내년 최대 13.4조 출자(종합)",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1BwZ3FmX3JsSi1va1EzZmR1VXJ4SU1lSmVMUm9zb1FJTFMyOVpmT2hSeXliendLWG1fOFJPajNXZjVkUDJqQlMzTVZoVG1jZzFrR1l5LWRmQ21odFc0QWlHT1o3UXY4dHhUZmt3bXdQbk1KUFpETG9YYURxdkVPXw?oc=5",
-     "summary": "",
-     "published": "2026-12-24T00:01:26+00:00",
-     "source": "이데일리",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2518,8 +2508,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 164729,
-      "heat": 2210
+      "views": 164930,
+      "heat": 2195
      },
      "image": "https://i1.ytimg.com/vi/DOG2lmRNMdA/hqdefault.jpg",
      "tags": [],
@@ -2542,8 +2532,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 188188,
-      "heat": 1284
+      "views": 188262,
+      "heat": 1279
      },
      "image": "https://i1.ytimg.com/vi/pxkCeRGgvqM/hqdefault.jpg",
      "tags": [
@@ -2567,8 +2557,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 182584,
-      "heat": 1096
+      "views": 182626,
+      "heat": 1092
      },
      "image": "https://i3.ytimg.com/vi/ryznuN7qLc4/hqdefault.jpg",
      "tags": [
@@ -2597,8 +2587,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 64324,
-      "heat": 921
+      "views": 64450,
+      "heat": 915
      },
      "image": "https://i2.ytimg.com/vi/M_DOYRbP6SQ/hqdefault.jpg",
      "tags": [
@@ -2628,16 +2618,16 @@
    "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
    "type": "gnews",
    "state": "ok",
-   "note": "37건",
-   "kept": 12
+   "note": "36건",
+   "kept": 10
   },
   {
    "section": "계측·검사 뉴스",
    "source": "gnews: KLA OR \"Onto Innovation\" OR \"Nova Ltd\" O",
    "type": "gnews",
    "state": "ok",
-   "note": "45건",
-   "kept": 15
+   "note": "43건",
+   "kept": 14
   },
   {
    "section": "계측·검사 뉴스",
@@ -2645,7 +2635,7 @@
    "type": "gnews",
    "state": "ok",
    "note": "54건",
-   "kept": 45
+   "kept": 44
   },
   {
    "section": "산업 뉴스",
@@ -2685,7 +2675,7 @@
    "type": "rss",
    "state": "ok",
    "note": "35건",
-   "kept": 15
+   "kept": 17
   },
   {
    "section": "국내 뉴스",
@@ -2701,7 +2691,7 @@
    "type": "gnews",
    "state": "ok",
    "note": "100건",
-   "kept": 97
+   "kept": 98
   },
   {
    "section": "논문",
@@ -2716,7 +2706,7 @@
    "source": "crossref: semiconductor wafer metrology inspection",
    "type": "crossref",
    "state": "ok",
-   "note": "60건",
+   "note": "58건",
    "kept": 0
   },
   {
@@ -2753,7 +2743,7 @@
   }
  ],
  "counts": {
-  "total": 120,
-  "new": 52
+  "total": 121,
+  "new": 55
  }
 }
