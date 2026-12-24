@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:07+09:00",
+ "generated_at": "2026-12-24T11:56+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,15 +7,27 @@
    "date": "2026-12-24",
    "url": "ai/",
    "counts": {
-    "total": 137,
-    "new": 34
+    "total": 146,
+    "new": 64
    },
    "digest": null,
    "highlights": [
     {
-     "title": "ramonw18/llama-stack",
-     "link": "https://github.com/ramonw18/llama-stack",
-     "source": "GitHub",
+     "title": "Capabilities of Gemini 4 in Medicine",
+     "link": "https://arxiv.org/abs/2612.38225",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화",
+      "멀티모달"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+     "link": "https://arxiv.org/abs/2612.38128",
+     "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
@@ -24,13 +36,24 @@
      "ko_summary": null
     },
     {
-     "title": "RAG를 처음 접한 대학생이 오픈소스 해커톤에서 대상을 받기까지 | AutoRAG Open-source Conference 2026 | 이태규 발표📁",
-     "link": "https://www.youtube.com/watch?v=PYVtWR4FBms",
-     "source": "테디노트 TeddyNote",
+     "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+     "link": "https://arxiv.org/abs/2612.38115",
+     "source": "arXiv",
      "tags": [
       "에이전트",
-      "문서·업무자동화",
-      "오픈모델"
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "ramonw18/llama-stack",
+     "link": "https://github.com/ramonw18/llama-stack",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
      ],
      "ko_summary": null
     },
@@ -46,52 +69,34 @@
      "ko_summary": null
     },
     {
-     "title": "한화생명 임직원 62.8%, AI 에이전트 3415개 제작",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52LXE0NVJzZW1ZYVhxMk9JNDItYTlCX3RjSVdvTFQ2YTY1WmRkM0ZUS3R1VjQtUG9XTjh1LWtpTEpqbUZHVERlUUNVdTQtQ2VfY1dZ?oc=5",
-     "source": "경제타임스",
+     "title": "Anthropic AI Agents Create Bureaucracy Across Internal Teams",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YWXpzR1NaS29CZjl2SlRlQlZUV2RrZ1FpMl9QWjVwTFBDMl9wX1ZFM3ZkWUtmeTRTd0M2aDlISjVkWVJKOTU5dmx6eXJoMTRXVVh6QmZxVkhvd3dhTnJaem9oYXNFbUNZRUE?oc=5",
+     "source": "Demokratis.co.id",
      "tags": [
       "에이전트"
      ],
      "ko_summary": null
     },
     {
-     "title": "기업용 AI 에이전트 시장 커진다…챗봇 관련주 '왕성한 식욕'",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOcnNBclZ3OVN6SDhaNEZDd21kZV9lMktnWnFhRFlua2lHY2FrVm1aZ3VlUWw3ajV5Q3h2bk5mVVFpc1VoRzM2R3JPQ3FQb0FIMXdfekkteFN3OWVLMmlNWXBPeGdqNDEydTktRTRzdFRSUWvSAXdBVV95cUxONTV4bWQxUGJkY3BsY3lZUWtFSC10aHMyZ2dKS2xFemJhVHY1dzBQUm5zVXFyRTQ2UDA1M3QxZTQtUzlQaGJQOEZleDQxY1pGLTNjSzlQM0lRaTRTZ3dzaExFQVpIdWR6QzF4OUN1RHlESDZpSFJyTQ?oc=5",
-     "source": "핀포인트뉴스",
+     "title": "한화생명, 임직원이 만든 AI 에이전트 3415개…보험 업무 효율 높인다",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sMm5sQ0hyOE5pUG9BZXRtMUtuS2NIY1NWdlRWQTJaYUdfeFZ5R2NPMDRXSThhZDZsWl8zWlBQdy1TaTUwLXp6MU5vM1ptVFhYN25IbXFfclVaTnhkdVVHLVBDNE1zaEdkenRF?oc=5",
+     "source": "서울타임즈뉴스",
      "tags": [
       "에이전트"
      ],
      "ko_summary": null
     },
     {
-     "title": "디지털엑스, AI 자동매매 참전…코인거래소 '에이전트 경쟁' 본격화",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1hjMEoya25HcmRUZXRHVy1hYnBzMkxfOUVqZEwxT2tEUWtHUkJpS0JpQ2JlcG5FMmY2VUxIWU05cWhoTUdKcjJDWVljNFJKdUxsWFdBY2NsU1RVN2hzZWJEWnAyeGp3MzlHU2JQMFBXVGFVQ3hzZ3lUWEsyYzBpbQ?oc=5",
-     "source": "이데일리",
+     "title": "'제2의 엔키화이트햇' 될까…제논, AI 에이전트 해킹 막는 '젠가드' 주목 속 상장 첫날 144%↑",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96LTRCTlRyV0w1aHRLVnExTDBpTW9IZEpJaEp4RGgzc0RYMlJhclRUNEF1R1JjQzYtTG16RE5PdXRPYnFIQlRleXJWMVpFN3I3M0o5RmNCSmtjcmFZelJ3X2ZzbnJCaVBIY3ZZSEIxT1JvSTA?oc=5",
+     "source": "데이터투자",
      "tags": [
       "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Datasette Edit (Datasette Advent Day 23)",
-     "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-     "source": "Simon Willison",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Anthropic Launches Claude Opus 5.6 with Enhanced Restrictions",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTdhWlRMWWI0dkdEd2xHSkEtT1hhVWRjenpXd2d2LVpnbzUxdjBLQ2FGQmdGNkhEb3B4eGFiMmtkdFhZZDM1RnE3VW12MHR4aTlQQ0xfcGpyb0VkNnp5eHVCSlljYzk3TE9MR1d5Rjhob0hFX243M1JCMVJqdXQ1WGpvbzZTbXI5M3VHc3Z3ZWZrelhLZUZZU0ZQMEx0ZEU?oc=5",
-     "source": "Brief IA",
-     "tags": [
-      "LLM"
      ],
      "ko_summary": null
     }
    ],
-   "errors": 2
+   "errors": 1
   },
   {
    "id": "semi",
@@ -99,7 +104,7 @@
    "date": "2026-12-24",
    "url": "semi/",
    "counts": {
-    "total": 121,
+    "total": 119,
     "new": 55
    },
    "digest": null,
