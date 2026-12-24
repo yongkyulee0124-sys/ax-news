@@ -213,10 +213,19 @@ def github(name: str, prev: dict | None) -> tuple[dict | None, list[str]]:
 
 
 # ---------------------------------------------------------------- 묶기
+_SUM_LEFT = [None]  # 한 번 실행에 모델 요약 몇 건까지 (요약 한 건이 Codex 한 번이라 느림)
+
+
 def _summarize(title: str, texts: list[str], reader: str) -> dict | None:
     from . import summarize
     if not summarize.enabled() or len(texts) < 3:
         return None
+    if _SUM_LEFT[0] is None:
+        _SUM_LEFT[0] = int(os.environ.get("REACTION_SUMMARY_MAX", "10"))
+    if _SUM_LEFT[0] <= 0:
+        return None
+    _SUM_LEFT[0] -= 1
+    print(f"  [반응 요약] {title[:60]} (근거 {len(texts)}개)")
     try:
         out = summarize._chat(PROMPT.format(reader=reader, title=title[:200], posts="\n".join(t[:600] for t in texts[:24])), max_tokens=1500)
         m = re.search(r"\{.*\}", out, re.S)

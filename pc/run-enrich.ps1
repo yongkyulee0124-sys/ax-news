@@ -16,6 +16,7 @@ try {
     $env:SUMMARY_BACKEND = "codex"   # 정리·카드 편집·하이라이트 대본은 Codex. 실패하면 agy(Gemini)로 한 번 더
     # 하이라이트 대표 그림은 agy(Gemini, Nano Banana)로 만듦. 끄려면 $env:FEATURE_IMAGES = "0", agy 를 아예 안 쓰려면 $env:AGY_OFF = "1"
     $env:PYTHONUTF8 = "1"
+    $env:PYTHONUNBUFFERED = "1"
     if (-not (Get-Command git -ErrorAction SilentlyContinue)) { throw "git 명령을 찾을 수 없어요. 'winget install --id Git.Git -e' 후 PowerShell 을 새로 열어 주세요." }
     $py = Get-Command python -ErrorAction SilentlyContinue
     if (-not $py -or $py.Source -like "*WindowsApps*") { throw "python 명령을 찾을 수 없어요. 'winget install --id Python.Python.3.12 -e' 후 PowerShell 을 새로 열어 주세요." }
@@ -23,7 +24,8 @@ try {
     for ($try = 1; $try -le 3; $try++) {
         git fetch -q origin main
         git reset -q --hard origin/main
-        python -m collector.enrich --days 14
+        # PowerShell 5.1 기록(transcript)에는 프로그램 출력이 그대로 안 남아서, 한 줄씩 넘겨 로그에 남김
+        python -u -m collector.enrich --days 14 2>&1 | ForEach-Object { "$(Get-Date -Format 'HH:mm:ss') $_" }
         if ($LASTEXITCODE -ne 0) { throw "collector.enrich 실패 (위 로그 참고)" }
         git add docs
         git diff --cached --quiet
