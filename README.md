@@ -102,3 +102,9 @@ python -m tests.offline_run /tmp/out # 네트워크 없이 화면만 확인
 - 링크: `https://yongkyulee0124-sys.github.io/ax-news/weekly/ai/`
 - iframe: `<iframe src="https://yongkyulee0124-sys.github.io/ax-news/semi/?embed=1" style="width:100%;height:800px;border:0"></iframe>`
 - 위젯: `summary.json` 을 읽어 앱별 새 항목 수와 핵심 항목 표시
+
+## 모델 벤치마크 (collector/aa.py, Artificial Analysis)
+- 무료 Data API(`/api/v2/language/models/free`, 헤더 `x-api-key`)에서 모델별 지능 지수·가격·출시일을 12시간마다 받아 `docs/weekly/aa_models.json`에 저장.
+- 키: GitHub 저장소 Secrets `AA_API_KEY` (무료, 하루 100번). 키가 없으면 저장된 표만 씀.
+- 쓰는 곳: 새 모델 소식 고를 때 가산점(상위 5위 +6, 15위 +3), 카드·1분 하이라이트 정리 때 모델에 '벤치마크' 근거 줄, 주간 AI 페이지 '모델 순위' 칸과 소식 옆 점수.
+- 무료 API 조건에 따라 점수가 보이는 곳마다 Artificial Analysis 출처 링크를 붙임.

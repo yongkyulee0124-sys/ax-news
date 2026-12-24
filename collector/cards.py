@@ -79,11 +79,11 @@ def _related(a: str, b: str) -> bool:
 def pick_cards(week: dict, limit: int = CARDS) -> list[dict]:
     """주간 데이터(merge_week 결과) → 카드 목록. 카드 = {item, section, related:[item...], score}."""
     hl = set(week.get("highlights", []))
-    from . import axpick
+    from . import aa, axpick
     is_ai = (week.get("app") or {}).get("id") == "ai"  # AI·AX: 새 모델·대기업 AX 사례·반도체 AX 사례를 먼저 (axpick.py)
 
     def item_score(it):
-        return (it.get("focus") or 0) * 3 + (5 if it["id"] in hl else 0) + (axpick.boost(it) if is_ai else 0)
+        return (it.get("focus") or 0) * 3 + (5 if it["id"] in hl else 0) + (axpick.boost(it) + (aa.bonus(it["title"]) if axpick.category(it) == "model" else 0) if is_ai else 0)
 
     entries = [(s, it) for s in week["sections"] for it in s["items"]]
     entries.sort(key=lambda en: (item_score(en[1]), en[1].get("published") or ""), reverse=True)
@@ -161,6 +161,7 @@ EDIT_PROMPT = """너는 월요일 아침에 넘겨 보는 주간 카드뉴스의
 - headline: 카드 맨 위 큰 제목. 24자 안쪽, 핵심을 한눈에.
 - body: 3~4문장(230자 안쪽). 무엇이 새로 나왔는지, 핵심 숫자·방법·이전과 달라진 점을 구체적으로. "~했다고 밝혔다" 같은 빈말 대신 내용.
   자료가 제목뿐이면 제목이 말하는 사실만 한두 문장으로 쓰고 추측하지 마.
+  카드에 '벤치마크' 줄이 있으면 body 에 지능 지수와 순위를 한 번 넣고 "Artificial Analysis 기준"이라고 밝혀. 그 줄에 없는 점수는 쓰지 마.
 - points: 핵심 3개 이내, 각 18자 안쪽 (숫자·회사·기술 이름 위주).
 - why: 이게 왜 볼 만한지 한 문장(50자 안쪽).
 {for_us}
@@ -214,7 +215,7 @@ def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
     """모델(PC의 Codex·키)이 있으면 카드마다 headline·body·points·why·for_us·visual 을 붙이고 주간 flow 를 돌려줌.
     결과는 카드 구성별로 저장해 다시 부르지 않고, 모델이 없는 GitHub 수집 때도 저장된 결과를 씀."""
     import json as _json
-    from . import images, mi, summarize
+    from . import aa, images, mi, summarize
     if not cards:
         return {}
     semi = "반도체" in (app_title or "")
@@ -247,7 +248,8 @@ def enhance(cards: list[dict], app_title: str, cache_file) -> dict:
             excerpt = texts.get(it["id"]) or (c.get("summary") or "")[:1200]
             hint = (" / 계측·검사 관련" if mi.is_mi(it) else " / 신공정(측정 난제 가능)" if mi.new_process(it) else "") if semi else ""
             lines.append(f"[{n}] 섹션: {c['section']['title']} / 종류: {it.get('kind')} / 출처: {it.get('source')} / 보도 {len(c['sources'])}곳{hint}\n"
-                         f"제목: {it['title']}\n정리: {c.get('ko') or '(없음)'}\n본문 발췌: {excerpt or '(없음)'}")
+                         f"제목: {it['title']}\n정리: {c.get('ko') or '(없음)'}\n본문 발췌: {excerpt or '(없음)'}"
+                         + (f"\n벤치마크: {aa.fact(it['title'])}" if not semi and aa.fact(it['title']) else ""))
         try:
             out = summarize._chat(EDIT_PROMPT.format(
                 reader=READER_SEMI if semi else READER, for_us=FOR_US_SEMI if semi else FOR_US_AI,

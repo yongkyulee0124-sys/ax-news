@@ -51,7 +51,8 @@ def _nums(text: str) -> int:
 
 
 AX_PRIORITY = ("\n고르는 우선순위 (이 팀이 정한 기준): 1) 주요 AI 회사의 새 모델 발표 2) 빅테크·대기업이 AX(업무 AI 전환)로 성과를 낸 사례 "
-               "3) 반도체(팹·공정·계측·검사·설계)에 AX를 적용한 사례. 후보 줄의 [범주] 표시를 참고하고, 이 셋에 드는 이야기가 있으면 그중에서 골라.\n")
+               "3) 반도체(팹·공정·계측·검사·설계)에 AX를 적용한 사례. 후보 줄의 [범주] 표시를 참고하고, 이 셋에 드는 이야기가 있으면 그중에서 골라. "
+               "새 모델이면 후보의 '벤치마크' 줄(Artificial Analysis 지능 지수·순위·가격)을 핵심 숫자나 비교 장면 근거로 쓰고, 그 줄에 없는 점수는 쓰지 마.\n")
 
 
 def candidates(cards: list[dict], k: int = 5) -> list[dict]:
@@ -87,6 +88,7 @@ def _fallback(c: dict, insight_label: str) -> dict:
 def script(cards: list[dict], app_title: str, cache_file, reader: str, insight_label: str, use_model: bool = True) -> tuple[dict, dict] | None:
     """(고른 카드, 대본). 대본 = {kicker, scenes:[...]}"""
     from . import summarize
+    from . import aa
     from .cards import _cache_get, _cache_put
     cands = candidates(cards)
     if not cands:
@@ -101,7 +103,8 @@ def script(cards: list[dict], app_title: str, cache_file, reader: str, insight_l
             lines.append(f"[{n}] {c.get('headline') or it['title']} (출처 {it.get('source')}, 보도 {len(c['sources'])}곳){cat}\n"
                          f"원제목: {it['title']}\n본문: {c.get('body') or c.get('ko') or (c.get('summary') or '')[:600]}\n"
                          f"핵심: {', '.join(c.get('points') or [])}\n도식: {json.dumps(c.get('visual'), ensure_ascii=False)}\n"
-                         f"우리에게: {c.get('for_us') or ''}")
+                         f"우리에게: {c.get('for_us') or ''}"
+                         + (f"\n벤치마크: {aa.fact(it['title'])}" if c.get("ax_cat") == "model" and aa.fact(it["title"]) else ""))
         try:
             out = summarize._chat(PROMPT.format(reader=reader, app=app_title, insight_label=insight_label, cards="\n\n".join(lines),
                                                 priority="" if "반도체" in (app_title or "") else AX_PRIORITY),

@@ -38,6 +38,8 @@ jobs:
       - name: Weekly pages
         env:
           CARD_IMAGES: ${{ vars.CARD_IMAGES || '1' }}
+          # 선택: Artificial Analysis 무료 API 키 (모델 벤치마크 점수). collector/aa.py 참고
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
         # 주간 묶음이 실패해도 데일리 결과는 커밋되게 함
         continue-on-error: true
         run: python -m collector.weekly

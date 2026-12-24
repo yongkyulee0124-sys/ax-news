@@ -78,7 +78,13 @@ def card_row(c: dict) -> dict:
             "source": it.get("source"), "n_sources": len(c.get("sources") or []), "date": (it.get("published") or "")[:10],
             "tags": (c.get("tags") or [])[:3], "link": it.get("orig") or it.get("link"), "kind": it.get("kind"),
             "cat": AX_LABEL.get(c.get("ax_cat")) if c.get("ax_cat") else None,
-            "query": _query(it["title"])}
+            "query": _query(it["title"]), "aa": _aa(it["title"]) if c.get("ax_cat") == "model" else None}
+
+
+def _aa(title: str) -> dict | None:
+    from . import aa
+    r = aa.lookup(title)
+    return {k: r[k] for k in ("name", "ii", "rank", "n")} if r else None
 
 
 def _query(title: str) -> str | None:
@@ -251,6 +257,7 @@ h3.sec span{font-size:13px;color:var(--mute);font-weight:600;margin-left:8px}
 .rc:hover{border-color:var(--acc)}
 .react .r1{font-weight:700}
 .react .rl b{margin-right:6px;font-weight:800}.react .rl.u b{color:var(--acc)}.react .rl.p b{color:#86efac}.react .rl.n b{color:#fca5a5}
+.aa{font-size:12.5px;margin-top:4px;color:var(--mute)}.aa a{color:var(--acc);font-weight:800}.aa b{color:inherit}.nw{font-size:11px;font-weight:800;color:#05101f;background:#86efac;border-radius:999px;padding:0 6px;margin-left:4px}
 .react .yv{display:grid;gap:2px;padding-top:4px;border-top:1px solid rgba(255,255,255,.08)}.react .yv>a{font-weight:800;color:#fca5a5}.react .yv .s{color:var(--mute);font-size:11.5px}
 .cat{display:inline-block;font-size:11.5px;font-weight:800;color:#05101f;background:var(--acc);border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:2px}
 .ax td,.mi td{vertical-align:top}
@@ -365,7 +372,28 @@ def _row_html(r: dict, n: int) -> str:
     line = f'<p>{e(r["line"])}</p>' if r.get("line") and r["line"] != r["title"] else ""
     return (f'<div class="it up" style="--i:{n}"><em>{n}</em>'
             f'<h4>{("<span class=cat>" + e(r["cat"]) + "</span>") if r.get("cat") else ""}<a href="{safe_url(r.get("link"))}" target="_blank" rel="noopener" title="{e(r.get("orig_title"))}">{e(_clip(r["title"], 80))}</a></h4>'
-            f'{line}{us}<div class="m">{e(meta)}</div>{_react_html(r.get("react"))}</div>')
+            f'{line}{us}{_aa_html(r.get("aa"))}<div class="m">{e(meta)}</div>{_react_html(r.get("react"))}</div>')
+
+
+def _aa_html(a: dict | None) -> str:
+    if not a:
+        return ""
+    from .aa import SITE
+    return (f'<div class="aa"><a href="{SITE}" target="_blank" rel="noopener">Artificial Analysis</a> '
+            f'{e(a["name"])} · 지능 지수 <b>{e(a["ii"])}</b> · {e(a["n"])}개 중 <b>{e(a["rank"])}위</b></div>')
+
+
+def _aa_board() -> str:
+    from . import aa
+    rows = aa.top(8)
+    if not rows:
+        return ""
+    trs = "".join(f'<tr><td class="c">{r["rank"]}</td><td>{e(r["name"])}{" <span class=nw>새</span>" if r.get("new") else ""}'
+                  f'<span class="s">{e(r["creator"])}{(" · " + e(r["release"])) if r.get("release") else ""}</span></td>'
+                  f'<td class="c"><b>{e(r["ii"])}</b></td></tr>' for r in rows)
+    return (f'<h3 class="sec">모델 순위<span>Artificial Analysis 지능 지수 · {e(aa.as_of())} 기준 · 새 = 최근 30일 출시</span></h3>'
+            f'<div class="panel ax reveal"><table><tbody>{trs}</tbody></table>'
+            f'<p class="cn">출처: <a href="{aa.SITE}" target="_blank" rel="noopener">Artificial Analysis</a></p></div>')
 
 
 def page_app(d: dict, weeks: list[tuple[str, str]], other: str | None) -> str:
@@ -388,7 +416,7 @@ def page_app(d: dict, weeks: list[tuple[str, str]], other: str | None) -> str:
                        f'<span class="s">{e(r.get("source") or "")}{(" · ★" + e(r["stars"])) if r.get("stars") else ""}</span>'
                        f'<span class="u">{e(r["what"])}</span>{("<span class=u><b>우리 팀</b>" + e(r["use"]) + "</span>") if r.get("use") else ""}{_react_html(r.get("react"))}</td></tr>'
                        for r in d["ax"])
-        extra = f'<h3 class="sec">써 볼 만한 AX 깃허브<span>{len(d["ax"])}개 · 업무 자동화·에이전트·MCP</span></h3><div class="panel ax reveal"><table><tbody>{rows}</tbody></table></div>'
+        extra = _aa_board() + f'<h3 class="sec">써 볼 만한 AX 깃허브<span>{len(d["ax"])}개 · 업무 자동화·에이전트·MCP</span></h3><div class="panel ax reveal"><table><tbody>{rows}</tbody></table></div>'
     if app_id == "semi" and d.get("mi"):
         rows = "".join(f'<tr><td class="c">{"논문" if r.get("kind") in ("paper", "patent") else "뉴스"}</td>'
                        f'<td><a href="{safe_url(r["link"])}" target="_blank" rel="noopener">{e(_clip(r["title"], 100))}</a>'
