@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:15+09:00",
+ "generated_at": "2026-12-25T10:25+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,8 +7,8 @@
    "date": "2026-12-25",
    "url": "ai/",
    "counts": {
-    "total": 114,
-    "new": 55
+    "total": 157,
+    "new": 106
    },
    "digest": "• Autogen은 에이전트 작업 흐름 구성을, Semantic Kernel은 에이전트 개발과 앱의 LLM 연결을 지원한다.\n• The Harness·MemAP는 코드·행동 규칙·프로그램을 행동 제어에 활용한다. 시뮬레이터 근사 모델은 사전 학습 후 밀리초 단위로 계산한다.\n• ELPAC은 통신 효율, Honeyhive는 호출 추적·평가, Agent-Venus는 작업 수행 능력과 실행·콘텐츠 안전성을 다룬다.",
    "highlights": [
@@ -22,6 +22,16 @@
       "문서·업무자동화"
      ],
      "ko_summary": "Autogen은 Windows에서 여러 LLM 에이전트의 작업 흐름을 구성하는 코드 생성 도구다. 에이전트 간 대화, 사용자 정의 작업 흐름 그래프, 자동 코드 실행을 지원한다."
+    },
+    {
+     "title": "Anthropic staffer used 100+ Claude Opus 5.6 agents to build a rideable 3D Manhattan with 670 bike docks",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPU0RONnpURWUxOEVTYVFDblJJS0xCR0RJUFVERXJNb1B3X1duMnMzcFpKYUQ5YkdabU90enBZYzJmZEpuTmJEaVFFd082aUNyaDRRMWFOcG5hcm50TEhmc1hIOTMyaXBlOHJSTm5HemhVeElkaGpIVlBNRzJzVkNaSWVCeVdxTmF6UTEwVldvRjhBOWhnYzJsajRLQ1RIeVRLT21HbE9BdXAxVEVnSE9sZGtOM2dxS2tfZ0N6WnhxdThDaklDYW83WWdjcXJXcXNNRVdtQ24tV1BCU3pDV2lzSg?oc=5",
+     "source": "Notebookcheck",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
     },
     {
      "title": "The Harness: One Agent Harness for Anything that Acts",
@@ -83,19 +93,9 @@
       "LLM"
      ],
      "ko_summary": "Agent-Venus는 작업 수행 능력과 실행·콘텐츠 안전성을 함께 다루는 MoE 에이전트군이다. 125BA6B·35BA3B 모델을 제시하며, 능력 향상에는 3개 엔진이 반복적으로 자신을 개선하는 구조를 쓴다."
-    },
-    {
-     "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-     "link": "https://huggingface.co/papers/2612.38570",
-     "source": "HF Daily Papers",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "MemAP는 에이전트의 경험을 실행 가능한 프로그램에 반영해 행동 규칙을 구성한다. 과거 기록을 문맥으로 읽고 모델이 해석하게 하는 기존 방식과 달리, 경험을 제어 프로그램으로 표현한다."
     }
    ],
-   "errors": 2
+   "errors": 0
   },
   {
    "id": "semi",
@@ -103,12 +103,23 @@
    "date": "2026-12-25",
    "url": "semi/",
    "counts": {
-    "total": 87,
-    "new": 53
+    "total": 111,
+    "new": 55
    },
    "digest": null,
-   "highlights": [],
-   "errors": 4
+   "highlights": [
+    {
+     "title": "네오셈 8.35% 상승…삼성전자와 64억원대 검사장비 부품 계약",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzS0FoRzRtdFBVeDktWi1kWVZ2QWFfU25qYWdrb1FjNkJhbjVtZ3J5emZMWFRaVkcta196bnNKbUF0UUZTS3Z3a2RTaXQ3OVRSQk1nTWdvRWdsaDZESDVWY2RxWC12TDFnRmlDbTBB0gFyQVVfeXFMTlRfMDItdGs4RmlqbDFfTFVieGx1N3ZROGM2RkpBdFIxSjAzbzg5ZmVwRkNSc290M0wxLTFqdWVnazBtaDJ2LW5INHlRLVo0a2J6SG9zZjJlNEI2N0ZwbF9keFhjZXF2ZDNtaDQ3bng3bmFR?oc=5",
+     "source": "잡포스트",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    }
+   ],
+   "errors": 0
   }
  ]
 }
