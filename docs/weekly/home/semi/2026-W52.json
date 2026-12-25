@@ -4,7 +4,7 @@
  "week": "2026-W52",
  "monday": "2026-12-21",
  "range": "2026.12.21 ~ 12.27",
- "count": 333,
+ "count": 386,
  "flow": [
   "범프·HBM 패키지 검사 장비의 현장 도입",
   "가상 결함 영상과 선택적 실측으로 데이터 확보",
@@ -63,7 +63,8 @@
    "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "df38e104e1fe40dc",
@@ -82,7 +83,8 @@
    "link": "https://www.aitimes.com/news/articleView.html?idxno=218814",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "a628e89e90bff483",
@@ -100,7 +102,8 @@
    "link": "https://en.sedaily.com/business/2026/12/24/youngwoo-dsp-ships-first-semiconductor-wafer-inspection",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "97f4d19693d1dde6",
@@ -118,7 +121,8 @@
    "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "868ee208fc344683",
@@ -135,7 +139,8 @@
    "link": "https://thetracker.co.kr/View.aspx?No=4372868",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "190890eb2563170f",
@@ -150,7 +155,8 @@
    "link": "http://www.mtnews.net/news/articleView.html?idxno=26928",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "fbe57934b53d9535",
@@ -165,7 +171,8 @@
    "link": "https://www.koreanewstoday.co.kr/news/articleView.html?idxno=81162",
    "kind": "news",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "b94e4788669bfcab",
@@ -183,7 +190,8 @@
    "link": "https://arxiv.org/abs/2612.15882",
    "kind": "paper",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "eebd3423fd7730b0",
@@ -200,7 +208,8 @@
    "link": "https://arxiv.org/abs/2612.06659",
    "kind": "paper",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "984e5d0019d5902e",
@@ -217,7 +226,8 @@
    "link": "https://arxiv.org/abs/2612.03835",
    "kind": "paper",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   }
  ],
  "mi": [
@@ -301,22 +311,22 @@
    "kind": "paper"
   },
   {
-   "id": "bca8ae18f6cb498d",
-   "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
-   "orig_title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
-   "line": "반도체 제조 불량의 원인을 찾기 위해 여러 AI가 추론과 검증을 나누는 방법을 제안했다. 수율·계측 이상을 앞선 공정의 장비·센서까지 추적할 때 생기는 논리 오류와 긴 데이터 처리 문제를 다룬다.",
+   "id": "8902cc0a044ca5c2",
+   "title": "Atomic-scale alignment with optical Fisher information routers",
+   "orig_title": "Atomic-scale alignment with optical Fisher information routers",
+   "line": "Modern lithography prints planar structures down to single-digit nanometres, yet assembling them into multila…",
    "for_us": "",
    "source": "arXiv",
    "n_sources": 1,
-   "date": "2026-12-12",
+   "date": "2026-12-23",
    "tags": [
-    "AI·ML"
+    "EUV·리소"
    ],
-   "link": "https://arxiv.org/abs/2612.19555",
+   "link": "https://arxiv.org/abs/2612.39203",
    "kind": "paper"
   }
  ],
- "mi_count": 77,
+ "mi_count": 78,
  "rest": [
   {
    "section": "계측·검사 뉴스",
@@ -819,6 +829,211 @@
   },
   {
    "section": "산업 뉴스",
+   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+   "source": "Tom's Hardware",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "CTO Interview with Graeme Hickey of PQShield",
+   "source": "SemiWiki",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiwiki.com/security/pqshield/377816-cto-interview-with-graeme-hickey-of-pqshield/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Agentic AI is Making Memory and Packaging Part of the Compute Problem",
+   "source": "SemiWiki",
+   "date": "2026-12-24",
+   "tags": [
+    "장비사",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://semiwiki.com/semiconductor-manufacturers/applied-materials/377617-agentic-ai-is-making-memory-and-packaging-part-of-the-compute-problem/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "China's chipmaking equipment imports hit a record $31.5 billion",
+   "source": "Tom's Hardware",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+   "source": "Tom's Hardware",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "No Shortcuts, No Silver Bullets: Engineer the System to Deliver Faster",
+   "source": "SemiWiki",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiwiki.com/semiconductor-services/flow-accel/377665-no-shortcuts-no-silver-bullets-engineer-the-system-to-deliver-faster/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "G-Tech targets military drones and semiconductor equipment for growth",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "US-China truce buys time for tariffs, not chip export controls",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL216/hardware-kioxia-nand-flash-data-technology.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung, SK Hynix reportedly extend memory supply deals to seven years",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "SK Hynix commits US$10 billion to AI, chip fund",
+   "source": "Digitimes",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL212/sk-hynix-investment-2027-manufacturing-demand.html"
+  },
+  {
+   "section": "산업 뉴스",
    "title": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
    "source": "Digitimes",
    "date": "2026-12-24",
@@ -921,6 +1136,296 @@
    ],
    "mi": false,
    "link": "https://www.digitimes.com/news/a20261224PD201/intel-market-chips-nvidia-capacity.html"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Aekyung Pilots Passwordless Security for Factory Systems",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16769"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "MICUBE Solution Named Smart Manufacturing Technology Specialist",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16750"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Mobiltech Wins Indonesia National Base Map Contract",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16749"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "AI Assistants Raise Privacy Concerns Over Non-User Data",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16748"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "DigiCert Suffers Payment Card Data Breach",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16778"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Cranberry Unveils AI River Rescue System",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16777"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "ServiceNow Zero-Day Vulnerability Actively Exploited",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16765"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Rebellions Suffers Customer Data Breach",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16762"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "ENKI WhiteHat Tops 1 Trillion Won Valuation, Eclipses US Security Giants on P/E",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16758"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "General-Purpose AI Outperforms Robotics Models in Factory Tasks",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16755"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Dream Security Replaces CEO Amid Weak Security Business",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16754"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "VAIV Company to Lead Government AI Policy Platform Project",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16752"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "AIWORKX's AgentRigor Earns Grade 1 GS Certification",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16751"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "LG Energy Solution Hack Prompts Power Grid Security Review",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16747"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Coway Website Wins Top Honor at Web Award Korea",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16746"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Hanwha Ocean Renews FLNG Push as Samsung Heavy Dominates",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16756"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "DAPA, LIG D&A Launch Long-Range Radar Production",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16757"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Kolon Spaceworks, Bone AI Target Global Unmanned Systems Market",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16759"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Hanwha Systems to Invest 1 Trillion Won in Jeju Space Industry",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16772"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "JR Battery System to Develop Mobile EV Chargers",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16773"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "LIG D&A Wins Follow-On Hyeongung Production Contract",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16774"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "LIG D&A to Develop Naval Intelligence Collection Systems",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16775"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Innox Lithium Begins Lithium Hydroxide Supply, Samsung SDI Likely Customer",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16776"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Broadcom Validates Samsung Electro-Mechanics' Glass Substrate",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "신공정"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16764"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "LG Innotek Captures Earth With Space Camera",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16761"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "KEC to Build 500 Billion Won Foundry in Gumi",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16760"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Taesung's PCB Equipment Orders Surge, New Plant Nears Full Capacity",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16740"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Visionox Secures First Gen 8.6 OLED Customer",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16737"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16736"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Global Technologies Develops Automotive Smart Glass Micro Package",
+   "source": "THE ELEC",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16735"
   },
   {
    "section": "국내 뉴스",
@@ -1213,6 +1718,15 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PbUZWaU9JWEZOR0FkQlFZeERHRjNKNjM2QkNpMXJPVmJGVzZsNTZ1cDV1NzFpMkZrcGhWbEx6WEI3OGlSRl95Y2g5clE2YlNaVzYtZFVJSDlnSERpOWl4NGVISWJpWGFtcnNPYm9R?oc=5"
+  },
+  {
+   "section": "화제 영상",
+   "title": "파운드리 2나노 시대, 옛날 방식 안먹힌다 | 파운드리 경쟁의 룰이 완전히 뒤바뀐 이유 | 패치의 칩문학 EP.07",
+   "source": "안될공학 - IT 테크 신기술",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.youtube.com/watch?v=2UTSnGpnVyc"
   },
   {
    "section": "계측·검사 뉴스",
@@ -1891,6 +2405,17 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZ1RJczc2Vm1rUFh5bm5uUlNCTndEdGNGbDBIRVhMNDFPbURibFR5YXJRNFk2VW1yUnFQd3FzQnlCeTBZNVpYUzJsR3hOc04xTktKMzdqRzJGZw?oc=5"
+  },
+  {
+   "section": "AI × 반도체",
+   "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+   "source": "arXiv",
+   "date": "2026-12-23",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://arxiv.org/abs/2612.39325"
   },
   {
    "section": "계측·검사 뉴스",
@@ -3531,6 +4056,17 @@
    "tags": [],
    "mi": false,
    "link": "https://arxiv.org/abs/2612.20526"
+  },
+  {
+   "section": "논문",
+   "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+   "source": "arXiv",
+   "date": "2026-12-12",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": true,
+   "link": "https://arxiv.org/abs/2612.19555"
   },
   {
    "section": "AI × 반도체",

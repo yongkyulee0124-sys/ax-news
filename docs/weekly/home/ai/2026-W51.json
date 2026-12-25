@@ -49,7 +49,8 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNXdyZWtDSHVOZG1lLUNuNXlLLUFvNWtVUnhpVFA3VEVXMXZyQUx5amNmdGVGQmh5MGV3T0VZSkNqZkhOVGlnR3R2OW1YZlBUNVBINDdaWGw2U2djOFRlbGl0NHNDRkhMQkM3ZmRpN09aSmQ3dThJ?oc=5",
    "kind": "news",
    "cat": "반도체 AX",
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "b303780f955a4d45",
@@ -66,7 +67,8 @@
    "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
    "kind": "news",
    "cat": "새 모델",
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "1768ac628cf6eb00",
@@ -83,7 +85,8 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGw3UFZ0ZUxYWk1VSm9nMXJUNkVIamQxQ1VsVlMtOElpV3ozckEwRWRlVkdrZUdDSkZwV1ZpODQtV1RYR2MxM0Z1UUo1LW9fSXBtZ3RJZ1RkT2hJRnJMQU5KRVZiQ3ZVSFBvM09sNG4taThSb3VKcjdiaEtGTWRDXw?oc=5",
    "kind": "news",
    "cat": "새 모델",
-   "query": "Claude 5.2"
+   "query": "Claude 5.2",
+   "aa": null
   },
   {
    "id": "f9219953b9460880",
@@ -100,7 +103,8 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5",
    "kind": "news",
    "cat": "새 모델",
-   "query": "Gemini 4"
+   "query": "Gemini 4",
+   "aa": null
   },
   {
    "id": "5d3481486ff58315",
@@ -117,7 +121,8 @@
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12a2NmR2hvVzEwa2JOUzBBTjhha3V1bF80OUU0MVZaZS1udmV2RUtNazY5bHZVQkYweEhZZ01EdkJWN3psVjMzdUtvNW1iVnJJTEMzTDBwZERUZWQxREp6UlI5cEhXTGZv?oc=5",
    "kind": "news",
    "cat": "반도체 AX",
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "9349ef227b152a24",
@@ -132,7 +137,8 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zTWhJaXBOT0RBdW95LVNicFczanVTcmQzVDh5Wm4xTUtfRE5wZHVuNFV3OC1jNWpnMHpteXB3UmRTOGZjWmRnMGd1OG5vQjFjOGRfUkExVHJVbm9hYzhhbGpFdUlzMGtWaEhJV1AxdnRNUG_SAXdBVV95cUxNMmVpMEhvTTNPUjQwUmxFWUs2TC04QVlWcHZMMm5fRzVINzF5S2VJZVZVelJXN3RhNXNYOE51X3V6aVZpd2lQQzR3dVpnTFRtUXNkUWxib19PN3lHTmVTby01Mk5hMlQzOVJiSDhvNnpON1Y3N0k5Zw?oc=5",
    "kind": "news",
    "cat": "대기업 AX",
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "e9ce2e6e8e496514",
@@ -149,7 +155,8 @@
    "link": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "kind": "discussion",
    "cat": "새 모델",
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "898dbee7038793cc",
@@ -168,7 +175,8 @@
    "link": "https://arxiv.org/abs/2612.27067",
    "kind": "paper",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "dd1eafc06151dd20",
@@ -187,7 +195,8 @@
    "link": "https://arxiv.org/abs/2612.25781",
    "kind": "paper",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   },
   {
    "id": "cb0db2bf4e8d1681",
@@ -206,7 +215,8 @@
    "link": "https://arxiv.org/abs/2612.25687",
    "kind": "paper",
    "cat": null,
-   "query": null
+   "query": null,
+   "aa": null
   }
  ],
  "ax": [
@@ -223,9 +233,9 @@
    "react": {
     "gh": {
      "name": "warpdotdev/open-factory-spec",
-     "stars": 1811,
-     "forks": 137,
-     "issues": 8,
+     "stars": 1838,
+     "forks": 140,
+     "issues": 9,
      "url": "https://github.com/warpdotdev/open-factory-spec",
      "stars_first": 1811,
      "top_issues": [
@@ -272,49 +282,7 @@
    "use": "장비 데이터 분석·보고서 생성 에이전트를 일정과 이벤트로 실행한다.",
    "stars": 655,
    "source": "GitHub",
-   "link": "https://github.com/future-agi/omega",
-   "react": {
-    "gh": {
-     "name": "future-agi/omega",
-     "stars": 2991,
-     "forks": 106,
-     "issues": 73,
-     "url": "https://github.com/future-agi/omega",
-     "stars_first": 2991,
-     "top_issues": [
-      {
-       "title": "fix(chat): gate destructive local git operations",
-       "comments": 19,
-       "url": "https://github.com/future-agi/omega/pull/600",
-       "pr": true
-      },
-      {
-       "title": "fix(tui): batch p2b2 — 45 everyday-use fixes",
-       "comments": 11,
-       "url": "https://github.com/future-agi/omega/pull/662",
-       "pr": true
-      },
-      {
-       "title": "fix(mailbox): enforce authenticated peer edges",
-       "comments": 14,
-       "url": "https://github.com/future-agi/omega/pull/601",
-       "pr": true
-      },
-      {
-       "title": "fix(tui): bound structured tool previews",
-       "comments": 15,
-       "url": "https://github.com/future-agi/omega/pull/598",
-       "pr": true
-      },
-      {
-       "title": "fix(memory,core): bound memory queries, harden dreaming receipts/rollback/scope, and single-flight g",
-       "comments": 13,
-       "url": "https://github.com/future-agi/omega/pull/25",
-       "pr": true
-      }
-     ]
-    }
-   }
+   "link": "https://github.com/future-agi/omega"
   },
   {
    "id": "9460c70d11d1f87c",
@@ -336,15 +304,15 @@
     },
     "gh": {
      "name": "walidboulanouar/freefall",
-     "stars": 41711,
-     "forks": 6972,
-     "issues": 2470,
+     "stars": 42702,
+     "forks": 7129,
+     "issues": 2504,
      "url": "https://github.com/walidboulanouar/freefall",
      "stars_first": 41711,
      "top_issues": [
       {
        "title": "Windows and Linux: help wanted",
-       "comments": 132,
+       "comments": 142,
        "url": "https://github.com/walidboulanouar/freefall/issues/63",
        "pr": false
       },
@@ -362,7 +330,7 @@
       },
       {
        "title": "Add cc-switch as a provider: use the proxy Claude Code and Codex already run",
-       "comments": 5,
+       "comments": 6,
        "url": "https://github.com/walidboulanouar/freefall/pull/2366",
        "pr": true
       },
@@ -389,19 +357,25 @@
    "react": {
     "hn": {
      "id": "50905062",
-     "points": 37,
+     "points": 38,
      "comments": 8,
      "url": "https://news.ycombinator.com/item?id=50905062",
      "title": "Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive"
     },
     "gh": {
      "name": "lymvista/DeskDive",
-     "stars": 5875,
-     "forks": 664,
-     "issues": 48,
+     "stars": 6131,
+     "forks": 693,
+     "issues": 61,
      "url": "https://github.com/lymvista/DeskDive",
      "stars_first": 5875,
      "top_issues": [
+      {
+       "title": "[Bug]: macOS pauses the task after clicking Confirm for Enter without explaining why",
+       "comments": 16,
+       "url": "https://github.com/lymvista/DeskDive/issues/149",
+       "pr": false
+      },
       {
        "title": "Wayland/Custom Linux Desktop Compatibility",
        "comments": 16,
@@ -409,10 +383,10 @@
        "pr": false
       },
       {
-       "title": "[Bug]: macOS pauses the task after clicking Confirm for Enter without explaining why",
-       "comments": 15,
-       "url": "https://github.com/lymvista/DeskDive/issues/149",
-       "pr": false
+       "title": "feat(wayland): pointer and keyboard input via RemoteDesktop portal",
+       "comments": 11,
+       "url": "https://github.com/lymvista/DeskDive/pull/190",
+       "pr": true
       },
       {
        "title": "chore: Update Rust dependencies",
@@ -425,12 +399,6 @@
        "comments": 6,
        "url": "https://github.com/lymvista/DeskDive/pull/121",
        "pr": true
-      },
-      {
-       "title": "overlay_annotate draws nothing visible and session stays in running state (0.3.0, Windows)",
-       "comments": 9,
-       "url": "https://github.com/lymvista/DeskDive/issues/134",
-       "pr": false
       }
      ]
     }
@@ -445,49 +413,7 @@
    "use": "계측·검사 연구 보고서의 그림·표 초안과 교정 작업에 활용한다.",
    "stars": 901,
    "source": "GitHub",
-   "link": "https://github.com/xzx34/PaperDraw",
-   "react": {
-    "gh": {
-     "name": "xzx34/PaperDraw",
-     "stars": 1144,
-     "forks": 64,
-     "issues": 1,
-     "url": "https://github.com/xzx34/PaperDraw",
-     "stars_first": 1144,
-     "top_issues": [
-      {
-       "title": "chore: add test artifact exclusions to gitignore",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/5",
-       "pr": true
-      },
-      {
-       "title": "fix(interface): secure subprocess working directory using pathlib",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/4",
-       "pr": true
-      },
-      {
-       "title": "fix(codex): prevent command injection via strict session ID validation",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/3",
-       "pr": true
-      },
-      {
-       "title": "fix(interface): secure subprocess cwd with pathlib resolution",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/2",
-       "pr": true
-      },
-      {
-       "title": "Check the exponent when proofreading numbers in figures and tables",
-       "comments": 0,
-       "url": "https://github.com/xzx34/PaperDraw/pull/1",
-       "pr": true
-      }
-     ]
-    }
-   }
+   "link": "https://github.com/xzx34/PaperDraw"
   },
   {
    "id": "ddb62d9e6dfbb53b",
@@ -506,46 +432,6 @@
      "comments": 129,
      "url": "https://news.ycombinator.com/item?id=50947359",
      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"
-    },
-    "gh": {
-     "name": "web-casa/divemakeup",
-     "stars": 1394,
-     "forks": 100,
-     "issues": 5,
-     "url": "https://github.com/web-casa/divemakeup",
-     "stars_first": 1394,
-     "top_issues": [
-      {
-       "title": "macOS Classic execution blocked after approval: executor activation timeout (frontmost==target PID) ",
-       "comments": 6,
-       "url": "https://github.com/web-casa/divemakeup/issues/18",
-       "pr": false
-      },
-      {
-       "title": "Localization",
-       "comments": 4,
-       "url": "https://github.com/web-casa/divemakeup/issues/11",
-       "pr": false
-      },
-      {
-       "title": "--mcp-stdio fails on Windows: \"apply owner-only DACL to ...\\l.sock: The file cannot be accessed by t",
-       "comments": 3,
-       "url": "https://github.com/web-casa/divemakeup/issues/16",
-       "pr": false
-      },
-      {
-       "title": "bug: session closed (linux)",
-       "comments": 3,
-       "url": "https://github.com/web-casa/divemakeup/issues/14",
-       "pr": false
-      },
-      {
-       "title": "does not work on windows 11",
-       "comments": 3,
-       "url": "https://github.com/web-casa/divemakeup/issues/13",
-       "pr": false
-      }
-     ]
     }
    }
   }

@@ -1,135 +1,114 @@
 {
- "generated_at": "2026-12-24T11:56+09:00",
+ "generated_at": "2026-12-25T09:15+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "url": "ai/",
    "counts": {
-    "total": 146,
-    "new": 64
-   },
-   "digest": null,
-   "highlights": [
-    {
-     "title": "Capabilities of Gemini 4 in Medicine",
-     "link": "https://arxiv.org/abs/2612.38225",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화",
-      "멀티모달"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
-     "link": "https://arxiv.org/abs/2612.38128",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
-     "link": "https://arxiv.org/abs/2612.38115",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "ramonw18/llama-stack",
-     "link": "https://github.com/ramonw18/llama-stack",
-     "source": "GitHub",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "suoha888/muse-swap",
-     "link": "https://github.com/suoha888/muse-swap",
-     "source": "GitHub",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "멀티모달"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Anthropic AI Agents Create Bureaucracy Across Internal Teams",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YWXpzR1NaS29CZjl2SlRlQlZUV2RrZ1FpMl9QWjVwTFBDMl9wX1ZFM3ZkWUtmeTRTd0M2aDlISjVkWVJKOTU5dmx6eXJoMTRXVVh6QmZxVkhvd3dhTnJaem9oYXNFbUNZRUE?oc=5",
-     "source": "Demokratis.co.id",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "한화생명, 임직원이 만든 AI 에이전트 3415개…보험 업무 효율 높인다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sMm5sQ0hyOE5pUG9BZXRtMUtuS2NIY1NWdlRWQTJaYUdfeFZ5R2NPMDRXSThhZDZsWl8zWlBQdy1TaTUwLXp6MU5vM1ptVFhYN25IbXFfclVaTnhkdVVHLVBDNE1zaEdkenRF?oc=5",
-     "source": "서울타임즈뉴스",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "'제2의 엔키화이트햇' 될까…제논, AI 에이전트 해킹 막는 '젠가드' 주목 속 상장 첫날 144%↑",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96LTRCTlRyV0w1aHRLVnExTDBpTW9IZEpJaEp4RGgzc0RYMlJhclRUNEF1R1JjQzYtTG16RE5PdXRPYnFIQlRleXJWMVpFN3I3M0o5RmNCSmtjcmFZelJ3X2ZzbnJCaVBIY3ZZSEIxT1JvSTA?oc=5",
-     "source": "데이터투자",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    }
-   ],
-   "errors": 1
-  },
-  {
-   "id": "semi",
-   "title": "반도체 데일리",
-   "date": "2026-12-24",
-   "url": "semi/",
-   "counts": {
-    "total": 119,
+    "total": 114,
     "new": 55
    },
    "digest": null,
    "highlights": [
     {
-     "title": "Youngwoo DSP Ships First Semiconductor Wafer Inspection System",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDl3NlFCcXl4S001Z3pmRldoZWVVZ2VMdHVBak1JNmh1WjVrZFZLY1drYkRsWUZyLTE1SWx6VktJcmc2VFBPY01ZNHRRUmFfVW16cjRDUE9OTEl1TWRnVFptNkxPbmQ5cGRUT3lSendNaXgyNUV1WHNYNHN0YXp0ZUN1TkVGc3JIX2otcmtsSFhETEw1NkZFQ1lPUFZvaTg?oc=5",
-     "source": "Seoul Economic Daily",
+     "title": "Cli-red/autogen",
+     "link": "https://github.com/Cli-red/autogen",
+     "source": "GitHub",
      "tags": [
-      "결함검사",
-      "계측·검사장비"
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
      ],
      "ko_summary": null
     },
     {
-     "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1waHdwa3lhaWZINU5KV01UOHFoVDRsUTE0SS1JZmJkUnRod3QzMDVvVU1TRDhxejhaMGFfRTFtQ19tb0ctc1psQQ?oc=5",
-     "source": "특허뉴스",
+     "title": "The Harness: One Agent Harness for Anything that Acts",
+     "link": "https://arxiv.org/abs/2612.39739",
+     "source": "arXiv",
      "tags": [
-      "결함검사"
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "A harness for evaluating coding agents that build surrogate models",
+     "link": "https://arxiv.org/abs/2612.39727",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+     "link": "https://arxiv.org/abs/2612.39676",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "AlbertoJiang/semantic-kernel",
+     "link": "https://github.com/AlbertoJiang/semantic-kernel",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "hilloldstudio1995/honeyhive",
+     "link": "https://github.com/hilloldstudio1995/honeyhive",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+     "link": "https://huggingface.co/papers/2612.39625",
+     "source": "HF Daily Papers",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+     "link": "https://huggingface.co/papers/2612.38570",
+     "source": "HF Daily Papers",
+     "tags": [
+      "에이전트",
+      "LLM"
      ],
      "ko_summary": null
     }
    ],
-   "errors": 0
+   "errors": 2
+  },
+  {
+   "id": "semi",
+   "title": "반도체 데일리",
+   "date": "2026-12-25",
+   "url": "semi/",
+   "counts": {
+    "total": 87,
+    "new": 53
+   },
+   "digest": null,
+   "highlights": [],
+   "errors": 4
   }
  ]
 }
