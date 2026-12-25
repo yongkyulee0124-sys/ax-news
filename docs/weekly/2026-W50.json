@@ -9,21 +9,21 @@
   "range": "2026.12.07 ~ 12.13",
   "count": 111,
   "flow": [
-   "업무 기준을 반영하는 에이전트 자동화 확대",
-   "병렬화는 처리량보다 유효 결과로 평가",
-   "실행 로그와 시각화로 검증 과정 구체화"
+   "음성·영상 이해와 장시간 자율 작업이 확대됐다.",
+   "에이전트의 검증·비용·상태 관리가 과제로 부각됐다.",
+   "여러 이미지의 근거를 결합하는 능력은 여전히 취약하다."
   ],
-  "for_team": "보고서 자동화에 독립 검토자를 붙이고, 계측 그래프의 수치·누락을 함께 점검해 보자.",
+  "for_team": "검사 이미지 묶음 평가와 역할별 모델 조합의 품질·비용 비교를 시도해 보자.",
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
    "kicker": "주요 발표",
-   "title": "아스트라, 음성·영상 직접 처리",
-   "sub": "업무 입력이 텍스트에서 음성·영상으로 넓어진다.",
+   "title": "챗GPT 새 주력, 아스트라",
+   "sub": "업무 자료를 소리·영상까지 다루는 모델의 변화다.",
    "story": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship",
    "num": null,
    "num_label": "",
-   "for_us": "장비 작업 영상과 설명 음성을 함께 해석하는 보조 업무를 검토할 만하다. 계측·검사 성능은 별도 확인이 필요하다.",
+   "for_us": "장비 작업 영상의 설명 초안을 만드는 데 시험하고, 소리·동작 해석이 실제 기록과 맞는지 확인해 보자.",
    "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W50.html",
    "orig": "https://www.techloy.com/brief/openai-releases-gpt-6-3-astra-as-new-chatgpt-flagship-y4oyvj/",
@@ -32,17 +32,17 @@
     "Breakingthenews.net"
    ],
    "numbers": [],
-   "summary": "업무 입력이 텍스트에서 음성·영상으로 넓어진다.",
+   "summary": "업무 자료를 소리·영상까지 다루는 모델의 변화다.",
    "id": "493adc86d1522982",
    "react": null
   },
   "top": [
    {
     "id": "493adc86d1522982",
-    "title": "아스트라, 음성·영상 직접 처리",
+    "title": "챗GPT 새 주력, 아스트라",
     "orig_title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship",
     "line": "오픈AI가 GPT-6.3 Astra를 챗GPT의 새 주력 모델로 출시했다.",
-    "for_us": "장비 작업 영상과 설명 음성을 함께 해석하는 보조 업무를 검토할 만하다. 계측·검사 성능은 별도 확인이 필요하다.",
+    "for_us": "장비 작업 영상의 설명 초안을 만드는 데 시험하고, 소리·동작 해석이 실제 기록과 맞는지 확인해 보자.",
     "source": "Techloy",
     "n_sources": 2,
     "date": "2026-12-12",
@@ -57,10 +57,10 @@
    },
    {
     "id": "80878c451656bcd2",
-    "title": "오픈AI·앤트로픽·메타, 새 모델·AI 에이전트 잇따라 공개",
+    "title": "업무형 에이전트 잇단 출시",
     "orig_title": "오픈AI·앤트로픽·메타, 새 모델·AI 에이전트 잇따라 공개",
     "line": "오픈AI·앤트로픽·메타가 새 모델과 AI 에이전트를 잇따라 공개했다.",
-    "for_us": "",
+    "for_us": "사내 보고서 초안 작성 에이전트에 장시간 실행을 시험하고, 데이터 삭제 같은 작업은 승인 대상으로 구분해 보자.",
     "source": "뉴스웍스",
     "n_sources": 1,
     "date": "2026-12-12",
@@ -75,10 +75,10 @@
    },
    {
     "id": "b496693895802479",
-    "title": "데이터세트, 질의 작성에 AI 연결",
+    "title": "데이터 조회 쿼리도 AI 보조",
     "orig_title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
     "line": "datasette-graphql은 SQLite 데이터를 GraphQL로 조회하는 접점을 Datasette에 추가한다. 최신 버전은 Datasette Agent와 연동해 AI가 GraphQL 쿼리…",
-    "for_us": "SQLite에 담긴 계측 결과를 대상으로 질의 작성 보조를 시험해 보자. 생성된 질의와 조회 결과는 함께 확인하자.",
+    "for_us": "SQLite로 정리한 장비 데이터가 있다면, 자연어 요청에 맞는 조회 쿼리를 만들고 결과를 대조하는 실험에 참고하자.",
     "source": "Simon Willison",
     "n_sources": 1,
     "date": "2026-12-11",
@@ -95,10 +95,10 @@
    },
    {
     "id": "ac847f51ea1d5f0c",
-    "title": "직업계고에 AI 에이전트 교과",
+    "title": "직업계고에 에이전트 교과",
     "orig_title": "직업계고서 AI 에이전트·클라우드 배운다…KOSA, 교과개편 지원",
     "line": "KOSA가 직업계고에서 AI 에이전트와 클라우드를 배울 수 있도록 교과 개편을 지원한다.",
-    "for_us": "업계 흐름 참고. 사내 AX 교육도 실제 직무를 분석해 실습 과제로 구성하는 방식을 검토할 만하다.",
+    "for_us": "업계 흐름 참고. 사내 AX 교육도 실제 직무를 분석하고 실습 과제로 구성하는 방식을 참고할 만하다.",
     "source": "지디넷코리아",
     "n_sources": 2,
     "date": "2026-12-13",
@@ -113,10 +113,10 @@
    },
    {
     "id": "e5bcf551afd431ea",
-    "title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
+    "title": "에이전트 코딩, 검증이 과제",
     "orig_title": "[박준성의 SW] 2026년 에이전트 코딩 결산과 2027년 과제",
     "line": "2026년 에이전트 코딩을 결산하고 2027년에 풀어야 할 과제를 다룬다.",
-    "for_us": "",
+    "for_us": "장비 분석 자동화 코드의 생성 시간뿐 아니라 검토·수정 시간도 기록하자. 대표 데이터로 결과를 검증하는 평가를 붙여 보자.",
     "source": "지디넷코리아",
     "n_sources": 1,
     "date": "2026-12-13",
@@ -131,10 +131,10 @@
    },
    {
     "id": "7f013debc5a48a1f",
-    "title": "이미지가 늘면 검색 추론도 흔들",
+    "title": "이미지 늘면 검색 추론 약화",
     "orig_title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
     "line": "MI-MMSearch는 여러 이미지의 시각 정보를 중심으로 AI의 검색 능력을 평가하는 기준이다. 기존 평가는 이미지 한 장 이후 텍스트 위주로 진행돼, 이미지 간 근거 결합과 시각적 구분을 충분…",
-    "for_us": "결함 이미지 여러 장을 함께 비교하는 보조 기능은 이미지 수별로 평가하자. 각 판단이 어느 이미지에 근거하는지도 확인하자.",
+    "for_us": "검사 이미지 여러 장을 함께 비교하는 사내 LLM 평가를 만들자. 이미지 수에 따라 근거 연결 오류가 늘어나는지 확인해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-10",
@@ -151,10 +151,10 @@
    },
    {
     "id": "f8a4806f44a5aec8",
-    "title": "도구 호출 검토, 비용과 오류 점검",
+    "title": "도구 호출, 가벼운 검증으로",
     "orig_title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
     "line": "도구 호출 계획에 유형을 명시하고 가벼운 검사기로 확인하는 접근을 다룬다. 호출마다 대형 검토 모델을 쓰는 기존 방식은 비용이 크고, 검토 모델도 틀린 계획을 승인하거나 올바른 계획을 망칠 수 있…",
-    "for_us": "레시피 셋업 보조의 도구 호출에서 검토 비용과 오승인 사례를 함께 기록하자. 호출 인자 검증도 별도로 점검하자.",
+    "for_us": "장비 데이터 조회 도구의 입력 유형을 명시하고 검사기로 확인하는 방식을 검토하자. 대형 모델 검토의 비용·오류와 비교해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-10",
@@ -171,10 +171,10 @@
    },
    {
     "id": "283c62c6c8b55f7f",
-    "title": "에이전트 모델 조합, 품질·비용 비교",
+    "title": "역할별 모델, 품질·비용 절충",
     "orig_title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
     "line": "AgentOpt는 에이전트 역할별 모델 조합을 평가하며 사용량·비용·지연을 추적하는 소프트웨어다. v0.2는 v0.1의 단일 목표 탐색에 더해, 작업 품질과 운영 비용 사이의 절충안을 추천한다.",
-    "for_us": "위키 검색·분석·보고서 작성 역할의 모델 조합을 비교해 보자. 전체 결과 품질과 비용·지연시간을 함께 기록하자.",
+    "for_us": "위키 검색·보고서 작성·결과 검토의 모델 조합을 바꿔 같은 과제로 평가하자. 품질·비용·지연을 함께 기록해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-10",
@@ -191,10 +191,10 @@
    },
    {
     "id": "868953583226b73f",
-    "title": "검색한 절차, 현재 상황부터 확인",
+    "title": "절차 적용 전 작업 상태 정리",
     "orig_title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
     "line": "B-MEM은 과거 행동과 관찰로 환경과 작업 진행 상태를 자연어로 정리하고, 이를 바탕으로 절차 지식을 활용한다. 검색한 절차를 그대로 넣을 때 불필요하거나 실행 불가능한 단계를 따르는 문제를 다…",
-    "for_us": "위키의 셋업 절차를 제시하기 전에 장비 상태와 완료 단계를 확인하자. 현재 적용 가능한 단계만 안내하는 흐름을 시험할 만하다.",
+    "for_us": "레시피 셋업 보조에서 완료 단계와 현재 장비 상태를 먼저 정리한 뒤, 위키 절차의 적용 가능성을 확인하는 흐름을 시험하자.",
     "source": "HF Daily Papers",
     "n_sources": 1,
     "date": "2026-12-09",
@@ -211,10 +211,10 @@
    },
    {
     "id": "241a902fd740df52",
-    "title": "제미나이 앱을 백그라운드 에이전트로",
+    "title": "제미나이를 백그라운드 호출",
     "orig_title": "hejingzhouai/geminidock",
     "line": "GeminiDock은 macOS의 Gemini 앱 작업 모드를 팝업 없는 백그라운드 하위 에이전트로 바꾼다. Antigravity·Codex·Claude Code·Cursor에서 명령줄과 MCP로…",
-    "for_us": "맥OS 개발 환경을 쓴다면 문서·보고서 자동화의 하위 작업 호출 방식을 검토할 만하다.",
+    "for_us": "맥오에스에서 해당 도구를 쓰는 팀원은 문서 초안 같은 보조 작업의 하위 에이전트 호출 흐름을 시험해 볼 수 있다.",
     "source": "GitHub",
     "n_sources": 1,
     "date": "2026-12-12",
@@ -226,7 +226,23 @@
     "kind": "repo",
     "cat": null,
     "query": null,
-    "aa": null
+    "aa": null,
+    "react": {
+     "summary": {
+      "pos": [],
+      "neg": [
+       "macOS M 시리즈 한정으로 많은 사용자 배제",
+       "27.3에서 권한 오류로 Gemini 주 창 접근 실패",
+       "장시간 Gemini 실행이 막히거나 상태 폴링으로 대체"
+      ],
+      "uses": [
+       "27.3에서 실행 점검과 MCP 호출을 시도했으나 실패"
+      ],
+      "one": "호환성·권한·장시간 실행 문제가 보고됨",
+      "v": "r1",
+      "n": 5
+     }
+    }
    }
   ],
   "ax": [
@@ -291,6 +307,20 @@
         "pr": true
        }
       ]
+     },
+     "summary": {
+      "pos": [
+       "스펙 공개를 반기며 다중 런타임 공유 논의에 참여 희망"
+      ],
+      "neg": [
+       "사람 게이트 외 명령 기반 check 게이트 필요 제기",
+       "스펙 검증기가 재사용용 extends 문법을 거부함",
+       "v0.2.0에 고객 호스팅 공유 컴포넌트 명세 미비"
+      ],
+      "uses": [],
+      "one": "스펙 공개를 반기며 공유 컴포넌트·게이트 명세 보완 논의 중",
+      "v": "r1",
+      "n": 5
      }
     }
    },
@@ -303,7 +333,20 @@
     "use": "",
     "stars": 1134,
     "source": "GitHub",
-    "link": "https://github.com/erkamyaman/sleepytoken"
+    "link": "https://github.com/erkamyaman/sleepytoken",
+    "react": {
+     "summary": {
+      "pos": [],
+      "neg": [
+       "수정 전, 작업 선택 중 중단하면 에이전트가 계속 실행됨",
+       "수정 전, 작업 선택 중 중단하면 큐에서 뽑은 작업이 유실됨"
+      ],
+      "uses": [],
+      "one": "기능 추가·버그 수정 설명 중심으로, 사용 평가는 부족",
+      "v": "r1",
+      "n": 5
+     }
+    }
    },
    {
     "id": "241a902fd740df52",
@@ -314,7 +357,23 @@
     "use": "",
     "stars": 629,
     "source": "GitHub",
-    "link": "https://github.com/hejingzhouai/geminidock"
+    "link": "https://github.com/hejingzhouai/geminidock",
+    "react": {
+     "summary": {
+      "pos": [],
+      "neg": [
+       "macOS M 시리즈 한정으로 많은 사용자 배제",
+       "27.3에서 권한 오류로 Gemini 주 창 접근 실패",
+       "장시간 Gemini 실행이 막히거나 상태 폴링으로 대체"
+      ],
+      "uses": [
+       "27.3에서 실행 점검과 MCP 호출을 시도했으나 실패"
+      ],
+      "one": "호환성·권한·장시간 실행 문제가 보고됨",
+      "v": "r1",
+      "n": 5
+     }
+    }
    },
    {
     "id": "0c93a32ad1891902",
@@ -325,7 +384,23 @@
     "use": "",
     "stars": 366,
     "source": "GitHub",
-    "link": "https://github.com/ThinkOffApp/tensorfold-iphone"
+    "link": "https://github.com/ThinkOffApp/tensorfold-iphone",
+    "react": {
+     "summary": {
+      "pos": [
+       "로컬 API에 함수·도구 호출 지원 추가",
+       "메모리 10GiB 이상 기기에 16K 문맥 선택 제공",
+       "요청 대기열 추가·준비 상태 경합 수정"
+      ],
+      "neg": [
+       "iOS 병렬 다운로드 중단 시 진행분 손실 지적"
+      ],
+      "uses": [],
+      "one": "로컬 API 기능 확장과 다운로드 개선 논의",
+      "v": "r1",
+      "n": 5
+     }
+    }
    },
    {
     "id": "0ba4903aa279a741",

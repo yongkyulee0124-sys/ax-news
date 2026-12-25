@@ -8,7 +8,7 @@
  },
  "date": "2026-12-25",
  "generated_at": "2026-12-25T09:15+09:00",
- "digest": null,
+ "digest": "• Autogen은 에이전트 작업 흐름 구성을, Semantic Kernel은 에이전트 개발과 앱의 LLM 연결을 지원한다.\n• The Harness·MemAP는 코드·행동 규칙·프로그램을 행동 제어에 활용한다. 시뮬레이터 근사 모델은 사전 학습 후 밀리초 단위로 계산한다.\n• ELPAC은 통신 효율, Honeyhive는 호출 추적·평가, Agent-Venus는 작업 수행 능력과 실행·콘텐츠 안전성을 다룬다.",
  "highlights": [
   "ce68bc7d3b79a2aa",
   "89fb861ebd92021e",
@@ -37,7 +37,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Alex Garcia의 dbshare.town은 Bluesky의 기반인 AT Protocol로 SQLite 데이터베이스를 공유한다. Datasette Lite와 연동하며, 서비스 운영자가 공유 파일을 직접 호스팅할 필요가 없다.",
+     "ko_points": [
+      "SQLite 공유",
+      "AT Protocol",
+      "Datasette Lite"
+     ],
+     "ko_big": {
+      "value": "24일차",
+      "label": "어드벤트 영상"
+     }
     },
     {
      "id": "4dcb1936056f879b",
@@ -52,7 +62,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Datasette Edit는 SQLite 파일을 만들고 수정·정리하는 도구로, 편집 작업을 전부 브라우저 안에서 처리한다. WebAssembly·Pyodide 기반 Datasette Lite에서 발전했으며, 기존 OpenRouter 계정과 Datasette Agent 백엔드를 연결하면 AI 탐색·정리 기능도 쓸 수 있다.",
+     "ko_points": [
+      "Datasette Edit",
+      "브라우저 내 SQLite 편집",
+      "OpenRouter 연동"
+     ]
     },
     {
      "id": "63ac27ab8be16144",
@@ -90,7 +106,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenAI가 예술가의 AI 활용 애니메이션 제작·수정 과정을 더 자세히 소개한다. 결과물을 모든 요소를 편집할 수 있는 형태로 다룬다.",
+     "ko_points": [
+      "OpenAI",
+      "AI 애니메이션",
+      "전체 편집 가능"
+     ]
     },
     {
      "id": "7ef4a703aba1487f",
@@ -105,7 +127,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenAI가 AI 에이전트 팀에서 예상 밖으로 나타나는 창작·사회적 행동을 조사한다. 이런 행동이 AI를 의도에 맞게 작동시키고 통제하는 데 갖는 의미를 살핀다.",
+     "ko_points": [
+      "OpenAI",
+      "AI 에이전트 팀",
+      "정렬·통제"
+     ]
     },
     {
      "id": "9fedae83a1c683dc",
@@ -291,7 +319,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "WebsiteBench는 전문가가 제작·검토한 웹사이트 70개를 브라우저 탐색만으로 복제하는 평가다. 소스 코드 없이 16시간 동안 구현하며, 비공개 테스트 46,916개로 외형·동작·재시작 후 상태 유지 등을 검사한다.",
+     "ko_points": [
+      "웹사이트 70개",
+      "구현 시간 16시간",
+      "비공개 테스트 46,916개"
+     ],
+     "ko_big": {
+      "value": "46,916개",
+      "label": "비공개 평가 테스트"
+     }
     },
     {
      "id": "1a6a07368a6716ae",
@@ -312,7 +350,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "MemoraX W1은 Qwen3.5-9B 기반의 전용 기억 기록 모델군이다. 범용 LLM에 지시문만 주는 방식의 한계를 다루며, 5개 필드로 구조화하고 출처를 추적할 수 있는 기억을 만든다.",
+     "ko_points": [
+      "MemoraX W1",
+      "Qwen3.5-9B",
+      "5개 필드 기억 기록"
+     ],
+     "ko_big": {
+      "value": "5개",
+      "label": "기억 기록 필드"
+     }
     },
     {
      "id": "b91910804f69d3b0",
@@ -330,7 +378,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "로봇 행동 생성에서 잡음을 반복 제거하느라 응답이 늦어지는 문제를 다룬다. 순차 계산을 재계획 단계들에 나눠 배치해, 한 번의 모델 계산 안에서 여러 시점과 연속 행동 묶음을 병렬 처리한다.",
+     "ko_points": [
+      "로봇 행동 생성",
+      "잡음 제거 병렬화",
+      "한 번의 모델 계산"
+     ],
+     "ko_big": {
+      "value": "1회",
+      "label": "행동 생성 모델 계산"
+     }
     },
     {
      "id": "c85a4544e0c94aa2",
@@ -351,7 +409,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Agent-Venus는 작업 수행 능력과 실행·콘텐츠 안전성을 함께 다루는 MoE 에이전트군이다. 125BA6B·35BA3B 모델을 제시하며, 능력 향상에는 3개 엔진이 반복적으로 자신을 개선하는 구조를 쓴다.",
+     "ko_points": [
+      "Agent-Venus",
+      "125BA6B·35BA3B",
+      "3개 엔진 자기개선"
+     ],
+     "ko_big": {
+      "value": "3개",
+      "label": "자기개선 엔진"
+     }
     },
     {
      "id": "f79b65330bf9952f",
@@ -371,7 +439,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Touch-AoE는 손의 움직임·접촉·촉각 변화를 같은 손 표면 모델에 표현한다. FeelFormer는 연속 RGB 영상 4프레임과 카메라 내부 파라미터로 양손의 자세와 접촉·상대적 촉각 반응 등을 함께 예측한다.",
+     "ko_points": [
+      "Touch-AoE",
+      "FeelFormer",
+      "RGB 4프레임"
+     ],
+     "ko_big": {
+      "value": "4프레임",
+      "label": "입력 RGB 영상"
+     }
     },
     {
      "id": "3e6a0a42957a9ce6",
@@ -391,7 +469,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "WorldRUA는 로봇을 조작하면서 자체 세계 모델을 만들고, 실행할 프로그램을 먼저 그 안에서 예행연습한다. 실제 로봇에서 시행착오를 겪고 작업마다 다시 배우던 에이전트의 한계를 다룬다.",
+     "ko_points": [
+      "WorldRUA",
+      "자체 세계 모델",
+      "프로그램 예행연습"
+     ]
     },
     {
      "id": "dd1f32a5d1269a4e",
@@ -412,7 +496,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Confucius4-T3PO는 번역 품질과 지연 시간을 함께 다루는 텍스트 동시통역 모델이다. 2단계로 학습하며, 첫 단계의 SIBS는 대상 모델로 직접 번역해 원문과 번역문의 구간이 대응하는 데이터를 만든다.",
+     "ko_points": [
+      "Confucius4-T3PO",
+      "품질·지연 균형",
+      "SIBS 구간 정렬"
+     ],
+     "ko_big": {
+      "value": "2단계",
+      "label": "학습 과정"
+     }
     },
     {
      "id": "76ec10fef63d03d1",
@@ -433,7 +527,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "See2Work는 9개 직업 분야와 24개 시나리오에 걸친 시각 업무 과제 120개로 에이전트를 평가한다. 이미지·영상 관찰을 전문적 판단과 실제 업무 산출물로 연결하는 능력을 다룬다.",
+     "ko_points": [
+      "업무 과제 120개",
+      "직업 분야 9개",
+      "시나리오 24개"
+     ],
+     "ko_big": {
+      "value": "120개",
+      "label": "시각 업무 과제"
+     }
     },
     {
      "id": "feebb15e4a6e436d",
@@ -451,7 +555,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "ZPressor++는 여러 시점 영상으로 새 시점 영상을 만들 때 병목에 맞춰 압축하는 방법이다. 입력 시점이 늘면서 3D 가우시안 방식에 생기는 중복·깊이 오차·메모리 부족과, 잠재표현 방식의 연산 급증 문제를 다룬다.",
+     "ko_points": [
+      "ZPressor++",
+      "병목별 적응형 압축",
+      "새 시점 영상 생성"
+     ]
     },
     {
      "id": "eaa6fcf87017ae61",
@@ -471,7 +581,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "이동형 로봇이 몸과 손을 어떻게 함께 움직이는지 비교하는 연구다. 기존 조사는 로봇 형태·계획·학습 방식을 따로 다뤘지만, 이 연구는 문을 당기며 몸을 뒤로 빼는 것처럼 이동과 조작의 상호 제약에 초점을 둔다.",
+     "ko_points": [
+      "이동형 로봇",
+      "전신 협응",
+      "이동·조작 상호 제약"
+     ]
     },
     {
      "id": "95ee25518f4480f3",
@@ -491,7 +607,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "후속 학습 중 LLM이 개별 사실을 떠올릴 확률이 어떻게 바뀌는지 전체 학습 경로에서 추적하는 방법을 제안한다. 사실별 변화를 가리는 종합 점수나 학습 시점 두 곳만 비교하던 기존 평가의 한계를 다룬다.",
+     "ko_points": [
+      "후속 학습의 사실 기억",
+      "개별 사실 회상 확률",
+      "전체 학습 경로 추적"
+     ],
+     "ko_big": {
+      "value": "2개",
+      "label": "기존 비교 학습 시점"
+     }
     },
     {
      "id": "8562ac4731688d67",
@@ -511,7 +637,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Imagining은 텍스트만으로 실시간 복합 입력 상호작용을 학습하는 방법을 다룬다. 모델은 음성·영상·텍스트를 조각 단위로 받아 매번 답할지 침묵할지 결정하며, 긴 대기나 한 질문에 여러 번 답하는 상황을 학습해야 한다.",
+     "ko_points": [
+      "Imagining",
+      "텍스트 전용 학습",
+      "응답·침묵 결정"
+     ]
     },
     {
      "id": "227020255d175a79",
@@ -532,7 +664,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "MemAP는 에이전트의 경험을 실행 가능한 프로그램에 반영해 행동 규칙을 구성한다. 과거 기록을 문맥으로 읽고 모델이 해석하게 하는 기존 방식과 달리, 경험을 제어 프로그램으로 표현한다.",
+     "ko_points": [
+      "MemAP",
+      "실행 가능한 기억",
+      "경험 기반 행동 제어"
+     ]
     },
     {
      "id": "730aed8abeb722bc",
@@ -554,7 +692,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "JevBot은 매 동작 전 수천 토큰을 생성하는 기존 로봇 에이전트와 달리 추론 문장을 만들지 않는다. 한 번의 모델 계산으로 로봇 팔의 다음 자세에 관한 8개 선택형 질문에 답하고, 동작 계획기가 팔을 이동시킨다.",
+     "ko_points": [
+      "JevBot",
+      "8개 선택형 질문",
+      "한 번의 모델 계산"
+     ],
+     "ko_big": {
+      "value": "8개",
+      "label": "동작당 선택형 질문"
+     }
     },
     {
      "id": "f5f82cdc1c1fd87a",
@@ -574,7 +722,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-23",
-     "new": false
+     "new": false,
+     "ko_summary": "의사결정 지원에서 프롬프트 기법보다 상황 정보가 더 중요하다는 연구다. 2026년 4월 버전 모델 3개에 운영 시나리오 20개, 역할 3종·맥락 2수준·기법 3종을 적용해 권고 1,080건을 얻었다.",
+     "ko_points": [
+      "모델 3개",
+      "시나리오 20개",
+      "상황 정보"
+     ],
+     "ko_big": {
+      "value": "1,080건",
+      "label": "생성 권고 수"
+     }
     },
     {
      "id": "7ebf7b68ae441ad1",
@@ -594,7 +752,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Memor는 작업마다 별도 모델을 만드는 대신, 여러 공간 작업이 같은 장면 기억을 읽도록 설계했다. 3차원 점·카메라 광선·언어 등으로 기억을 조회하며, 같은 가중치로 전체 영상을 한꺼번에 처리하거나 새 시점이 들어올 때마다 기억을 만든다.",
+     "ko_points": [
+      "Memor",
+      "공유 장면 기억",
+      "온라인·오프라인 처리"
+     ]
     },
     {
      "id": "37738850e696ebf7",
@@ -612,7 +776,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "SunyaWM은 장면 상태와 행동을 함께 다루는 통합 모델이다. 상태 표현의 정보량이나 선형 예측 점수가 높아도 제어 성능은 나빠질 수 있음을 보이며, 상태 자체보다 행동과의 관계를 설계 기준으로 삼는다.",
+     "ko_points": [
+      "SunyaWM",
+      "상태·행동 통합",
+      "표현 품질과 제어의 괴리"
+     ]
     },
     {
      "id": "c7ca868ab1f608cf",
@@ -632,7 +802,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 논문은 환경을 다시 실행하지 않고 에이전트의 과거 행동 기록만으로 학습하는 문제와 ‘병목 업샘플링’을 다룬다. 독점 환경·실사용자 개입·재실행 비용 때문에 환경 재구성이 어려운 상황을 겨냥한다.",
+     "ko_points": [
+      "환경 없는 학습",
+      "에이전트 행동 기록",
+      "병목 업샘플링"
+     ]
     },
     {
      "id": "7c0b7b23aba1e05b",
@@ -652,7 +828,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 논문은 영상을 픽셀이나 내부 압축 표현에서 직접 고치는 대신, 실행 가능한 3차원 장면 코드로 편집한다. 기존 방식에서 처리하기 어려운 시점 변화·물리 조건·복수 편집 지시를 명시적인 코드로 다루려는 접근이다.",
+     "ko_points": [
+      "3차원 장면 코드",
+      "실행 가능한 영상 편집",
+      "시점·물리·복수 지시"
+     ]
     },
     {
      "id": "e43869d5d975199d",
@@ -672,7 +854,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Polyphase Looped Language Models는 같은 층 묶음을 반복 적용하는 언어모델의 내부 상태 추정을 다룬다. 기존 반복 모델은 반복 횟수가 늘어도 하나의 상태 추정치로 수렴한다는 한계를, 여러 설명의 가능성을 함께 유지한다는 인간 인지 가설과 대비한다.",
+     "ko_points": [
+      "반복형 언어모델",
+      "단일 상태 추정치",
+      "설명들의 확률분포"
+     ]
     }
    ]
   },
@@ -697,7 +885,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 연구는 모의 음식 배달 플랫폼에서 복종·동조·도움 행동에 관한 고전 심리 실험 6개를 수행한다. 원래 절차, 플랫폼의 독립 과제, 일상 업무 중 삽입한 과제를 비교해 단독 실험과 실제 업무 맥락의 차이를 살핀다.",
+     "ko_points": [
+      "심리 실험 6개",
+      "모의 음식 배달 플랫폼",
+      "실험 제시 방식 3종"
+     ],
+     "ko_big": {
+      "value": "6개",
+      "label": "고전 심리 실험"
+     }
     },
     {
      "id": "45614ec81af4fe5a",
@@ -716,7 +914,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "H2WA는 실제 웹사이트 15곳의 영어·한국어 과제 283개로 웹 에이전트를 평가한다. 사용자 편의와 타인 피해가 충돌할 때, 운영자 정책에 맞춰 행동 범위를 조절하는 능력을 측정한다.",
+     "ko_points": [
+      "H2WA",
+      "실제 웹사이트 15곳",
+      "영어·한국어"
+     ],
+     "ko_big": {
+      "value": "283개",
+      "label": "평가 과제"
+     }
     },
     {
      "id": "297c429a4e97f2ae",
@@ -735,7 +943,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 에이전트 두 팀이 질소고정 효소의 FeMoCo를 76개 전자 궤도로 표현한 모델에서 바닥상태 에너지 상한을 낮추려 했다. 한 팀은 전자 간 얽힘을 줄이는 궤도 선택법 ‘응답 압축’을 찾아, 검증 가능한 변분 에너지 기록을 개선했다.",
+     "ko_points": [
+      "FeMoCo",
+      "응답 압축",
+      "DMRG"
+     ],
+     "ko_big": {
+      "value": "76개",
+      "label": "모델의 전자 궤도"
+     }
     },
     {
      "id": "3b834b4e878bc49a",
@@ -755,7 +973,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Belief in Hand는 시각이나 물체의 초기 자세 정보 없이, 손가락 관절 위치와 토크만으로 물체를 목표 자세로 돌린다. 여러 가능한 자세를 추적하는 추정기와 그 가능성 전체를 입력받는 강화학습 정책을 시뮬레이션에서 함께 학습한다.",
+     "ko_points": [
+      "Belief in Hand",
+      "관절 위치·토크",
+      "초기 자세 정보 없음"
+     ]
     },
     {
      "id": "89fb861ebd92021e",
@@ -775,7 +999,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "The Harness는 기반 모델을 로봇이나 데스크톱의 행동 제어에 활용하는 공개 플랫폼이다. 매 행동을 언어모델에 묻는 대신, 코드→학습된 행동 규칙→언어모델 순으로 결정을 처리한다.",
+     "ko_points": [
+      "The Harness",
+      "공개 플랫폼",
+      "코드→학습→언어모델"
+     ]
     },
     {
      "id": "7f7fd3bc2368299d",
@@ -795,7 +1025,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "고비용 시뮬레이터를 대신할 근사 모델을 만드는 코딩 에이전트의 평가 도구를 다룬다. 근사 모델은 사전 학습 뒤 밀리초 단위로 계산하며, Codex와 Claude Code를 이런 작업의 자동화 기반으로 든다.",
+     "ko_points": [
+      "시뮬레이터 근사 모델",
+      "코딩 에이전트 평가",
+      "Codex·Claude Code"
+     ]
     },
     {
      "id": "d1344eeefbaf5ab3",
@@ -814,7 +1050,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "EditRL은 실제 개발자와 에이전트의 작업 세션에서 과제를 추출해 코딩 에이전트를 비공개 코드에 적응시킨다. 실행 피드백과 정적 분석을 활용하며, 테스트가 없거나 실행되지 않은 경로의 잘못된 API 호출을 놓치는 문제를 다룬다.",
+     "ko_points": [
+      "EditRL",
+      "정적 분석·실행 피드백",
+      "비공개 코드 적응"
+     ]
     },
     {
      "id": "1cd618a852659ab9",
@@ -834,7 +1076,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "ELPAC은 에이전트 간 통신을 메시지 길이만으로 평가하지 않는다. 송신자의 출력 길이, 수신자의 처리 부담, 모델 구조별 문장 생성 효율을 함께 고려하고 단계적 학습과 자기 점검으로 통신 규칙을 개선한다.",
+     "ko_points": [
+      "ELPAC",
+      "출력·수신·생성 비용",
+      "단계적 학습"
+     ],
+     "ko_big": {
+      "value": "3개",
+      "label": "통신 효율 평가 축"
+     }
     },
     {
      "id": "fa4aac186f9fec99",
@@ -854,7 +1106,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 논문은 커뮤니티 노트 작성 에이전트를 다루는 WSDM Cup을 소개한다. 커뮤니티 노트는 기여자가 근거 링크를 담은 짧은 주석을 작성하고, 서로 다른 관점의 평가자들이 유용하다고 판단한 주석을 알고리즘이 골라 노출하는 방식이다.",
+     "ko_points": [
+      "WSDM Cup",
+      "커뮤니티 노트",
+      "서로 다른 관점의 평가"
+     ]
     },
     {
      "id": "12390121ff9e551b",
@@ -873,7 +1131,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "NextDuplex는 중국어 전화 상담 음성 에이전트를 위한 3단계 평가 체계다. 첫 단계는 목표 화자의 발화 감지와 음성 인식 등을 포함한 독립 과제 9개를 평가하며, 전체 설계는 단독 모듈 시험이 놓치는 실시간 상호작용 문제를 다룬다.",
+     "ko_points": [
+      "NextDuplex",
+      "중국어 전화 상담",
+      "첫 단계 독립 과제 9개"
+     ],
+     "ko_big": {
+      "value": "3단계",
+      "label": "평가 체계"
+     }
     },
     {
      "id": "de5d0ecc82af40b5",
@@ -892,7 +1160,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 연구는 실제 자율주행 궤적에서 위험·교통 흐름·승차감 사이의 절충 관계를 추출한다. 엔지니어가 정한 단일 점수 대신, 동시에 개선하기 어려운 선택들의 경계를 만들고 강화학습 에이전트가 상황별 선택을 배우도록 한다.",
+     "ko_points": [
+      "실제 자율주행 궤적",
+      "위험·흐름·승차감",
+      "강화학습"
+     ],
+     "ko_big": {
+      "value": "6개",
+      "label": "행동 평가 지표"
+     }
     },
     {
      "id": "d385f36e86e94d78",
@@ -911,7 +1189,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "PURL은 이전 작업 데이터를 쓰지 않고 하나의 공통 정책을 계속 학습할 때, 기존 기술을 잊는 현상을 줄이도록 수학적 보장을 제공하는 강화학습 방법이다. 규제·과거 경험 재사용·정책 구조에 의존하는 기존 경험적 접근과 구별된다.",
+     "ko_points": [
+      "PURL",
+      "기존 기술 망각 완화",
+      "이전 작업 데이터 불필요"
+     ]
     },
     {
      "id": "d67b1cd2161fb467",
@@ -930,7 +1214,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 논문은 신뢰를 단일 평판 점수 대신, 반복 상호작용으로 바뀌는 상대에 대한 믿음으로 모델링한다. 상대의 신뢰성은 역량·선의·진실성으로 나누고, 일부 정보만 보이는 상황에서 매 상호작용 후 베이즈 방식으로 믿음을 갱신한다.",
+     "ko_points": [
+      "역량·선의·진실성",
+      "반복 상호작용",
+      "베이즈 믿음 갱신"
+     ],
+     "ko_big": {
+      "value": "3개",
+      "label": "신뢰성 구성 차원"
+     }
     },
     {
      "id": "a4998bb07bcc2127",
@@ -950,7 +1244,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "S1bylSense는 정답이 없는 환경에서 검증기를 만들고 개선할 때, 검증에 계산 자원을 얼마나 투입할지 다룬다. 이론 분석에서는 단순 판정 정확도보다 예측 확률이 실제 결과와 맞는 정도와 사례를 구분하는 능력이 기대 투자 수익을 좌우한다.",
+     "ko_points": [
+      "S1bylSense",
+      "검증기 개선",
+      "계산 자원 투자"
+     ]
     },
     {
      "id": "63af6d7a7ade0b42",
@@ -970,7 +1270,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "이 연구는 에이전트 벤치마크 20개와 모델 17개의 약 5만 회 실행을 전문가 검토를 포함한 기준 평가로 감사했다. 공식 채점은 유효한 해법의 31%를 탈락시켰고, 통과시킨 해법 중 20%는 무효여서 순위와 최적화 성과의 신뢰성에 문제를 제기한다.",
+     "ko_points": [
+      "벤치마크 20개",
+      "모델 17개",
+      "약 5만 회 실행"
+     ],
+     "ko_big": {
+      "value": "31%",
+      "label": "유효 해법 탈락률"
+     }
     },
     {
      "id": "c18b7d477a555913",
@@ -990,7 +1300,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "ArgueSpark는 학생의 토론 연습을 지원하는 대규모 언어모델 기반 에이전트다. 반대 관점을 제시하고 반론과 성찰을 유도하는 구조화된 대화로, 대규모 수업의 시간 제약과 토론 상대 연결 문제를 다룬다.",
+     "ko_points": [
+      "ArgueSpark",
+      "반대 관점·반론·성찰",
+      "학생 토론 지원"
+     ]
     },
     {
      "id": "b170db62e2ae9f2b",
@@ -1007,7 +1323,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "FPDou는 경쟁과 협력이 섞인 3인용 불완전정보 게임 DouDizhu를 스스로 대전하며 학습하는 알고리즘이다. 기존 강화학습이 놓친 ‘세 참가자가 동시에 학습해 상대 전략도 계속 바뀌는 문제’를 다루며, 상대의 과거 전략을 바탕으로 대응하는 GWFP를 심층 강화학습에 적용한다.",
+     "ko_points": [
+      "FPDou",
+      "3인 동시 학습",
+      "GWFP"
+     ],
+     "ko_big": {
+      "value": "3명",
+      "label": "게임 참여 인원"
+     }
     },
     {
      "id": "1beef8d37af74e04",
@@ -1026,7 +1352,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "실제 실험 데이터로 다시 그린 그림 50개에서 언어모델이 열전 소재 그래프의 데이터를 높은 정확도로 추출했다. 직접 질문했을 때는 비공개 모델이 공개 모델보다 정확했다.",
+     "ko_points": [
+      "그림 50개",
+      "열전 소재 데이터",
+      "언어모델 추출"
+     ],
+     "ko_big": {
+      "value": "50개",
+      "label": "평가에 사용한 그림"
+     }
     },
     {
      "id": "dc88b290b5cba775",
@@ -1046,7 +1382,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "여러 도시의 교통·숙박·활동을 함께 조율하는 분야별 언어모델 에이전트 구조를 제안한다. 각 에이전트는 주어진 후보에서 선택하고 대안·근거·미해결 조건을 기록한다. 언어로 판단하는 단계와 정해진 규칙에 따라 실행하는 단계를 분리한다.",
+     "ko_points": [
+      "분야별 LLM 에이전트",
+      "교통·숙박·활동 조율",
+      "판단·실행 분리"
+     ]
     },
     {
      "id": "84df95358a9737c5",
@@ -1066,7 +1408,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "일상적인 요청을 긴 도구 목록의 적절한 동작에 연결하는 에이전트 능력을 평가하는 문제를 다룬다. 물체 제거와 배경 제거처럼 비슷한 도구를 구별하고, 추가 질문·거절·직접 응답도 선택해야 한다.",
+     "ko_points": [
+      "도구 기반 의도 분류",
+      "유사 도구 구별",
+      "이미지·영상·음성"
+     ]
     }
    ]
   },
@@ -1092,7 +1440,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-23",
-     "new": false
+     "new": false,
+     "ko_summary": "해커뉴스에 Claude가 사용자의 모든 작업을 중단시키고 있다는 내용의 글이 올라왔다.",
+     "ko_points": [
+      "Claude",
+      "Hacker News"
+     ]
     },
     {
      "id": "43900c1e09bf798c",
@@ -1110,7 +1463,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "젠슨 황이 엔비디아를 최첨단 AI 모델을 개발하는 회사로도 운영하겠다고 말했다는 내용이다.",
+     "ko_points": [
+      "젠슨 황",
+      "엔비디아",
+      "최첨단 AI 모델"
+     ]
     },
     {
      "id": "4ac2a688bab230df",
@@ -1130,7 +1489,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈소스 AI 지지자들이 워싱턴에서의 대립에 대비해 조직화하고 있다는 내용이다.",
+     "ko_points": [
+      "오픈소스 AI",
+      "워싱턴",
+      "지지자 조직화"
+     ]
     },
     {
      "id": "6fc74ab062020d9e",
@@ -1173,7 +1538,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Opus 5.6이 Opus 5.5를 제치고 가장 훈계조인 모델이라는 주장이다.",
+     "ko_points": [
+      "Opus 5.6",
+      "Opus 5.5",
+      "훈계조 응답"
+     ]
     },
     {
      "id": "adc5481a9324719f",
@@ -1193,7 +1564,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Claude 5.6이 JSON 출력 보장을 없애고 실패 시에도 비용을 청구한다는 논의가 해커뉴스에 올라왔다.",
+     "ko_points": [
+      "Claude 5.6",
+      "JSON 출력 보장 중단",
+      "실패 시 과금"
+     ]
     },
     {
      "id": "9cc62cf2ef5adbf6",
@@ -1211,7 +1588,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenAI 역시 Daybreak에서도 자사 모델 성능을 낮추고 있다는 주장의 글이 해커뉴스에 올라왔다.",
+     "ko_points": [
+      "OpenAI",
+      "Daybreak",
+      "모델 성능 저하 주장"
+     ]
     },
     {
      "id": "b911ed0ca00f18e2",
@@ -1229,7 +1612,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "AI 안전과 가드레일이 궁극적으로 디스토피아로 이어질지 묻는 질문 글이 해커뉴스에 올라왔다.",
+     "ko_points": [
+      "AI 안전·가드레일",
+      "Hacker News"
+     ]
     },
     {
      "id": "eabe8714bd0f0d9e",
@@ -1247,7 +1635,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "AI 연구소와 모델에 대한 해커뉴스 내 여론을 추적하는 프로젝트가 해커뉴스에 공유됐다.",
+     "ko_points": [
+      "AI 연구소·모델",
+      "HN 여론 추적"
+     ]
     },
     {
      "id": "9967663dcd5bbc61",
@@ -1265,7 +1658,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI Codex가 MIDI·악보·코드를 통한 창작 음악 작곡을 거부하기 시작했다는 내용이다.",
+     "ko_points": [
+      "OpenAI Codex",
+      "MIDI·악보·코드",
+      "창작 음악 작곡 거부"
+     ]
     },
     {
      "id": "f2d9fb858a4de5e8",
@@ -1283,7 +1682,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI가 Codex에서 음악 작곡을 금지했다는 내용이다.",
+     "ko_points": [
+      "OpenAI",
+      "Codex",
+      "음악 작곡 금지"
+     ]
     },
     {
      "id": "7c765f0641afc6b2",
@@ -1303,7 +1708,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Inferrax는 Rust와 Metal 4.1을 사용하는 LLM 엔진으로, 95B MoE 모델을 23GiB 메모리에서 구동한다.",
+     "ko_points": [
+      "Rust·Metal 4.1",
+      "95B MoE",
+      "23GiB 메모리"
+     ],
+     "ko_big": {
+      "value": "23GiB",
+      "label": "구동 메모리"
+     }
     },
     {
      "id": "c9b509c48035fc75",
@@ -1321,7 +1736,11 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Anthropic이 사용자를 영원히 필요로 하지는 않는다는 주장이다.",
+     "ko_points": [
+      "Anthropic"
+     ]
     },
     {
      "id": "ffa530da98cf54f6",
@@ -1341,7 +1760,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Anthropic의 에이전트 제어·모니터링 시스템에 대한 독립 평가를 다룬다.",
+     "ko_points": [
+      "Anthropic",
+      "에이전트 제어·모니터링",
+      "독립 평가"
+     ]
     },
     {
      "id": "eed5ac26178b3da0",
@@ -1361,7 +1786,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "DeepSeek 하네스 사용 경험을 묻는 글이다.",
+     "ko_points": [
+      "DeepSeek 하네스",
+      "사용 경험"
+     ]
     }
    ]
   },
@@ -1499,7 +1929,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "LokoSpace AI Desktop은 여러 에이전트가 협업하는 작업 공간과 AI 플러그인 개발 틀을 제공한다. Claude Code·Codex·DeepSeek Harness를 그룹 채팅에 연결하며, 네이티브 UI와 표준 작업 절차 조율을 활용한 플러그인 개발·수익화를 지원한다.",
+     "ko_points": [
+      "LokoSpace AI Desktop",
+      "다중 에이전트 그룹 채팅",
+      "AI 플러그인 수익화"
+     ]
     },
     {
      "id": "4349e653cb22a966",
@@ -1545,7 +1981,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Apple Silicon용 독립형 LLM 추론·서빙 엔진 inferrax가 공개됐다. Rust와 Metal 4.1 기반으로 구현됐으며, 95B 규모 MoE 모델을 약 23GiB 메모리에서 구동한다.",
+     "ko_points": [
+      "Rust + Metal 4.1",
+      "95B MoE 모델",
+      "약 23GiB RAM"
+     ],
+     "ko_big": {
+      "value": "23 GiB",
+      "label": "95B 모델 구동 RAM"
+     }
     },
     {
      "id": "60068d0bc4e5e5f9",
@@ -1565,7 +2011,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "deepseek-pojia는 DeepSeek용 프롬프트·프리셋·규칙을 모은 저장소로, 설명에 v4.2.0을 명시한다. 자체 테스트에서 100% 통과했다고 주장한다.",
+     "ko_points": [
+      "DeepSeek",
+      "v4.2.0",
+      "자체 테스트 100%"
+     ],
+     "ko_big": {
+      "value": "100%",
+      "label": "자체 테스트 통과율"
+     }
     },
     {
      "id": "7a86ada947a5ff82",
@@ -1668,7 +2124,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "TerpPilot은 PC에 말로 요청하면 Windows 앱을 함께 조작하는 음성 비서다. 오픈소스로 제공된다.",
+     "ko_points": [
+      "TerpPilot",
+      "Windows 앱",
+      "오픈소스 음성 비서"
+     ]
     },
     {
      "id": "dd7fdcd42da7168c",
@@ -1719,7 +2181,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-23",
-     "new": false
+     "new": false,
+     "ko_summary": "HachiMic은 AI 에이전트용 로컬 음성 작업 도구로, 목소리 복제·문장별 더빙·실시간 음성 대화를 지원한다. Mac에서는 MLX, Windows에서는 CUDA를 사용한다.",
+     "ko_points": [
+      "HachiMic",
+      "목소리 복제·문장별 더빙",
+      "Mac MLX·Win CUDA"
+     ]
     },
     {
      "id": "f77e12da3849bf7b",
@@ -1781,7 +2249,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI Voyager는 기업·연구자에게 새로운 AI 역량을 제공하고 파트너와 함께 칩 설계·소프트웨어·로봇·과학 분야의 기능을 개발하는 프로그램이다. 첫 제공 모델은 GPT-Ada이며, 소개 영상 전체도 이 모델로 만들었다.",
+     "ko_points": [
+      "OpenAI Voyager",
+      "첫 모델 GPT-Ada",
+      "칩 설계·과학 연구"
+     ]
     },
     {
      "id": "8b8c7f2bcca69ace",
@@ -1801,7 +2275,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "GPT-6.3 Astra는 복잡한 생각 정리, 여러 파일의 정보 이해, 대화형 결과물 제작을 돕고 ChatGPT·Codex·API에서 제공된다. Plus·Pro·대상 Business 요금제의 기본 제공 사용량은 같은 요금제의 GPT-6.2 Astra 표준 속도 대비 약 3배다.",
+     "ko_points": [
+      "GPT-6.3 Astra",
+      "ChatGPT·Codex·API",
+      "기본 제공량 약 3배"
+     ],
+     "ko_big": {
+      "value": "약 3배",
+      "label": "기본 제공 사용량"
+     }
     },
     {
      "id": "fd2f295d201cd5a3",
@@ -2107,7 +2591,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "adaptyteam/paywall-expert는 유료 결제 화면과 가격 결정을 돕는 Claude Code 스킬이다. 금전적 근거를 바탕으로 출시·보류·되돌리기 결정을 다룬다.",
+     "ko_points": [
+      "Claude Code 스킬",
+      "결제 화면·가격",
+      "출시·보류·되돌리기"
+     ]
     },
     {
      "id": "62e57802d88a7c47",
@@ -2303,7 +2793,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Semantic Kernel은 AI 에이전트를 만들고 앱에 LLM을 연결하는 마이크로소프트의 공개 SDK다. 플러그인 실행 조율과 메모리를 지원하며, Windows와 여러 운영체제에서 개발할 수 있다.",
+     "ko_points": [
+      "마이크로소프트",
+      "Semantic Kernel",
+      "플러그인·메모리"
+     ]
     },
     {
      "id": "1b83de0a5876059c",
@@ -2321,7 +2817,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "synapse-audio-dune-4는 Windows용 신시사이저 Synapse Audio Dune 4에서 저장된 파형을 쓰는 웨이브테이블 방식과 가상 아날로그 방식으로 음색을 합성한다. 두 층의 소리 발생기와 음색 변화의 연결 관계를 정하는 변조 행렬을 쓴다.",
+     "ko_points": [
+      "Synapse Audio Dune 4",
+      "웨이브테이블·가상 아날로그",
+      "이중 레이어·변조 행렬"
+     ]
     },
     {
      "id": "09e76b908fd943a6",
@@ -2341,7 +2843,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Gpt Researcher는 여러 단계의 웹 검색을 수행하는 AI 조사 도구다. 검색 결과를 모아 출처를 인용한 보고서를 만든다.",
+     "ko_points": [
+      "Gpt Researcher",
+      "다단계 웹 검색",
+      "출처 인용 보고서"
+     ]
     },
     {
      "id": "95e797d7f73353e2",
@@ -2359,7 +2867,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Cherry Audio Voltage Modular Ignite는 모듈형 신시사이저 입문자를 위한 Windows 앱이다. 가상 모듈을 연결하고 소리를 연주할 수 있는 랙을 제공한다.",
+     "ko_points": [
+      "Voltage Modular Ignite",
+      "Windows",
+      "가상 모듈 연결·연주"
+     ]
     },
     {
      "id": "9cbc089e5b9ef68c",
@@ -2377,7 +2891,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "pixeldev52의 redis-vector는 Redis Vector에서 벡터 임베딩을 직접 색인하고 조회한다. JSON 및 해시 데이터와 함께 벡터를 다루는 구조다.",
+     "ko_points": [
+      "Redis Vector",
+      "벡터 임베딩 색인·조회",
+      "JSON·해시 데이터 통합"
+     ]
     },
     {
      "id": "ad9cb96084aefef6",
@@ -2397,7 +2917,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "AbhishekLabs6585의 supabase-vector는 AI 앱 개발자를 위한 벡터 데이터베이스 도구다. 임베딩 저장과 유사도 검색을 지원하며, pgvector 색인·메타데이터 필터링·하이브리드 쿼리 기능을 제공한다.",
+     "ko_points": [
+      "Supabase Vector",
+      "pgvector 색인·유사도 검색",
+      "메타데이터 필터·하이브리드 쿼리"
+     ]
     },
     {
      "id": "390f36f2af8c7655",
@@ -2418,7 +2944,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Honeyhive는 LLM과 에이전트의 호출을 추적하는 관측·평가 플랫폼이다. 운영 환경에서 프롬프트의 문제를 찾고 점수를 매길 수 있도록 호출 기록을 제공한다.",
+     "ko_points": [
+      "Honeyhive",
+      "에이전트 호출 추적",
+      "운영 중 프롬프트 평가"
+     ]
     },
     {
      "id": "995b3b051924ed82",
@@ -2439,7 +2971,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "micha3l8의 agent-os는 Windows 개발자와 실험가를 위한 OS 스타일 작업 공간이다. 로컬 파일 색인 기능과 플러그인 기반 작업 실행기를 결합해 스크립트 자동화를 지원한다.",
+     "ko_points": [
+      "Windows OS형 작업 공간",
+      "로컬 파일 색인",
+      "플러그인 기반 스크립트 자동화"
+     ]
     },
     {
      "id": "087d55d1c251bec3",
@@ -2459,7 +2997,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "owllogiclong07의 deepeval은 LLM 출력을 평가하는 AI 엔지니어용 Python 라이브러리다. 테스트와 채점 기준표(루브릭)를 활용해 모델 응답에 점수를 매긴다.",
+     "ko_points": [
+      "Python LLM 평가 도구",
+      "테스트 기반 응답 채점",
+      "채점 기준표(루브릭) 적용"
+     ]
     },
     {
      "id": "f18d1d09b56376b1",
@@ -2480,7 +3024,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "malhotradarya의 chatdev는 개발자와 AI 연구자를 위한 Python 기반 다중 에이전트 소프트웨어 개발 프레임워크다. 역할별 에이전트 팀, 대화 체인 워크플로우, 작업 분해 방식으로 앱을 구축한다.",
+     "ko_points": [
+      "Python 다중 에이전트",
+      "역할별 팀·대화 체인",
+      "작업 분해 기반 앱 개발"
+     ]
     },
     {
      "id": "0a3744bbf3ad63cb",
@@ -2501,7 +3051,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "orlovbeatriz211의 arize-phoenix는 ML·AI 엔지니어링 팀을 위한 오픈소스 LLM 관측 및 평가 플랫폼이다. 실행 추적(트레이스) 수집, 구간(스팬) 단위 디버깅, 데이터셋 구성, 오프라인 평가를 지원한다.",
+     "ko_points": [
+      "오픈소스 LLM 관측·평가",
+      "트레이스 수집·스팬 디버깅",
+      "데이터셋 구성·오프라인 평가"
+     ]
     },
     {
      "id": "9aa112e6b9d849c3",
@@ -2521,7 +3077,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Ilhamyildiz62의 make-mcp는 Model Context Protocol 연동을 개발하는 Windows 데스크톱용 MCP 서버 도구다. 도구 스키마 생성, 표준 입출력(stdio) 전송, 리소스 라우팅 기능을 제공한다.",
+     "ko_points": [
+      "Windows MCP 서버 도구",
+      "도구 스키마 생성",
+      "stdio 전송·리소스 라우팅"
+     ]
     },
     {
      "id": "ce68bc7d3b79a2aa",
@@ -2543,7 +3105,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Autogen은 Windows에서 여러 LLM 에이전트의 작업 흐름을 구성하는 코드 생성 도구다. 에이전트 간 대화, 사용자 정의 작업 흐름 그래프, 자동 코드 실행을 지원한다.",
+     "ko_points": [
+      "Windows",
+      "다중 에이전트",
+      "자동 코드 실행"
+     ]
     }
    ]
   }

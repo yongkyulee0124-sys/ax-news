@@ -1,33 +1,57 @@
 {
  "week": "2026-W51",
- "title": "오픈엔, 'AX 파운드리'에 AI 계정 관리 추가...ChatGPT·Claude·Gemini 연동 추진",
- "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNXdyZWtDSHVOZG1lLUNuNXlLLUFvNWtVUnhpVFA3VEVXMXZyQUx5amNmdGVGQmh5MGV3T0VZSkNqZkhOVGlnR3R2OW1YZlBUNVBINDdaWGw2U2djOFRlbGl0NHNDRkhMQkM3ZmRpN09aSmQ3dThJ?oc=5",
+ "title": "Anthropic announces Claude Fable 5.2 and Mythos 5.2. They'e already solved black hole physics problems.",
+ "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGw3UFZ0ZUxYWk1VSm9nMXJUNkVIamQxQ1VsVlMtOElpV3ozckEwRWRlVkdrZUdDSkZwV1ZpODQtV1RYR2MxM0Z1UUo1LW9fSXBtZ3RJZ1RkT2hJRnJMQU5KRVZiQ3ZVSFBvM09sNG4taThSb3VKcjdiaEtGTWRDXw?oc=5",
  "sources": [
-  "하이뉴스",
-  "livesnews.com"
+  "Mashable"
  ],
- "kicker": "국내 AI 뉴스",
+ "kicker": "주요 발표",
  "scenes": [
   {
    "type": "hook",
-   "text": "오픈엔, 'AX 파운드리'에 AI 계정 관리 추가...",
-   "sub": ""
+   "text": "앤트로픽, 클로드 페이블·미토스 5.2 공개",
+   "sub": "과학·코딩 추론 성능이 크게 오르고 단가도 내려갔다."
+  },
+  {
+   "type": "compare",
+   "items": [
+    {
+     "label": "이전 5.1",
+     "value": "52.6%"
+    },
+    {
+     "label": "GPT-6 Astra",
+     "value": "68.1%"
+    },
+    {
+     "label": "Fable 5.2",
+     "value": "74.6%"
+    }
+   ],
+   "caption": ""
   },
   {
    "type": "points",
    "title": "무슨 일인가",
    "items": [
-    "오픈엔이 AX 파운드리에 AI 계정 관리를 추가하고 ChatGPT·Claude·Gemini 연동을 추진한다."
+    "앤트로픽이 코딩·추론·비전을 강화한 클로드 페이블 5.2와 미토스 5.2를 공개했다.",
+    "5.1 대비 출력 속도가 30% 빨라졌고, 터미널 벤치 사이언스 74.6%(이전 52.6%), HLE 74.2%(이전 65.6%)를 기록했다.",
+    "가격은 입력 8달러·출력 40달러(100만 토큰당)로 낮췄다."
    ]
   },
   {
    "type": "points",
    "title": "핵심",
    "items": [
-    "오픈엔",
-    "AX 파운드리",
-    "AI 계정 관리"
+    "터미널 벤치 74.6%",
+    "이전 대비 30% 빠른 속도",
+    "입력 $8·출력 $40"
    ]
+  },
+  {
+   "type": "insight",
+   "label": "우리 팀에게",
+   "text": "장비 데이터 분석 자동화나 복잡한 레시피·스크립트 생성에 고성능 추론 모델 도입을 검토할 때 성능 기준점으로 참고."
   }
  ]
 }
