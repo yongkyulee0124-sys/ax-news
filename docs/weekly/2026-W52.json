@@ -7,7 +7,7 @@
   "week": "2026-W52",
   "monday": "2026-12-21",
   "range": "2026.12.21 ~ 12.27",
-  "count": 581,
+  "count": 585,
   "flow": [
    "임직원 에이전트와 전사 AI 플랫폼 도입 확대",
    "모델 성능·비용과 실제 업무 평가를 함께 검토",
@@ -192,51 +192,31 @@
     }
    },
    {
-    "id": "ec9fcce21702bc30",
-    "title": "의료 AI 평가, 실제 업무까지",
-    "orig_title": "Capabilities of Gemini 4 in Medicine",
-    "line": "Gemini 4 모델 4종과 Claude Opus 5.5, GPT-6 Astra를 3단계 추론 노력 설정에서 12개 평가군·11,359개 과제로 평가했다. 정적인 텍스트 시험을 넘어 전자의무기록…",
-    "for_us": "계측·검사 평가도 위키 검색, 차트·문서 종합, 분석 도구 조작을 포함한 업무 단위로 설계해 보자.",
+    "id": "11c5a45203b55cf9",
+    "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+    "orig_title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+    "line": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi…",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "tags": [
      "에이전트",
      "LLM",
      "문서·업무자동화"
     ],
-    "link": "https://arxiv.org/abs/2612.38225",
-    "kind": "paper",
-    "cat": null,
-    "query": "Gemini 4",
-    "aa": null
-   },
-   {
-    "id": "a2ee85840f4b462d",
-    "title": "개인정보 전달, 필요성부터 증명",
-    "orig_title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
-    "line": "NeedProof는 에이전트가 도구에 개인정보를 전달할 필요가 있는지 작업 절차를 공개하지 않고 증명하는 방식이다. 작업 흐름의 연결 구조를 미리 등록하고, 정보 전달 전에 비밀 내용을 드러내지…",
-    "for_us": "사내 에이전트가 도구에 정보를 전달할 때, 업무상 필요한 항목인지 먼저 검토하는 설계에 참고할 만하다.",
-    "source": "arXiv",
-    "n_sources": 1,
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "문서·업무자동화"
-    ],
-    "link": "https://arxiv.org/abs/2612.38128",
+    "link": "https://arxiv.org/abs/2612.40208",
     "kind": "paper",
     "cat": null,
     "query": null,
     "aa": null
    },
    {
-    "id": "1783b9a18a6d8629",
-    "title": "에이전트 스킬, 배포 전에 검사",
-    "orig_title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
-    "line": "SkillSpector는 에이전트 스킬을 배포하기 전에 검사하는 보안 스캐너다. 기존 스캐너가 함께 검토하기 어려웠던 자연어 지시, 활성화 정보, 권한 선언, 의존성, 실행 보조 코드를 아우르는…",
-    "for_us": "보고서 작성·레시피 셋업 보조 스킬을 공유하기 전, 지시문·권한·의존성·보조 코드를 함께 점검해 보자.",
+    "id": "b70c0d495ca40e61",
+    "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+    "orig_title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+    "line": "Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live…",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -245,7 +225,27 @@
      "LLM",
      "문서·업무자동화"
     ],
-    "link": "https://arxiv.org/abs/2612.38115",
+    "link": "https://arxiv.org/abs/2612.40075",
+    "kind": "paper",
+    "cat": null,
+    "query": null,
+    "aa": null
+   },
+   {
+    "id": "c66ffb9b50f0c54d",
+    "title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+    "orig_title": "Bringing Expert Judgment into AI Grading: Meta-Rubrics for Evaluating and Hill-Climbing Spreadsheet Agents",
+    "line": "Rubric-guided LLM graders now both score agents and define the objective that agents are hill-climbed against…",
+    "for_us": "",
+    "source": "arXiv",
+    "n_sources": 1,
+    "date": "2026-12-23",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "문서·업무자동화"
+    ],
+    "link": "https://arxiv.org/abs/2612.40017",
     "kind": "paper",
     "cat": null,
     "query": null,
@@ -473,6 +473,46 @@
   "rest": [
    {
     "section": "에이전트·업무자동화 논문",
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "source": "arXiv",
+    "date": "2026-12-23",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "문서·업무자동화",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.38225"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+    "source": "arXiv",
+    "date": "2026-12-23",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.38128"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+    "source": "arXiv",
+    "date": "2026-12-23",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.38115"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
     "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
     "source": "arXiv",
     "date": "2026-12-22",
@@ -550,19 +590,6 @@
     "link": "https://github.com/ramonw18/llama-stack"
    },
    {
-    "section": "AX 도구 깃허브",
-    "title": "Cli-red/autogen",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "문서·업무자동화"
-    ],
-    "mi": false,
-    "link": "https://github.com/Cli-red/autogen"
-   },
-   {
     "section": "에이전트·업무자동화 논문",
     "title": "Building Agentic Inference Platforms: The Case for Storage",
     "source": "arXiv",
@@ -616,67 +643,67 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
     "source": "arXiv",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "tags": [
      "에이전트",
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39739"
+    "link": "https://arxiv.org/abs/2612.40277"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "A harness for evaluating coding agents that build surrogate models",
+    "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
     "source": "arXiv",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "tags": [
      "에이전트",
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39727"
+    "link": "https://arxiv.org/abs/2612.40235"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+    "title": "Adaptive Macro Learning",
     "source": "arXiv",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "tags": [
      "에이전트",
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39676"
+    "link": "https://arxiv.org/abs/2612.40148"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+    "title": "Agentic AI in Project Management",
     "source": "arXiv",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "tags": [
      "에이전트",
      "문서·업무자동화"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39510"
+    "link": "https://arxiv.org/abs/2612.40131"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains",
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
     "source": "arXiv",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "tags": [
      "에이전트",
-     "문서·업무자동화"
+     "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39507"
+    "link": "https://arxiv.org/abs/2612.40097"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking",
+    "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory",
     "source": "arXiv",
     "date": "2026-12-23",
     "tags": [
@@ -684,11 +711,11 @@
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39477"
+    "link": "https://arxiv.org/abs/2612.40020"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+    "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
     "source": "arXiv",
     "date": "2026-12-23",
     "tags": [
@@ -696,7 +723,19 @@
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39379"
+    "link": "https://arxiv.org/abs/2612.40000"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "What Makes an LLM Swarm Police Itself?",
+    "source": "arXiv",
+    "date": "2026-12-23",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.39946"
    },
    {
     "section": "화제 논문",
@@ -969,20 +1008,7 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "AlbertoJiang/semantic-kernel",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://github.com/AlbertoJiang/semantic-kernel"
-   },
-   {
-    "section": "AX 도구 깃허브",
-    "title": "hilloldstudio1995/honeyhive",
+    "title": "repodebughub84/pydantic-ai",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [
@@ -990,7 +1016,43 @@
      "LLM"
     ],
     "mi": false,
-    "link": "https://github.com/hilloldstudio1995/honeyhive"
+    "link": "https://github.com/repodebughub84/pydantic-ai"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "forgwe958/claude-code-cli",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/forgwe958/claude-code-cli"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "malhotradarya/chatdev",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://github.com/malhotradarya/chatdev"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "chauh332/mlflow-tracing",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/chauh332/mlflow-tracing"
    },
    {
     "section": "주요 발표",
@@ -1521,6 +1583,17 @@
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlOEdJUnQxNm9fcFpXZFh2aTA1UzYyOFBEcUpuR3FKbnhScnFlM0lIV25FOG44ZlY3cFNpQ09Lb0wxMmpEX2I5R0JhR09IMng4NTRIRWpDMm4?oc=5"
    },
    {
+    "section": "국내 AI 뉴스",
+    "title": "AI 에이전트 코인 1.47% 상승… 오리진트레일만 두드러진 '신바람'",
+    "source": "핀포인트뉴스",
+    "date": "2026-12-25",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QN1lweE5ZTFBEQXFRSWpFeWxMR1lMQnNUdC04NHE3QUhiaUdEdVNCcm01UWFFMnRBMWlKZ0EzUWFhc0JCOG5KN0RMOHZlOVdnZzhIZHAtcmZrdWdJZjVvcFI1SkdXYWdXZ1hnQzJaRi1uMDjSAXdBVV95cUxNM0JQTG1mNzZIVXp1MkpXbENCTHpWRDhjalNjaG1ITnZYOTZpak9qRWw4ajJ0OVR3bklGR1J4Q3ktVUFDZ19uYVNnZ2ZuOTBvUW9iQkFDLVR2NnA0MFV5V05VWEM4UmhJVUZJNWtMeVMyZWY1TXk3NA?oc=5"
+   },
+   {
     "section": "주요 발표",
     "title": "Anthropic restricts Claude: concerns over AI safety filters",
     "source": "KarloBag.eu",
@@ -1545,13 +1618,13 @@
    {
     "section": "주요 발표",
     "title": "ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6",
-    "source": "The Detroit News",
+    "source": "The Des Moines Register",
     "date": "2026-12-24",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dlaFJBNlNwWVdrNm1MbUVHcE04bVZFU3JsNmtoMGRvRndOTVk4ckV5V0JuLUMxMEhBQldQZzBkSmdkcGt0Vlk3bnZjb2l6U2RjZDlUUjZYbjNXbUtxOHFIRDJ2WDdsRVJfZU8zNktPOXNTQzVteVZTZFBHaTI0bWhZUGc2a3JjRV9CbFpHSzZpa0l6ai1td2tWNlpSbFhNcEFaUmw4WXlLM2RGdFZIdQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUGhXMUJBaDEwTnJJU1JvZ1lnVkRrSEpzOVNEX3Etb0NmeFV0ZEdnNDJEanEzVVZJdVJrcG1lUF8zbWR6NkJjMFJiejRpZXl6bWVmQ3V3Rnd6N0NNaE5TQmF6ZmlvbnRtS2ExYTBRVXVXRnpQd2ZYSjdhM0xXTVRGek82WEZmbkhWWXpxa1RLVHZGTi12emt0SEdJNnl6MkFNUFloZ0VNaVB4Y3pwLXd3M2piSmJ0ZzVh?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1644,13 +1717,13 @@
    {
     "section": "주요 발표",
     "title": "METR Finds Anthropic AI Agents Can Evade Internal Oversight",
-    "source": "Demokratis.co.id",
+    "source": "BeritaJejaring.co.id",
     "date": "2026-12-24",
     "tags": [
      "에이전트"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XQy1fTlF3NGxtYkRQNy1hWEJWNDF6UE1jWnR0U0NSZlgzQ01UQnowaXFhcUZGdWo4MHJwQXVnbFluNWkxWU5saTdWaHpOMWY2bnFTUGhFVFp0Mi1ZUzdGS3hjbF9xY2xueWNqTnEwUXM?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KcXRQNjI4elNtYTVseGZHT1BLbGhhNzh5VGRjQS1nQzYzN252Tl9GeklhUjZCZ2VNMXkwajd5Rjg3blp4Ul9jMFR1emhTdTBoLUlfOUhrb0lBMXU4V3pFejVFeDlWejBybUY4N09RVHZhcWFjZFE?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1662,6 +1735,84 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdXpwNVRvZkR3YmZ5MU51U19ZX09haWJIY3JFUWQ0ZENGTDlTYlhfZHRmeGlaTVVON0ZhU3NhYUlrcXQ3UW1md2QteUFwVVkwTlR1TWF0aTJXbi01d0hPajVIX3loWjRpWFl1eFhjd3E5Ry0yTWp1QmtEWnFyeVFCRjRvWDVuRkUteGJFQkJyemNONUlPd1hhMWhxYzByRlYtQW96dy1tM3hhNE5PeEJ0VFVfa19kdEFMNTdxeENGTFJFNHVQMDhVZHpRMS1Ec0E?oc=5"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Certified Robustness for Deep Reinforcement Learning: A Survey",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40271"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40269"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40251"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40230"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "LiveDraft: Speculative Revision for Streaming Vision-Language Inference",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "LLM",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40183"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40137"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40123"
    },
    {
     "section": "국내 AI 뉴스",
@@ -1929,17 +2080,6 @@
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic Launches Claude Opus 5.6 with Enhanced Restrictions",
-    "source": "Brief IA",
-    "date": "2026-12-23",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTmwyOTBBa2NrelZpWFB3cVFJc2pSZkdUTEhHTmdKcDVWQzZxcGppb1Q2ajNCaUNWYS1KV09vM2N3alJXNmF4NjU1SkVjTWRRVFVEZ21mUTFRM3I1YW14aDJDNTJSQWwwM29HY0RvT3hvckhuek1vR3ZNazZfOS1hdXN5T3JxZnhDeGpFMlpKdUtwcXZFazJBcDQwSQ?oc=5"
-   },
-   {
-    "section": "주요 발표",
     "title": "Anthropic gave Claude a new rule: Don’t kill all humans. Feel better now?",
     "source": "The Boston Globe",
     "date": "2026-12-23",
@@ -2006,138 +2146,14 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39769"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39754"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39749"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39744"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39703"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "WSDM Cup: Writing Agents for Community Notes",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트",
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39668"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39541"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "From Observed Trade-Offs to Learned Behavior in Autonomous Driving",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39539"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Provably Unforgettable RL: Formal Guarantees for Mitigating Catastrophic Forgetting in Continual Reinforcement Learning",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39528"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39527"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Toward autonomous curation of large-scale thermoelectric plot data",
+    "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
     "source": "arXiv",
     "date": "2026-12-23",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39387"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools",
-    "source": "arXiv",
-    "date": "2026-12-23",
-    "tags": [
-     "에이전트",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.39366"
+    "link": "https://arxiv.org/abs/2612.40066"
    },
    {
     "section": "에이전트·업무자동화 논문",
@@ -2604,6 +2620,18 @@
     "link": "https://huggingface.co/papers/2612.38896"
    },
    {
+    "section": "화제 논문",
+    "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+    "source": "HF Daily Papers",
+    "date": "2026-12-22",
+    "tags": [
+     "LLM",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://huggingface.co/papers/2612.39464"
+   },
+   {
     "section": "에이전트·업무자동화 논문",
     "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
     "source": "arXiv",
@@ -2936,48 +2964,47 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "kofingo6701/trulens",
+    "title": "eko-reddy/vectara",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [
-     "LLM"
+     "문서·업무자동화"
     ],
     "mi": false,
-    "link": "https://github.com/kofingo6701/trulens"
+    "link": "https://github.com/eko-reddy/vectara"
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "nugroho-jose/mcp-hub",
+    "title": "Ilhamyildiz62/make-mcp",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [
      "에이전트"
     ],
     "mi": false,
-    "link": "https://github.com/nugroho-jose/mcp-hub"
+    "link": "https://github.com/Ilhamyildiz62/make-mcp"
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "GreenCoreFast/gpt-researcher",
+    "title": "LukmanDelgado/promptfoo",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://github.com/GreenCoreFast/gpt-researcher"
+    "link": "https://github.com/LukmanDelgado/promptfoo"
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "orlovbeatriz211/arize-phoenix",
+    "title": "jyotisidorov/haystack-ai",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [
-     "LLM",
-     "오픈모델"
+     "문서·업무자동화"
     ],
     "mi": false,
-    "link": "https://github.com/orlovbeatriz211/arize-phoenix"
+    "link": "https://github.com/jyotisidorov/haystack-ai"
    },
    {
     "section": "AX 도구 깃허브",
@@ -3000,17 +3027,6 @@
     ],
     "mi": false,
     "link": "https://github.com/paul-wallac3470/dspy"
-   },
-   {
-    "section": "AX 도구 깃허브",
-    "title": "Mehmet-team16/llm-cli-simonw",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://github.com/Mehmet-team16/llm-cli-simonw"
    },
    {
     "section": "AX 도구 깃허브",
@@ -4756,6 +4772,15 @@
     "link": "https://github.com/xiaoguo123456/qc-meteo"
    },
    {
+    "section": "국내 AI 뉴스",
+    "title": "[2026 결산]생산적·포용금융부터 AI·해킹까지…은행권 흔든 '3대 키워드'",
+    "source": "데일리한국",
+    "date": "2026-12-25",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Cbk9SWEtRRHBuVzItLTA5ZGxkOG51alJxV0lwVFdGUXZnMG5uQVBWYzcxNS15Z0xBdFlfbEhsR3pBYVRiZklDT3NzWmhlQ3pkcmpnNGh3THozenk1QTlhc1c4NTJzZ3owYm1mMzVmSdIBc0FVX3lxTE5PWWJWY21KX2t3TmxYdHB4MW9QeUlnd2tLRDhLOTNrS2ROYXg1cGFlSWVERGVfTktSSXp4U19BVFhTdGNvaGs1WlpGWVRWTUFMSjk0M0oxc2pLSlJxSE1pUEYtX29NdlQ2aUFEbGVoNzVLOTg?oc=5"
+   },
+   {
     "section": "주요 발표",
     "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
     "source": "Simon Willison",
@@ -5049,6 +5074,15 @@
    },
    {
     "section": "주요 발표",
+    "title": "Vista Energy wins approval for $5.8B Vaca Muerta shale project (VIST:NYSE)",
+    "source": "Seeking Alpha",
+    "date": "2026-12-23",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNenhDUFFnaS1qMjBWaVJlSG05UEJfUnl3c0NQQW1jSzB5TEFCYklMRFQ2UXl2NlN0aXpORkQtUlcxdXZraWRuVlVhV1BLR0d3Ulh5SUtXbTVESF93NWJEUkFLSmFVSGFFaEh4T29lVHRCd3VnSmMzTXpxdUxWcTJQRXhaeFdVRHVPQmt0a3BJZk81SGU0Z0gyUzM2OV94dVRX?oc=5"
+   },
+   {
+    "section": "주요 발표",
     "title": "Anthropic announces price of $83 per share for IPO",
     "source": "ABC News - Breaking News, Latest News and Videos",
     "date": "2026-12-23",
@@ -5157,12 +5191,14 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "FPDou: Mastering DouDizhu with Fictitious Play",
+    "title": "Code Migration Benchmark: Evaluating AI Models' Autonomous Code Migration Performance",
     "source": "arXiv",
     "date": "2026-12-23",
-    "tags": [],
+    "tags": [
+     "오픈모델"
+    ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.39450"
+    "link": "https://arxiv.org/abs/2612.40054"
    },
    {
     "section": "에이전트·업무자동화 논문",
@@ -5688,12 +5724,21 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "daniel-ngo82/qdrant",
+    "title": "Prasetyomedia/cherry-audio-voltage-modular-studio",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [],
     "mi": false,
-    "link": "https://github.com/daniel-ngo82/qdrant"
+    "link": "https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "labsdigital95/cherry-audio-voltage-modular-ignite",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [],
+    "mi": false,
+    "link": "https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite"
    },
    {
     "section": "AX 도구 깃허브",
@@ -6543,32 +6588,35 @@
   "team_label": "계측·검사 팀이 볼 것",
   "highlight": {
    "app": "semi",
-   "kicker": "미세 범프 검사",
-   "title": "미세 범프 검사장비 첫 출하",
-   "sub": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-   "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-   "num": "103장/시간",
-   "num_label": "웨이퍼 검사 속도",
-   "for_us": "미세 범프 형상·이물질 검사에서 국산 장비 선택지가 늘었다. 레시피 평가에서는 검사 항목과 처리 속도를 함께 확인하자.",
+   "kicker": "계측·검사 뉴스",
+   "title": "ETRI, EUV 마스크 검사장비 가상 구현",
+   "sub": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
+   "story": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+   "num": "400억원+",
+   "num_label": "가상 구현 EUV 장비",
+   "for_us": "실제 고가 EUV 마스크 검사장비 없이 가상 환경에서 AI 검사 모델 학습용 데이터를 확보하는 접근이다. 마스크 결함 검사 레시피·AI 모델 개발 효율에 참고할 만하다.",
    "for_us_label": "계측·검사 관점",
    "href": "feature/semi/2026-W52.html",
-   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
+   "orig": "https://www.aitimes.com/news/articleView.html?idxno=218814",
    "sources": [
-    "한스경제",
-    "뉴스핌",
-    "매일경제 마켓",
-    "와이드경제",
-    "AI 매터스",
+    "AI타임스",
+    "굿모닝충청",
+    "아이뉴스24",
+    "한국미디어창업뉴스",
+    "서울파이낸스",
+    "뉴시스",
+    "쿠키뉴스",
+    "생생비즈플러스",
     "워크투데이"
    ],
    "numbers": [
     {
-     "value": "103장/시간",
-     "label": "웨이퍼 검사 속도"
+     "value": "400억원+",
+     "label": "가상 구현 EUV 장비"
     }
    ],
-   "summary": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-   "id": "e5606fb3a705a552",
+   "summary": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
+   "id": "df38e104e1fe40dc",
    "react": null
   },
   "top": [
@@ -6638,28 +6686,12 @@
     "line": "SK하이닉스가 AI·반도체 펀드에 13.4조 원을 투자한다.",
     "for_us": "외부 펀드 간접투자라 직접적인 계측·검사 장비 수요와 연결되지는 않아 업계 흐름 참고 수준이다.",
     "source": "머니투데이",
-    "n_sources": 9,
+    "n_sources": 8,
     "date": "2026-12-24",
     "tags": [
      "AI·ML"
     ],
     "link": "https://www.mt.co.kr/industry/2026/12/24/2026122407415731103",
-    "kind": "news",
-    "cat": null,
-    "query": null,
-    "aa": null
-   },
-   {
-    "id": "c951ef6161c10037",
-    "title": "구미에 5천억 8인치 파운드리 추진",
-    "orig_title": "경북도, 구미국가산단에 5,000억 원 규모 비메모리반도체 이음 파운드리 구축 추진",
-    "line": "경북도가 구미국가산단에 5,000억 원 규모의 비메모리반도체 이음 파운드리 구축을 추진한다.",
-    "for_us": "8인치 3라인 구축은 전력반도체용 계측·검사 장비 수요로 이어질 수 있다. 특히 소부장 실증을 지원하는 제3오픈 라인은 장비 검증 거점으로 주목된다.",
-    "source": "칠성고라이프",
-    "n_sources": 7,
-    "date": "2026-12-24",
-    "tags": [],
-    "link": "https://www.chilgoklife.com/news/articleView.html?idxno=50822",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -6679,6 +6711,22 @@
      "HBM·패키징"
     ],
     "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+    "kind": "news",
+    "cat": null,
+    "query": null,
+    "aa": null
+   },
+   {
+    "id": "190890eb2563170f",
+    "title": "구미, 8인치 파운드리 구축 추진",
+    "orig_title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
+    "line": "구미국가산단에 약 5,000억원 규모의 비메모리반도체 생산 시설인 ‘이음 파운드리’가 구축된다.",
+    "for_us": "6인치에서 8인치로 전환할 때 검사 장비 대응과 검사 조건을 점검할 과제가 생길 수 있다. 오픈 라인의 장비 실증 기회도 주목할 만하다.",
+    "source": "기계신문",
+    "n_sources": 4,
+    "date": "2026-12-24",
+    "tags": [],
+    "link": "http://www.mtnews.net/news/articleView.html?idxno=26928",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -7380,6 +7428,75 @@
    },
    {
     "section": "국내 뉴스",
+    "title": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth",
+    "source": "THE ELEC",
+    "date": "2026-12-25",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16782"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "Samsung Cuts Exynos 2700 Heat With New Chip Layout",
+    "source": "THE ELEC",
+    "date": "2026-12-25",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16770"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker",
+    "source": "THE ELEC",
+    "date": "2026-12-25",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16768"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "Samsung Nears Adoption of Domestic EUV Mask Blanks",
+    "source": "THE ELEC",
+    "date": "2026-12-25",
+    "tags": [
+     "EUV·리소"
+    ],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16767"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다",
+    "source": "핀포인트뉴스",
+    "date": "2026-12-25",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTFppUHBnelBVZGlDTVRLYzRxTVZmLVVweXR2b0oteWlnU01YZ2JKVVdiZ19FbEtFYXFtZExQeVdRNHBaNDVNaUVVWTlfTllSLVhIcjNmYUhMUkkyY0MyYVg3OHdxY0hOYTh2UWhvOUhPQzjSAXdBVV95cUxOV3JfOTZNWkhBVGFyS1R4eUpZQ0VOc19iVV9BdWp5bG9mSEM3SGNxQnMxTURUSGk2WDg5YVRPeWcxTHE0ZnA1UW5rRV94VzZ3OTEtYmhXWllnT1otMXRfX2tYdlUzUDV6RldaOEFTRGpHV1ZSNC1rYw?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "[청년발언대] SK하이닉스 일본 거점 검토 둘러싼 시선…산업공학으로 읽는 반도체 공급망 전략",
+    "source": "청년일보",
+    "date": "2026-12-25",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSGdGQnhiZUcxZFQyVFlKcDEwTmlvSlhFa0hwLW8tNVpEWm5uTGJSRWpCSkNxTk9OQ2tHTVRCR2xzRV9hLTBhTEJoRmI4MUIwLURjT2x6UEhfV1Y1UXBFWk45X1RVR0U?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "SK하이닉스 솔리다임 뉴욕 투자 철회…450억 달러 낸드 공장 백지화",
+    "source": "센머니",
+    "date": "2026-12-25",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nU3BqY1phQjRGd0t3dkVqZU8teEkwMWlEWHpIX2lySnV2aXNYX280UlBzTWZDenFuUTRMUy1VZENlREpmdGZ4Q2x0N0o2SC10aHBTX0NqZE5HWmhoWWJfMGFzYS1ZQW81U1NHZQ?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
     "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
     "source": "한국경제",
     "date": "2026-12-25",
@@ -7394,7 +7511,7 @@
     "date": "2026-12-25",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1raFFCNTdOcUFqQ3o1eU1NMGp0cG53R3VHSFhyT1QyN1E0UEFxWW40Z3VNd2Q0azFETTBFdTkxb0Z4N0sxa1NYa3BPLWI0U2c2bDZFZTNtTnRhRFJlR1lmdktXNWNMaHJnc3c?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVS1SdmFoLTV3THJfeWNiZVdhY0RlTHJpVDlwRkdidEVPTHlsTzlZaHI0cEs0OG1oUXFncUNXUUVzTXZtTm92OEp4bEx4RzJtUlYwX3dEN01jT3BaYjRBeEViYU1FZUU?oc=5"
    },
    {
     "section": "산업 뉴스",
@@ -7901,64 +8018,6 @@
    },
    {
     "section": "국내 뉴스",
-    "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 계약학과 추진",
-    "source": "한양경제",
-    "date": "2026-12-24",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb0F5UGVqYXNLeGotNU81bHdyZG5wcTNrMTQ2akg5RUlLQ1NXYUJfdXVrMDA2aDVoZk1MSnpRQW9ZZHlYSEEza3ptUDctb2lBNllISDJxTUU5eE1pUTIzM1BvV1JwMHpDYjhQSU9ZSjVqdw?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, AI·반도체 기업에 27조 출자…‘제2 키옥시아’ 키운다",
-    "source": "서울경제",
-    "date": "2026-12-24",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11UDlvV1BIOEdsRWl6MFhhQmdOWEUzc2hTeHhGQkE5WW1QRHZXTVRJOXllUUtWQk55QlRJbmY4d0FySWxYNF95cGwzemZxV3I0bVHSAVNBVV95cUxNRktRbjQ0bEV2ZmF4eG9rSFJrZThGOThpZVZ1R01fWVoyY3Z2M2FRdklITmpxVnpnVWN1cGJ2UVVJQk9oWnR3LXowa0RIVWE4RElaQQ?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "'현금 부자' SK하이닉스…AI 반도체 펀드에 13조원 쏜다",
-    "source": "MTN 머니투데이방송",
-    "date": "2026-12-24",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMUUxN2E4QlZBT3ZPUGpOY1JEdlhJNnc1OUdESHVXczI3R01PMzRBV21XcGZsdjcwbkZyczhuN0YzUm54al9kTHd3dTFjelVwT3JlWFEwNHZNUi1X?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
-    "source": "한국경제",
-    "date": "2026-12-24",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JRkNYTno3NjZoWGRjUGZxY3lUZkNtM0FBcWx6SW9DTUhteFRiVnVfelg3bGwwX2NmQ1R2anh0R0MzNTNGbUdWOGZtLW5KOExDN0VtTlNjTlZOUQ?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "Aekyung Pilots Passwordless Security for Factory Systems",
-    "source": "THE ELEC",
-    "date": "2026-12-24",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16769"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "MICUBE Solution Named Smart Manufacturing Technology Specialist",
-    "source": "THE ELEC",
-    "date": "2026-12-24",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16750"
-   },
-   {
-    "section": "국내 뉴스",
     "title": "반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅",
     "source": "주간조선",
     "date": "2026-12-24",
@@ -8173,15 +8232,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VlpiZzZhV21NU1FpYlNyRHJTWlVkVmV1TUhtczgtX2FrMUJDRlN0OFBJWkFPQjZoSUxWcjhMNjVVSHdxS3lCbl9GazhCT0VoeGtSc2lvTmtMWVFqYlpuREZfYUFtWHhQbkFnWjhMTTZzbmM?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
-    "source": "기계신문",
-    "date": "2026-12-24",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pQlVNa2d6YzJhV0M0a1NVcUg2Z0psQU9UM2NTUTlZMEsxVGk1SWU5SEdUYktrTVQyN1pDZmYtbk9GX2N0dDY4TV95TmszeXFUcmtveVBtUVFDUFZOVkJmT2JzdVNyUQ?oc=5"
    },
    {
     "section": "국내 뉴스",

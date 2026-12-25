@@ -14,32 +14,35 @@
  "team_label": "계측·검사 팀이 볼 것",
  "highlight": {
   "app": "semi",
-  "kicker": "미세 범프 검사",
-  "title": "미세 범프 검사장비 첫 출하",
-  "sub": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-  "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-  "num": "103장/시간",
-  "num_label": "웨이퍼 검사 속도",
-  "for_us": "미세 범프 형상·이물질 검사에서 국산 장비 선택지가 늘었다. 레시피 평가에서는 검사 항목과 처리 속도를 함께 확인하자.",
+  "kicker": "계측·검사 뉴스",
+  "title": "ETRI, EUV 마스크 검사장비 가상 구현",
+  "sub": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
+  "story": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+  "num": "400억원+",
+  "num_label": "가상 구현 EUV 장비",
+  "for_us": "실제 고가 EUV 마스크 검사장비 없이 가상 환경에서 AI 검사 모델 학습용 데이터를 확보하는 접근이다. 마스크 결함 검사 레시피·AI 모델 개발 효율에 참고할 만하다.",
   "for_us_label": "계측·검사 관점",
   "href": "feature/semi/2026-W52.html",
-  "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
+  "orig": "https://www.aitimes.com/news/articleView.html?idxno=218814",
   "sources": [
-   "한스경제",
-   "뉴스핌",
-   "매일경제 마켓",
-   "와이드경제",
-   "AI 매터스",
+   "AI타임스",
+   "굿모닝충청",
+   "아이뉴스24",
+   "한국미디어창업뉴스",
+   "서울파이낸스",
+   "뉴시스",
+   "쿠키뉴스",
+   "생생비즈플러스",
    "워크투데이"
   ],
   "numbers": [
    {
-    "value": "103장/시간",
-    "label": "웨이퍼 검사 속도"
+    "value": "400억원+",
+    "label": "가상 구현 EUV 장비"
    }
   ],
-  "summary": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-  "id": "e5606fb3a705a552",
+  "summary": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
+  "id": "df38e104e1fe40dc",
   "react": null
  },
  "top": [
@@ -109,28 +112,12 @@
    "line": "SK하이닉스가 AI·반도체 펀드에 13.4조 원을 투자한다.",
    "for_us": "외부 펀드 간접투자라 직접적인 계측·검사 장비 수요와 연결되지는 않아 업계 흐름 참고 수준이다.",
    "source": "머니투데이",
-   "n_sources": 9,
+   "n_sources": 8,
    "date": "2026-12-24",
    "tags": [
     "AI·ML"
    ],
    "link": "https://www.mt.co.kr/industry/2026/12/24/2026122407415731103",
-   "kind": "news",
-   "cat": null,
-   "query": null,
-   "aa": null
-  },
-  {
-   "id": "c951ef6161c10037",
-   "title": "구미에 5천억 8인치 파운드리 추진",
-   "orig_title": "경북도, 구미국가산단에 5,000억 원 규모 비메모리반도체 이음 파운드리 구축 추진",
-   "line": "경북도가 구미국가산단에 5,000억 원 규모의 비메모리반도체 이음 파운드리 구축을 추진한다.",
-   "for_us": "8인치 3라인 구축은 전력반도체용 계측·검사 장비 수요로 이어질 수 있다. 특히 소부장 실증을 지원하는 제3오픈 라인은 장비 검증 거점으로 주목된다.",
-   "source": "칠성고라이프",
-   "n_sources": 7,
-   "date": "2026-12-24",
-   "tags": [],
-   "link": "https://www.chilgoklife.com/news/articleView.html?idxno=50822",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -150,6 +137,22 @@
     "HBM·패키징"
    ],
    "link": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+   "kind": "news",
+   "cat": null,
+   "query": null,
+   "aa": null
+  },
+  {
+   "id": "190890eb2563170f",
+   "title": "구미, 8인치 파운드리 구축 추진",
+   "orig_title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
+   "line": "구미국가산단에 약 5,000억원 규모의 비메모리반도체 생산 시설인 ‘이음 파운드리’가 구축된다.",
+   "for_us": "6인치에서 8인치로 전환할 때 검사 장비 대응과 검사 조건을 점검할 과제가 생길 수 있다. 오픈 라인의 장비 실증 기회도 주목할 만하다.",
+   "source": "기계신문",
+   "n_sources": 4,
+   "date": "2026-12-24",
+   "tags": [],
+   "link": "http://www.mtnews.net/news/articleView.html?idxno=26928",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -851,6 +854,75 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth",
+   "source": "THE ELEC",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16782"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Samsung Cuts Exynos 2700 Heat With New Chip Layout",
+   "source": "THE ELEC",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16770"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker",
+   "source": "THE ELEC",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16768"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Samsung Nears Adoption of Domestic EUV Mask Blanks",
+   "source": "THE ELEC",
+   "date": "2026-12-25",
+   "tags": [
+    "EUV·리소"
+   ],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16767"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "AI 투자 계속될까 꺾일까…삼성전자·SK하이닉스 운명 가른다",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nTFppUHBnelBVZGlDTVRLYzRxTVZmLVVweXR2b0oteWlnU01YZ2JKVVdiZ19FbEtFYXFtZExQeVdRNHBaNDVNaUVVWTlfTllSLVhIcjNmYUhMUkkyY0MyYVg3OHdxY0hOYTh2UWhvOUhPQzjSAXdBVV95cUxOV3JfOTZNWkhBVGFyS1R4eUpZQ0VOc19iVV9BdWp5bG9mSEM3SGNxQnMxTURUSGk2WDg5YVRPeWcxTHE0ZnA1UW5rRV94VzZ3OTEtYmhXWllnT1otMXRfX2tYdlUzUDV6RldaOEFTRGpHV1ZSNC1rYw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[청년발언대] SK하이닉스 일본 거점 검토 둘러싼 시선…산업공학으로 읽는 반도체 공급망 전략",
+   "source": "청년일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCSGdGQnhiZUcxZFQyVFlKcDEwTmlvSlhFa0hwLW8tNVpEWm5uTGJSRWpCSkNxTk9OQ2tHTVRCR2xzRV9hLTBhTEJoRmI4MUIwLURjT2x6UEhfV1Y1UXBFWk45X1RVR0U?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스 솔리다임 뉴욕 투자 철회…450억 달러 낸드 공장 백지화",
+   "source": "센머니",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nU3BqY1phQjRGd0t3dkVqZU8teEkwMWlEWHpIX2lySnV2aXNYX280UlBzTWZDenFuUTRMUy1VZENlREpmdGZ4Q2x0N0o2SC10aHBTX0NqZE5HWmhoWWJfMGFzYS1ZQW81U1NHZQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
    "source": "한국경제",
    "date": "2026-12-25",
@@ -865,7 +937,7 @@
    "date": "2026-12-25",
    "tags": [],
    "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1raFFCNTdOcUFqQ3o1eU1NMGp0cG53R3VHSFhyT1QyN1E0UEFxWW40Z3VNd2Q0azFETTBFdTkxb0Z4N0sxa1NYa3BPLWI0U2c2bDZFZTNtTnRhRFJlR1lmdktXNWNMaHJnc3c?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVS1SdmFoLTV3THJfeWNiZVdhY0RlTHJpVDlwRkdidEVPTHlsTzlZaHI0cEs0OG1oUXFncUNXUUVzTXZtTm92OEp4bEx4RzJtUlYwX3dEN01jT3BaYjRBeEViYU1FZUU?oc=5"
   },
   {
    "section": "산업 뉴스",
@@ -1372,64 +1444,6 @@
   },
   {
    "section": "국내 뉴스",
-   "title": "최태원의 ‘선제적 인재 투자’…SK하이닉스, 서울대에 반도체 계약학과 추진",
-   "source": "한양경제",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb0F5UGVqYXNLeGotNU81bHdyZG5wcTNrMTQ2akg5RUlLQ1NXYUJfdXVrMDA2aDVoZk1MSnpRQW9ZZHlYSEEza3ptUDctb2lBNllISDJxTUU5eE1pUTIzM1BvV1JwMHpDYjhQSU9ZSjVqdw?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "SK하이닉스, AI·반도체 기업에 27조 출자…‘제2 키옥시아’ 키운다",
-   "source": "서울경제",
-   "date": "2026-12-24",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11UDlvV1BIOEdsRWl6MFhhQmdOWEUzc2hTeHhGQkE5WW1QRHZXTVRJOXllUUtWQk55QlRJbmY4d0FySWxYNF95cGwzemZxV3I0bVHSAVNBVV95cUxNRktRbjQ0bEV2ZmF4eG9rSFJrZThGOThpZVZ1R01fWVoyY3Z2M2FRdklITmpxVnpnVWN1cGJ2UVVJQk9oWnR3LXowa0RIVWE4RElaQQ?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "'현금 부자' SK하이닉스…AI 반도체 펀드에 13조원 쏜다",
-   "source": "MTN 머니투데이방송",
-   "date": "2026-12-24",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jMUUxN2E4QlZBT3ZPUGpOY1JEdlhJNnc1OUdESHVXczI3R01PMzRBV21XcGZsdjcwbkZyczhuN0YzUm54al9kTHd3dTFjelVwT3JlWFEwNHZNUi1X?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
-   "source": "한국경제",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JRkNYTno3NjZoWGRjUGZxY3lUZkNtM0FBcWx6SW9DTUhteFRiVnVfelg3bGwwX2NmQ1R2anh0R0MzNTNGbUdWOGZtLW5KOExDN0VtTlNjTlZOUQ?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "Aekyung Pilots Passwordless Security for Factory Systems",
-   "source": "THE ELEC",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16769"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "MICUBE Solution Named Smart Manufacturing Technology Specialist",
-   "source": "THE ELEC",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16750"
-  },
-  {
-   "section": "국내 뉴스",
    "title": "반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅",
    "source": "주간조선",
    "date": "2026-12-24",
@@ -1644,15 +1658,6 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VlpiZzZhV21NU1FpYlNyRHJTWlVkVmV1TUhtczgtX2FrMUJDRlN0OFBJWkFPQjZoSUxWcjhMNjVVSHdxS3lCbl9GazhCT0VoeGtSc2lvTmtMWVFqYlpuREZfYUFtWHhQbkFnWjhMTTZzbmM?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
-   "source": "기계신문",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pQlVNa2d6YzJhV0M0a1NVcUg2Z0psQU9UM2NTUTlZMEsxVGk1SWU5SEdUYktrTVQyN1pDZmYtbk9GX2N0dDY4TV95TmszeXFUcmtveVBtUVFDUFZOVkJmT2JzdVNyUQ?oc=5"
   },
   {
    "section": "국내 뉴스",
