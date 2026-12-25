@@ -228,6 +228,46 @@
     "query": null,
     "aa": null,
     "react": {
+     "gh": {
+      "name": "hejingzhouai/geminidock",
+      "stars": 992,
+      "forks": 130,
+      "issues": 3,
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars_first": 992,
+      "top_issues": [
+       {
+        "title": "没适配windows gemini 应用吗",
+        "comments": 3,
+        "url": "https://github.com/hejingzhouai/geminidock/issues/15",
+        "pr": false
+       },
+       {
+        "title": "请问适配 27.3 了吗？",
+        "comments": 3,
+        "url": "https://github.com/hejingzhouai/geminidock/issues/13",
+        "pr": false
+       },
+       {
+        "title": "feat(mcp): support MCP Tasks for long-running dispatch/followup",
+        "comments": 2,
+        "url": "https://github.com/hejingzhouai/geminidock/pull/16",
+        "pr": true
+       },
+       {
+        "title": "feat(mcp): expose title & new_conv parameters and add --new-conv CLI flag",
+        "comments": 2,
+        "url": "https://github.com/hejingzhouai/geminidock/pull/14",
+        "pr": true
+       },
+       {
+        "title": "feat(ax,pool): optimize AX chrome lookup, self-heal hidden sidebar, add pool-gc & silent dispatch",
+        "comments": 2,
+        "url": "https://github.com/hejingzhouai/geminidock/pull/11",
+        "pr": true
+       }
+      ]
+     },
      "summary": {
       "pos": [],
       "neg": [
@@ -335,6 +375,46 @@
     "source": "GitHub",
     "link": "https://github.com/erkamyaman/sleepytoken",
     "react": {
+     "gh": {
+      "name": "erkamyaman/sleepytoken",
+      "stars": 2685,
+      "forks": 248,
+      "issues": 12,
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars_first": 2685,
+      "top_issues": [
+       {
+        "title": "feat(night): add named custom stop conditions",
+        "comments": 5,
+        "url": "https://github.com/erkamyaman/sleepytoken/pull/630",
+        "pr": true
+       },
+       {
+        "title": "Stop cleanly on Ctrl-C while the picker is choosing the work",
+        "comments": 6,
+        "url": "https://github.com/erkamyaman/sleepytoken/pull/449",
+        "pr": true
+       },
+       {
+        "title": "feat(handoff): opt-in question queue and issue comment drafts",
+        "comments": 3,
+        "url": "https://github.com/erkamyaman/sleepytoken/pull/625",
+        "pr": true
+       },
+       {
+        "title": "feat(serve): an optional local page over agents, tonight's run and the report",
+        "comments": 3,
+        "url": "https://github.com/erkamyaman/sleepytoken/pull/624",
+        "pr": true
+       },
+       {
+        "title": "fix(ideas): hide the password given to curl with -u or --user",
+        "comments": 4,
+        "url": "https://github.com/erkamyaman/sleepytoken/pull/603",
+        "pr": true
+       }
+      ]
+     },
      "summary": {
       "pos": [],
       "neg": [
@@ -359,6 +439,46 @@
     "source": "GitHub",
     "link": "https://github.com/hejingzhouai/geminidock",
     "react": {
+     "gh": {
+      "name": "hejingzhouai/geminidock",
+      "stars": 992,
+      "forks": 130,
+      "issues": 3,
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars_first": 992,
+      "top_issues": [
+       {
+        "title": "没适配windows gemini 应用吗",
+        "comments": 3,
+        "url": "https://github.com/hejingzhouai/geminidock/issues/15",
+        "pr": false
+       },
+       {
+        "title": "请问适配 27.3 了吗？",
+        "comments": 3,
+        "url": "https://github.com/hejingzhouai/geminidock/issues/13",
+        "pr": false
+       },
+       {
+        "title": "feat(mcp): support MCP Tasks for long-running dispatch/followup",
+        "comments": 2,
+        "url": "https://github.com/hejingzhouai/geminidock/pull/16",
+        "pr": true
+       },
+       {
+        "title": "feat(mcp): expose title & new_conv parameters and add --new-conv CLI flag",
+        "comments": 2,
+        "url": "https://github.com/hejingzhouai/geminidock/pull/14",
+        "pr": true
+       },
+       {
+        "title": "feat(ax,pool): optimize AX chrome lookup, self-heal hidden sidebar, add pool-gc & silent dispatch",
+        "comments": 2,
+        "url": "https://github.com/hejingzhouai/geminidock/pull/11",
+        "pr": true
+       }
+      ]
+     },
      "summary": {
       "pos": [],
       "neg": [
@@ -386,6 +506,46 @@
     "source": "GitHub",
     "link": "https://github.com/ThinkOffApp/tensorfold-iphone",
     "react": {
+     "gh": {
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "stars": 451,
+      "forks": 61,
+      "issues": 13,
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "stars_first": 451,
+      "top_issues": [
+       {
+        "title": "Add opt-in 16K Qwen4 context setting on 10+ GiB RAM devices",
+        "comments": 8,
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone/pull/19",
+        "pr": true
+       },
+       {
+        "title": "Add OpenAI-compatible function/tool calling to Local API and fix serving UI flash",
+        "comments": 7,
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone/pull/18",
+        "pr": true
+       },
+       {
+        "title": "Local API: add RAM-tiered single-slot KV/GDN prefix cache and splitPrompt",
+        "comments": 4,
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone/pull/23",
+        "pr": true
+       },
+       {
+        "title": "Serial vs. parallel downloads",
+        "comments": 4,
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone/issues/5",
+        "pr": false
+       },
+       {
+        "title": "Local API: add bounded FIFO request queue and fix serveAPI ready-state race",
+        "comments": 4,
+        "url": "https://github.com/ThinkOffApp/tensorfold-iphone/pull/22",
+        "pr": true
+       }
+      ]
+     },
      "summary": {
       "pos": [
        "로컬 API에 함수·도구 호출 지원 추가",
@@ -411,7 +571,25 @@
     "use": "",
     "stars": 252,
     "source": "GitHub",
-    "link": "https://github.com/machina-exm/machinas-ugc-studio"
+    "link": "https://github.com/machina-exm/machinas-ugc-studio",
+    "react": {
+     "gh": {
+      "name": "machina-exm/machinas-ugc-studio",
+      "stars": 304,
+      "forks": 67,
+      "issues": 1,
+      "url": "https://github.com/machina-exm/machinas-ugc-studio",
+      "stars_first": 304,
+      "top_issues": [
+       {
+        "title": "Ugc",
+        "comments": 0,
+        "url": "https://github.com/machina-exm/machinas-ugc-studio/issues/1",
+        "pr": false
+       }
+      ]
+     }
+    }
    }
   ],
   "rest": [

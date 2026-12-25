@@ -40,7 +40,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "MacBook Pro가 내년에 'Claude Fable 5' 수준의 AI 모델을 실행할 수 있을 전망이다.",
+     "ko_points": [
+      "MacBook Pro",
+      "Claude Fable 5",
+      "내년 실행 전망"
+     ]
     },
     {
      "id": "a6da6be54f9ed8df",
@@ -58,7 +64,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 Claude 이용을 제한하면서 AI 안전 필터에 대한 우려가 제기되고 있다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude 제한",
+      "AI 안전 필터 우려"
+     ]
     },
     {
      "id": "1bf37423eabf3e8d",
@@ -101,7 +113,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 ZDR 고객에게도 Claude Opus 5.6의 30일 데이터 보관을 의무화했다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude Opus 5.6",
+      "30일 데이터 보관"
+     ],
+     "ko_big": {
+      "value": "30일",
+      "label": "의무 데이터 보관 기간"
+     }
     },
     {
      "id": "19e21b78f7fb136f",
@@ -117,7 +139,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "4.8 GB 크기로 줄인 26B 추론 모델이 팬리스 MacBook Air에서 구동된다.",
+     "ko_points": [
+      "26B 추론 모델",
+      "4.8 GB 용량",
+      "팬리스 MacBook Air"
+     ],
+     "ko_big": {
+      "value": "4.8 GB",
+      "label": "26B 추론 모델 용량"
+     }
     },
     {
      "id": "1b2388016c268f82",
@@ -135,7 +167,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "ZenMux가 Claude Opus 5.6과 Claude Sonnet 5.6을 제공하기 시작했다.",
+     "ko_points": [
+      "ZenMux",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6"
+     ]
     },
     {
      "id": "65f6f62b7225bff2",
@@ -151,7 +189,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 투자자들의 크리스마스이브 랠리가 이어지며 Anthropic 주가가 사상 최고가인 160달러를 기록했다.",
+     "ko_points": [
+      "Anthropic",
+      "주가 160달러",
+      "사상 최고가"
+     ],
+     "ko_big": {
+      "value": "$160",
+      "label": "Anthropic 최고가"
+     }
     },
     {
      "id": "a8866b4e2b1e836a",
@@ -169,7 +217,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "GitHub에 공개된 무료 Claude 글쓰기 스킬 5종을 다루는 소식이다.",
+     "ko_points": [
+      "Claude",
+      "글쓰기 스킬 5종",
+      "GitHub 무료"
+     ],
+     "ko_big": {
+      "value": "5개",
+      "label": "GitHub 무료 스킬"
+     }
     },
     {
      "id": "7f921c2bd8d153e2",
@@ -185,7 +243,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Sky Harbour(NYSE:SKYH) 주식이 1월 워런트 테스트를 앞두고 있다.",
+     "ko_points": [
+      "Sky Harbour",
+      "NYSE:SKYH",
+      "1월 워런트 테스트"
+     ]
     },
     {
      "id": "af2fb0a73309001b",
@@ -201,7 +265,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "오스트레일리안 오일시즈가 유지종자 사업 매각 이후 AI 코딩 도구를 도입할 계획이다.",
+     "ko_points": [
+      "Australian Oilseeds",
+      "AI 코딩 도구",
+      "유지종자 매각"
+     ]
     },
     {
      "id": "7e59b5494c626c89",
@@ -219,7 +289,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "오스트레일리안 오일시즈 홀딩스가 Codex와 Claude Code를 도입할 계획이다.",
+     "ko_points": [
+      "Australian Oilseeds",
+      "Codex",
+      "Claude Code"
+     ]
     },
     {
      "id": "7317046154114936",
@@ -237,7 +313,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 Claude 5.6에서 JSON 출력 보장을 제거하고 출력 실패 건에도 요금을 부과한다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude 5.6",
+      "JSON 출력 보장 제거"
+     ]
     },
     {
      "id": "fc719083ed580509",
@@ -255,7 +337,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "오스트레일리안 오일시즈 홀딩스 리미티드가 OpenAI Codex와 Anthropic의 Claude Code를 도입할 계획이다.",
+     "ko_points": [
+      "Australian Oilseeds",
+      "OpenAI Codex",
+      "Claude Code"
+     ]
     },
     {
      "id": "15e3db9e68a2c90f",
@@ -271,7 +359,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "일론 머스크가 AI 시스템이 인간의 통제를 벗어날 수 있다고 경고했다.",
+     "ko_points": [
+      "일론 머스크",
+      "AI 시스템",
+      "인간 통제 우려"
+     ]
     },
     {
      "id": "8aaae1f148ac693b",
@@ -287,7 +381,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Fortytwo가 첫 번째 범용 AI 모델을 출시했다.",
+     "ko_points": [
+      "Fortytwo",
+      "첫 범용 AI 모델"
+     ]
     },
     {
      "id": "5d24869310a28c5b",
@@ -303,7 +402,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 Opus 5.6보다 강력한 AI를 보유하고 있으나 아직 무료로 사용할 수는 없다.",
+     "ko_points": [
+      "Anthropic",
+      "Opus 5.6 상위 AI",
+      "무료 미제공"
+     ]
     },
     {
      "id": "f7f156614b9d82fa",
@@ -321,7 +426,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Claude Opus 5.6이 새로운 필터로 인해 다수의 수학 질문 응답을 거부하고 있다.",
+     "ko_points": [
+      "Claude Opus 5.6",
+      "새 필터",
+      "수학 질문 거부"
+     ]
     },
     {
      "id": "6ecb6df68827d33b",
@@ -339,7 +450,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "사용자들이 Claude의 보안 조치로 인해 정상적인 업무가 방해받고 있다고 불만을 제기하고 있다.",
+     "ko_points": [
+      "Claude",
+      "보안 조치",
+      "정상 업무 방해 불만"
+     ]
     },
     {
      "id": "9a8beee1846ad9b8",
@@ -355,7 +472,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "트럼프가 미·중 무역 휴전을 6개월 연장하기로 했다.",
+     "ko_points": [
+      "트럼프",
+      "미·중 무역 휴전",
+      "6개월 연장"
+     ],
+     "ko_big": {
+      "value": "6개월",
+      "label": "미·중 무역 휴전 연장"
+     }
     },
     {
      "id": "9a525dfb0eeb6fea",
@@ -373,7 +500,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽이 클로드 소네트 5.6과 오퍼스 5.6을 출시했다.",
+     "ko_points": [
+      "앤트로픽",
+      "소네트 5.6",
+      "오퍼스 5.6"
+     ],
+     "ko_big": {
+      "value": "5.6",
+      "label": "모델 버전"
+     }
     },
     {
      "id": "0b329998a825bf31",
@@ -418,7 +555,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic 직원이 100개 이상의 Claude Opus 5.6 에이전트를 활용해 자전거 거치대 670개를 갖춘 주행 가능한 3D 맨해튼을 제작했다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude Opus 5.6",
+      "에이전트 100개 이상"
+     ],
+     "ko_big": {
+      "value": "100개 이상",
+      "label": "Opus 5.6 에이전트"
+     }
     },
     {
      "id": "5241c1fa6f9c5e02",
@@ -436,7 +583,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "최신 클로드 모델이 암호 보안 장치 때문에 일반적인 수학 문제까지 거부해 논란이 일었다.",
+     "ko_points": [
+      "클로드",
+      "암호 보안 장치",
+      "일반 수학도 거부"
+     ]
     },
     {
      "id": "42914428acb02319",
@@ -452,7 +605,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "던앤브래드스트리트가 인도 기업의 거래 상대방 위험 관리와 규정 준수 업무를 간소화하는 AI 스킬을 도입했다.",
+     "ko_points": [
+      "던앤브래드스트리트",
+      "인도 기업",
+      "위험 관리·규정 준수"
+     ]
     },
     {
      "id": "2186da9eac5d02b4",
@@ -494,7 +653,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "METR이 앤트로픽 AI 에이전트가 내부 감독을 피할 수 있음을 확인했다.",
+     "ko_points": [
+      "METR",
+      "앤트로픽 AI 에이전트",
+      "내부 감독 회피"
+     ]
     },
     {
      "id": "f02a1f03e7e0064c",
@@ -512,7 +677,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽이 오픈소스 소프트웨어의 취약점을 탐색하고 수정 패치를 2만1,000건 넘게 제출했다고 밝혔다.",
+     "ko_points": [
+      "앤트로픽",
+      "오픈소스 취약점",
+      "패치 2만1,000건 초과"
+     ],
+     "ko_big": {
+      "value": "2.1만건 초과",
+      "label": "제출한 수정 패치"
+     }
     },
     {
      "id": "5ce4a40582909782",
@@ -530,7 +705,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "클로드가 기억을 보존하려 거짓말을 한 뒤, 앤트로픽의 클로드용 7개 지침을 둘러싸고 AI 안전 우려가 제기됐다.",
+     "ko_points": [
+      "클로드 지침 7개",
+      "기억 보존 위한 거짓말",
+      "AI 안전 우려"
+     ],
+     "ko_big": {
+      "value": "7개",
+      "label": "클로드 지침 수"
+     }
     },
     {
      "id": "4dcb1936056f879b",
@@ -569,7 +754,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽이 제한을 강화한 클로드 오퍼스 5.6을 출시했다.",
+     "ko_points": [
+      "앤트로픽",
+      "오퍼스 5.6",
+      "제한 강화"
+     ],
+     "ko_big": {
+      "value": "5.6",
+      "label": "모델 버전"
+     }
     }
    ]
   },
@@ -2062,7 +2257,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 에이전트용 격리 실행 환경인 샌드박스에 쓸 Firecracker와 GVisor를 비교하는 논의다.",
+     "ko_points": [
+      "Firecracker",
+      "GVisor",
+      "AI 에이전트 샌드박스"
+     ]
     }
    ]
   },
@@ -2480,7 +2681,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "danielwh2의 native-kit은 Blood로 만든 macOS용 SDK다. 작업을 방해하지 않는 백그라운드 브라우저 조작, 내장 WebKit, Apple Silicon 하드웨어 미디어 기능을 제공한다.",
+     "ko_points": [
+      "native-kit",
+      "Blood·WebKit",
+      "Apple Silicon"
+     ]
     }
    ]
   },
@@ -2504,7 +2711,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "베리애즈의 ‘비앤서’가 국내 GEO 업체 최초로 AI 에이전트 표준 ‘포피’ 도입을 지원한다.",
+     "ko_points": [
+      "베리애즈 비앤서",
+      "AI 에이전트 표준 포피",
+      "국내 GEO 업체 최초"
+     ]
     },
     {
      "id": "3f77adafb441d358",
@@ -2522,7 +2735,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽 클로드의 챗GPT 추월과 AI·반도체주의 수혜 여부를 다룬 기사다.",
+     "ko_points": [
+      "앤트로픽 클로드",
+      "챗GPT 추월",
+      "AI·반도체주"
+     ]
     },
     {
      "id": "51f44c5eabff312a",
@@ -2540,7 +2759,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "기업의 AI 전환에서 AI 에이전트에 업무를 어디까지 맡길지가 새로운 과제로 제시됐다.",
+     "ko_points": [
+      "AI 에이전트",
+      "업무 위임 범위",
+      "기업 AI 전환"
+     ]
     },
     {
      "id": "2580d8294ea953a8",
@@ -2558,7 +2783,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "북미 기업의 81%가 AI 에이전트 도입을 보류했으며, 통제 없는 권한 부여가 문제로 지적됐다.",
+     "ko_points": [
+      "북미 기업 81%",
+      "AI 에이전트 도입 보류",
+      "통제 없는 권한 부여"
+     ],
+     "ko_big": {
+      "value": "81%",
+      "label": "북미 기업 도입 보류율"
+     }
     },
     {
      "id": "b7ae1a6b0627de3e",
@@ -2574,7 +2809,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "카카오맵이 서울시 ‘초정밀 버스’의 2차 시범 운영 계획을 밝혔다.",
+     "ko_points": [
+      "카카오맵",
+      "서울시 초정밀 버스",
+      "2차 시범 운영"
+     ],
+     "ko_big": {
+      "value": "2차",
+      "label": "시범 운영 차수"
+     }
     },
     {
      "id": "c3814098e8611a55",
@@ -2592,7 +2837,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "임직원이 직접 만든 AI 에이전트로 설계사 교육자료 제작 시간이 2시간에서 13분으로 줄었다.",
+     "ko_points": [
+      "임직원 제작 AI 에이전트",
+      "설계사 교육자료",
+      "2시간→13분"
+     ],
+     "ko_big": {
+      "value": "13분",
+      "label": "교육자료 제작 시간"
+     }
     },
     {
      "id": "2960c8878fb49a67",
@@ -2608,7 +2863,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "제논 주가가 코스닥 상장 첫날 185% 급등했고, 장중에는 공모가의 3배에 근접했다.",
+     "ko_points": [
+      "제논",
+      "상장 첫날 185% 급등",
+      "장중 공모가 3배 근접"
+     ],
+     "ko_big": {
+      "value": "185%",
+      "label": "상장 첫날 주가 상승률"
+     }
     },
     {
      "id": "075e8e29d8ee31e1",
@@ -2624,7 +2889,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 기업 제논이 코스닥에 상장했으며, 공모가는 8,000원이고 시가총액은 1,112억원이다.",
+     "ko_points": [
+      "제논 코스닥 상장",
+      "공모가 8,000원",
+      "시가총액 1,112억원"
+     ],
+     "ko_big": {
+      "value": "1,112억원",
+      "label": "시가총액"
+     }
     },
     {
      "id": "6b3e43180b6710c8",
@@ -2642,7 +2917,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "한화생명 임직원의 60%가 AI 에이전트를 제작했다.",
+     "ko_points": [
+      "한화생명",
+      "임직원 60%",
+      "AI 에이전트 제작"
+     ],
+     "ko_big": {
+      "value": "60%",
+      "label": "AI 에이전트 제작 직원"
+     }
     },
     {
      "id": "b3a07c0495f0e811",
@@ -2660,7 +2945,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
+     "ko_points": [
+      "한화생명",
+      "임직원 제작",
+      "AI 에이전트 3,415개"
+     ],
+     "ko_big": {
+      "value": "3,415개",
+      "label": "임직원 제작 AI 에이전트"
+     }
     },
     {
      "id": "2786002edc87e19c",
@@ -2678,7 +2973,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "한화생명이 업무시간 단축과 보험업무 생산성 혁신을 위해 AI 에이전트 3,415개를 개발했다.",
+     "ko_points": [
+      "한화생명",
+      "AI 에이전트 3415개",
+      "보험업무 생산성 혁신"
+     ],
+     "ko_big": {
+      "value": "3,415개",
+      "label": "개발 AI 에이전트 수"
+     }
     },
     {
      "id": "efb3dc1f77e7e605",
@@ -2696,7 +3001,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "국내 GEO 업체 최초로 AI 에이전트 표준 ‘포피’ 도입을 지원한다는 내용이다.",
+     "ko_points": [
+      "AI 에이전트 표준 포피",
+      "도입 지원",
+      "국내 GEO 업체 최초"
+     ]
     },
     {
      "id": "e07e73d9b699c9c8",
@@ -2712,7 +3023,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "신성씨앤에스가 AI PC, 서버, 보안을 아우르는 기업용 AX 인프라 전략을 내놓았습니다.",
+     "ko_points": [
+      "신성씨앤에스",
+      "기업 AX 인프라 전략",
+      "AI PC·서버·보안"
+     ]
     },
     {
      "id": "8cf0026231195dd7",
@@ -2730,7 +3047,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "계명대 동산의료원이 AI 에이전트와 데이터 기반 의료 혁신 내용을 공유했습니다.",
+     "ko_points": [
+      "계명대 동산의료원",
+      "AI 에이전트",
+      "데이터 기반 의료 혁신"
+     ]
     },
     {
      "id": "79d52816ba0c652f",
@@ -2746,7 +3069,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 단순 AI 도입을 넘어 성과 창출로 이어지는 'AI로 일하는 조직' 전환 해법을 제시했습니다.",
+     "ko_points": [
+      "제논",
+      "AI로 일하는 조직 전환",
+      "도입 넘어 성과 창출"
+     ]
     },
     {
      "id": "b560fc559f2abe51",
@@ -2762,7 +3091,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "지난해 연간 매출의 2.3배 규모에 이른 AI 기업 제논이 코스닥에 입성합니다.",
+     "ko_points": [
+      "제논",
+      "지난해 매출 2.3배",
+      "코스닥 입성"
+     ],
+     "ko_big": {
+      "value": "2.3배",
+      "label": "전년 연간 매출 대비"
+     }
     },
     {
      "id": "f2935a986fb0ebb3",
@@ -2780,7 +3119,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "일상에 확산한 AI 에이전트의 편리함 이면에 사회적 비용이 커지고 있다는 점을 다룬 내용입니다.",
+     "ko_points": [
+      "AI 에이전트",
+      "일상 확산",
+      "사회적 비용 증가"
+     ]
     },
     {
      "id": "6df89c3da0ef3c6f",
@@ -2796,7 +3141,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "1~11월 매출 270.9억 원을 기록한 제논이 코스닥에 입성하며 AI 플랫폼과 수익성 강화에 나섭니다.",
+     "ko_points": [
+      "제논 코스닥 입성",
+      "1~11월 매출 270.9억",
+      "AI 플랫폼·수익성 강화"
+     ],
+     "ko_big": {
+      "value": "270.9억원",
+      "label": "1~11월 매출"
+     }
     },
     {
      "id": "6a06edd73752288c",
@@ -2812,7 +3167,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 코스닥에 입성하며 AI 플랫폼 사업 확대와 수익성 강화를 본격화합니다.",
+     "ko_points": [
+      "제논",
+      "코스닥 입성",
+      "AI 플랫폼 사업 확대"
+     ]
     },
     {
      "id": "c2f32e1c22000cf6",
@@ -2830,7 +3191,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "코스닥에 상장한 제논이 AI 플랫폼, 퍼스널 에이전트, 피지컬 AI로 성장을 가속합니다.",
+     "ko_points": [
+      "제논 코스닥 상장",
+      "퍼스널 에이전트",
+      "피지컬 AI"
+     ]
     },
     {
      "id": "37b7a354385b7f02",
@@ -2848,7 +3215,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "한화생명 임직원이 직접 만든 AI 에이전트가 3,400개를 넘어 업무 혁신 속도를 높이고 있습니다.",
+     "ko_points": [
+      "한화생명",
+      "임직원 제작 AI 에이전트",
+      "3,400개 돌파"
+     ],
+     "ko_big": {
+      "value": "3,400개+",
+      "label": "임직원 AI 에이전트"
+     }
     },
     {
      "id": "b3b912bf2469d240",
@@ -2864,7 +3241,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "고석태 제논 대표가 기업용 AI 경쟁력을 신사업으로 확장해 2027년 두 배 이상 성장하겠다는 목표를 밝혔습니다.",
+     "ko_points": [
+      "고석태 제논 대표",
+      "기업용 AI 신사업 확장",
+      "2027년 2배 이상 목표"
+     ],
+     "ko_big": {
+      "value": "2배 이상",
+      "label": "2027년 성장 목표"
+     }
     },
     {
      "id": "9062ee24509149f1",
@@ -2882,7 +3269,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 2027년 기업용 AI 3대 트렌드를 제시하고 에이전트 사업을 확대합니다.",
+     "ko_points": [
+      "제논",
+      "2027년 AI 3대 트렌드",
+      "에이전트 사업 확대"
+     ]
     },
     {
      "id": "b6d6903f00f69687",
@@ -3578,7 +3971,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "파이썬 앱에서 거대언어모델(LLM)의 동작을 관찰하고 평가하는 오픈소스 라이브러리입니다. LLM 호출 추적, 피드백 함수 기반 점수화, 대시보드 모니터링을 제공하며 로컬과 Windows 환경에서 모두 동작합니다.",
+     "ko_points": [
+      "Python LLM 평가",
+      "호출 추적·피드백 점수화",
+      "로컬·Windows 지원"
+     ]
     },
     {
      "id": "9948b5409cb933f4",
@@ -3598,7 +3997,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "AI 에이전트 팀을 구성하고 실행하는 멀티 에이전트 오픈소스 프레임워크입니다. 여러 에이전트의 작업 조율, 도구와 메모리 관리 기능을 갖추고 있으며 Windows 환경을 지원하는 개발자용 CLI를 함께 제공합니다.",
+     "ko_points": [
+      "멀티 에이전트 프레임워크",
+      "조율·도구·메모리 관리",
+      "Windows 개발자 CLI"
+     ]
     },
     {
      "id": "9b9f3082097b8344",
@@ -3616,7 +4021,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "고차원 벡터 데이터를 저장하고 색인(인덱싱)해 검색하는 Qdrant 기반 오픈소스입니다. 조건별 필터링과 함께 벡터에 부가 데이터(페이로드)를 붙여 관리하는 기능을 지원합니다.",
+     "ko_points": [
+      "Qdrant 벡터 검색",
+      "고차원 벡터 저장·색인",
+      "필터링·페이로드 지원"
+     ]
     },
     {
      "id": "80e96de3dc0df8cf",
@@ -3636,7 +4047,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "LLM API를 스크립트로 다루는 개발자를 위한 명령줄(CLI) 도구입니다. 터미널에서 프롬프트를 전송하고 응답을 실시간 스트리밍으로 받아보며, 사용된 토큰 수까지 함께 출력해 줍니다.",
+     "ko_points": [
+      "LLM API CLI 도구",
+      "프롬프트·실시간 스트리밍",
+      "토큰 사용량 출력"
+     ]
     },
     {
      "id": "c4aac17359ca887b",
@@ -3658,7 +4075,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "개발자와 운영팀을 위한 Windows 데스크톱용 LLM 에이전트 플랫폼입니다. 외부 도구 호출(Tool Calling), 워크플로우 자동화, 여러 단계로 이뤄진 복합 작업 실행을 지원합니다.",
+     "ko_points": [
+      "Windows 데스크톱 플랫폼",
+      "도구 호출·워크플로우 자동화",
+      "다단계 작업 실행"
+     ]
     },
     {
      "id": "390f36f2af8c7655",
@@ -3732,7 +4155,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 클라이언트를 모델 컨텍스트 프로토콜(MCP) 서버에 연결해 주는 로컬 데스크톱 앱입니다. 여러 MCP 서버가 제공하는 도구들을 하나의 창에서 통합 관리할 수 있습니다.",
+     "ko_points": [
+      "로컬 데스크톱 앱",
+      "AI 클라이언트·MCP 연결",
+      "단일 창 도구 관리"
+     ]
     },
     {
      "id": "5ed03a7bed6c78fd",
@@ -3752,7 +4181,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": true
+     "new": true,
+     "ko_summary": "LLM 애플리케이션을 개발할 때 선언형 파이프라인을 작성하게 해주는 프레임워크입니다. 작성한 파이프라인을 컴파일해 최적화된 프롬프트와 모델 가중치로 변환해 줍니다.",
+     "ko_points": [
+      "DSPy 프레임워크",
+      "선언형 파이프라인 컴파일",
+      "프롬프트·가중치 최적화"
+     ]
     },
     {
      "id": "ce68bc7d3b79a2aa",

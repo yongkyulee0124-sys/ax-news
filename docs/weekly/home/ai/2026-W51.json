@@ -310,6 +310,46 @@
    "source": "GitHub",
    "link": "https://github.com/future-agi/omega",
    "react": {
+    "gh": {
+     "name": "future-agi/omega",
+     "stars": 4645,
+     "forks": 115,
+     "issues": 72,
+     "url": "https://github.com/future-agi/omega",
+     "stars_first": 4645,
+     "top_issues": [
+      {
+       "title": "fix(chat): gate destructive local git operations",
+       "comments": 19,
+       "url": "https://github.com/future-agi/omega/pull/600",
+       "pr": true
+      },
+      {
+       "title": "fix(tui): batch p2b2 — 45 everyday-use fixes",
+       "comments": 11,
+       "url": "https://github.com/future-agi/omega/pull/662",
+       "pr": true
+      },
+      {
+       "title": "fix(mailbox): enforce authenticated peer edges",
+       "comments": 14,
+       "url": "https://github.com/future-agi/omega/pull/601",
+       "pr": true
+      },
+      {
+       "title": "fix(tui): bound structured tool previews",
+       "comments": 15,
+       "url": "https://github.com/future-agi/omega/pull/598",
+       "pr": true
+      },
+      {
+       "title": "fix(memory,core): bound memory queries, harden dreaming receipts/rollback/scope, and single-flight g",
+       "comments": 13,
+       "url": "https://github.com/future-agi/omega/pull/25",
+       "pr": true
+      }
+     ]
+    },
     "summary": {
      "pos": [],
      "neg": [
@@ -484,6 +524,46 @@
    "source": "GitHub",
    "link": "https://github.com/xzx34/PaperDraw",
    "react": {
+    "gh": {
+     "name": "xzx34/PaperDraw",
+     "stars": 1165,
+     "forks": 65,
+     "issues": 1,
+     "url": "https://github.com/xzx34/PaperDraw",
+     "stars_first": 1165,
+     "top_issues": [
+      {
+       "title": "chore: add test artifact exclusions to gitignore",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/5",
+       "pr": true
+      },
+      {
+       "title": "fix(interface): secure subprocess working directory using pathlib",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/4",
+       "pr": true
+      },
+      {
+       "title": "fix(codex): prevent command injection via strict session ID validation",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/3",
+       "pr": true
+      },
+      {
+       "title": "fix(interface): secure subprocess cwd with pathlib resolution",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/2",
+       "pr": true
+      },
+      {
+       "title": "Check the exponent when proofreading numbers in figures and tables",
+       "comments": 0,
+       "url": "https://github.com/xzx34/PaperDraw/pull/1",
+       "pr": true
+      }
+     ]
+    },
     "summary": {
      "pos": [],
      "neg": [

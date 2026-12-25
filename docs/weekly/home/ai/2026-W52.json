@@ -6,21 +6,21 @@
  "range": "2026.12.21 ~ 12.27",
  "count": 581,
  "flow": [
-  "모델 성능 경쟁이 분야별 업무 평가로 확장",
-  "사내 에이전트 확산과 작업시간 단축 사례 등장",
-  "검색·도구 조작 평가와 배포 전 보안 검사 주목"
+  "임직원 에이전트와 전사 AI 플랫폼 도입 확대",
+  "모델 성능·비용과 실제 업무 평가를 함께 검토",
+  "로컬 추론 효율과 에이전트 보안 통제 주목"
  ],
- "for_team": "계측 보고서 초안 에이전트를 만들고, 검색 정확도와 작성시간을 함께 측정해 보자.",
+ "for_team": "사내 위키 검색부터 검사 보고서 초안까지 묶어 평가하고, 배포 전 스킬 권한을 점검해 보자.",
  "team_label": "우리 팀이 해 볼 것",
  "highlight": {
   "app": "ai",
-  "kicker": "주요 발표",
-  "title": "클로드 5.6, 코딩·시각 추론 강화",
-  "sub": "문서·차트 분석과 코드 작업의 개선을 함께 살필 수 있다.",
+  "kicker": "새 모델 성능 비교",
+  "title": "가격 유지, 성능은 얼마나?",
+  "sub": "앤트로픽이 클로드 오퍼스·소넷 5.6을 출시했다.",
   "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
-  "num": "52.1%",
-  "num_label": "소넷 5.6 코딩",
-  "for_us": "복잡한 계측 차트 해석과 분석 코드 수정 과제로 두 모델을 비교해 보자.",
+  "num": "59점",
+  "num_label": "제미나이 4 네온 · 아티피셜 애널리시스 지능 지수에서 오퍼스가 제시된 세 모델 중 가장 높다.",
+  "for_us": "검사 차트 해석과 장비 데이터 분석 코드 수정에 같은 과제를 적용하자. 기존 모델과 결과를 비교해 사내 업무에 맞는지 확인하자.",
   "for_us_label": "우리 팀에게",
   "href": "feature/ai/2026-W52.html",
   "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
@@ -32,25 +32,51 @@
   ],
   "numbers": [
    {
-    "value": "42.2%",
-    "label": "소넷 5.5 코딩"
+    "value": "65점",
+    "label": "오퍼스 5.6"
    },
    {
-    "value": "52.1%",
-    "label": "소넷 5.6 코딩"
+    "value": "61점",
+    "label": "지피티-6.3 아스트라"
+   },
+   {
+    "value": "59점",
+    "label": "제미나이 4 네온"
+   },
+   {
+    "value": "42.2%",
+    "label": "소넷 이전 점수"
    }
   ],
-  "summary": "문서·차트 분석과 코드 작업의 개선을 함께 살필 수 있다.",
+  "summary": "앤트로픽이 클로드 오퍼스·소넷 5.6을 출시했다.",
   "id": "216256f2598b2451",
   "react": null
  },
  "top": [
   {
+   "id": "b3a07c0495f0e811",
+   "title": "임직원이 만든 에이전트 3,415개",
+   "orig_title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
+   "line": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
+   "for_us": "계측·검사 팀도 반복 업무별 에이전트를 만들고, 실제 사용 사례를 사내 위키에 모아 볼 만하다.",
+   "source": "한국보험신문",
+   "n_sources": 6,
+   "date": "2026-12-24",
+   "tags": [
+    "에이전트"
+   ],
+   "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94660",
+   "kind": "news",
+   "cat": "대기업 AX",
+   "query": null,
+   "aa": null
+  },
+  {
    "id": "216256f2598b2451",
-   "title": "클로드 5.6, 코딩·시각 추론 강화",
+   "title": "오퍼스·소넷 5.6 출시",
    "orig_title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
    "line": "앤트로픽이 클로드 오퍼스 5.6과 소넷 5.6 모델을 출시했다.",
-   "for_us": "복잡한 계측 차트 해석과 분석 코드 수정 과제로 두 모델을 비교해 보자.",
+   "for_us": "검사 차트 해석과 장비 데이터 분석 코드 수정에 같은 과제를 적용해 기존 모델과 비교해 볼 만하다.",
    "source": "mobidevices.com",
    "n_sources": 4,
    "date": "2026-12-21",
@@ -66,29 +92,11 @@
    "video_rank": 0
   },
   {
-   "id": "2786002edc87e19c",
-   "title": "한화생명, AI 에이전트 3415개 개발…업무시간 단축·보험업무 생산성 혁신",
-   "orig_title": "한화생명, AI 에이전트 3415개 개발…업무시간 단축·보험업무 생산성 혁신",
-   "line": "한화생명 임직원이 AI 에이전트 3415개를 만들어 보험 업무 효율을 높인다.",
-   "for_us": "",
-   "source": "폴리뉴스 Polinews",
-   "n_sources": 4,
-   "date": "2026-12-24",
-   "tags": [
-    "에이전트"
-   ],
-   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751607",
-   "kind": "news",
-   "cat": "대기업 AX",
-   "query": null,
-   "aa": null
-  },
-  {
    "id": "151acc440352f05a",
-   "title": "금융용 챗GPT, 데이터 연계 확대",
+   "title": "금융용 챗GPT, 아스트라 적용",
    "orig_title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
    "line": "금융 서비스용 ChatGPT가 GPT-6.3 Astra를 기반으로 출시됐다.",
-   "for_us": "사내 위키 검색과 제공된 자료의 분석을 나눠 평가하자. 보고서 자동화는 두 단계의 정확도를 따로 확인해 보자.",
+   "for_us": "사내 LLM도 자료를 제공한 보고서 작성 평가와 위키 검색 평가를 나눠 성능·비용을 비교해 보자.",
    "source": "Emergent",
    "n_sources": 2,
    "date": "2026-12-23",
@@ -105,10 +113,10 @@
   },
   {
    "id": "9234cc5135efb67f",
-   "title": "KB국민카드, AI가 기획안까지",
+   "title": "AI가 대상 선정부터 기획안까지",
    "orig_title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
    "line": "KB국민카드가 생성형 AI 마케팅 시스템 ‘AIMs 2.0’을 도입했다.",
-   "for_us": "과거 검사 사례 검색에서 분석 대상 선정과 보고서 초안 작성까지 잇는 에이전트를 시범 설계해 보자.",
+   "for_us": "검사 목적에 맞는 분석 대상 제안, 과거 사례 검색, 보고서 초안을 잇는 에이전트 흐름을 검토해 보자.",
    "source": "스포츠한국",
    "n_sources": 4,
    "date": "2026-12-23",
@@ -121,10 +129,10 @@
   },
   {
    "id": "7e59b5494c626c89",
-   "title": "Australian Oilseeds Holdings announces plans to adopt Codex, Claude Code",
+   "title": "오일시즈, 코딩 AI 도입 계획",
    "orig_title": "Australian Oilseeds Holdings announces plans to adopt Codex, Claude Code",
-   "line": "",
-   "for_us": "",
+   "line": "오스트레일리안 오일시즈 홀딩스가 Codex와 Claude Code를 도입할 계획이다.",
+   "for_us": "구체적인 활용 업무와 성과는 자료에 없어 업계 흐름 참고.",
    "source": "TipRanks",
    "n_sources": 2,
    "date": "2026-12-24",
@@ -139,10 +147,10 @@
   },
   {
    "id": "a3cc2bc2bc33aff2",
-   "title": "제논, NH 전사 AI 구축 수주",
+   "title": "제논, 전사 AI 구축 21억원 수주",
    "orig_title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
    "line": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-   "for_us": "업계 흐름 참고.",
+   "for_us": "구축 기능과 운영 방식은 자료에 없어 업계 흐름 참고.",
    "source": "메트로신문",
    "n_sources": 3,
    "date": "2026-12-21",
@@ -155,10 +163,10 @@
   },
   {
    "id": "7c765f0641afc6b2",
-   "title": "95B 모델을 23GiB에서 추론",
+   "title": "95B 모델을 약 23GiB에서",
    "orig_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "line": "Inferrax는 Rust와 Metal 4.1을 사용하는 LLM 엔진으로, 95B MoE 모델을 23GiB 메모리에서 구동한다.",
-   "for_us": "애플 실리콘에서 사내 텍스트 LLM을 시험한다면, 위키 질의로 메모리와 응답속도를 재현 측정해 보자.",
+   "for_us": "애플 실리콘 환경이 있다면 사내 문서용 로컬 추론 후보로 메모리와 처리 속도를 재현 측정해 볼 만하다.",
    "source": "Hacker News",
    "n_sources": 1,
    "date": "2026-12-23",
@@ -182,10 +190,10 @@
   },
   {
    "id": "ec9fcce21702bc30",
-   "title": "의료 AI 평가, 검색·조작까지",
+   "title": "의료 AI 평가, 실제 업무까지",
    "orig_title": "Capabilities of Gemini 4 in Medicine",
    "line": "Gemini 4 모델 4종과 Claude Opus 5.5, GPT-6 Astra를 3단계 추론 노력 설정에서 12개 평가군·11,359개 과제로 평가했다. 정적인 텍스트 시험을 넘어 전자의무기록…",
-   "for_us": "계측 AX 평가에 문답뿐 아니라 위키 검색, 차트·문서 종합, 분석 도구 조작 과제를 포함해 보자.",
+   "for_us": "계측·검사 평가도 위키 검색, 차트·문서 종합, 분석 도구 조작을 포함한 업무 단위로 설계해 보자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-23",
@@ -205,7 +213,7 @@
    "title": "개인정보 전달, 필요성부터 증명",
    "orig_title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
    "line": "NeedProof는 에이전트가 도구에 개인정보를 전달할 필요가 있는지 작업 절차를 공개하지 않고 증명하는 방식이다. 작업 흐름의 연결 구조를 미리 등록하고, 정보 전달 전에 비밀 내용을 드러내지…",
-   "for_us": "사내 에이전트가 도구에 개인정보를 넘기는 지점을 정리하고, 전달 필요성을 확인하는 절차를 검토해 보자.",
+   "for_us": "사내 에이전트가 도구에 정보를 전달할 때, 업무상 필요한 항목인지 먼저 검토하는 설계에 참고할 만하다.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-23",
@@ -225,7 +233,7 @@
    "title": "에이전트 스킬, 배포 전에 검사",
    "orig_title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
    "line": "SkillSpector는 에이전트 스킬을 배포하기 전에 검사하는 보안 스캐너다. 기존 스캐너가 함께 검토하기 어려웠던 자연어 지시, 활성화 정보, 권한 선언, 의존성, 실행 보조 코드를 아우르는…",
-   "for_us": "보고서 작성·장비 데이터 분석 스킬을 사내에 공유하기 전, 지시문·권한·의존성·보조 코드를 함께 점검해 보자.",
+   "for_us": "보고서 작성·레시피 셋업 보조 스킬을 공유하기 전, 지시문·권한·의존성·보조 코드를 함께 점검해 보자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-23",
@@ -404,6 +412,46 @@
    "source": "GitHub",
    "link": "https://github.com/xzx34/PaperDraw",
    "react": {
+    "gh": {
+     "name": "xzx34/PaperDraw",
+     "stars": 1165,
+     "forks": 65,
+     "issues": 1,
+     "url": "https://github.com/xzx34/PaperDraw",
+     "stars_first": 1165,
+     "top_issues": [
+      {
+       "title": "chore: add test artifact exclusions to gitignore",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/5",
+       "pr": true
+      },
+      {
+       "title": "fix(interface): secure subprocess working directory using pathlib",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/4",
+       "pr": true
+      },
+      {
+       "title": "fix(codex): prevent command injection via strict session ID validation",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/3",
+       "pr": true
+      },
+      {
+       "title": "fix(interface): secure subprocess cwd with pathlib resolution",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/2",
+       "pr": true
+      },
+      {
+       "title": "Check the exponent when proofreading numbers in figures and tables",
+       "comments": 0,
+       "url": "https://github.com/xzx34/PaperDraw/pull/1",
+       "pr": true
+      }
+     ]
+    },
     "summary": {
      "pos": [],
      "neg": [
@@ -1680,14 +1728,14 @@
   },
   {
    "section": "국내 AI 뉴스",
-   "title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
-   "source": "한국보험신문",
+   "title": "한화생명, AI 에이전트 3415개 개발…업무시간 단축·보험업무 생산성 혁신",
+   "source": "폴리뉴스 Polinews",
    "date": "2026-12-24",
    "tags": [
     "에이전트"
    ],
    "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DbXJ3ZnR2UUh4a092ZHJKaWIyOS1ldkZiaDIzMmZ6aXBJcDJaX1Q5emYydXUxeHlaczZEQWRFcThBTF9rLUhVeUFFWHRTZTlPbUo4eGhncUJtU2FrVl9WUXBadTVCbjQtOXFR0gFvQVVfeXFMTzNuSVJUbU5wQ3RmbGJSXzVpRDBOSFhVWTdicmZ1SWJ2cDloYUE5ektud0w4azFVNm94REJfNXNhMlNwYjByQ09QOW1aUmRaV00wV0N3Q3ZrQTNrNzJNZzhzaHdRWlFQOFVGYk5KVEFZ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HZnNrUnlYOFhVV1QzTjNaU05remdlMGtoYVJrRFMxWHpzcGs2ZXZ1ejMyemx2YnFtWV9qcHh6NEdHQm5nUS1uODhMQ1EzRXhodHlkQXJwWGV4RHFBUHlPNmNtYVRrZW5sZ19rQ3ZB?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
