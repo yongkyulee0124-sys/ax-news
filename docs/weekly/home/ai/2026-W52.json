@@ -6,21 +6,21 @@
  "range": "2026.12.21 ~ 12.27",
  "count": 668,
  "flow": [
-  "업무용 에이전트가 기획·검색·작성으로 확장",
-  "모델 성능과 함께 비용·메모리 효율 비교",
-  "에이전트 평가는 맥락·실시간성·가독성까지"
+  "기업용 인공지능이 에이전트·기획 업무로 확장",
+  "새 모델은 성능·비용과 평가 조건을 함께 확인",
+  "에이전트 점검과 사용자 피드백 활용이 연구 과제"
  ],
- "for_team": "검사 보고서 자동 작성 평가에 항목별 근거 확인과 엔지니어의 전체 가독성 검토를 함께 적용해 보자.",
+ "for_team": "보고서 에이전트의 오류를 유형별로 점검하고, 사용자 수정 의견에서 재사용할 교훈을 모아보자.",
  "team_label": "우리 팀이 해 볼 것",
  "highlight": {
   "app": "ai",
-  "kicker": "새 모델 성능 비교",
-  "title": "가격 유지, 성능은 얼마나?",
-  "sub": "앤트로픽이 클로드 오퍼스·소넷 5.6을 출시했다.",
+  "kicker": "새 모델과 사내 검증",
+  "title": "새 클로드, 업무에선 어떨까",
+  "sub": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
   "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
-  "num": "59점",
-  "num_label": "제미나이 4 네온 · 아티피셜 애널리시스 지능 지수에서 오퍼스가 제시된 세 모델 중 가장 높다.",
-  "for_us": "검사 차트 해석과 장비 데이터 분석 코드 수정에 같은 과제를 적용하자. 기존 모델과 결과를 비교해 사내 업무에 맞는지 확인하자.",
+  "num": null,
+  "num_label": "",
+  "for_us": "외부 평가를 사내 업무 성과로 바로 옮겨 읽지는 말자. 사내 LLM의 보고서·분석 업무에 적용할지는 실제 과제의 정확도와 비용으로 판단하자.",
   "for_us_label": "우리 팀에게",
   "href": "feature/ai/2026-W52.html",
   "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
@@ -30,35 +30,41 @@
    "Seeking Alpha",
    "Brief IA"
   ],
-  "numbers": [
-   {
-    "value": "65점",
-    "label": "오퍼스 5.6"
-   },
-   {
-    "value": "61점",
-    "label": "지피티-6.3 아스트라"
-   },
-   {
-    "value": "59점",
-    "label": "제미나이 4 네온"
-   },
-   {
-    "value": "42.2%",
-    "label": "소넷 이전 점수"
-   }
-  ],
-  "summary": "앤트로픽이 클로드 오퍼스·소넷 5.6을 출시했다.",
+  "numbers": [],
+  "summary": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
   "id": "216256f2598b2451",
-  "react": null
+  "react": {
+   "yt_reviews": [
+    {
+     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+     "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+     "channel": "Matthew Berman",
+     "what": "Claude Opus 5.6 실사용 리뷰 및 장단점 평가",
+     "pros": [],
+     "cons": [],
+     "how": [],
+     "via": "agy"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=-NKUNYqDOvA",
+     "title": "How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow)",
+     "channel": "Mr omi",
+     "what": "Claude Opus 5.6으로 3D 제작 워크플로 시연",
+     "pros": [],
+     "cons": [],
+     "how": [],
+     "via": "agy"
+    }
+   ]
+  }
  },
  "top": [
   {
    "id": "b3a07c0495f0e811",
-   "title": "한화생명, 직원 에이전트 3,415개",
+   "title": "임직원이 만든 에이전트 3415개",
    "orig_title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
    "line": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
-   "for_us": "계측·검사팀에서도 보고서 초안, 위키 검색 등 반복 업무별로 직원이 만들 에이전트 후보를 모아 보자.",
+   "for_us": "계측·검사 팀에서도 반복 업무별 에이전트 아이디어를 모아볼 만하다.",
    "source": "한국보험신문",
    "n_sources": 6,
    "date": "2026-12-24",
@@ -73,10 +79,10 @@
   },
   {
    "id": "216256f2598b2451",
-   "title": "클로드 5.6, 가격 유지·성능 향상",
+   "title": "클로드 5.6, 코딩 성능 개선",
    "orig_title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
    "line": "앤트로픽이 클로드 오퍼스 5.6과 소넷 5.6 모델을 출시했다.",
-   "for_us": "복잡한 계측 차트 해석과 보고서 작성, 분석 코드 수정 과제를 나눠 기존 사내 LLM과 비교해 보자.",
+   "for_us": "검사 보고서 초안과 장비 데이터 분석 코드로 비교해 보자. 외부 점수와 별도로 사내 과제의 정확도·비용을 측정할 만하다.",
    "source": "mobidevices.com",
    "n_sources": 4,
    "date": "2026-12-21",
@@ -89,14 +95,38 @@
    "query": "Claude 5.6",
    "aa": null,
    "video": true,
-   "video_rank": 0
+   "video_rank": 0,
+   "react": {
+    "yt_reviews": [
+     {
+      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+      "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+      "channel": "Matthew Berman",
+      "what": "Claude Opus 5.6 실사용 리뷰 및 장단점 평가",
+      "pros": [],
+      "cons": [],
+      "how": [],
+      "via": "agy"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=-NKUNYqDOvA",
+      "title": "How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow)",
+      "channel": "Mr omi",
+      "what": "Claude Opus 5.6으로 3D 제작 워크플로 시연",
+      "pros": [],
+      "cons": [],
+      "how": [],
+      "via": "agy"
+     }
+    ]
+   }
   },
   {
    "id": "7e59b5494c626c89",
-   "title": "오일시즈, 코딩 AI 도입 계획",
+   "title": "오일시즈, 코딩 도구 도입 계획",
    "orig_title": "Australian Oilseeds Holdings announces plans to adopt Codex, Claude Code",
    "line": "오스트레일리안 오일시즈 홀딩스가 Codex와 Claude Code를 도입할 계획이다.",
-   "for_us": "업계 흐름 참고. 도입 계획 외에 활용 업무나 성과 정보는 제시되지 않았다.",
+   "for_us": "업계 흐름 참고. 도입 성과나 적용 업무는 후속 자료를 확인할 필요가 있다.",
    "source": "TipRanks",
    "n_sources": 3,
    "date": "2026-12-24",
@@ -111,10 +141,10 @@
   },
   {
    "id": "151acc440352f05a",
-   "title": "금융용 챗GPT, 추론·연동 확대",
+   "title": "금융용 챗지피티, 모델·검색 갱신",
    "orig_title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
    "line": "금융 서비스용 ChatGPT가 GPT-6.3 Astra를 기반으로 출시됐다.",
-   "for_us": "사내 위키 검색과 제공 문서 기반 보고서 작성을 별도 평가하자. 정확도와 과제당 비용도 함께 기록해 보자.",
+   "for_us": "사내 위키 검색과 보고서 추론을 별도로 평가하자. 자료를 모두 준 시험만으로 검색 품질까지 판단하지 않도록 하자.",
    "source": "Emergent",
    "n_sources": 2,
    "date": "2026-12-23",
@@ -131,10 +161,10 @@
   },
   {
    "id": "9234cc5135efb67f",
-   "title": "국민카드 AI, 대상 선정부터 기획",
+   "title": "국민카드, 대상 선정부터 자동화",
    "orig_title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
    "line": "KB국민카드가 생성형 AI 마케팅 시스템 ‘AIMs 2.0’을 도입했다.",
-   "for_us": "검사 목적 입력→과거 사례 검색→검사 대상 후보·계획 초안 제안 흐름을 설계하고 엔지니어 검토를 붙여 보자.",
+   "for_us": "검사 목적에 맞는 분석 대상 제안, 과거 사례 검색, 보고서 초안 작성을 잇는 사내 에이전트를 검토해 볼 만하다.",
    "source": "스포츠한국",
    "n_sources": 4,
    "date": "2026-12-23",
@@ -147,10 +177,10 @@
   },
   {
    "id": "a3cc2bc2bc33aff2",
-   "title": "제논, NH 전사 AI 구축 수주",
+   "title": "제논, 전사 인공지능 구축 수주",
    "orig_title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
    "line": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-   "for_us": "업계 흐름 참고. 플랫폼 기능이나 구축 범위는 자료에 없어 사내 AX 설계와 직접 비교하기 어렵다.",
+   "for_us": "업계 흐름 참고. 플랫폼 구성이나 운영 성과는 자료에 없어 직접 비교하기 어렵다.",
    "source": "메트로신문",
    "n_sources": 3,
    "date": "2026-12-21",
@@ -162,11 +192,52 @@
    "aa": null
   },
   {
+   "id": "6d49fdc0188283d4",
+   "title": "클로드 실행 기록 활용에 질문",
+   "orig_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "line": "Anthropic이 사용 제외를 요청받은 Claude 실행 기록을 강화학습 환경 구축에 사용하는지 묻는 글이다.",
+   "for_us": "사내 에이전트 실행 기록을 저장·평가·학습에 각각 어떻게 쓰는지, 사용 제외 요청의 적용 범위를 확인해 보자.",
+   "source": "Hacker News",
+   "n_sources": 1,
+   "date": "2026-12-25",
+   "tags": [
+    "LLM"
+   ],
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "kind": "discussion",
+   "cat": "대기업 AX",
+   "query": null,
+   "aa": null,
+   "react": {
+    "hn": {
+     "id": "51050528",
+     "points": 244,
+     "comments": 163,
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+    },
+    "summary": {
+     "pos": [
+      "옵트아웃 데이터는 쓰지 않는다는 반론"
+     ],
+     "neg": [
+      "학습의 정의에 강화학습·벤치마크가 포함되는지 의문",
+      "내부 에이전트가 옵트아웃 데이터에 접근할 가능성 우려",
+      "데이터 사용 거부 설정과 정책 준수에 대한 불신"
+     ],
+     "uses": [],
+     "one": "데이터 미사용 부인과 정책 불신이 엇갈림",
+     "v": "r1",
+     "n": 10
+    }
+   }
+  },
+  {
    "id": "7c765f0641afc6b2",
-   "title": "인퍼랙스, 95B 모델을 23GiB에",
+   "title": "950억 모델, 메모리 약 23기가",
    "orig_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
    "line": "Inferrax는 Rust와 Metal 4.1을 사용하는 LLM 엔진으로, 95B MoE 모델을 23GiB 메모리에서 구동한다.",
-   "for_us": "애플 실리콘 맥에서 사내 위키용 로컬 LLM을 시험한다면, 메모리 제한별 처리 속도와 답변 품질을 비교해 보자.",
+   "for_us": "애플 실리콘 장비가 있다면 사내 문서 질의로 검토할 만하다. 짧은 입력 시험과 별도로 긴 문서의 메모리·응답을 확인하자.",
    "source": "Hacker News",
    "n_sources": 1,
    "date": "2026-12-23",
@@ -185,15 +256,33 @@
      "comments": 109,
      "url": "https://news.ycombinator.com/item?id=51022963",
      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+    },
+    "summary": {
+     "pos": [
+      "소비자용 Mac의 대형 모델 실행 가능성에 기대",
+      "새로운 추론 엔진 실험을 반기는 반응"
+     ],
+     "neg": [
+      "짧은 프롬프트 벤치마크의 현실성에 의문",
+      "양자화 품질 검증을 위한 KLD 수치 요구",
+      "모델 다운로드 형식 혼란과 SafeTensors 오류"
+     ],
+     "uses": [
+      "M5 Max 64GB에서 nanochonk 0.2토큰/초 보고",
+      "같은 사용자가 Omlx에서 약 90토큰/초 보고"
+     ],
+     "one": "대형 모델 실행에 기대하나 성능·검증에는 우려",
+     "v": "r1",
+     "n": 10
     }
    }
   },
   {
    "id": "fb2c7005c6704d3f",
-   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+   "title": "에이전트 점검, 평균의 사각지대",
    "orig_title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-   "line": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes h…",
-   "for_us": "",
+   "line": "제한된 점검 예산이 LLM 에이전트의 지시 위반 유형별로 어떻게 배분되는지 분석한다. 환경 3개·모델 2개·판정 10,800건을 사용하며, 전체 위반 적발률은 유형별 결과를 평균낸 지표라는 한계를…",
+   "for_us": "검사 보고서 에이전트의 수치 오류·출처 누락·지시 위반을 나눠 점검하고, 유형별 적발률을 따로 확인해 보자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-24",
@@ -210,10 +299,10 @@
   },
   {
    "id": "c85071d319925e84",
-   "title": "Evolving Agent Expertise from Conversational Feedback",
+   "title": "대화 피드백을 재사용할 교훈으로",
    "orig_title": "Evolving Agent Expertise from Conversational Feedback",
-   "line": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback impli…",
-   "for_us": "",
+   "line": "대화 기록에 담긴 사용자 피드백으로 LLM 에이전트의 개선점을 찾는 문제를 다룬다. 피드백에는 절차 오류·지식 부족·기술의 잘못된 적용이 섞여 있어, 여러 의견을 모아 재사용할 교훈을 찾아야 한다.",
+   "for_us": "보고서·레시피 보조 에이전트의 수정 의견을 원인별로 모으고, 반복되는 교훈을 작업 지침과 평가 항목으로 정리해 보자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-24",
@@ -223,26 +312,6 @@
     "문서·업무자동화"
    ],
    "link": "https://arxiv.org/abs/2612.41207",
-   "kind": "paper",
-   "cat": null,
-   "query": null,
-   "aa": null
-  },
-  {
-   "id": "11c5a45203b55cf9",
-   "title": "다중 에이전트, 하나만 지식 편집",
-   "orig_title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-   "line": "기존 LLM 지식 편집은 단일 환경 기준이라 다중 에이전트 상호작용에서 역할 지시와 대화 맥락 변화로 실패하기 쉽다. 모든 에이전트를 수정하는 대신 지정된 1개만 편집해 시스템 전체 성능을 높이는…",
-   "for_us": "사내 지식을 수정한 뒤 검색·분석·보고서 에이전트가 대화하는 상황에서도 수정 내용이 유지되는지 점검해 보자.",
-   "source": "arXiv",
-   "n_sources": 1,
-   "date": "2026-12-24",
-   "tags": [
-    "에이전트",
-    "LLM",
-    "문서·업무자동화"
-   ],
-   "link": "https://arxiv.org/abs/2612.40208",
    "kind": "paper",
    "cat": null,
    "query": null,
@@ -468,6 +537,19 @@
   }
  ],
  "rest": [
+  {
+   "section": "에이전트·업무자동화 논문",
+   "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+   "source": "arXiv",
+   "date": "2026-12-24",
+   "tags": [
+    "에이전트",
+    "LLM",
+    "문서·업무자동화"
+   ],
+   "mi": false,
+   "link": "https://arxiv.org/abs/2612.40208"
+  },
   {
    "section": "에이전트·업무자동화 논문",
    "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
@@ -1879,17 +1961,6 @@
    ],
    "mi": false,
    "link": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "section": "커뮤니티 화제",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "source": "Hacker News",
-   "date": "2026-12-25",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://news.ycombinator.com/item?id=51050528"
   },
   {
    "section": "국내 AI 뉴스",

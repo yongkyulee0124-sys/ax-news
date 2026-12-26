@@ -10,7 +10,7 @@
     "total": 155,
     "new": 72
    },
-   "digest": null,
+   "digest": "• 에이전트의 지시 위반 점검, 사용자 피드백에서 교훈 추출, 실행 틀의 자기 개선과 효과 검증이 주요 주제다.\n• RUA-R1은 시범 동작 없이 온라인 강화학습만으로 훈련하며, 7개 시뮬레이터·5개 물리 엔진·10종 로봇 형태의 시나리오를 학습한다.\n• LLaVA-OneVision-2.5는 같은 가중치로 저장 영상과 실시간 영상을 처리하며, 최대 초당 30프레임 스트리밍을 지원한다.",
    "highlights": [
     {
      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
@@ -21,7 +21,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "제한된 점검 예산이 LLM 에이전트의 지시 위반 유형별로 어떻게 배분되는지 분석한다. 환경 3개·모델 2개·판정 10,800건을 사용하며, 전체 위반 적발률은 유형별 결과를 평균낸 지표라는 한계를 짚는다."
     },
     {
      "title": "Evolving Agent Expertise from Conversational Feedback",
@@ -32,7 +32,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "대화 기록에 담긴 사용자 피드백으로 LLM 에이전트의 개선점을 찾는 문제를 다룬다. 피드백에는 절차 오류·지식 부족·기술의 잘못된 적용이 섞여 있어, 여러 의견을 모아 재사용할 교훈을 찾아야 한다."
     },
     {
      "title": "Andrea-ellis1991/llamaindex",
@@ -43,7 +43,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "Andrea-ellis1991/llamaindex는 LLM 앱을 위한 데이터 프레임워크 저장소다. RAG 시스템 개발에 쓰는 문서 색인, 검색 처리 흐름, 질의 엔진과 에이전트 작업 흐름을 제공한다."
     },
     {
      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
@@ -54,7 +54,7 @@
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "RUA-R1은 Qwen3.8-27B를 바탕으로 시범 동작 없이 온라인 강화학습만으로 훈련한 로봇 조작 에이전트다. 단일 시뮬레이터를 넘어 시뮬레이터 7개·물리 엔진 5개·로봇 형태 10종의 13,890개 시나리오를 학습한다."
     },
     {
      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
@@ -64,7 +64,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "RSIBench는 에이전트가 자신의 실행 틀을 개선할 수 있는지 평가하는 벤치마크다. 문맥·도구·피드백 사용 방식을 바꿨을 때 처음 보는 작업에도 효과가 이어지는지, 어떤 변경이 도움이 되는지 검증한다."
     },
     {
      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
@@ -74,7 +74,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "RSI-Galaxy는 에이전트의 실행 틀을 진화·확장·내재화하는 3단계 자기 개선 체계다. 첫 단계에서는 기본 실행 루프를 고정하고, 작업별로 지시문·계획·도구·기억·문맥 압축 모듈을 선택해 생성·분석·개선 과정을 반복한다."
     },
     {
      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
@@ -85,7 +85,7 @@
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "LLaVA-OneVision-2.5는 40억·90억 매개변수의 영상 이해 모델군이다. 같은 모델 가중치로 저장 영상과 실시간 영상을 처리하며, 코덱 기반으로 영상을 토큰으로 바꿔 최대 초당 30프레임의 스트리밍을 지원한다."
     },
     {
      "title": "[금융의 미래] ‘에이전트 AI’의 등장…판이 바뀐다",
@@ -94,7 +94,7 @@
      "tags": [
       "에이전트"
      ],
-     "ko_summary": null
+     "ko_summary": "에이전트 AI의 등장에 따른 금융 분야의 변화를 다룬다."
     }
    ],
    "errors": 1
@@ -108,7 +108,7 @@
     "total": 105,
     "new": 38
    },
-   "digest": null,
+   "digest": "• 반도체 초미세 결함 검사 기술에서 레이저를 25개로 나눠 극자외선 출력을 36배로 높였다.",
    "highlights": [
     {
      "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
@@ -117,7 +117,7 @@
      "tags": [
       "결함검사"
      ],
-     "ko_summary": null
+     "ko_summary": "반도체 초미세 결함 검사 기술에서 레이저를 25개로 나눠 극자외선 출력을 36배로 높였다."
     }
    ],
    "errors": 0

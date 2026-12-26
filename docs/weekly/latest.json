@@ -9,21 +9,21 @@
   "range": "2026.12.21 ~ 12.27",
   "count": 668,
   "flow": [
-   "업무용 에이전트가 기획·검색·작성으로 확장",
-   "모델 성능과 함께 비용·메모리 효율 비교",
-   "에이전트 평가는 맥락·실시간성·가독성까지"
+   "기업용 인공지능이 에이전트·기획 업무로 확장",
+   "새 모델은 성능·비용과 평가 조건을 함께 확인",
+   "에이전트 점검과 사용자 피드백 활용이 연구 과제"
   ],
-  "for_team": "검사 보고서 자동 작성 평가에 항목별 근거 확인과 엔지니어의 전체 가독성 검토를 함께 적용해 보자.",
+  "for_team": "보고서 에이전트의 오류를 유형별로 점검하고, 사용자 수정 의견에서 재사용할 교훈을 모아보자.",
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
-   "kicker": "새 모델 성능 비교",
-   "title": "가격 유지, 성능은 얼마나?",
-   "sub": "앤트로픽이 클로드 오퍼스·소넷 5.6을 출시했다.",
+   "kicker": "새 모델과 사내 검증",
+   "title": "새 클로드, 업무에선 어떨까",
+   "sub": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
    "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
-   "num": "59점",
-   "num_label": "제미나이 4 네온 · 아티피셜 애널리시스 지능 지수에서 오퍼스가 제시된 세 모델 중 가장 높다.",
-   "for_us": "검사 차트 해석과 장비 데이터 분석 코드 수정에 같은 과제를 적용하자. 기존 모델과 결과를 비교해 사내 업무에 맞는지 확인하자.",
+   "num": null,
+   "num_label": "",
+   "for_us": "외부 평가를 사내 업무 성과로 바로 옮겨 읽지는 말자. 사내 LLM의 보고서·분석 업무에 적용할지는 실제 과제의 정확도와 비용으로 판단하자.",
    "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W52.html",
    "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
@@ -33,35 +33,41 @@
     "Seeking Alpha",
     "Brief IA"
    ],
-   "numbers": [
-    {
-     "value": "65점",
-     "label": "오퍼스 5.6"
-    },
-    {
-     "value": "61점",
-     "label": "지피티-6.3 아스트라"
-    },
-    {
-     "value": "59점",
-     "label": "제미나이 4 네온"
-    },
-    {
-     "value": "42.2%",
-     "label": "소넷 이전 점수"
-    }
-   ],
-   "summary": "앤트로픽이 클로드 오퍼스·소넷 5.6을 출시했다.",
+   "numbers": [],
+   "summary": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
    "id": "216256f2598b2451",
-   "react": null
+   "react": {
+    "yt_reviews": [
+     {
+      "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+      "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+      "channel": "Matthew Berman",
+      "what": "Claude Opus 5.6 실사용 리뷰 및 장단점 평가",
+      "pros": [],
+      "cons": [],
+      "how": [],
+      "via": "agy"
+     },
+     {
+      "url": "https://www.youtube.com/watch?v=-NKUNYqDOvA",
+      "title": "How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow)",
+      "channel": "Mr omi",
+      "what": "Claude Opus 5.6으로 3D 제작 워크플로 시연",
+      "pros": [],
+      "cons": [],
+      "how": [],
+      "via": "agy"
+     }
+    ]
+   }
   },
   "top": [
    {
     "id": "b3a07c0495f0e811",
-    "title": "한화생명, 직원 에이전트 3,415개",
+    "title": "임직원이 만든 에이전트 3415개",
     "orig_title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
     "line": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
-    "for_us": "계측·검사팀에서도 보고서 초안, 위키 검색 등 반복 업무별로 직원이 만들 에이전트 후보를 모아 보자.",
+    "for_us": "계측·검사 팀에서도 반복 업무별 에이전트 아이디어를 모아볼 만하다.",
     "source": "한국보험신문",
     "n_sources": 6,
     "date": "2026-12-24",
@@ -76,10 +82,10 @@
    },
    {
     "id": "216256f2598b2451",
-    "title": "클로드 5.6, 가격 유지·성능 향상",
+    "title": "클로드 5.6, 코딩 성능 개선",
     "orig_title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
     "line": "앤트로픽이 클로드 오퍼스 5.6과 소넷 5.6 모델을 출시했다.",
-    "for_us": "복잡한 계측 차트 해석과 보고서 작성, 분석 코드 수정 과제를 나눠 기존 사내 LLM과 비교해 보자.",
+    "for_us": "검사 보고서 초안과 장비 데이터 분석 코드로 비교해 보자. 외부 점수와 별도로 사내 과제의 정확도·비용을 측정할 만하다.",
     "source": "mobidevices.com",
     "n_sources": 4,
     "date": "2026-12-21",
@@ -92,14 +98,38 @@
     "query": "Claude 5.6",
     "aa": null,
     "video": true,
-    "video_rank": 0
+    "video_rank": 0,
+    "react": {
+     "yt_reviews": [
+      {
+       "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+       "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+       "channel": "Matthew Berman",
+       "what": "Claude Opus 5.6 실사용 리뷰 및 장단점 평가",
+       "pros": [],
+       "cons": [],
+       "how": [],
+       "via": "agy"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=-NKUNYqDOvA",
+       "title": "How to Make Hyperrealistic 3D Using Claude Opus 5.6 (Full Workflow)",
+       "channel": "Mr omi",
+       "what": "Claude Opus 5.6으로 3D 제작 워크플로 시연",
+       "pros": [],
+       "cons": [],
+       "how": [],
+       "via": "agy"
+      }
+     ]
+    }
    },
    {
     "id": "7e59b5494c626c89",
-    "title": "오일시즈, 코딩 AI 도입 계획",
+    "title": "오일시즈, 코딩 도구 도입 계획",
     "orig_title": "Australian Oilseeds Holdings announces plans to adopt Codex, Claude Code",
     "line": "오스트레일리안 오일시즈 홀딩스가 Codex와 Claude Code를 도입할 계획이다.",
-    "for_us": "업계 흐름 참고. 도입 계획 외에 활용 업무나 성과 정보는 제시되지 않았다.",
+    "for_us": "업계 흐름 참고. 도입 성과나 적용 업무는 후속 자료를 확인할 필요가 있다.",
     "source": "TipRanks",
     "n_sources": 3,
     "date": "2026-12-24",
@@ -114,10 +144,10 @@
    },
    {
     "id": "151acc440352f05a",
-    "title": "금융용 챗GPT, 추론·연동 확대",
+    "title": "금융용 챗지피티, 모델·검색 갱신",
     "orig_title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
     "line": "금융 서비스용 ChatGPT가 GPT-6.3 Astra를 기반으로 출시됐다.",
-    "for_us": "사내 위키 검색과 제공 문서 기반 보고서 작성을 별도 평가하자. 정확도와 과제당 비용도 함께 기록해 보자.",
+    "for_us": "사내 위키 검색과 보고서 추론을 별도로 평가하자. 자료를 모두 준 시험만으로 검색 품질까지 판단하지 않도록 하자.",
     "source": "Emergent",
     "n_sources": 2,
     "date": "2026-12-23",
@@ -134,10 +164,10 @@
    },
    {
     "id": "9234cc5135efb67f",
-    "title": "국민카드 AI, 대상 선정부터 기획",
+    "title": "국민카드, 대상 선정부터 자동화",
     "orig_title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
     "line": "KB국민카드가 생성형 AI 마케팅 시스템 ‘AIMs 2.0’을 도입했다.",
-    "for_us": "검사 목적 입력→과거 사례 검색→검사 대상 후보·계획 초안 제안 흐름을 설계하고 엔지니어 검토를 붙여 보자.",
+    "for_us": "검사 목적에 맞는 분석 대상 제안, 과거 사례 검색, 보고서 초안 작성을 잇는 사내 에이전트를 검토해 볼 만하다.",
     "source": "스포츠한국",
     "n_sources": 4,
     "date": "2026-12-23",
@@ -150,10 +180,10 @@
    },
    {
     "id": "a3cc2bc2bc33aff2",
-    "title": "제논, NH 전사 AI 구축 수주",
+    "title": "제논, 전사 인공지능 구축 수주",
     "orig_title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
     "line": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-    "for_us": "업계 흐름 참고. 플랫폼 기능이나 구축 범위는 자료에 없어 사내 AX 설계와 직접 비교하기 어렵다.",
+    "for_us": "업계 흐름 참고. 플랫폼 구성이나 운영 성과는 자료에 없어 직접 비교하기 어렵다.",
     "source": "메트로신문",
     "n_sources": 3,
     "date": "2026-12-21",
@@ -165,11 +195,52 @@
     "aa": null
    },
    {
+    "id": "6d49fdc0188283d4",
+    "title": "클로드 실행 기록 활용에 질문",
+    "orig_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "line": "Anthropic이 사용 제외를 요청받은 Claude 실행 기록을 강화학습 환경 구축에 사용하는지 묻는 글이다.",
+    "for_us": "사내 에이전트 실행 기록을 저장·평가·학습에 각각 어떻게 쓰는지, 사용 제외 요청의 적용 범위를 확인해 보자.",
+    "source": "Hacker News",
+    "n_sources": 1,
+    "date": "2026-12-25",
+    "tags": [
+     "LLM"
+    ],
+    "link": "https://news.ycombinator.com/item?id=51050528",
+    "kind": "discussion",
+    "cat": "대기업 AX",
+    "query": null,
+    "aa": null,
+    "react": {
+     "hn": {
+      "id": "51050528",
+      "points": 244,
+      "comments": 163,
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+     },
+     "summary": {
+      "pos": [
+       "옵트아웃 데이터는 쓰지 않는다는 반론"
+      ],
+      "neg": [
+       "학습의 정의에 강화학습·벤치마크가 포함되는지 의문",
+       "내부 에이전트가 옵트아웃 데이터에 접근할 가능성 우려",
+       "데이터 사용 거부 설정과 정책 준수에 대한 불신"
+      ],
+      "uses": [],
+      "one": "데이터 미사용 부인과 정책 불신이 엇갈림",
+      "v": "r1",
+      "n": 10
+     }
+    }
+   },
+   {
     "id": "7c765f0641afc6b2",
-    "title": "인퍼랙스, 95B 모델을 23GiB에",
+    "title": "950억 모델, 메모리 약 23기가",
     "orig_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "line": "Inferrax는 Rust와 Metal 4.1을 사용하는 LLM 엔진으로, 95B MoE 모델을 23GiB 메모리에서 구동한다.",
-    "for_us": "애플 실리콘 맥에서 사내 위키용 로컬 LLM을 시험한다면, 메모리 제한별 처리 속도와 답변 품질을 비교해 보자.",
+    "for_us": "애플 실리콘 장비가 있다면 사내 문서 질의로 검토할 만하다. 짧은 입력 시험과 별도로 긴 문서의 메모리·응답을 확인하자.",
     "source": "Hacker News",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -188,15 +259,33 @@
       "comments": 109,
       "url": "https://news.ycombinator.com/item?id=51022963",
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+     },
+     "summary": {
+      "pos": [
+       "소비자용 Mac의 대형 모델 실행 가능성에 기대",
+       "새로운 추론 엔진 실험을 반기는 반응"
+      ],
+      "neg": [
+       "짧은 프롬프트 벤치마크의 현실성에 의문",
+       "양자화 품질 검증을 위한 KLD 수치 요구",
+       "모델 다운로드 형식 혼란과 SafeTensors 오류"
+      ],
+      "uses": [
+       "M5 Max 64GB에서 nanochonk 0.2토큰/초 보고",
+       "같은 사용자가 Omlx에서 약 90토큰/초 보고"
+      ],
+      "one": "대형 모델 실행에 기대하나 성능·검증에는 우려",
+      "v": "r1",
+      "n": 10
      }
     }
    },
    {
     "id": "fb2c7005c6704d3f",
-    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "title": "에이전트 점검, 평균의 사각지대",
     "orig_title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-    "line": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes h…",
-    "for_us": "",
+    "line": "제한된 점검 예산이 LLM 에이전트의 지시 위반 유형별로 어떻게 배분되는지 분석한다. 환경 3개·모델 2개·판정 10,800건을 사용하며, 전체 위반 적발률은 유형별 결과를 평균낸 지표라는 한계를…",
+    "for_us": "검사 보고서 에이전트의 수치 오류·출처 누락·지시 위반을 나눠 점검하고, 유형별 적발률을 따로 확인해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -213,10 +302,10 @@
    },
    {
     "id": "c85071d319925e84",
-    "title": "Evolving Agent Expertise from Conversational Feedback",
+    "title": "대화 피드백을 재사용할 교훈으로",
     "orig_title": "Evolving Agent Expertise from Conversational Feedback",
-    "line": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback impli…",
-    "for_us": "",
+    "line": "대화 기록에 담긴 사용자 피드백으로 LLM 에이전트의 개선점을 찾는 문제를 다룬다. 피드백에는 절차 오류·지식 부족·기술의 잘못된 적용이 섞여 있어, 여러 의견을 모아 재사용할 교훈을 찾아야 한다.",
+    "for_us": "보고서·레시피 보조 에이전트의 수정 의견을 원인별로 모으고, 반복되는 교훈을 작업 지침과 평가 항목으로 정리해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -226,26 +315,6 @@
      "문서·업무자동화"
     ],
     "link": "https://arxiv.org/abs/2612.41207",
-    "kind": "paper",
-    "cat": null,
-    "query": null,
-    "aa": null
-   },
-   {
-    "id": "11c5a45203b55cf9",
-    "title": "다중 에이전트, 하나만 지식 편집",
-    "orig_title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
-    "line": "기존 LLM 지식 편집은 단일 환경 기준이라 다중 에이전트 상호작용에서 역할 지시와 대화 맥락 변화로 실패하기 쉽다. 모든 에이전트를 수정하는 대신 지정된 1개만 편집해 시스템 전체 성능을 높이는…",
-    "for_us": "사내 지식을 수정한 뒤 검색·분석·보고서 에이전트가 대화하는 상황에서도 수정 내용이 유지되는지 점검해 보자.",
-    "source": "arXiv",
-    "n_sources": 1,
-    "date": "2026-12-24",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "문서·업무자동화"
-    ],
-    "link": "https://arxiv.org/abs/2612.40208",
     "kind": "paper",
     "cat": null,
     "query": null,
@@ -471,6 +540,19 @@
    }
   ],
   "rest": [
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+    "source": "arXiv",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.40208"
+   },
    {
     "section": "에이전트·업무자동화 논문",
     "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
@@ -1882,17 +1964,6 @@
     ],
     "mi": false,
     "link": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-   },
-   {
-    "section": "커뮤니티 화제",
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "source": "Hacker News",
-    "date": "2026-12-25",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.ycombinator.com/item?id=51050528"
    },
    {
     "section": "국내 AI 뉴스",
@@ -7479,52 +7550,57 @@
   "range": "2026.12.21 ~ 12.27",
   "count": 428,
   "flow": [
-   "HBM·범프 등 후공정 3D·홀로그래픽 검사 도입이 본격화했다.",
-   "EUV 가상 데이터·가상계측·서브나노 광학 연구가 잇따랐다.",
-   "SK하이닉스 펀드 출자와 구미 8인치 파운드리 등 국내 투자도 이어졌다."
+   "범프·고대역폭 메모리 검사 장비의 현장 진입",
+   "가상 데이터·선택적 실측으로 검사 학습 보완",
+   "정밀 이동대와 광학 변위 측정 연구 병행"
   ],
-  "for_team": "HBM·미세 범프용 3D·홀로그래픽 고속 검사와 선택적 실측 기반 가상계측 신뢰성 확보가 핵심 과제다.",
+  "for_team": "범프 형상·결함 검사 속도와 식각 깊이 예측의 신뢰성·실측 샘플링을 주목",
   "team_label": "계측·검사 팀이 볼 것",
   "highlight": {
    "app": "semi",
-   "kicker": "계측·검사 뉴스",
-   "title": "ETRI, EUV 마스크 검사장비 가상 구현",
-   "sub": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
-   "story": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
-   "num": "400억원+",
-   "num_label": "가상 구현 EUV 장비",
-   "for_us": "실제 고가 EUV 마스크 검사장비 없이 가상 환경에서 AI 검사 모델 학습용 데이터를 확보하는 접근이다. 마스크 결함 검사 레시피·AI 모델 개발 효율에 참고할 만하다.",
+   "kicker": "웨이퍼 범프 검사",
+   "title": "범프 검사장비, 첫 출하",
+   "sub": "영우디에스피가 웨이퍼 범프 검사장비 베가 S-1000을 처음 출하했다.",
+   "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
+   "num": "103장/시간",
+   "num_label": "웨이퍼 검사 처리량",
+   "for_us": "검토의 핵심은 공정별 검사 조건에서의 속도와 정밀도다. 범프 높이·직경·위치 편차와 이물을 함께 검사할 때의 성능을 확인하자.",
    "for_us_label": "계측·검사 관점",
    "href": "feature/semi/2026-W52.html",
-   "orig": "https://www.aitimes.com/news/articleView.html?idxno=218814",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
    "sources": [
-    "AI타임스",
-    "굿모닝충청",
-    "아이뉴스24",
-    "한국미디어창업뉴스",
-    "서울파이낸스",
-    "뉴시스",
-    "쿠키뉴스",
-    "생생비즈플러스",
+    "한스경제",
+    "뉴스핌",
+    "매일경제 마켓",
+    "와이드경제",
+    "AI 매터스",
     "워크투데이"
    ],
    "numbers": [
     {
-     "value": "400억원+",
-     "label": "가상 구현 EUV 장비"
+     "value": "8인치",
+     "label": "대응 크기"
+    },
+    {
+     "value": "12인치",
+     "label": "대응 크기"
+    },
+    {
+     "value": "103장/시간",
+     "label": "웨이퍼 검사 처리량"
     }
    ],
-   "summary": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
-   "id": "df38e104e1fe40dc",
+   "summary": "영우디에스피가 웨이퍼 범프 검사장비 베가 S-1000을 처음 출하했다.",
+   "id": "e5606fb3a705a552",
    "react": null
   },
   "top": [
    {
     "id": "e5606fb3a705a552",
-    "title": "영우디에스피, 범프 검사장비 첫 출하",
+    "title": "영우, 범프 검사장비 첫 출하",
     "orig_title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
     "line": "영우디에스피가 반도체 웨이퍼 검사장비를 처음 출하하며 신사업을 확장했다.",
-    "for_us": "첨단 패키징용 미세 범프 2D·3D 형상과 이물질 검사에서 국산 장비 선택지가 늘었다. 광시야 광학계와 GPU·AI 기반 시간당 103장 처리 속도를 평가해 볼 만하다.",
+    "for_us": "미세 범프의 높이·직경·위치 편차와 이물을 함께 검사한다. 공정별 검사 조건에서 속도와 정밀도를 확인할 대상이다.",
     "source": "한스경제",
     "n_sources": 6,
     "date": "2026-12-23",
@@ -7541,10 +7617,10 @@
    },
    {
     "id": "df38e104e1fe40dc",
-    "title": "ETRI, EUV 마스크 검사장비 가상 구현",
+    "title": "EUV 검사장비를 가상으로",
     "orig_title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
     "line": "ETRI가 400억원이 넘는 EUV 마스크 검사장비를 가상으로 구현해 AI 학습데이터를 생성했다.",
-    "for_us": "실제 고가 EUV 마스크 검사장비 없이 가상 환경에서 AI 검사 모델 학습용 데이터를 확보하는 접근이다. 마스크 결함 검사 레시피·AI 모델 개발 효율에 참고할 만하다.",
+    "for_us": "가상 생성 데이터를 마스크 검사 학습에 활용하는 접근이다. 실제 검사 데이터와의 차이를 확인할 필요가 있다.",
     "source": "AI타임스",
     "n_sources": 9,
     "date": "2026-12-23",
@@ -7561,10 +7637,10 @@
    },
    {
     "id": "a628e89e90bff483",
-    "title": "영우디에스피, 베가 S-1000 첫 출하",
+    "title": "영우, 광학 검사 반도체로 확대",
     "orig_title": "Youngwoo DSP Ships First Semiconductor Wafer Inspection System",
     "line": "영우디에스피가 첫 반도체 웨이퍼 검사 장비를 출하했다.",
-    "for_us": "8·12인치 후공정 미세 범프의 2D·3D 결함 검사 장비로, 고객사 공정별 맞춤 레시피 대응이 특징이다. 광시야 광학계와 GPU·AI 고속 처리 성능을 주목할 만하다.",
+    "for_us": "1번과 같은 장비 소식이다. 고객 공정별 범프 형상·결함에 맞춘 광학 검사 조건을 살펴볼 만하다.",
     "source": "Seoul Economic Daily",
     "n_sources": 2,
     "date": "2026-12-23",
@@ -7580,10 +7656,10 @@
    },
    {
     "id": "b8b8822cc582034f",
-    "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…새 수익원 찾는다",
+    "title": "SK하이닉스, 펀드 13.4조 출자",
     "orig_title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…새 수익원 찾는다",
-    "line": "SK하이닉스가 AI·반도체 펀드에 13.4조 원을 투자한다.",
-    "for_us": "",
+    "line": "SK하이닉스가 새 수익원을 찾기 위해 AI·반도체 펀드에 13.4조원을 출자한다.",
+    "for_us": "계측·검사 장비 수요와의 직접 연결은 자료에 없다. 업계 흐름 참고.",
     "source": "솔루션뉴스",
     "n_sources": 6,
     "date": "2026-12-25",
@@ -7598,10 +7674,10 @@
    },
    {
     "id": "97f4d19693d1dde6",
-    "title": "삼성, 큐빅셀 HBM 홀로그래픽 장비 인수",
+    "title": "삼성, HBM 홀로그래픽 검사 인수",
     "orig_title": "Samsung taps Cubixel for HBM inspection tools",
     "line": "삼성전자가 큐빅셀과 공동 개발한 홀로그래픽 검사 시스템을 양산 라인용으로 인수했다. HBM 패키지 구조가 복잡해지면서 고도화된 검사 장비 수요가 커지고 있다.",
-    "for_us": "HBM 적층·패키지 복잡도 증가로 기존 광학 검사를 넘는 홀로그래픽(FSH) 검사 기술이 양산 적용되고 있다. 후공정 3D·패키지 결함 검사의 새 기술 축으로 지켜봐야 한다.",
+    "for_us": "복잡해지는 고대역폭 메모리 패키지 검사가 과제다. 홀로그래픽 방식의 검사 대상과 성능은 추가 확인이 필요하다.",
     "source": "Digitimes",
     "n_sources": 1,
     "date": "2026-12-22",
@@ -7617,10 +7693,10 @@
    },
    {
     "id": "d70cc0ab4649c713",
-    "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…외부 운용사가 투자처 선정",
+    "title": "100억 달러 펀드, 외부가 운용",
     "orig_title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…외부 운용사가 투자처 선정",
     "line": "SK하이닉스가 AI·반도체 펀드에 100억 달러를 출자하고 외부 운용사가 투자처를 선정한다.",
-    "for_us": "",
+    "for_us": "계측·검사 기업 투자나 장비 발주로 연결될지는 확인되지 않았다. 업계 흐름 참고.",
     "source": "ISSUE ON (이슈온)",
     "n_sources": 4,
     "date": "2026-12-24",
@@ -7635,10 +7711,10 @@
    },
    {
     "id": "190890eb2563170f",
-    "title": "구미, 8인치 파운드리 구축 추진",
+    "title": "구미, 8인치 파운드리 추진",
     "orig_title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
     "line": "구미국가산단에 약 5,000억원 규모의 비메모리반도체 생산 시설인 ‘이음 파운드리’가 구축된다.",
-    "for_us": "6인치에서 8인치로 전환할 때 검사 장비 대응과 검사 조건을 점검할 과제가 생길 수 있다. 오픈 라인의 장비 실증 기회도 주목할 만하다.",
+    "for_us": "6인치에서 8인치로 전환할 때 계측·검사 조건 검토가 과제다. 오픈 라인은 검사장비 실증 기회와 연결될 수 있다.",
     "source": "기계신문",
     "n_sources": 4,
     "date": "2026-12-24",
@@ -7651,10 +7727,10 @@
    },
    {
     "id": "b94e4788669bfcab",
-    "title": "검사장비 스테이지 기구·제어 동시 설계",
+    "title": "검사 이동대, 기구·제어 함께 설계",
     "orig_title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "line": "노광·웨이퍼 검사 장비의 이동대를 빠르고 정밀하게 움직이도록 기구와 제어를 함께 설계하는 방법을 제안했다. 계산을 돕는 근사 모델을 활용해, 경량화할수록 진동 때문에 제어가 어려워지는 문제를 다룬…",
-    "for_us": "웨이퍼 검사 장비의 스테이지 가속도와 대역폭을 높이면 검사 처리량(WPH)과 위치 정밀도를 동시에 개선할 수 있다. 장비 메커니즘·제어 고도화 동향으로 주목된다.",
+    "for_us": "고속 검사에서 이동대의 진동과 위치 제어가 검토 대상이다. 기구 경량화와 제어 설계를 함께 살펴볼 만하다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-09",
@@ -7670,10 +7746,10 @@
    },
    {
     "id": "eebd3423fd7730b0",
-    "title": "플라스마 식각 가상계측 신뢰성 보장",
+    "title": "식각 깊이 예측, 실측 선택까지",
     "orig_title": "Learning to Measure: Virtual Metrology with Coverage Guarantees under Decision-Dependent Feedback in Plasma Etching",
     "line": "플라스마 식각에서 센서 데이터로 웨이퍼 식각 깊이를 예측하고 필요할 때 실제 측정하는 방법을 연구했다. 측정 선택이 이후 학습 데이터에도 영향을 주는 상황에서 예측의 신뢰성을 다룬다.",
-    "for_us": "가상계측과 선택적 실측을 결합하면 샘플링 비용을 줄이면서도 측정 편향 위험이 생긴다. 식각 깊이 가상계측 모델의 신뢰구간 관리와 샘플링 정책 설계에 직접 참고할 연구다.",
+    "for_us": "식각 깊이 가상계측의 실측 샘플링이 핵심 과제다. 측정 선택이 학습 데이터와 예측 신뢰성에 주는 영향을 살펴야 한다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-04",
@@ -7688,10 +7764,10 @@
    },
    {
     "id": "984e5d0019d5902e",
-    "title": "암시야 광학으로 서브나노 2D 변위 측정",
+    "title": "암시야로 나노미터 미만 변위 측정",
     "orig_title": "Incoherent Dark-Field Direct Sensing of Large-Range Two-Dimensional Transverse Displacement with Subnanometer Precision",
     "line": "산란된 빛을 관찰하는 암시야 방식으로 넓은 범위의 평면상 움직임을 직접 측정하고 나노미터 미만 정밀도를 보였다. 기존 방식의 측정 범위와 조명·시스템 안정성 제약을 다룬다.",
-    "for_us": "정렬·오버레이나 정밀 스테이지 위치 계측에서 측정 범위와 서브나노 정밀도의 상충을 완화할 수 있는 광학 원리다. 조명·시스템 안정성 요구를 낮추는 계측 기술로 참고할 만하다.",
+    "for_us": "평면상 미세 변위의 광학 측정에 참고할 접근이다. 실제 적용 범위와 조명·시스템 안정성 조건을 확인할 필요가 있다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-02",
