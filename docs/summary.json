@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:18+09:00",
+ "generated_at": "2026-12-26T11:40+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,7 +8,7 @@
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 79
+    "new": 87
    },
    "digest": "• 에이전트의 지시 위반 점검, 사용자 피드백에서 교훈 추출, 실행 틀의 자기 개선과 효과 검증이 주요 주제다.\n• RUA-R1은 시범 동작 없이 온라인 강화학습만으로 훈련하며, 7개 시뮬레이터·5개 물리 엔진·10종 로봇 형태의 시나리오를 학습한다.\n• LLaVA-OneVision-2.5는 같은 가중치로 저장 영상과 실시간 영상을 처리하며, 최대 초당 30프레임 스트리밍을 지원한다.",
    "highlights": [
@@ -33,6 +33,16 @@
       "문서·업무자동화"
      ],
      "ko_summary": "대화 기록에 담긴 사용자 피드백으로 LLM 에이전트의 개선점을 찾는 문제를 다룬다. 피드백에는 절차 오류·지식 부족·기술의 잘못된 적용이 섞여 있어, 여러 의견을 모아 재사용할 교훈을 찾아야 한다."
+    },
+    {
+     "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+     "link": "https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
     },
     {
      "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
@@ -86,18 +96,9 @@
       "멀티모달"
      ],
      "ko_summary": "LLaVA-OneVision-2.5는 40억·90억 매개변수의 영상 이해 모델군이다. 같은 모델 가중치로 저장 영상과 실시간 영상을 처리하며, 코덱 기반으로 영상을 토큰으로 바꿔 최대 초당 30프레임의 스트리밍을 지원한다."
-    },
-    {
-     "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
-     "link": "https://news.hada.io/topic?id=39709&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": "Dust 9B는 Qwen3.5-9B를 바탕으로 사진·설명에서 Sand3D용 3D 조립 Python 코드를 만든다. 부품별 함수로 치수만 수정하거나 한 덩어리에 가공 단계를 쌓을 수 있고, 최대 4개 시점의 렌더링 입력과 회전·직선 이동 부품 정의를 지원한다."
     }
    ],
-   "errors": 1
+   "errors": 0
   },
   {
    "id": "semi",

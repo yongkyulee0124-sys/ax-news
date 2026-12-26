@@ -4,7 +4,7 @@
  "week": "2026-W52",
  "monday": "2026-12-21",
  "range": "2026.12.21 ~ 12.27",
- "count": 676,
+ "count": 682,
  "flow": [
   "업무용 에이전트가 현장 제작·기획으로 확산",
   "모델 평가는 과제별 성능·비용을 함께 비교",
@@ -14,13 +14,13 @@
  "team_label": "우리 팀이 해 볼 것",
  "highlight": {
   "app": "ai",
-  "kicker": "클로드 신모델",
-  "title": "클로드 5.6, 무엇이 달라졌나",
-  "sub": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
+  "kicker": "주요 발표",
+  "title": "클로드 5.6, 추론·코딩 개선",
+  "sub": "추론·코딩 성능과 가격을 함께 비교할 자료다.",
   "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
-  "num": "61점",
-  "num_label": "GPT-6.3 아스트라 · 아티피셜 애널리시스 지능 지수로 두 모델을 비교했다.",
-  "for_us": "사내 보고서 작성과 분석 코드 수정 과제로 후보 모델을 비교하자. 실제 업무의 정확도와 비용을 함께 측정하자.",
+  "num": "52.1%",
+  "num_label": "소넷 5.6 코딩",
+  "for_us": "사내 보고서 작성과 분석 코드 수정 과제로 후보 모델을 비교하자. 실제 업무의 정확도와 비용을 함께 재보자.",
   "for_us_label": "우리 팀에게",
   "href": "feature/ai/2026-W52.html",
   "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
@@ -32,15 +32,15 @@
   ],
   "numbers": [
    {
-    "value": "65점",
-    "label": "오퍼스 5.6"
+    "value": "42.2%",
+    "label": "소넷 5.5 코딩"
    },
    {
-    "value": "61점",
-    "label": "GPT-6.3 아스트라"
+    "value": "52.1%",
+    "label": "소넷 5.6 코딩"
    }
   ],
-  "summary": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
+  "summary": "추론·코딩 성능과 가격을 함께 비교할 자료다.",
   "id": "216256f2598b2451",
   "react": {
    "yt_reviews": [
@@ -69,18 +69,18 @@
  },
  "top": [
   {
-   "id": "a3f53d0904d88eeb",
-   "title": "한화생명, 직원 62.8% 에이전트 제작",
+   "id": "add2d32ae66bee6a",
+   "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
    "orig_title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
-   "line": "한화생명 임직원의 63%가 AI 에이전트를 직접 제작했다.",
-   "for_us": "계측·검사 교육자료나 주간 보고서 초안 작성을 시범 자동화하고, 제작시간과 검토시간을 함께 측정하자.",
+   "line": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
+   "for_us": "",
    "source": "뉴시스",
-   "n_sources": 8,
+   "n_sources": 7,
    "date": "2026-12-26",
    "tags": [
     "에이전트"
    ],
-   "link": "https://www.newsis.com/view/NISX20261224_0003923594",
+   "link": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261224_0003923594",
    "kind": "news",
    "cat": "대기업 AX",
    "query": null,
@@ -201,22 +201,24 @@
    "aa": null
   },
   {
-   "id": "b5878faad0fe2114",
-   "title": "로컬 AI 장비 리스, 경제성 논쟁",
-   "orig_title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
-   "line": "게시글은 Apple Studio M5 Ultra 256GB 모델의 구매가를 10,799달러, 36개월 리스료를 월 224.16달러로 제시한다. 만기에 구매가와 판매세에서 납부한 리스료를 뺀 차액을…",
-   "for_us": "사내 추론 장비 검토 시 문맥 길이·동시 에이전트 수·처리시간별 비용을 비교하자. 댓글 수치는 개별 경험으로 보자.",
+   "id": "74a97a0058858dd1",
+   "title": "앤트로픽 직원 “Opus 5.6은 규칙과 안전장치에 지나치게 집착한다”",
+   "orig_title": "앤트로픽 직원 “Opus 5.6은 규칙과 안전장치에 지나치게 집착한다”",
+   "line": "앤트로픽의 Sholto Douglas는 Claude Opus 5.6이 규칙과 법률, 안전장치에 과민하게 반응하는 점을 내부 생산성의 가장 큰 걸림돌 로 꼽음 Proteo-R2 연구팀 은 Claud…",
+   "for_us": "",
    "source": "GeekNews",
    "n_sources": 1,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "tags": [
-    "에이전트"
+    "LLM"
    ],
-   "link": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "link": "https://news.hada.io/topic?id=39710&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "kind": "discussion",
-   "cat": "대기업 AX",
+   "cat": "새 모델",
    "query": null,
-   "aa": null
+   "aa": null,
+   "video": true,
+   "video_rank": 1
   },
   {
    "id": "6d49fdc0188283d4",
@@ -792,6 +794,18 @@
    ],
    "mi": false,
    "link": "https://github.com/nexu-io/opentv"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [
+    "에이전트",
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
    "section": "커뮤니티 화제",
@@ -1898,6 +1912,29 @@
   },
   {
    "section": "커뮤니티 화제",
+   "title": "그럭처럼 생각하는 AI 개발자 - 비공식 LLM 부록",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [
+    "LLM",
+    "오픈모델"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
+   "section": "커뮤니티 화제",
    "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
    "source": "GeekNews",
    "date": "2026-12-26",
@@ -1917,17 +1954,6 @@
    ],
    "mi": false,
    "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
-  },
-  {
-   "section": "주요 발표",
-   "title": "Claude API Models: Scan Your Repo in 12 Steps, 70 Min",
-   "source": "shattered.io",
-   "date": "2026-12-25",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUDVKNGtJTllrdEVxTkh6TDRKVndxSG9ERU96dDVrRGx2VG1aRXI2T2tUMWJkdDVYMXY2bG1JZmx6MXJVM2tRbjdhVFBzdkVhZGhSM0s0NC12aWZBMGRJZTVETzJVWjVDeE1xd0k1Q2NBTkFBaDdFcEtvVXl4Z1NLUjlnNWg?oc=5"
   },
   {
    "section": "주요 발표",
@@ -1986,26 +2012,15 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1JWS3lfb2dUN3RZZDBXSkdVVmNtUklTTjZJVlZPNUUta0NaNDlSbGtKWnhESW1IaEthU1FOaHExUjBfWjdVaFBOQWxyVnhybTdaNWt3aEpHNFlIX1lBcnRyV1pzbk92NW1JTzA5TXRzZ20yYkMxN2pnSmVZODNyRFFCQXZxQWRZTU94cXN6TDRRMXhGUjVRMXQtMjlsMmc?oc=5"
   },
   {
-   "section": "커뮤니티 화제",
-   "title": "Inference Cooperative - 회원들이 직접 운영하는 AI 추론 협동조합",
-   "source": "GeekNews",
+   "section": "새 오픈소스",
+   "title": "context-dot-dev/blood-browser",
+   "source": "GitHub",
    "date": "2026-12-25",
    "tags": [
-    "LLM"
+    "에이전트"
    ],
    "mi": false,
-   "link": "https://news.hada.io/topic?id=39697&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "section": "커뮤니티 화제",
-   "title": "Ask HN: Anthropic은 모델 학습에 데이터 사용을 거부한 사용자의 Claude 이용 기록도 강화학습 환경 구...",
-   "source": "GeekNews",
-   "date": "2026-12-25",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   "link": "https://github.com/context-dot-dev/blood-browser"
   },
   {
    "section": "국내 AI 뉴스",
@@ -2431,6 +2446,17 @@
   },
   {
    "section": "국내 AI 뉴스",
+   "title": "서울 경찰, ARTEX와 코딩 에이전트를 44일간 60건의 침해 사건과 연관 지어",
+   "source": "OrcaRouter",
+   "date": "2026-12-24",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdUZYTXBxakVXaGNmeGJFMzI0QlZsNjRSbGl4RWREYkktX1VkNUpBb0l2VlRWbHJtOWFVYUhWb3Zja2hHTUx2dDVTTG91ZWM2R29rd2FpZlFWLWZtV3RaYTVCZHkxQng5clNxd3hQS3k0Y1FDZ3RFcjRhSmpMRzZ6VElJY2ppQlVVYUM0YWIxVWFoSXJB?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
    "title": "\"2시간 걸리던 설계사 교육자료 제작, 이제 13분 걸려요\" 임직원이 직접 만든 AI 에이전트가 바꾼 일터",
    "source": "내외통신",
    "date": "2026-12-24",
@@ -2505,17 +2531,6 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMZi1SbXdCUld0ZFNPWC1xSUVRSDMwdGJXQzY1cUkwOUtSUTlMU1VOTUJ2bDRqRjY3ZUxUczJPR2h0Xy1FSUMxdDJMcTJYakp5RDkxR0FwTExQMzlNdFRzRWdNb3lUSFFSdDBfVWdVYW44QQ?oc=5"
-  },
-  {
-   "section": "국내 AI 뉴스",
-   "title": "[금융 이모저모] 한화생명, 임직원 제작 AI 에이전트 3415개 확보",
-   "source": "굿모닝경제",
-   "date": "2026-12-24",
-   "tags": [
-    "에이전트"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwT1ZrejU3Wm4wcWw2UGhSME02NThBczlRYmNhU1ExTzI4dFlGYV85cHRsYVdKbHNDY0J0RXJVZ0xGRFZRTWpJTXJMLUtSY2xVSDdIT2dMUzJmVks0VFFacWtMY2dCdTZyYTltZA?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
@@ -3745,17 +3760,6 @@
   },
   {
    "section": "AX 도구 깃허브",
-   "title": "nugroho-jose/mcp-hub",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [
-    "에이전트"
-   ],
-   "mi": false,
-   "link": "https://github.com/nugroho-jose/mcp-hub"
-  },
-  {
-   "section": "AX 도구 깃허브",
    "title": "LukmanDelgado/promptfoo",
    "source": "GitHub",
    "date": "2026-12-22",
@@ -3775,17 +3779,6 @@
    ],
    "mi": false,
    "link": "https://github.com/jyotisidorov/haystack-ai"
-  },
-  {
-   "section": "AX 도구 깃허브",
-   "title": "GreenCoreFast/gpt-researcher",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://github.com/GreenCoreFast/gpt-researcher"
   },
   {
    "section": "AX 도구 깃허브",
@@ -3819,6 +3812,17 @@
    ],
    "mi": false,
    "link": "https://github.com/paul-wallac3470/dspy"
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "title": "ravilab619/braintrust-data",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://github.com/ravilab619/braintrust-data"
   },
   {
    "section": "AX 도구 깃허브",
@@ -4153,17 +4157,6 @@
    ],
    "mi": false,
    "link": "https://news.hada.io/topic?id=39387&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "section": "새 오픈소스",
-   "title": "abdelrahmanwesamgad/agentaudit",
-   "source": "GitHub",
-   "date": "2026-12-21",
-   "tags": [
-    "에이전트"
-   ],
-   "mi": false,
-   "link": "https://github.com/abdelrahmanwesamgad/agentaudit"
   },
   {
    "section": "새 오픈소스",
@@ -5587,12 +5580,50 @@
   },
   {
    "section": "주요 발표",
+   "title": "ByteDance’s former AI chief Wu Yonghui is leaving, The Information reports",
+   "source": "Digg",
+   "date": "2026-12-26",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ud0xmaDR5WjlaTmxkZVVwZzFySDhHTnJoYU9LVWx3aW1JaFBkMWlYbWtsaWRvYzJoc1BUNXdIanFsenlE?oc=5"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [
+    "오픈모델"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39716&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Jev 1.16 - 최소 24개월간 쓸 수 있는 첫 장기 지원 모델",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39711&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
+   "section": "주요 발표",
    "title": "Anthropic co-founder advises everyone to get plenty of sleep before 2027 as AI advances",
    "source": "mobidevices.com",
    "date": "2026-12-25",
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckxJeWRVQjdqWjc0TGlJSTIxbjJqcHhRdVhsLXVncjJ4RTFxMjAxaTZYUy1RMDVmZlRpVDlzcFRxU2pueGNucXNtdm54Q3Vnc0FTSktYSFE4Tmh3Q3RiekFFLUt1cFFzZ1dVOXJPSDBIcWVwazllTVlaQnRpNDUyeWNaWDJSRTB3Z2FLbDhrZDdyTnlWNWc?oc=5"
+  },
+  {
+   "section": "주요 발표",
+   "title": "Musk says SpaceX’s 3.6T looped model needs about 20 days—and 220,000 GB300s",
+   "source": "Digg",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBnQkcyMU9xZDZFTk5EZ2lvWEpBR29wRGp4NG9ibXEtRUV4MWR1bHVyX0RkUWhZX1JEblhuLWJESngyUFdZ?oc=5"
   },
   {
    "section": "주요 발표",
@@ -5614,33 +5645,6 @@
   },
   {
    "section": "커뮤니티 화제",
-   "title": "Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI",
-   "source": "GeekNews",
-   "date": "2026-12-25",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "section": "커뮤니티 화제",
-   "title": "소프트웨어가 더는 희소하지 않은 시대의 앱스토어",
-   "source": "GeekNews",
-   "date": "2026-12-25",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39702&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "section": "커뮤니티 화제",
-   "title": "Roc은 입출력을 호스트에 맡기는 sans-io 언어",
-   "source": "GeekNews",
-   "date": "2026-12-25",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39699&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "section": "커뮤니티 화제",
    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
    "source": "Hacker News",
    "date": "2026-12-25",
@@ -5659,12 +5663,30 @@
   },
   {
    "section": "국내 AI 뉴스",
+   "title": "한진, 비개발 직원 ‘바이브 코딩’으로 만든 AI…정산 시간 88% 단축",
+   "source": "위런치",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JZkRUTnNYTmNpNWlHU3BVdGdKTXhpZ0ZHaGI4dlBPdk1HM0sxV3FVNHFmNWNPem9OQ0dFeDhwSVBfRWhBYWtsR2I2T3lCTUNoYWMydXNEbkhzU0tFWHlObmFZYjI?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
    "title": "[2026 결산]생산적·포용금융부터 AI·해킹까지…은행권 흔든 '3대 키워드'",
    "source": "데일리한국",
    "date": "2026-12-25",
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Cbk9SWEtRRHBuVzItLTA5ZGxkOG51alJxV0lwVFdGUXZnMG5uQVBWYzcxNS15Z0xBdFlfbEhsR3pBYVRiZklDT3NzWmhlQ3pkcmpnNGh3THozenk1QTlhc1c4NTJzZ3owYm1mMzVmSdIBc0FVX3lxTE5PWWJWY21KX2t3TmxYdHB4MW9QeUlnd2tLRDhLOTNrS2ROYXg1cGFlSWVERGVfTktSSXp4U19BVFhTdGNvaGs1WlpGWVRWTUFMSjk0M0oxc2pLSlJxSE1pUEYtX29NdlQ2aUFEbGVoNzVLOTg?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
+   "title": "한화생명, 설계사 교육자료 제작 시간 13분으로 단축...AI 업무혁신 공유",
+   "source": "아시아에이",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42RTZiZGZ5bE9hOFFwYUxmNmxpMU5wUDZrNHZoUDk1clFtdmVrLWM4YUpZU21NZ00zLUF3ZU9kUWRsRjFISG1lLUtIT01WOXMyc2g0VWQwMkt3ZS1qNnA2OTFCQ1ZITmVrQ0HSAW5BVV95cUxPU3lhNkpPdWdhZlVPM3o1TERsX0tUMTZCMjYxNkJRNFhnU1k0ektubnNwellTd0lSR21tbV9wOXNCMnFyZWxsd2hEZzhPTEJKc2VLZElhV3dHak9OVTdtX0VzeTljOGxuVDVqNXFvUQ?oc=5"
   },
   {
    "section": "주요 발표",
@@ -5697,6 +5719,15 @@
   },
   {
    "section": "주요 발표",
+   "title": "Posts say Anthropic shares rise about 11% in a day after weak early trading",
+   "source": "Digg",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00aWVqQlVsVE8yV19sQmNzTHpUNURjbUd0cVZfUHRvOHhRcGpNTjRMMXdnbXJSak9XQXphd09MSDQ2OUUx?oc=5"
+  },
+  {
+   "section": "주요 발표",
    "title": "SHIMAMURA Co., Ltd. 2027 Q3 - Results - Earnings Call Presentation (SHAOF) 2026-12-24",
    "source": "Seeking Alpha",
    "date": "2026-12-24",
@@ -5721,6 +5752,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk8xVzVqWXMxTS1McG5lTVR1eHFNUjNTeEtPbGg2SXFpa2xrSUxyRXNodWhuSEVJYmFTeV92RWxHa3NZYlVOZjZ2blpNcnhpRmN5MDhBX1ZidVZtZGt3YktwLS05T3JrWU9mRmFvYzRoNnJqSndfTTJkbkwyQTMzY2JSTDZpaDFqU3NmbE1MamMxa1AxLXlfNk5hUEdUSHNsTDRjblVaSmt5bmxa?oc=5"
+  },
+  {
+   "section": "주요 발표",
+   "title": "Anthropic is pushing for AI regulation through laws and audits, and is reportedly aiming for a 'hierarchical access system.'",
+   "source": "GIGAZINE",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MMF9DS3hEUXN5U0tzUWU5NWdOZXRVU0dxUGU2Q2oyajFZTTdER0ZPSUFueWNERVVGSERmeDhFdW5XaWprdHpKcXktZkJDUnN0ejBXMmM4WFF3S05DNk05by1LWVh1ekd6SmIwMkFRYWFwUUsw?oc=5"
   },
   {
    "section": "주요 발표",
@@ -5784,15 +5824,6 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTg1NFowLW90aEZ1YWVsRFBVZERmbkR3NFYwV3cwekEzVXZwNUh3THBnZHVxLThDQjNubGU4bVllNllabUNLN2VJSTdEdkRldXV6ajlRUXVBZ0pyaTNIWUJoTkQ0Y3pYLVRFYnFmakplQ0dNWW9TWTFSS0NPdnpkNTVZbkVjYVVKSThiTlJzaw?oc=5"
-  },
-  {
-   "section": "주요 발표",
-   "title": "Tesla's First Cybercab Takes To The Road Amid US Safety Probe",
-   "source": "WE News English",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWWtkRjYtZl9XUTlPRTZ0NFZWTDZJdDRQX1VGMmNrUVFCeVBTNmZrb2JzVERqM0VJVlRrLUdGQjJpRFJtQTNtWmVKeE1oWmlTTkNXeUJzZDUtOTBwdWNkVjhZa2pMcUg5V3VKLVFxT2Ewc0hHSVlaUW1WMU5HdkFEOTEyZnZDMUhsQ1c2V01uYVo?oc=5"
   },
   {
    "section": "주요 발표",
@@ -5906,12 +5937,12 @@
   },
   {
    "section": "국내 AI 뉴스",
-   "title": "주식회사 링크21 박은경 대표, 「2026 인공지능인의 날」 전남광주통합특별시장상 수상",
-   "source": "한국벤처연합뉴스",
+   "title": "안도걸 의원 “수도권 AI 기업 30곳 유치”… 광주 원도심, ABC 산업도시로 키운다",
+   "source": "일등방송",
    "date": "2026-12-24",
    "tags": [],
    "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UUEVzSnJfNV9yNHlrNlRrQXpBb0JjR2lHajBEU2xpVzRJRS1EUFRfRE84eDlhLUVMakx5UHlUckpETXR4aGcwamRJUlo4cm81NXRWd1JVTkpOQQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBLUUpGMi1wY0Nab0tUcTBjQlM0WEEzaDVkVFhSczNJYmdxc3NfUHg2TGg2MVJkNEJWU3FZcXpLUnlINWhR?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
@@ -5939,6 +5970,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQeWFNS3dfWmRPVDdybTl0WFREaFpOX1hqbkVGcTBoZkI0YlFUazA1OWJsNE9sQllncDFyclRpalBkMnZtQ0g5S2NrcXkteE1GYjBmYkJoZ21CdmNlZUNXU0UzNTNSMElDQWRzbXl1Q3A1RlF3NWdUQjV1NDFaRXdlS2VXclFZTmNQU2otUFk0X0xPak02dWFaeGx5ZmJnbGZ5aDhpSEtiMTVZRFh3TS1RY1BoWTVMOE5LRnkzUzJRZFFKWEdCMVdHS0pqU2pNMEQ5SDFNbE00ZHNyUEtVeEp6OXJ5X1hPWkVxaTI0UE5BZnJLZ1NqY3Y5TnFqaG5KeGdXbTZGRGhteEJxYkVjbXlYVGhISlNUUmJaZm9KVXRR?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
+   "title": "제논, 코스닥 데뷔 첫날 185%↑…올해 IPO 마감",
+   "source": "이데일리",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWYwLUNRR0dZUVhSQ1BudTBERnBuNkhzS1B3MXlxd2h2T2RJWGFRZWkzY0thWnA2ZGlJaXNmXzRYYzJNMnZKbkl1UERLeXViR2Zab3hMb0tqR3l0ZllObmcwaEh0eXhMd1RaaDBOOEYzWm9rTFR5cGtvaEZJenRMZg?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
@@ -6797,6 +6837,24 @@
    ],
    "mi": false,
    "link": "https://github.com/Gunesmonica86/milvus"
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "title": "daniel-ngo82/qdrant",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [],
+   "mi": false,
+   "link": "https://github.com/daniel-ngo82/qdrant"
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "title": "CacheTrueRain02/pinecone-cli",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [],
+   "mi": false,
+   "link": "https://github.com/CacheTrueRain02/pinecone-cli"
   },
   {
    "section": "AX 도구 깃허브",
