@@ -4,7 +4,7 @@
  "week": "2026-W52",
  "monday": "2026-12-21",
  "range": "2026.12.21 ~ 12.27",
- "count": 390,
+ "count": 428,
  "flow": [
   "HBM·범프 등 후공정 3D·홀로그래픽 검사 도입이 본격화했다.",
   "EUV 가상 데이터·가상계측·서브나노 광학 연구가 잇따랐다.",
@@ -14,40 +14,35 @@
  "team_label": "계측·검사 팀이 볼 것",
  "highlight": {
   "app": "semi",
-  "kicker": "후공정 범프 검사",
-  "title": "미세 범프 검사장비, 첫 출하",
-  "sub": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-  "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-  "num": "103장/시간",
-  "num_label": "웨이퍼 검사 처리량",
-  "for_us": "미세 범프 형상·이물질 검사의 국산 장비 선택지가 늘었다. 적용 검토에서는 검사 항목과 지원 규격, 시간당 처리량을 함께 보자.",
+  "kicker": "계측·검사 뉴스",
+  "title": "ETRI, EUV 마스크 검사장비 가상 구현",
+  "sub": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
+  "story": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
+  "num": "400억원+",
+  "num_label": "가상 구현 EUV 장비",
+  "for_us": "실제 고가 EUV 마스크 검사장비 없이 가상 환경에서 AI 검사 모델 학습용 데이터를 확보하는 접근이다. 마스크 결함 검사 레시피·AI 모델 개발 효율에 참고할 만하다.",
   "for_us_label": "계측·검사 관점",
   "href": "feature/semi/2026-W52.html",
-  "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
+  "orig": "https://www.aitimes.com/news/articleView.html?idxno=218814",
   "sources": [
-   "한스경제",
-   "뉴스핌",
-   "매일경제 마켓",
-   "와이드경제",
-   "AI 매터스",
+   "AI타임스",
+   "굿모닝충청",
+   "아이뉴스24",
+   "한국미디어창업뉴스",
+   "서울파이낸스",
+   "뉴시스",
+   "쿠키뉴스",
+   "생생비즈플러스",
    "워크투데이"
   ],
   "numbers": [
    {
-    "value": "103장/시간",
-    "label": "웨이퍼 검사 처리량"
-   },
-   {
-    "value": "8인치",
-    "label": "지원 규격"
-   },
-   {
-    "value": "12인치",
-    "label": "지원 규격"
+    "value": "400억원+",
+    "label": "가상 구현 EUV 장비"
    }
   ],
-  "summary": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-  "id": "e5606fb3a705a552",
+  "summary": "초고가 EUV 마스크 검사장비의 AI 학습데이터 확보 비용 장벽을 낮추는 시도다.",
+  "id": "df38e104e1fe40dc",
   "react": null
  },
  "top": [
@@ -111,18 +106,18 @@
    "aa": null
   },
   {
-   "id": "36b98fcfbe2bf062",
-   "title": "SK하이닉스, AI 펀드에 13.4조 투자",
-   "orig_title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자",
+   "id": "b8b8822cc582034f",
+   "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…새 수익원 찾는다",
+   "orig_title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…새 수익원 찾는다",
    "line": "SK하이닉스가 AI·반도체 펀드에 13.4조 원을 투자한다.",
-   "for_us": "외부 펀드 간접투자라 직접적인 계측·검사 장비 수요와 연결되지는 않아 업계 흐름 참고 수준이다.",
-   "source": "머니투데이",
-   "n_sources": 8,
-   "date": "2026-12-24",
+   "for_us": "",
+   "source": "솔루션뉴스",
+   "n_sources": 6,
+   "date": "2026-12-25",
    "tags": [
     "AI·ML"
    ],
-   "link": "https://www.mt.co.kr/industry/2026/12/24/2026122407415731103",
+   "link": "https://www.solnews.co.kr/news/articleView.html?idxno=85432",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -148,6 +143,24 @@
    "aa": null
   },
   {
+   "id": "d70cc0ab4649c713",
+   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…외부 운용사가 투자처 선정",
+   "orig_title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…외부 운용사가 투자처 선정",
+   "line": "SK하이닉스가 AI·반도체 펀드에 100억 달러를 출자하고 외부 운용사가 투자처를 선정한다.",
+   "for_us": "",
+   "source": "ISSUE ON (이슈온)",
+   "n_sources": 4,
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "link": "https://www.issueon.co.kr/news/articleView.html?idxno=14653",
+   "kind": "news",
+   "cat": null,
+   "query": null,
+   "aa": null
+  },
+  {
    "id": "190890eb2563170f",
    "title": "구미, 8인치 파운드리 구축 추진",
    "orig_title": "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
@@ -158,22 +171,6 @@
    "date": "2026-12-24",
    "tags": [],
    "link": "http://www.mtnews.net/news/articleView.html?idxno=26928",
-   "kind": "news",
-   "cat": null,
-   "query": null,
-   "aa": null
-  },
-  {
-   "id": "fbe57934b53d9535",
-   "title": "미래에셋, 글로벌 메모리 ETF 상장",
-   "orig_title": "미래에셋, 글로벌 메모리반도체 ETF 상장",
-   "line": "미래에셋이 글로벌 메모리반도체 ETF를 상장했다.",
-   "for_us": "금융 상품 소식으로 직접적인 계측·검사 영향은 없어 업계 흐름 참고 수준이다. HBM 중심 비중과 중국 메모리 기업 편입 정도만 참고하면 된다.",
-   "source": "한국뉴스투데이",
-   "n_sources": 4,
-   "date": "2026-12-23",
-   "tags": [],
-   "link": "https://www.koreanewstoday.co.kr/news/articleView.html?idxno=81162",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -331,7 +328,7 @@
    "kind": "paper"
   }
  ],
- "mi_count": 82,
+ "mi_count": 84,
  "rest": [
   {
    "section": "계측·검사 뉴스",
@@ -802,6 +799,17 @@
   },
   {
    "section": "계측·검사 뉴스",
+   "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
+   "source": "특허뉴스",
+   "date": "2026-12-23",
+   "tags": [
+    "결함검사"
+   ],
+   "mi": true,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JTWQ0Tk02blM1emlTQ19uR1RQQWY5OFpRY1M5Ri1kQ3FGVDZweDd6TXVCS1c1cWJ6Zmh2VS1IMFA0NGp2NnBYem1tbXJuemZqZERFdlln?oc=5"
+  },
+  {
+   "section": "계측·검사 뉴스",
    "title": "ETRI, 400억 넘는 반도체 장비 없이도 컴퓨터로 결함 검사한다",
    "source": "뉴데일리 충청세종",
    "date": "2026-12-22",
@@ -856,6 +864,334 @@
    ],
    "mi": true,
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOS1EbVh0ei1WMUJPemFZaWwtMFZrNUdWbWQzeUdRU1dCcm1zTnUyTE05ZGFqdW5VRVVYUUprbHMyT0ZlczQyM1Y0VGd0cGEzSHNnLTNsbUxvV0w0cG5Da0gyUWtRLUM4NVhodjlVUWR4TDJXN1kxNG1iSDNlX29Ta1hyR19idEdEM3MtZ051UzhKWDF0VXBfaENuVDIwSzN1TS1lNy1GcWRYYUVnZW1VZERwUUxIUQ?oc=5"
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "title": "KLA Corporation Shares Decline Amid Profit-Taking and Market Caution",
+   "source": "재경일보",
+   "date": "2026-12-25",
+   "tags": [
+    "장비사"
+   ],
+   "mi": true,
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMjd6QmZnaktKT3BsNUtKUW9CNXFGazlQV1kwQUN6RDBJcl9kNnZSd1RCRHRsZUFUcURFbV9BalZpNDcxQkxqZkx1WjMwVE5XQjhEaERyYWRTbzBWVlhraTB3?oc=5"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Intel AI-Driven Semiconductor Innovation: From Device Scaling to System Integration",
+   "source": "SemiWiki",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://semiwiki.com/semiconductor-manufacturers/intel/377810-intel-ai-driven-semiconductor-innovation-from-device-scaling-to-system-integration/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Synopsys at 40: Four Decades of Technology Innovation",
+   "source": "SemiWiki",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiwiki.com/eda/synopsys/377888-synopsys-at-40-four-decades-of-technology-innovation/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "2026 review: How memory crunch is reshaping the phone market",
+   "source": "Digitimes",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "TSMC widens foundry lead as AI boom lifts rivals",
+   "source": "Digitimes",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+   "source": "매일경제 마켓",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVjFOazd3X1NxTlNaaTZhcEhlb0tMVUtxYUtZLW41VUxrNmZiWUd0dzZ6ME5LR1RSZ21ERWZ1ZmQwTVNwQV82RTRzY2hiX3lsbnc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 원·PC값 15.7% 상승",
+   "source": "글로벌이코노믹",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDdocmJNYV9pT2kyYmswVGtWNDZxa1JZVGlpdTZSSHM3R0dINnJMY2NfNXJyU0FBalNLMHhTTm1SaG1GNzNwaGpLNmpIek1wOUV5cjhUeG5pRHVNaVZZVWkzMkpGMlJCT0dxLWt6SmM2emt0ZXBnNldfMXphZVowTjJn?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성전자·SK하이닉스 주주들 긴장…美 산타랠리에도 반도체주 하락, 월요일은",
+   "source": "데일리25",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MaXNLalNvSHFwbWxUMWM5R1ZMU3pSdURhVDd0NTN6Qm5nOWVPMmN5dHlxeUVXMzhsY2l3WWpLamRIR1pjRlV0SHRCaXNVcFBjQWx1dDcxaTBQNkZmbmNrZ3dlMjdidHZ1Z0FkOE53?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "반도체 소부장, 中 규제 우려↑…용인 클러스터가 새 모멘텀 될까",
+   "source": "뉴시스",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SaXA1NUpUdExDcks4a0RoSlVCR1RuN0RSX01qUDhHS09iYzZEMUJXd0JnbllZRHZrOU5kNDJFVkowMkRBOFl4UmlFLS1Cc3dVN0J3dXVnQ3pNOFpUM1NqVNIBeEFVX3lxTE4tdkVfdmI3b09vYjFZTWF1dXRDSW0yTWR6cUdjZGNqOXM4M2xtYnBqdHp4aTZ6T2lwNzlGMUpzTnpSWTVDZ2wxcGhKMEN3dDRFT3BYcjN3WnpwUlN5R0I2NzhyTWVCbktNZ3hLeVdyeFdxaDlrU21heA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[반도체 산업분석] 삼성전자·SK하이닉스, 미국 없이도 살아남을 수 있을까? HBM 패권의 불편한 진실",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "2026-12-25",
+   "tags": [
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2pfSDBxd0QyaldqdktuMkZYd09iNUJoU1MtWnVBVDNsd04wSmQ1Z3JJdjQyS3p3SnQ0ZFBhc0sxV0lXMm1pRk5iWG5kVWZKckgyaDZ5WENKMVVYeTNoTTgzMUVaS1U3cXVnS3ZTVkxOY05EOWRsR182cjIwakdKdkdnQm5nYmdjcU9PSHBpelBLZw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "장비 팔고도 수리 못하나…美 매치법에 K-장비사 '긴장' : 네이버 블로그",
+   "source": "Naver Blog",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVZMczQ2NmdBajVqSjJNUVBacGVkWFVKSVJpQ21kOTk1MHlqRDFuMEt0elZNQ3o1RHJQbF9HOXFFTXB4WngyWlhnczR3RXhhVlM0d2xzMGp0Ynh2aUxSMzRuLXZaUGpScVdiZ0RURVM3NmExekR0SjBpdFlfdjNiV290QWxOZFVrT2pYVUN0dw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[단독] \"반도체는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
+   "source": "매일경제",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51V1MyTDVDSk9pU0k0WW5oNkxQWXZOeXdNM2F0aUp0bExGMGZaVlJUMWZZeFNxNzRsbjNWbG9HM0NDWFpoNTVYdkItZUxPUnltdVFvTA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "도쿄일렉트론, 미국발 반도체 규제에 비상…중국 매출 36.4% 노출",
+   "source": "제민일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MbXp0VDY0ZlpGaG12eWFBZEJ5aEI3T1EwRC11dEhwc1RTWUl4QWMxcEY2Y1FjUjRfRTAxOVJzU1RLcjRoOHAyRDRHQWFiNGRya2JzY2U4OFBFbVJFMVFlai1McEdkSE0?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+   "source": "제민일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80YXRnV3hGUVpxUE9hcWtDSXdDY1J0Ty1SVy1HME1yMy1KRnNfM0NzYWt2VDhHSG1CcUFfREE5OW1lZTM2dTAxa0NCRkZyS1RFbFBpaEpVNGRPTVJqU1h5Y3dLcWRkRU0?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "미국의 ‘중국 반도체 죽이기’ 통했나…생산 장비 생산 차질",
+   "source": "세계일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tVXJxeXgwekZZQmdHU0xMdHRQU19TZFZDS0JmQ2t2RlNJdzUtSUI2blJiYjhHMkt3VkdaRmFZdGRsaWdSTXhZZEZ4OVBqbGZtWnBiaw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "뉴욕에 온 산타, 도쿄 반도체주는 비켜갔다 [12/25 G프터눈]｜Global Money Club",
+   "source": "중앙일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05QU96S0pJdHZuUkdoVERfSnJBV1Mzd2cxbFhPOG9DNkNiZkYzMWotMFplZUoxcVlEMDQwTGowWTBTMXp6cmZYbWJrN2xucUlhY2dla3FjMUVsdXM?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, AI·반도체 펀드에 13조4천억 출자…내년 분기별 납입",
+   "source": "공감신문",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ieWZCR2V5UmNyX2lWNm5xMGtKOW9sdmY4THRoMy0zNWIxRWJQSlA0eDNDU3RzUzZueGhRdTFYUk9ySGdCM1g2NE8yN3lBaGFoM24tWHJIYnh5NlI2MmQ4WlFTVE1BeE5M?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "“미국이 ‘무역적자’ 들이밀면, 한국은 ‘반도체·HBM’ 들이대자”[반도 앨리스]",
+   "source": "경향신문",
+   "date": "2026-12-25",
+   "tags": [
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZSEV0aENUN3dySVVzakF2RkxyZ0gyd2x3Ry1YZ1R5cEFzU0g3cWV1R3JxSDdINEZtVHdtQ01VVFVUT1pQZDRoaHJqek9kN1NpRmFaa2ZCZkZkQdIBX0FVX3lxTE5FM044YzhqSmJvbWdJaURULURINkxUcEpsMkFGdmNFakMybjRybXYtSEZQRW1YbHVidlVwTExFX0FmRFBCV2t1TXZFVFpsYWc2aVZ1RDZsc2xTVlRNSEsw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
+   "source": "네이버 프리미엄콘텐츠",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "美수출통제에 더 멀어진 中 반도체 자립…DUV 장비 생산 목표 ‘반토막’",
+   "source": "www.dt.co.kr",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tbThpdmVJNWVXWnYzOVQyQldFUU1KM2R2akZqdDhJVzlqVE1uRTU0VUhxMXFuWnVNOXdlWE14YXZSXzZGVVVnQ0VpdnhGZw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "미 의회 만장일치 통과 '수출통제 현대화법(S.6088)' 원문 보니…필라델피아 반도체 0.90% 역행 하락, 국내 HBM·소부장 파장은",
+   "source": "https://www.newscenterkorea.com/",
+   "date": "2026-12-25",
+   "tags": [
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ob3QwRlBTVWZWTmlqSW1FaHBWM3ZhbkZQdTFRNEZrUG92ellqbF9nUVYyWjVydEpxdHV5cG41RldGdkgwNHd6M3JTYXE4TDIyeE9IcnV2VGlwLUgyX3FZb3FabUN2VDdhZ1plTkhsUUNrUQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "부품난에 발목 잡힌 中 ‘DUV 굴기’… 선두 업체도 올해 생산량 5대에 그쳐",
+   "source": "Chosunbiz",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHdoaFFNSDVYWWhvYnJRTVJub3lpZUgzSksyVmI5SGtQWEU5ZzVES295S2hwYlIwQWgtM3hHZlVrSjB3cEtiaXJnNFN1UEFmbDdxWDNUeHpFVjI5YWw2b280QmxDZmVkTkRVMEo2RDdIYlgxdlJWUVF5YjdfNElmM2xn0gGWAUFVX3lxTE1sWUxRQzNjNm5rMUluVjNaNzk1YTIyQUdPZ1BocjJrdUZMNEFfaGR0TEdBVmRfcEtMY2tkNlpDcEVmdlc1WXZDcTRfUjBsN0ljMFBsVEhnTlhLcVJnOXh4YlZrTlJNQTZ6N0FlZnFUdlNSdVk4UldlWXRhd0QwRnBOU1NsejhSMHBreFVaMk9jX2FVNHdzdw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "챗GPT 6개월 쓰면 메시지 50% 증가…반도체 투자 바꿀 변수로",
+   "source": "콕스뉴스",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95dWN1bXhrNzVybEtDY1FieEJuQnNCSFNKTjZzNGhLLVpaYlBGYmxrUFRkUVZoMHNMM08wb25iTzBYbW81ZXFfLXFUaVVEdVR2RWlhd0hlc1RTX3Q0dWpOREtldVRXcWwycmc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "LG, LS Battery Materials Partnership Bears Fruit in US",
+   "source": "THE ELEC",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16780"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+   "source": "동아일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWfSAWZBVV95cUxQRG9SZjFlTHU5bFJmMTVKMVB1cnJuWklMSHgweXFvWXNsU3l4SWtUcXN2aGdfeFlFUWZnYUtJQ21PTjN1VERTYV9tbWR3V2lEa3gwS292UkpFeXRvb3docTFwUW9Wemc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[반도체 세계 리더] 리사 수, 팹 버리고 시총 1조 달러 세웠으나 파운드리 병목 맞닥뜨려 (8)",
+   "source": "센머니",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVT244VXI0VnVNTHVoOV85azgwN0hhM3pubjJ6aU9oZTcxVEh0MEVMMjNKLVhVV0phdTBuNTFPSXJrM09YWW11MFhNanIwZWN3aUJBdkp5c1JCcHI2MDIyMF81Qzdzc0J6WmJERQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "\"中 DUV 장비 선두업체, 부품 부족에 올해 제조량 목표치 미달\"",
+   "source": "연합뉴스",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWFZRWm50WTFiRVJDbVdtMmpmTUNwRUEzTDNtOE9XdW1zOU5ybTRZME9oeERkRUJqUDhrSktsVnFEQkJWbmc5SjdRdDZJSGFncl9KR2tzT1A0YnfSAWBBVV95cUxQYV9xbjVCbWdRUnFKR3RBSUdwcm1BRFE4dmd0LWpadTdtZTByWVNER3ByMDY0RDVyQkVodEJCLWhvWVBjQ3dCbHRXd2J6bUYzRl9rWUpnaGRqUW5NWHpJbEo?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[미국주식 분석] 필라델피아반도체지수 고점 대비 -26%…AI 바스켓 쏠림에 버블 경계론 재점화",
+   "source": "CEO Economy",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UUnJMdzJQX20yT0Y3OVZhcnYxaml2RERUZmVXWEN5SkJUeWs0TTlhV0R3em1UZlc3aEd2M2NwYllidzE0TVAyMHVZV1RCYlNvcVkyX2I0TDJQVDMtWHVpdmYwenFzdw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+   "source": "전자신문",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, 13조4000억원 규모 AI 펀드 출자 추진…미래 반도체 시장 선점",
+   "source": "한국미디어일보",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OTFQwR2dGWDBGbVYxU1QzYmhfWGFLLWRrOF9KZmRhS3ltT0tqb194V0lJcjBNNzk5MEFwaXQ4Y1c4NkRNXzBjVVZ3RUZkMEo3cXZIZ1hmN1RDeTJoVEcxYVdYSWhYTlVoYnFZZVJhMnRHR1l5NE0xaEJwNmE?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주목",
+   "source": "뉴데일리 경제",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Zd3NMcWRlTUVrQXo5M2FOcjgzQlpZTUEyNlFuVTgxMlQzVHJvS01fNTkwRDNhYzJwaWdVRGM4T0NvQm5vMkpnLTJVcHViUEl3UWtPNFJNU1JwRVBYcDRiSnotQ3Y1Y2piekVEakNyVHpLakVnRm5ndTdlQdIBgAFBVV95cUxPNFVac0NiTXpidlVBQUxhNGxSWDQ3eXhZVTFmckVTa0pVV2dZclI5LTZQOW5haHdOY0lTcGdaVnY5clpNTWJUcTJwVWNnN2lmRUJENHVIZVJqSVdMcEEzUVczNUNpeWt1UzlfSUpzOTRsa3hOV2ZDcVJuUU82QUFoMA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[2026 전자·반도체업계 결산] 호황과 고전 사이…2027년 AI 수익화 승부",
+   "source": "파이낸셜투데이",
+   "date": "2026-12-25",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54dzF5bTh0WHRoMTZORDMtbHpDX0VQdURBcVROR2RPVWU4M19hZDN6RUhvUFJJS1hncE5QTDh1VC00bVUzZ3VEZEtRcGxJQkxSeTFYN3ZNdndSd3hqc2ZXMUFJVkR0UTd3SHfSAW5BVV95cUxQeF9uZmNrTTNfZVdaNUpsLUhoMmhUdjV0MGFfUFF5S0tnT2pmTXFybWltVXppeE1nMVFXbk5ySlVFOGRqZEdIa1hzM0o5NDBDNzFtQ2paVDl4a2MyS0d1ZEdFR0NvQ09aN0FPeEdrZw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "트럼프 반도체 수출통제법 서명 예고…中 “단호한 대응” 반발",
+   "source": "중앙일보",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mQ1dPWUVxNXdqMFpuVk8xaURxd3pyejhrc0N0RkZFdnNibEhHQUd0Y2NPS1ZhOUQtdnZzcWY2QktuakdPd1kyeXRGS2lJcE95SWMxeGpR?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "반도체 호황에도 웃지 못하는 삼성전자·SK하이닉스···외국인 귀환 관건",
+   "source": "뉴스웨이",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJWDlTeFRYYlJEcHFpNkt5R29NRGNFWUc4YTl1MnlwRk9abm9RQUhkandNLU14R1dxbWFZSUNLU0dFM3BzVzZKazBiWGF4dEtCeVR0clE1bWExT3g0anlXRFk5ZDB0SnIzc0E?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -943,6 +1279,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVS1SdmFoLTV3THJfeWNiZVdhY0RlTHJpVDlwRkdidEVPTHlsTzlZaHI0cEs0OG1oUXFncUNXUUVzTXZtTm92OEp4bEx4RzJtUlYwX3dEN01jT3BaYjRBeEViYU1FZUU?oc=5"
+  },
+  {
+   "section": "화제 영상",
+   "title": "This went about as well as expected",
+   "source": "TechTechPotato",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.youtube.com/watch?v=zsYdrr2iXfM"
   },
   {
    "section": "산업 뉴스",
@@ -1285,17 +1630,6 @@
   },
   {
    "section": "국내 뉴스",
-   "title": "SK하이닉스, AI·반도체 펀드에 100억 달러 출자…외부 운용사가 투자처 선정",
-   "source": "ISSUE ON (이슈온)",
-   "date": "2026-12-24",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZZlJWcHBNQ2xVLXJxOEpCZk5hZzlFN0ZuVjNheWpqT3BvbXBwczJka2pVWDRXRG5nMkZlX1h5MVBXSlBBRXluVFFtQkpUbDViN0tFOUtidGNXMGZsajRkYnZQVm8tN2hhWGxF?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
    "title": "코스피 1만 시대 다시 거론…삼성전자·SK하이닉스 상승 이어갈까",
    "source": "핀포인트뉴스",
    "date": "2026-12-24",
@@ -1331,6 +1665,17 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oOGxVVXdPTklZZ0EyLWNQcnJPeDBvZ2ExRDB6aGRmdU0xUmxzcGNQQm1YMF8tWFJvNzQwbEhxOGJhOUhzQVhVbVdDWEtkRjk2Q2dJcjdjcTk1OWRrcXN4S3VwcFgzZzIwY3o2X2NRdDFoQlMt?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, AI·반도체 펀드에 13.4조 투자",
+   "source": "머니투데이",
+   "date": "2026-12-24",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tUVBSNnIzeGVpRHFmT05nZXdGbjdPYTk4MHcyRlZvNkJvV3FpaVB4b3NjWS1yRlFhdGVPcmtFMFJLeVN4UmdaY1d3NUZ3N2ZJZ0VlLWwySW1ERk1PcFA3cFNWc0NlVzU4dVJIOdIBckFVX3lxTFA3Wm5kV1RPd1pnVmY2d3B2eHBLUEgweG1qZVFrWVZJWmlsZXFObF8xSS11NlVWT3ZiS3QxY19kT0Z4Ylk0X2ZpOElKUkdjUU1lcEJ4SVhIR2U3eXdZQVVlN0hSZHBNaVpmczg0dHU4MjgtUQ?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -1749,6 +2094,15 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PbUZWaU9JWEZOR0FkQlFZeERHRjNKNjM2QkNpMXJPVmJGVzZsNTZ1cDV1NzFpMkZrcGhWbEx6WEI3OGlSRl95Y2g5clE2YlNaVzYtZFVJSDlnSERpOWl4NGVISWJpWGFtcnNPYm9R?oc=5"
+  },
+  {
+   "section": "화제 영상",
+   "title": "2027 Outlook - 50 Gigawatts Is Now Consensus. What Happens Next? (Year-End Special: The Buildout)",
+   "source": "SemiAnalysis",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.youtube.com/watch?v=ak0hRffAS_0"
   },
   {
    "section": "화제 영상",
@@ -2205,6 +2559,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPeG1JRjIwc00zSFI5aTQybXZTM05QQzNuQmRodGx3MFZIQVFlZTVMcFRZVHIwdkxaR1MyX0I4UGRBMDBvdGozMHAxd1VibVJBbnRhYzU1NFc4QQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "미래에셋, 글로벌 메모리반도체 ETF 상장",
+   "source": "한국뉴스투데이",
+   "date": "2026-12-23",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91ckRnci1SelpVNGxCTVFNTE93V25KRER0akYwNlA5d0l4N1VORlQ3dDNQRTdqVW55dlV5N3FZWlF0MnlIeGhjaUZTUkRJQWw3ZzRId21iMWFSNW85VVJZUUI1LTRWcWJENjdrWGNNU0tvQk40?oc=5"
   },
   {
    "section": "국내 뉴스",

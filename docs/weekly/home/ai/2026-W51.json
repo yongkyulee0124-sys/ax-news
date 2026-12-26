@@ -245,7 +245,7 @@
    "react": {
     "gh": {
      "name": "warpdotdev/open-factory-spec",
-     "stars": 1838,
+     "stars": 1869,
      "forks": 140,
      "issues": 9,
      "url": "https://github.com/warpdotdev/open-factory-spec",
@@ -312,9 +312,9 @@
    "react": {
     "gh": {
      "name": "future-agi/omega",
-     "stars": 4645,
-     "forks": 115,
-     "issues": 72,
+     "stars": 5782,
+     "forks": 132,
+     "issues": 86,
      "url": "https://github.com/future-agi/omega",
      "stars_first": 4645,
      "top_issues": [
@@ -384,21 +384,21 @@
     },
     "gh": {
      "name": "walidboulanouar/freefall",
-     "stars": 42702,
-     "forks": 7129,
-     "issues": 2504,
+     "stars": 43631,
+     "forks": 7258,
+     "issues": 2614,
      "url": "https://github.com/walidboulanouar/freefall",
      "stars_first": 41711,
      "top_issues": [
       {
        "title": "Windows and Linux: help wanted",
-       "comments": 142,
+       "comments": 150,
        "url": "https://github.com/walidboulanouar/freefall/issues/63",
        "pr": false
       },
       {
        "title": "feat(brain): add \"undo that\" instant command for the last typing action",
-       "comments": 1,
+       "comments": 2,
        "url": "https://github.com/walidboulanouar/freefall/pull/270",
        "pr": true
       },
@@ -410,7 +410,7 @@
       },
       {
        "title": "Add cc-switch as a provider: use the proxy Claude Code and Codex already run",
-       "comments": 6,
+       "comments": 7,
        "url": "https://github.com/walidboulanouar/freefall/pull/2366",
        "pr": true
       },
@@ -458,40 +458,40 @@
     },
     "gh": {
      "name": "lymvista/DeskDive",
-     "stars": 6131,
-     "forks": 693,
-     "issues": 61,
+     "stars": 6356,
+     "forks": 723,
+     "issues": 46,
      "url": "https://github.com/lymvista/DeskDive",
      "stars_first": 5875,
      "top_issues": [
       {
        "title": "[Bug]: macOS pauses the task after clicking Confirm for Enter without explaining why",
-       "comments": 16,
+       "comments": 18,
        "url": "https://github.com/lymvista/DeskDive/issues/149",
        "pr": false
       },
       {
        "title": "Wayland/Custom Linux Desktop Compatibility",
-       "comments": 16,
+       "comments": 17,
        "url": "https://github.com/lymvista/DeskDive/issues/2",
        "pr": false
       },
       {
        "title": "feat(wayland): pointer and keyboard input via RemoteDesktop portal",
-       "comments": 11,
+       "comments": 14,
        "url": "https://github.com/lymvista/DeskDive/pull/190",
        "pr": true
+      },
+      {
+       "title": "overlay_annotate draws nothing visible and session stays in running state (0.3.0, Windows)",
+       "comments": 12,
+       "url": "https://github.com/lymvista/DeskDive/issues/134",
+       "pr": false
       },
       {
        "title": "chore: Update Rust dependencies",
        "comments": 9,
        "url": "https://github.com/lymvista/DeskDive/pull/72",
-       "pr": true
-      },
-      {
-       "title": "fix(control): refuse confirmation-gated actions without a HUD",
-       "comments": 6,
-       "url": "https://github.com/lymvista/DeskDive/pull/121",
        "pr": true
       }
      ]
@@ -526,7 +526,7 @@
    "react": {
     "gh": {
      "name": "xzx34/PaperDraw",
-     "stars": 1165,
+     "stars": 1185,
      "forks": 65,
      "issues": 1,
      "url": "https://github.com/xzx34/PaperDraw",
@@ -595,6 +595,46 @@
      "comments": 129,
      "url": "https://news.ycombinator.com/item?id=50947359",
      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive"
+    },
+    "gh": {
+     "name": "web-casa/divemakeup",
+     "stars": 1478,
+     "forks": 106,
+     "issues": 5,
+     "url": "https://github.com/web-casa/divemakeup",
+     "stars_first": 1478,
+     "top_issues": [
+      {
+       "title": "Linux Wayland (KDE): all MCP actions refused with 'incomplete active window identity' (ActiveWindow ",
+       "comments": 6,
+       "url": "https://github.com/web-casa/divemakeup/issues/28",
+       "pr": false
+      },
+      {
+       "title": "macOS Classic execution blocked after approval: executor activation timeout (frontmost==target PID) ",
+       "comments": 6,
+       "url": "https://github.com/web-casa/divemakeup/issues/18",
+       "pr": false
+      },
+      {
+       "title": "Localization",
+       "comments": 4,
+       "url": "https://github.com/web-casa/divemakeup/issues/11",
+       "pr": false
+      },
+      {
+       "title": "Linux KDE Wayland: portal screencast fails with 'ambiguous multi-monitor stream mapping' under fract",
+       "comments": 3,
+       "url": "https://github.com/web-casa/divemakeup/issues/23",
+       "pr": false
+      },
+      {
+       "title": "--mcp-stdio fails on Windows: \"apply owner-only DACL to ...\\l.sock: The file cannot be accessed by t",
+       "comments": 3,
+       "url": "https://github.com/web-casa/divemakeup/issues/16",
+       "pr": false
+      }
+     ]
     },
     "summary": {
      "pos": [
