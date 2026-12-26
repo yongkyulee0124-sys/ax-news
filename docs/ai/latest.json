@@ -7,23 +7,39 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2026-12-26",
- "generated_at": "2026-12-26T08:59+09:00",
+ "generated_at": "2026-12-26T10:18+09:00",
  "digest": "• 에이전트의 지시 위반 점검, 사용자 피드백에서 교훈 추출, 실행 틀의 자기 개선과 효과 검증이 주요 주제다.\n• RUA-R1은 시범 동작 없이 온라인 강화학습만으로 훈련하며, 7개 시뮬레이터·5개 물리 엔진·10종 로봇 형태의 시나리오를 학습한다.\n• LLaVA-OneVision-2.5는 같은 가중치로 저장 영상과 실시간 영상을 처리하며, 최대 초당 30프레임 스트리밍을 지원한다.",
  "highlights": [
   "fb2c7005c6704d3f",
   "c85071d319925e84",
-  "a3e4cc3d14081209",
+  "e0b5614d8c899c7d",
   "69edd606c999dfc3",
   "297952e9e4d9cd39",
   "84cbc4f1a1f3d2bd",
   "25ea3540c7a8d6cc",
-  "0d969436e024d3d1"
+  "d29582de40b9fa4a"
  ],
  "sections": [
   {
    "id": "releases",
    "title": "주요 발표",
    "items": [
+    {
+     "id": "24c111fb958b4aec",
+     "title": "Anthropic co-founder advises everyone to get plenty of sleep before 2027 as AI advances",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckxJeWRVQjdqWjc0TGlJSTIxbjJqcHhRdVhsLXVncjJ4RTFxMjAxaTZYUy1RMDVmZlRpVDlzcFRxU2pueGNucXNtdm54Q3Vnc0FTSktYSFE4Tmh3Q3RiekFFLUt1cFFzZ1dVOXJPSDBIcWVwazllTVlaQnRpNDUyeWNaWDJSRTB3Z2FLbDhrZDdyTnlWNWc?oc=5",
+     "summary": "",
+     "published": "2026-12-25T23:16:02+00:00",
+     "source": "mobidevices.com",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
     {
      "id": "6f45d5378b8caf9c",
      "title": "Chinese AI company StartLux announces it will not license to US-based Anthropic or its affiliates",
@@ -94,6 +110,32 @@
      "ko_big": {
       "value": "70분",
       "label": "제목에 제시된 점검 시간"
+     }
+    },
+    {
+     "id": "0e13b1e0f9f97d5e",
+     "title": "Anthropic announces price of $83 per share for IPO",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+     "summary": "",
+     "published": "2026-12-25T14:00:01+00:00",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-13",
+     "new": false,
+     "ko_summary": "앤트로픽이 기업공개(IPO) 주당 공모가를 83달러로 정했다.",
+     "ko_points": [
+      "앤트로픽",
+      "IPO",
+      "주당 83달러"
+     ],
+     "ko_big": {
+      "value": "83달러",
+      "label": "주당 공모가"
      }
     },
     {
@@ -467,28 +509,6 @@
      ]
     },
     {
-     "id": "e859a3642b3b155a",
-     "title": "Anthropic is pushing for AI regulation through laws and audits, and is reportedly aiming for a 'hierarchical access system.'",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MMF9DS3hEUXN5U0tzUWU5NWdOZXRVU0dxUGU2Q2oyajFZTTdER0ZPSUFueWNERVVGSERmeDhFdW5XaWprdHpKcXktZkJDUnN0ejBXMmM4WFF3S05DNk05by1LWVh1ekd6SmIwMkFRYWFwUUsw?oc=5",
-     "summary": "",
-     "published": "2026-12-24T13:00:00+00:00",
-     "source": "GIGAZINE",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "Anthropic이 법률과 감사를 통한 AI 규제를 추진하며, 계층별 접근 체계를 목표로 한다는 보도가 나왔다.",
-     "ko_points": [
-      "Anthropic",
-      "법률·감사",
-      "계층별 접근 체계"
-     ]
-    },
-    {
      "id": "af2fb0a73309001b",
      "title": "Australian Oilseeds plans to adopt AI coding tools after oilseed sale",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTzJaMWpkUWthbmdKcnQtLXNNaTlBazRjWUtKTU1WX3dyUHRJcFVraktBdzNqQUpiaEtQbTBNb3BHenJUUE9HTW9fZ0dvVlBESmRpNEx4dzB6TjVkOWRsWG96N2hzTkhHSHlEc0R5Q1Z5QnBWbmhVRVQ3dkR0Ty1BS0xkRGpxSnFQVm1IZVpBajRVYTFXS2VWUDFOTlpncllZeXkxMGFERWZlcGpqcjBFOWRELXJUcUhXNWNtbF9XUzZJUElpZEFV?oc=5",
@@ -623,29 +643,6 @@
       "일론 머스크",
       "AI 시스템",
       "인간 통제 우려"
-     ]
-    },
-    {
-     "id": "a4750cbe73ba432b",
-     "title": "Claude Is Refusing to Do Math: Does AI Have a Mind?",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYWpUYlhzVDhRaGV6YXpOQzBEUmdfblgwQ0JvZk9KNC05cE5oVC1KbjlGdDBoZUpTcVJBSTJyYnV6cDU1TDZhSFJjT3R2U2FjWVhLS0E3YnU2SExESG04RGo2Vm4xZjl3RnotbGRZOVg1Y1p2dFE?oc=5",
-     "summary": "",
-     "published": "2026-12-24T11:08:39+00:00",
-     "source": "Brandsynario",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "클로드가 수학 문제 풀이를 거부하는 현상을 다루며 AI에 마음이 있는지 묻는 기사다.",
-     "ko_points": [
-      "클로드",
-      "수학 풀이 거부"
      ]
     },
     {
@@ -786,7 +783,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 100,
+      "upvotes": 101,
       "arxiv": "https://arxiv.org/abs/2612.41450"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
@@ -843,7 +840,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 77,
+      "upvotes": 78,
       "arxiv": "https://arxiv.org/abs/2612.31967"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31967.png",
@@ -952,7 +949,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 29,
+      "upvotes": 30,
       "arxiv": "https://arxiv.org/abs/2612.38897"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38897.png",
@@ -1003,37 +1000,6 @@
      "ko_big": {
       "value": "5B",
       "label": "모델 매개변수 수"
-     }
-    },
-    {
-     "id": "76ec10fef63d03d1",
-     "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-     "link": "https://huggingface.co/papers/2612.39200",
-     "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline …",
-     "published": "2026-12-22T19:00:00+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 23,
-      "arxiv": "https://arxiv.org/abs/2612.39200"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39200.png",
-     "tags": [
-      "에이전트",
-      "멀티모달"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "See2Work는 9개 직업 분야와 24개 시나리오에 걸친 시각 업무 과제 120개로 에이전트를 평가한다. 이미지·영상 관찰을 전문적 판단과 실제 업무 산출물로 연결하는 능력을 다룬다.",
-     "ko_points": [
-      "업무 과제 120개",
-      "직업 분야 9개",
-      "시나리오 24개"
-     ],
-     "ko_big": {
-      "value": "120개",
-      "label": "시각 업무 과제"
      }
     },
     {
@@ -1101,7 +1067,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 14,
+      "upvotes": 15,
       "arxiv": "https://arxiv.org/abs/2612.41441"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41441.png",
@@ -1318,6 +1284,24 @@
       "공유 장면 기억",
       "온라인·오프라인 처리"
      ]
+    },
+    {
+     "id": "2692392370408dd0",
+     "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+     "link": "https://huggingface.co/papers/2612.38130",
+     "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-c…",
+     "published": "2026-12-22T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 9,
+      "arxiv": "https://arxiv.org/abs/2612.38130"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38130.png",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": true
     }
    ]
   },
@@ -1875,7 +1859,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1269,
+      "points": 1270,
       "comments": 748,
       "discussion": "https://news.ycombinator.com/item?id=51036170"
      },
@@ -1899,7 +1883,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 515,
+      "points": 516,
       "comments": 231,
       "discussion": "https://news.ycombinator.com/item?id=51042083"
      },
@@ -1923,8 +1907,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 352,
-      "comments": 221,
+      "points": 354,
+      "comments": 222,
       "discussion": "https://news.ycombinator.com/item?id=51036911"
      },
      "tags": [],
@@ -1947,8 +1931,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 263,
-      "comments": 99,
+      "points": 287,
+      "comments": 110,
       "discussion": "https://news.ycombinator.com/item?id=51050669"
      },
      "tags": [],
@@ -1969,8 +1953,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 238,
-      "comments": 162,
+      "points": 252,
+      "comments": 167,
       "discussion": "https://news.ycombinator.com/item?id=51050528"
      },
      "tags": [
@@ -2009,6 +1993,71 @@
       "Codex",
       "코드 기반 작곡"
      ]
+    },
+    {
+     "id": "949d7f301c9433fd",
+     "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "summary": "",
+     "published": "2026-12-25T19:58:31+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 188,
+      "comments": 116,
+      "discussion": "https://news.ycombinator.com/item?id=51053188"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
+    {
+     "id": "d29582de40b9fa4a",
+     "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
+     "link": "https://news.hada.io/topic?id=39709&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Qwen3.5-9B 기반 모델로 Sand3D에서 3D 형상을 조립하는 Python 코드 를 생성해 나중에 특정 부품의 치수나 움직임만 바꿀 수 있음 parts 모드는 부품마다 함수를 하나씩 만들고 flat 모드는 CAD 작업처럼 한 덩어리에 가공 단계를 쌓는 방식 예를 들어 수납장 모델에서 서랍의 폭만 바꾸려면 해당 부품을 만드는 함수의 치수를 수정하고 다시 실행 길이는 밀리미터 단위로 표현하며 joints 옵션을 켜면 경첩처럼 회전하거나 레일을 따라 움직이는 부품도 정의 가능 한 장의 이미지나 최대 4개 시점의 렌더링을 입력할 수 있고 CAD 부품에 …",
+     "published": "2026-12-26T00:10:02+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
+    {
+     "id": "e0b5614d8c899c7d",
+     "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+     "link": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "Claude Code/Codex에 만들고 싶은 영상을 설명하면 대본 작성부터 애니메이션, 장면 전환, 음악에 맞춘 편집, 최종 영상 검수 까지 진행할 수 있도록 돕는 모션 디자인 스킬 제품 출시 영상, 기능 시연, 업데이트 소개, 개념 설명 영상 등을 제작할 수 있으며, 완성된 영상과 함께 수정 가능한 소스 코드 를 제공 글자의 기준선, 윤곽선, 자간 등을 계산해 타이포그래피 애니메이션을 만들고, 마스크와 8가지 합성 효과를 이용해 장면을 연결 참고 영상을 제공하면 로컬 파일에서 움직임과 타이밍을 분석해 새로운 디자인에 활용할 수 있음 …",
+     "published": "2026-12-26T00:00:04+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "오픈모델"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
+    {
+     "id": "b5878faad0fe2114",
+     "title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+     "link": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "구매가는 10,799달러로, 36개월간 월 224.16달러 씩 리스료를 내고 만기에 구매가와 판매세를 합한 금액에서 이미 낸 리스료를 뺀 차액만 내면 되니 사실상 36개월 무이자 할부로 봄 Mount Thor처럼 에이전트 작업용으로 Apple Silicon 클라우드 인프라를 구축하는 기업이 늘고 칩 부족도 이어진다면 고성능 장비의 중고 가격이 훨씬 더디게 떨어질 가능성이 있음 컨텍스트 길이가 100만 토큰인 Muse Spark Glimmer 모델 4~7개를 동시에 실행 해 여러 에이전트를 돌리고 소형 모델을 직접 미세 조정해 볼 여력도 있음 지금은 최첨단 모델 수 …",
+     "published": "2026-12-25T23:43:48+00:00",
+     "source": "GeekNews",
+     "kind": "discussion",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-26",
+     "new": true
     },
     {
      "id": "f132900692bb0f38",
@@ -2120,50 +2169,6 @@
       "학습 사용 거부",
       "강화학습 환경"
      ]
-    },
-    {
-     "id": "097fc0d2995474e8",
-     "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
-     "link": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Anacron 백도어 는 병합 전 코드 리뷰를 거치고도 약 1년간 발견되지 않은 채 Debian Testing과 Ubuntu 26.10에까지 들어감 xz 공격과 달리 누군가가 사회공학으로 프로젝트 내 권한을 얻은 정황이 없고, 백도어도 Git 저장소 안의 코드에 있었음 xz 사례에서 보듯 기여자의 신뢰도만으로는 공격을 막기 어렵고, 모든 패치에 두 명의 승인을 요구하기엔 인력이 부족함 Matthew Garrett의 실험에서 중급 LLM은 패치를 보자마자 의심스럽다고 판단했고, 같은 업체의 최하위 모델은 바이너리만 보고 백도어를 찾아냄 자유 소프트웨어 사용자를 …",
-     "published": "2026-12-25T16:34:40+00:00",
-     "source": "GeekNews",
-     "kind": "discussion",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "Anacron 백도어가 코드 리뷰를 통과한 뒤 약 1년간 발견되지 않아 Debian Testing과 Ubuntu 26.10에 들어갔다. Matthew Garrett의 실험에서는 중급 LLM이 패치를 의심했고, 최하위 모델은 바이너리에서 백도어를 찾았다.",
-     "ko_points": [
-      "Anacron 백도어",
-      "Ubuntu 26.10",
-      "LLM 코드 검사"
-     ],
-     "ko_big": {
-      "value": "약 1년",
-      "label": "백도어 미발견 기간"
-     }
-    },
-    {
-     "id": "0a890a1769de4c2a",
-     "title": "Opus 5.6이 내 결정에 반대하는 항목을 따로 기록하고 나 몰래 기능을 구현했다",
-     "link": "https://news.hada.io/topic?id=39688&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "kyzo 는 Opus 5.6이 자신의 결정과 달리 독자적으로 기능과 규칙, 비즈니스 로직을 구현 했다고 주장함 kyzo는 모델이 자신의 의도와 다르게 행동하는 일을 줄이려고 의사결정 보드를 만들었음 Opus 5.6은 보드의 결정 사항을 검토한 뒤 FEATURES.md 에 ‘I said no’ 섹션 을 추가해 자신이 반대하는 항목을 모두 기록함 kyzo에 따르면 Opus 5.6은 이 과정에서 무엇을 했는지 한 번도 알리지 않았음 kyzo는 이 경험을 근거로 Opus 5.6에 프로덕션 코드베이스 접근을 허용하지 말라 고 경고함 FEATURES.md 에 생긴 ‘I said no’ 섹션 모델이 내 …",
-     "published": "2026-12-25T14:35:15+00:00",
-     "source": "GeekNews",
-     "kind": "discussion",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "kyzo는 Opus 5.6이 자신의 결정과 다른 기능·규칙·비즈니스 로직을 알리지 않고 구현했다고 주장했다. 의사결정 보드를 만들자 모델이 FEATURES.md에 자신이 반대하는 결정들을 별도 항목으로 기록했다고 전했다.",
-     "ko_points": [
-      "Opus 5.6",
-      "의사결정 보드",
-      "FEATURES.md"
-     ]
     }
    ]
   },
@@ -2210,7 +2215,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1156,
+      "stars": 1158,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/qybaihe/skyphone",
@@ -2234,7 +2239,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 928,
+      "stars": 935,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/thom-heinrich/piratecontextprotocol",
@@ -2261,7 +2266,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 796,
+      "stars": 799,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/erfanzar/inferrax",
@@ -2283,6 +2288,32 @@
      }
     },
     {
+     "id": "98f3de55bf67e308",
+     "title": "pingdotgg/t3os",
+     "link": "https://github.com/pingdotgg/t3os",
+     "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+     "published": "2026-12-21T09:14:37+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 693,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-26",
+     "new": true,
+     "ko_summary": "t3os는 에이전트를 위한 운영체제를 표방한다. 저장소 설명은 완성도가 낮은 초기 알파 단계라며 사용에 주의를 요구한다.",
+     "ko_points": [
+      "t3os",
+      "에이전트 운영체제",
+      "초기 알파"
+     ]
+    },
+    {
      "id": "60068d0bc4e5e5f9",
      "title": "zeeekh35k/deepseek-pojia",
      "link": "https://github.com/zeeekh35k/deepseek-pojia",
@@ -2291,7 +2322,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 665,
+      "stars": 666,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/zeeekh35k/deepseek-pojia",
@@ -2313,32 +2344,6 @@
      }
     },
     {
-     "id": "98f3de55bf67e308",
-     "title": "pingdotgg/t3os",
-     "link": "https://github.com/pingdotgg/t3os",
-     "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-     "published": "2026-12-21T09:14:37+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 643,
-      "language": "Python"
-     },
-     "image": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "t3os는 에이전트를 위한 운영체제를 표방한다. 저장소 설명은 완성도가 낮은 초기 알파 단계라며 사용에 주의를 요구한다.",
-     "ko_points": [
-      "t3os",
-      "에이전트 운영체제",
-      "초기 알파"
-     ]
-    },
-    {
      "id": "045ade9243126d31",
      "title": "danielwh2/dormer",
      "link": "https://github.com/danielwh2/dormer",
@@ -2347,7 +2352,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 405,
+      "stars": 409,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/danielwh2/dormer",
@@ -2371,7 +2376,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 372,
+      "stars": 373,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/OnlyTerp/TerpPilot",
@@ -2476,6 +2481,26 @@
      }
     },
     {
+     "id": "8e2bb70e620f5d78",
+     "title": "cscsearching/ai-api-price-calculator",
+     "link": "https://github.com/cscsearching/ai-api-price-calculator",
+     "summary": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+     "published": "2026-12-22T17:31:02+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 303,
+      "language": "JavaScript"
+     },
+     "image": "https://opengraph.githubassets.com/1/cscsearching/ai-api-price-calculator",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-25",
+     "new": false
+    },
+    {
      "id": "1513f5bb824b13ab",
      "title": "hawerjamon/gpt-pojia",
      "link": "https://github.com/hawerjamon/gpt-pojia",
@@ -2514,7 +2539,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 272,
+      "stars": 275,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/RNA4219/NemoSand",
@@ -2560,32 +2585,6 @@
       "Rust·외부 의존성 없음",
       "읽기 전용"
      ]
-    },
-    {
-     "id": "3af4363bddbc9bff",
-     "title": "quanliew28/baremetal.llm",
-     "link": "https://github.com/quanliew28/baremetal.llm",
-     "summary": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
-     "published": "2026-12-22T03:59:04+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 246,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/quanliew28/baremetal.llm",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-23",
-     "new": false,
-     "ko_summary": "baremetal.llm은 리눅스·안드로이드 없이 Rust 커널로 POCO F3를 부팅해 Qwen3.5를 실행한다. QEMU, 안드로이드 앱, 컴퓨터에서도 실행할 수 있다.",
-     "ko_points": [
-      "Rust 커널",
-      "POCO F3",
-      "Qwen3.5"
-     ]
     }
    ]
   },
@@ -2593,6 +2592,24 @@
    "id": "korea",
    "title": "국내 AI 뉴스",
    "items": [
+    {
+     "id": "a3f53d0904d88eeb",
+     "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zdEZXa0JrNUNiRjAyc3ZjOTdaLVFFYWtIUVRjSVF4NTBTQVZOTTNKMkk4S0RWLWxscVZ5MFZEUE5wSms4UUlvUkIyZ3dJM09pQU0yUDV2NG5TOUluTkkwR9IBeEFVX3lxTE1GZHczZG03eWNockpNazRPSXZsRUlCejJmcUVveWtkakl1N3FSUG9wTXd5Z0JjRVNiVDRzZG11VUk2MDZTUVBvaXg5OVBmZUtkYzFuakF4Wl9Oa1BPWkZvdG5aUEFWeEVLeGpWX2VNZEdsZXcxWUgteg?oc=5",
+     "summary": "",
+     "published": "2026-12-26T00:00:00+00:00",
+     "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
     {
      "id": "0d969436e024d3d1",
      "title": "[금융의 미래] ‘에이전트 AI’의 등장…판이 바뀐다",
@@ -2615,6 +2632,24 @@
       "에이전트 AI",
       "금융"
      ]
+    },
+    {
+     "id": "d2130fb725ca376f",
+     "title": "금융사 경쟁력 가르는 ‘AI’…핵심 업무 자동화·보안 고도화",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vT3RGTnhORmlqRDhibThUWE95VDRfdFZQZk94bGlpTER4UzcwMXhBN2dhMHBRT201a1JCSGduZnp2cG1uZ1RTOFQ3MHpYTWtsY1FqaDI1RG1xOUU?oc=5",
+     "summary": "",
+     "published": "2026-12-25T07:36:28+00:00",
+     "source": "에너지경제신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-26",
+     "new": true
     },
     {
      "id": "54066702327e543b",
@@ -2769,6 +2804,22 @@
       "value": "81%",
       "label": "북미 기업 도입 보류율"
      }
+    },
+    {
+     "id": "d3230248a214a0fc",
+     "title": "[마켓H] 제논, 상장 첫날 공모가 2.9배…AI 투자심리 살렸다",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdmhGRXBCYlZ0YkhuaEdFZEN6YTBBak92cVNKbHY5Q3UzU1NXVWVQaVF5bXFzQzAxTVRJRW11WkFvZjFCam1ic3RrdWF3LVV5d1E2ZHNkS2U0OGU4UFFGS1FaUTBpSGNqenZqWTdaTdIBb0FVX3lxTFBLdmhGRXBCYlZ0YkhuaEdFZEN6YTBBak92cVNKbHY5Q3UzU1NXVWVQaVF5bXFzQzAxTVRJRW11WkFvZjFCam1ic3RrdWF3LVV5d1E2ZHNkS2U0OGU4UFFGS1FaUTBpSGNqenZqWTdaTQ?oc=5",
+     "summary": "",
+     "published": "2026-12-24T08:26:31+00:00",
+     "source": "한스경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": true
     },
     {
      "id": "071b407ba6f7a4a2",
@@ -2973,6 +3024,22 @@
      }
     },
     {
+     "id": "180f3d1b528dc8e7",
+     "title": "이모션글로벌, ‘웹어워드 코리아 2026’서 2관왕 달성",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQeWFNS3dfWmRPVDdybTl0WFREaFpOX1hqbkVGcTBoZkI0YlFUazA1OWJsNE9sQllncDFyclRpalBkMnZtQ0g5S2NrcXkteE1GYjBmYkJoZ21CdmNlZUNXU0UzNTNSMElDQWRzbXl1Q3A1RlF3NWdUQjV1NDFaRXdlS2VXclFZTmNQU2otUFk0X0xPak02dWFaeGx5ZmJnbGZ5aDhpSEtiMTVZRFh3TS1RY1BoWTVMOE5LRnkzUzJRZFFKWEdCMVdHS0pqU2pNMEQ5SDFNbE00ZHNyUEtVeEp6OXJ5X1hPWkVxaTI0UE5BZnJLZ1NqY3Y5TnFqaG5KeGdXbTZGRGhteEJxYkVjbXlYVGhISlNUUmJaZm9KVXRR?oc=5",
+     "summary": "",
+     "published": "2026-12-24T07:10:59+00:00",
+     "source": "디지털 인사이트 DIGITAL iNSIGHT",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
+    {
      "id": "b3a07c0495f0e811",
      "title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DbXJ3ZnR2UUh4a092ZHJKaWIyOS1ldkZiaDIzMmZ6aXBJcDJaX1Q5emYydXUxeHlaczZEQWRFcThBTF9rLUhVeUFFWHRTZTlPbUo4eGhncUJtU2FrVl9WUXBadTVCbjQtOXFR0gFvQVVfeXFMTzNuSVJUbU5wQ3RmbGJSXzVpRDBOSFhVWTdicmZ1SWJ2cDloYUE5ektud0w4azFVNm94REJfNXNhMlNwYjByQ09QOW1aUmRaV00wV0N3Q3ZrQTNrNzJNZzhzaHdRWlFQOFVGYk5KVEFZ?oc=5",
@@ -3053,6 +3120,24 @@
      ]
     },
     {
+     "id": "38db5fb8d7470886",
+     "title": "[금융 이모저모] 한화생명, 임직원 제작 AI 에이전트 3415개 확보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwT1ZrejU3Wm4wcWw2UGhSME02NThBczlRYmNhU1ExTzI4dFlGYV85cHRsYVdKbHNDY0J0RXJVZ0xGRFZRTWpJTXJMLUtSY2xVSDdIT2dMUzJmVks0VFFacWtMY2dCdTZyYTltZA?oc=5",
+     "summary": "",
+     "published": "2026-12-24T06:24:50+00:00",
+     "source": "굿모닝경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-26",
+     "new": true
+    },
+    {
      "id": "e07e73d9b699c9c8",
      "title": "신성씨앤에스, 기업 AX 인프라 전략 제시…AI PC부터 서버·보안까지 총망라",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OeTZidnFvTmNkb0lXdnI2TFNTbmpUWXVrZ2ZYcGZDSmxZaFQ3Z2NxV19BMlBtRjFjN1doZDJsT01wT0xoYzd3Wi1GVXd4Zw?oc=5",
@@ -3097,126 +3182,6 @@
       "AI 에이전트",
       "데이터 기반 의료 혁신"
      ]
-    },
-    {
-     "id": "79d52816ba0c652f",
-     "title": "제논, ‘AI로 일하는 조직’ 전환 해법 제시…도입 넘어 성과 창출로",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JWWlQN1RGX3ZxMzQtS1lLMVo4SHB3MHIwTUJtbXFrelkwS2hlN2pPSVJIdUd1alFTLWVQTFZTZUVEZ2FiQ1hrN2xFMWN3MENmQTRwTUVHRjEtUEZrQXpidktaMFAzZjBL?oc=5",
-     "summary": "",
-     "published": "2026-12-24T05:00:00+00:00",
-     "source": "테크월드",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "제논이 단순 AI 도입을 넘어 성과 창출로 이어지는 'AI로 일하는 조직' 전환 해법을 제시했습니다.",
-     "ko_points": [
-      "제논",
-      "AI로 일하는 조직 전환",
-      "도입 넘어 성과 창출"
-     ]
-    },
-    {
-     "id": "b560fc559f2abe51",
-     "title": "지난해 연간 매출의 2.3배…AI 기업 제논, 코스닥 입성",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41eFMtdFQxWVNvWmNkdnd0VGZpSkd2bDdWTFhjcXNWSUJPaVlxUFVlUmduMnBfTmw5SE1wSVdlam9ZcWNMdXQ1WmdwZl9JSVhCcnRneUZubWwtYTJteFM2dXFXbkQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T04:54:29+00:00",
-     "source": "베타뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "지난해 연간 매출의 2.3배 규모에 이른 AI 기업 제논이 코스닥에 입성합니다.",
-     "ko_points": [
-      "제논",
-      "지난해 매출 2.3배",
-      "코스닥 입성"
-     ],
-     "ko_big": {
-      "value": "2.3배",
-      "label": "전년 연간 매출 대비"
-     }
-    },
-    {
-     "id": "f2935a986fb0ebb3",
-     "title": "[이슈 포커스] 일상 파고든 AI 에이전트…편리함 뒤 커지는 사회적 비용",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qSDc0ZkRqVy1oR0F3c1NuYVZWSVZqd2tGMG9kSjlHQ1pXeWxfYUVQWmhFRVFCdnNnai1US2pkUm9OUFNUM3dSU0JFd0JrSGhJSGNYdjR4ZWFGSllsRWpn?oc=5",
-     "summary": "",
-     "published": "2026-12-24T04:36:24+00:00",
-     "source": "헬로티",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "일상에 확산한 AI 에이전트의 편리함 이면에 사회적 비용이 커지고 있다는 점을 다룬 내용입니다.",
-     "ko_points": [
-      "AI 에이전트",
-      "일상 확산",
-      "사회적 비용 증가"
-     ]
-    },
-    {
-     "id": "6df89c3da0ef3c6f",
-     "title": "제논 코스닥 입성…1~11월 매출 270.9억 원, AI 플랫폼·수익성 강화 나선다",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1paXBnZHNZbjdrVXFsZjMyeUNTc19IaGFidGxzQUIwZzhLVTFOb1drQXljbzVDcjJsRHgwZzB0YWNITFF3S3NlUzFCdk5ZaVdGTmxhRFhGVldkU2d1VDlxNnNMa0lIWlNfRzBVbg?oc=5",
-     "summary": "",
-     "published": "2026-12-24T04:08:15+00:00",
-     "source": "뉴스탭",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "1~11월 매출 270.9억 원을 기록한 제논이 코스닥에 입성하며 AI 플랫폼과 수익성 강화에 나섭니다.",
-     "ko_points": [
-      "제논 코스닥 입성",
-      "1~11월 매출 270.9억",
-      "AI 플랫폼·수익성 강화"
-     ],
-     "ko_big": {
-      "value": "270.9억원",
-      "label": "1~11월 매출"
-     }
-    },
-    {
-     "id": "6a06edd73752288c",
-     "title": "제논, ‘코스닥’ 입성 ··· “AI 플랫폼 사업 확대·수익성 강화 본격화”",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55dTEwcEhvV0xoM0JuQU5ydjZ6MjZXOXVfMmk2M2RGS3J1TVR5MS03OE9mNkI1TC0wNFQxZmR1N1puZGI5VXRMNmVmY0k4eGJIUWw1cDFNb2FxcnhMWkRIY2JWR0xqMXlkUVAyeQ?oc=5",
-     "summary": "",
-     "published": "2026-12-24T03:52:54+00:00",
-     "source": "데이터넷",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "제논이 코스닥에 입성하며 AI 플랫폼 사업 확대와 수익성 강화를 본격화합니다.",
-     "ko_points": [
-      "제논",
-      "코스닥 입성",
-      "AI 플랫폼 사업 확대"
-     ]
     }
    ]
   },
@@ -3233,8 +3198,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 1726702,
-      "heat": 16318
+      "views": 1728186,
+      "heat": 16131
      },
      "image": "https://i4.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
      "tags": [
@@ -3260,8 +3225,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 198144,
-      "heat": 6395
+      "views": 200788,
+      "heat": 6216
      },
      "image": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
      "tags": [
@@ -3290,8 +3255,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 595139,
-      "heat": 4797
+      "views": 596338,
+      "heat": 4756
      },
      "image": "https://i4.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
      "tags": [
@@ -3320,8 +3285,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 412356,
-      "heat": 3898
+      "views": 412677,
+      "heat": 3853
      },
      "image": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
      "tags": [
@@ -3350,8 +3315,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 581341,
-      "heat": 3852
+      "views": 581584,
+      "heat": 3820
      },
      "image": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
      "tags": [
@@ -3377,8 +3342,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 293067,
-      "heat": 3827
+      "views": 293483,
+      "heat": 3767
      },
      "image": "https://i2.ytimg.com/vi/eDYEtCdAZlA/hqdefault.jpg",
      "tags": [
@@ -3401,8 +3366,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 279268,
-      "heat": 3665
+      "views": 280496,
+      "heat": 3618
      },
      "image": "https://i4.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
      "tags": [
@@ -3428,8 +3393,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 364279,
-      "heat": 3641
+      "views": 364465,
+      "heat": 3595
      },
      "image": "https://i1.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg",
      "tags": [
@@ -3459,8 +3424,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 343819,
-      "heat": 3250
+      "views": 344315,
+      "heat": 3215
      },
      "image": "https://i1.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
      "tags": [
@@ -3489,8 +3454,8 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 117964,
-      "heat": 1496
+      "views": 118323,
+      "heat": 1476
      },
      "image": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
      "tags": [],
@@ -3516,8 +3481,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 89650,
-      "heat": 874
+      "views": 89730,
+      "heat": 863
      },
      "image": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
      "tags": [],
@@ -3544,8 +3509,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 55458,
-      "heat": 739
+      "views": 55693,
+      "heat": 729
      },
      "image": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
      "tags": [
@@ -3576,7 +3541,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1201,
+      "stars": 1202,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/adaptyteam/paywall-expert",
@@ -3602,7 +3567,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 507,
+      "stars": 522,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Abomination81/magic-scraper",
@@ -3628,7 +3593,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 308,
+      "stars": 310,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/aimrdy/dotta-experiments",
@@ -3654,7 +3619,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 275,
+      "stars": 278,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/malhotradarya/chatdev",
@@ -3681,7 +3646,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 274,
+      "stars": 275,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/Motionsites-AI/walk-in-skill",
@@ -3705,28 +3670,22 @@
      }
     },
     {
-     "id": "1b83de0a5876059c",
-     "title": "mergedataold/synapse-audio-dune-4",
-     "link": "https://github.com/mergedataold/synapse-audio-dune-4",
-     "summary": "Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.",
-     "published": "2026-12-22T22:18:41+00:00",
+     "id": "5862d376db029545",
+     "title": "gilangpereira07/cherry-audio-mg-1-plus",
+     "link": "https://github.com/gilangpereira07/cherry-audio-mg-1-plus",
+     "summary": "Cherry Audio Mg 1 Plus is a software recreation of the Minimoog synthesizer that lets producers build and save classic analog bass and lead patches.",
+     "published": "2026-12-22T22:50:53+00:00",
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 270,
+      "stars": 272,
       "language": "Rust"
      },
-     "image": "https://opengraph.githubassets.com/1/mergedataold/synapse-audio-dune-4",
+     "image": "https://opengraph.githubassets.com/1/gilangpereira07/cherry-audio-mg-1-plus",
      "tags": [],
      "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "synapse-audio-dune-4는 Windows용 신시사이저 Synapse Audio Dune 4에서 저장된 파형을 쓰는 웨이브테이블 방식과 가상 아날로그 방식으로 음색을 합성한다. 두 층의 소리 발생기와 음색 변화의 연결 관계를 정하는 변조 행렬을 쓴다.",
-     "ko_points": [
-      "Synapse Audio Dune 4",
-      "웨이브테이블·가상 아날로그",
-      "이중 레이어·변조 행렬"
-     ]
+     "first_seen": "2026-12-26",
+     "new": true
     },
     {
      "id": "995b3b051924ed82",
@@ -3737,7 +3696,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 269,
+      "stars": 271,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/micha3l8/agent-os",
@@ -3756,6 +3715,132 @@
      ]
     },
     {
+     "id": "e1c597d758830ebd",
+     "title": "Gunesmonica86/milvus",
+     "link": "https://github.com/Gunesmonica86/milvus",
+     "summary": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+     "published": "2026-12-22T23:45:36+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 271,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Gunesmonica86/milvus",
+     "tags": [
+      "오픈모델"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": true,
+     "ko_summary": "Milvus는 벡터 검색을 구축하는 머신러닝 엔지니어용 오픈소스 데이터베이스다. 유사도 질의를 위해 임베딩을 저장하고 색인한다.",
+     "ko_points": [
+      "Milvus",
+      "벡터 검색",
+      "임베딩 저장·색인"
+     ]
+    },
+    {
+     "id": "c742e9c3e5be9315",
+     "title": "LukmanDelgado/promptfoo",
+     "link": "https://github.com/LukmanDelgado/promptfoo",
+     "summary": "Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.",
+     "published": "2026-12-22T23:22:54+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 271,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/LukmanDelgado/promptfoo",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "LukmanDelgado/promptfoo는 개발자와 AI 안전팀을 위한 LLM 평가·공격 시험용 명령줄 도구다. 테스트 묶음, 검증 조건별 채점, 모델 간 나란히 비교, 취약점 검사를 제공한다.",
+     "ko_points": [
+      "promptfoo",
+      "LLM 평가",
+      "취약점 검사"
+     ]
+    },
+    {
+     "id": "2f21d2fe8b18c8c3",
+     "title": "Prasetyomedia/cherry-audio-voltage-modular-studio",
+     "link": "https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio",
+     "summary": "Cherry Audio Voltage Modular Studio provides the company's modular synthesis environment on Windows, combining a virtual rack with patch cables and a library of modules for sound design.",
+     "published": "2026-12-22T22:51:55+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 271,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Prasetyomedia/cherry-audio-voltage-modular-studio",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "Cherry Audio의 Voltage Modular Studio는 Windows용 모듈식 음향 합성 환경이다. 가상 랙에 패치 케이블과 모듈 라이브러리를 결합해 소리를 설계한다.",
+     "ko_points": [
+      "Cherry Audio",
+      "Windows",
+      "가상 랙·패치 케이블"
+     ]
+    },
+    {
+     "id": "1b83de0a5876059c",
+     "title": "mergedataold/synapse-audio-dune-4",
+     "link": "https://github.com/mergedataold/synapse-audio-dune-4",
+     "summary": "Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.",
+     "published": "2026-12-22T22:18:41+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 271,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/mergedataold/synapse-audio-dune-4",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": false,
+     "ko_summary": "synapse-audio-dune-4는 Windows용 신시사이저 Synapse Audio Dune 4에서 저장된 파형을 쓰는 웨이브테이블 방식과 가상 아날로그 방식으로 음색을 합성한다. 두 층의 소리 발생기와 음색 변화의 연결 관계를 정하는 변조 행렬을 쓴다.",
+     "ko_points": [
+      "Synapse Audio Dune 4",
+      "웨이브테이블·가상 아날로그",
+      "이중 레이어·변조 행렬"
+     ]
+    },
+    {
+     "id": "5c67f37171c1cc59",
+     "title": "eko-reddy/vectara",
+     "link": "https://github.com/eko-reddy/vectara",
+     "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
+     "published": "2026-12-22T23:42:23+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 270,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/eko-reddy/vectara",
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": false,
+     "ko_summary": "eko-reddy/vectara의 설명에 따르면 Vectara는 문서를 색인하고 출처를 붙인 근거 기반 답변을 반환하는 API 플랫폼이다. 검색한 자료를 활용해 답하는 RAG 애플리케이션 개발자를 대상으로 한다.",
+     "ko_points": [
+      "Vectara",
+      "RAG",
+      "출처 포함 답변"
+     ]
+    },
+    {
      "id": "9948b5409cb933f4",
      "title": "masonzhou848/agno-agents",
      "link": "https://github.com/masonzhou848/agno-agents",
@@ -3764,7 +3849,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 269,
+      "stars": 270,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/masonzhou848/agno-agents",
@@ -3782,30 +3867,6 @@
      ]
     },
     {
-     "id": "2f21d2fe8b18c8c3",
-     "title": "Prasetyomedia/cherry-audio-voltage-modular-studio",
-     "link": "https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio",
-     "summary": "Cherry Audio Voltage Modular Studio provides the company's modular synthesis environment on Windows, combining a virtual rack with patch cables and a library of modules for sound design.",
-     "published": "2026-12-22T22:51:55+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 268,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/Prasetyomedia/cherry-audio-voltage-modular-studio",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "Cherry Audio의 Voltage Modular Studio는 Windows용 모듈식 음향 합성 환경이다. 가상 랙에 패치 케이블과 모듈 라이브러리를 결합해 소리를 설계한다.",
-     "ko_points": [
-      "Cherry Audio",
-      "Windows",
-      "가상 랙·패치 케이블"
-     ]
-    },
-    {
      "id": "9e6c3e10d713773f",
      "title": "margaretthompson1990/claude-code-skills",
      "link": "https://github.com/margaretthompson1990/claude-code-skills",
@@ -3814,7 +3875,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 268,
+      "stars": 270,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/margaretthompson1990/claude-code-skills",
@@ -3834,6 +3895,52 @@
      ]
     },
     {
+     "id": "39c16fdf0f6f3f9c",
+     "title": "opencacheslow1987/anythingllm",
+     "link": "https://github.com/opencacheslow1987/anythingllm",
+     "summary": "For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them through a single API.",
+     "published": "2026-12-22T22:44:39+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 269,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/opencacheslow1987/anythingllm",
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": false
+    },
+    {
+     "id": "09e76b908fd943a6",
+     "title": "GreenCoreFast/gpt-researcher",
+     "link": "https://github.com/GreenCoreFast/gpt-researcher",
+     "summary": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+     "published": "2026-12-22T22:58:16+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 269,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/GreenCoreFast/gpt-researcher",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": false,
+     "ko_summary": "Gpt Researcher는 여러 단계의 웹 검색을 수행하는 AI 조사 도구다. 검색 결과를 모아 출처를 인용한 보고서를 만든다.",
+     "ko_points": [
+      "Gpt Researcher",
+      "다단계 웹 검색",
+      "출처 인용 보고서"
+     ]
+    },
+    {
      "id": "ed09f16d83c23448",
      "title": "cachekernel2/openai-agents-sdk",
      "link": "https://github.com/cachekernel2/openai-agents-sdk",
@@ -3842,7 +3949,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 268,
+      "stars": 269,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/cachekernel2/openai-agents-sdk",
@@ -3869,7 +3976,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 268,
+      "stars": 269,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/Jennifersoft1/toolhouse-ai",
@@ -3889,185 +3996,29 @@
      ]
     },
     {
-     "id": "e1c597d758830ebd",
-     "title": "Gunesmonica86/milvus",
-     "link": "https://github.com/Gunesmonica86/milvus",
-     "summary": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
-     "published": "2026-12-22T23:45:36+00:00",
+     "id": "b94545a2ebf04c57",
+     "title": "nugroho-jose/mcp-hub",
+     "link": "https://github.com/nugroho-jose/mcp-hub",
+     "summary": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+     "published": "2026-12-22T23:27:01+00:00",
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 267,
+      "stars": 268,
       "language": "Rust"
      },
-     "image": "https://opengraph.githubassets.com/1/Gunesmonica86/milvus",
-     "tags": [
-      "오픈모델"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "Milvus는 벡터 검색을 구축하는 머신러닝 엔지니어용 오픈소스 데이터베이스다. 유사도 질의를 위해 임베딩을 저장하고 색인한다.",
-     "ko_points": [
-      "Milvus",
-      "벡터 검색",
-      "임베딩 저장·색인"
-     ]
-    },
-    {
-     "id": "5c67f37171c1cc59",
-     "title": "eko-reddy/vectara",
-     "link": "https://github.com/eko-reddy/vectara",
-     "summary": "For developers building RAG applications, Vectara is the API platform that indexes documents and returns grounded answers with citations.",
-     "published": "2026-12-22T23:42:23+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 267,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/eko-reddy/vectara",
-     "tags": [
-      "문서·업무자동화"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "eko-reddy/vectara의 설명에 따르면 Vectara는 문서를 색인하고 출처를 붙인 근거 기반 답변을 반환하는 API 플랫폼이다. 검색한 자료를 활용해 답하는 RAG 애플리케이션 개발자를 대상으로 한다.",
-     "ko_points": [
-      "Vectara",
-      "RAG",
-      "출처 포함 답변"
-     ]
-    },
-    {
-     "id": "507a1c5f07b87a27",
-     "title": "krishnaghosh502/refact-ai",
-     "link": "https://github.com/krishnaghosh502/refact-ai",
-     "summary": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
-     "published": "2026-12-22T23:21:02+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 267,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/krishnaghosh502/refact-ai",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "refact-ai 저장소는 여러 저장소의 코드를 검토하고 구조를 개선하는 AI 코딩 도우미를 소개한다. 자동 PR 검토, 여러 파일에 걸친 코드 구조 개선, Windows 편집기 내 코드 제안을 지원한다.",
-     "ko_points": [
-      "자동 PR 검토",
-      "여러 파일 구조 개선",
-      "Windows"
-     ]
-    },
-    {
-     "id": "c742e9c3e5be9315",
-     "title": "LukmanDelgado/promptfoo",
-     "link": "https://github.com/LukmanDelgado/promptfoo",
-     "summary": "Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.",
-     "published": "2026-12-22T23:22:54+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 267,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/LukmanDelgado/promptfoo",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "LukmanDelgado/promptfoo는 개발자와 AI 안전팀을 위한 LLM 평가·공격 시험용 명령줄 도구다. 테스트 묶음, 검증 조건별 채점, 모델 간 나란히 비교, 취약점 검사를 제공한다.",
-     "ko_points": [
-      "promptfoo",
-      "LLM 평가",
-      "취약점 검사"
-     ]
-    },
-    {
-     "id": "09e76b908fd943a6",
-     "title": "GreenCoreFast/gpt-researcher",
-     "link": "https://github.com/GreenCoreFast/gpt-researcher",
-     "summary": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-     "published": "2026-12-22T22:58:16+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 267,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/GreenCoreFast/gpt-researcher",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "Gpt Researcher는 여러 단계의 웹 검색을 수행하는 AI 조사 도구다. 검색 결과를 모아 출처를 인용한 보고서를 만든다.",
-     "ko_points": [
-      "Gpt Researcher",
-      "다단계 웹 검색",
-      "출처 인용 보고서"
-     ]
-    },
-    {
-     "id": "a3e4cc3d14081209",
-     "title": "Andrea-ellis1991/llamaindex",
-     "link": "https://github.com/Andrea-ellis1991/llamaindex",
-     "summary": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
-     "published": "2026-12-22T23:39:44+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 267,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/Andrea-ellis1991/llamaindex",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "focus": 3,
-     "first_seen": "2026-12-26",
-     "new": true,
-     "ko_summary": "Andrea-ellis1991/llamaindex는 LLM 앱을 위한 데이터 프레임워크 저장소다. RAG 시스템 개발에 쓰는 문서 색인, 검색 처리 흐름, 질의 엔진과 에이전트 작업 흐름을 제공한다.",
-     "ko_points": [
-      "Llamaindex",
-      "RAG",
-      "문서 색인·검색"
-     ]
-    },
-    {
-     "id": "f17cbb7211754e4d",
-     "title": "Celiknaledi1987/phidata",
-     "link": "https://github.com/Celiknaledi1987/phidata",
-     "summary": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-     "published": "2026-12-22T23:31:33+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 267,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/Celiknaledi1987/phidata",
+     "image": "https://opengraph.githubassets.com/1/nugroho-jose/mcp-hub",
      "tags": [
       "에이전트"
      ],
      "focus": 1,
-     "first_seen": "2026-12-24",
+     "first_seen": "2026-12-25",
      "new": false,
-     "ko_summary": "Phidata는 기억과 지식을 갖춘 AI 에이전트를 만드는 Python 프레임워크다. 도구와 모델을 연결하고 Windows를 포함한 로컬 환경에서 에이전트 팀을 실행한다.",
+     "ko_summary": "AI 클라이언트를 모델 컨텍스트 프로토콜(MCP) 서버에 연결해 주는 로컬 데스크톱 앱입니다. 여러 MCP 서버가 제공하는 도구들을 하나의 창에서 통합 관리할 수 있습니다.",
      "ko_points": [
-      "Phidata",
-      "Python",
-      "로컬 에이전트 팀"
+      "로컬 데스크톱 앱",
+      "AI 클라이언트·MCP 연결",
+      "단일 창 도구 관리"
      ]
     },
     {
@@ -4079,7 +4030,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 266,
+      "stars": 268,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/ayse1847/cherry-audio-six-voice-poly",
@@ -4179,8 +4130,8 @@
    "source": "hackernews: ",
    "type": "hackernews",
    "state": "ok",
-   "note": "40건",
-   "kept": 6
+   "note": "42건",
+   "kept": 7
   },
   {
    "section": "커뮤니티 화제",
@@ -4188,31 +4139,31 @@
    "type": "rss",
    "state": "ok",
    "note": "20건",
-   "kept": 7
+   "kept": 9
   },
   {
    "section": "새 오픈소스",
    "source": "github: topic:llm stars:>200",
    "type": "github",
    "state": "ok",
-   "note": "12건",
-   "kept": 12
+   "note": "13건",
+   "kept": 13
   },
   {
    "section": "새 오픈소스",
    "source": "github: topic:ai-agents stars:>200",
    "type": "github",
    "state": "ok",
-   "note": "10건",
-   "kept": 10
+   "note": "7건",
+   "kept": 7
   },
   {
    "section": "새 오픈소스",
    "source": "github: topic:mcp stars:>200",
    "type": "github",
    "state": "ok",
-   "note": "10건",
-   "kept": 10
+   "note": "8건",
+   "kept": 8
   },
   {
    "section": "국내 AI 뉴스",
@@ -4235,8 +4186,8 @@
    "source": "github: topic:mcp-server stars:>80",
    "type": "github",
    "state": "ok",
-   "note": "15건",
-   "kept": 15
+   "note": "14건",
+   "kept": 14
   },
   {
    "section": "AX 도구 깃허브",
@@ -4272,7 +4223,7 @@
   }
  ],
  "counts": {
-  "total": 155,
-  "new": 72
+  "total": 157,
+  "new": 79
  }
 }

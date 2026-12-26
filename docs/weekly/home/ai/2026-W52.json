@@ -4,7 +4,7 @@
  "week": "2026-W52",
  "monday": "2026-12-21",
  "range": "2026.12.21 ~ 12.27",
- "count": 668,
+ "count": 676,
  "flow": [
   "기업용 인공지능이 에이전트·기획 업무로 확장",
   "새 모델은 성능·비용과 평가 조건을 함께 확인",
@@ -14,13 +14,13 @@
  "team_label": "우리 팀이 해 볼 것",
  "highlight": {
   "app": "ai",
-  "kicker": "새 모델과 사내 검증",
-  "title": "새 클로드, 업무에선 어떨까",
-  "sub": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
+  "kicker": "주요 발표",
+  "title": "클로드 5.6, 코딩 성능 개선",
+  "sub": "문서·코딩 업무에 쓸 모델의 비교 후보가 늘었다.",
   "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
-  "num": null,
-  "num_label": "",
-  "for_us": "외부 평가를 사내 업무 성과로 바로 옮겨 읽지는 말자. 사내 LLM의 보고서·분석 업무에 적용할지는 실제 과제의 정확도와 비용으로 판단하자.",
+  "num": "52.1%",
+  "num_label": "소넷 5.6 코딩 점수",
+  "for_us": "검사 보고서 초안과 장비 데이터 분석 코드로 비교해 보자. 외부 점수와 별도로 사내 과제의 정확도·비용을 측정할 만하다.",
   "for_us_label": "우리 팀에게",
   "href": "feature/ai/2026-W52.html",
   "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
@@ -30,8 +30,17 @@
    "Seeking Alpha",
    "Brief IA"
   ],
-  "numbers": [],
-  "summary": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
+  "numbers": [
+   {
+    "value": "42.2%",
+    "label": "소넷 5.5 코딩 점수"
+   },
+   {
+    "value": "52.1%",
+    "label": "소넷 5.6 코딩 점수"
+   }
+  ],
+  "summary": "문서·코딩 업무에 쓸 모델의 비교 후보가 늘었다.",
   "id": "216256f2598b2451",
   "react": {
    "yt_reviews": [
@@ -60,18 +69,18 @@
  },
  "top": [
   {
-   "id": "b3a07c0495f0e811",
-   "title": "임직원이 만든 에이전트 3415개",
-   "orig_title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
+   "id": "a3f53d0904d88eeb",
+   "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+   "orig_title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
    "line": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
-   "for_us": "계측·검사 팀에서도 반복 업무별 에이전트 아이디어를 모아볼 만하다.",
-   "source": "한국보험신문",
-   "n_sources": 6,
-   "date": "2026-12-24",
+   "for_us": "",
+   "source": "뉴시스",
+   "n_sources": 8,
+   "date": "2026-12-26",
    "tags": [
     "에이전트"
    ],
-   "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94660",
+   "link": "https://www.newsis.com/view/NISX20261224_0003923594",
    "kind": "news",
    "cat": "대기업 AX",
    "query": null,
@@ -192,6 +201,24 @@
    "aa": null
   },
   {
+   "id": "b5878faad0fe2114",
+   "title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+   "orig_title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+   "line": "구매가는 10,799달러로, 36개월간 월 224.16달러 씩 리스료를 내고 만기에 구매가와 판매세를 합한 금액에서 이미 낸 리스료를 뺀 차액만 내면 되니 사실상 36개월 무이자 할부로 봄 Mou…",
+   "for_us": "",
+   "source": "GeekNews",
+   "n_sources": 1,
+   "date": "2026-12-25",
+   "tags": [
+    "에이전트"
+   ],
+   "link": "https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "kind": "discussion",
+   "cat": "대기업 AX",
+   "query": null,
+   "aa": null
+  },
+  {
    "id": "6d49fdc0188283d4",
    "title": "클로드 실행 기록 활용에 질문",
    "orig_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
@@ -227,51 +254,6 @@
      ],
      "uses": [],
      "one": "데이터 미사용 부인과 정책 불신이 엇갈림",
-     "v": "r1",
-     "n": 10
-    }
-   }
-  },
-  {
-   "id": "7c765f0641afc6b2",
-   "title": "950억 모델, 메모리 약 23기가",
-   "orig_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "line": "Inferrax는 Rust와 Metal 4.1을 사용하는 LLM 엔진으로, 95B MoE 모델을 23GiB 메모리에서 구동한다.",
-   "for_us": "애플 실리콘 장비가 있다면 사내 문서 질의로 검토할 만하다. 짧은 입력 시험과 별도로 긴 문서의 메모리·응답을 확인하자.",
-   "source": "Hacker News",
-   "n_sources": 1,
-   "date": "2026-12-23",
-   "tags": [
-    "LLM"
-   ],
-   "link": "https://github.com/erfanzar/inferrex",
-   "kind": "discussion",
-   "cat": "대기업 AX",
-   "query": null,
-   "aa": null,
-   "react": {
-    "hn": {
-     "id": "51022963",
-     "points": 336,
-     "comments": 109,
-     "url": "https://news.ycombinator.com/item?id=51022963",
-     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
-    },
-    "summary": {
-     "pos": [
-      "소비자용 Mac의 대형 모델 실행 가능성에 기대",
-      "새로운 추론 엔진 실험을 반기는 반응"
-     ],
-     "neg": [
-      "짧은 프롬프트 벤치마크의 현실성에 의문",
-      "양자화 품질 검증을 위한 KLD 수치 요구",
-      "모델 다운로드 형식 혼란과 SafeTensors 오류"
-     ],
-     "uses": [
-      "M5 Max 64GB에서 nanochonk 0.2토큰/초 보고",
-      "같은 사용자가 Omlx에서 약 90토큰/초 보고"
-     ],
-     "one": "대형 모델 실행에 기대하나 성능·검증에는 우려",
      "v": "r1",
      "n": 10
     }
@@ -320,67 +302,104 @@
  ],
  "ax": [
   {
-   "id": "900282ae60e4f29b",
+   "id": "e0b5614d8c899c7d",
    "kind": "discussion",
-   "orig_title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
-   "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
-   "what": "작업 분리와 검증 가능성에 따른 에이전트 운영 패턴을 소개한다.",
-   "use": "문서 작성·코드 수정 에이전트의 작업 분리와 검증 설계에 활용한다.",
+   "orig_title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+   "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+   "what": "Claude Code/Codex에 만들고 싶은 영상을 설명하면 대본 작성부터 애니메이션, 장면 전환, 음악에 맞춘 편집, 최종 영상 검수 까지 진행할 수 있도록…",
+   "use": "",
    "stars": null,
    "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "link": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "video": true,
    "video_rank": 2
   },
   {
-   "id": "ef6dcc3c9de1346a",
-   "kind": "discussion",
-   "orig_title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
-   "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
-   "what": "문서 이미지의 표·수식·읽기 순서를 보존해 추출하는 모델이다.",
-   "use": "장비 매뉴얼의 표와 수식을 추출해 사내 LLM 검색 자료로 가공한다.",
-   "stars": null,
-   "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "id": "9460c70d11d1f87c",
+   "kind": "repo",
+   "orig_title": "walidboulanouar/freefall",
+   "title": "walidboulanouar/freefall",
+   "what": "freefall은 macOS용 오픈소스 음성·화면 에이전트로, OpenAI Skydive의 대안을 표방한다. 음성 지시로 클릭하며 다양한 모델을 사용할 수 있다.",
+   "use": "",
+   "stars": 36222,
+   "source": "GitHub",
+   "link": "https://github.com/walidboulanouar/freefall",
    "video": true,
    "video_rank": 2,
    "react": {
-    "yt_reviews": [
-     {
-      "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
-      "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
-      "channel": "Sam Witteveen",
-      "what": "IBM Docling V2 2B·500M을 110페이지 문서로 비교 테스트",
-      "pros": [
-       "수식·스캔 문서 통과율이 구버전 대비 대폭 상승",
-       "표·레이아웃·읽기 순서를 한 번에 구조화해 추출",
-       "Apache 2.0 무료 오픈소스로 로컬 RAG에 적합"
-      ],
-      "cons": [
-       "기본 설정이 구버전 V1을 불러와 직접 지정 필요",
-       "손글씨 숫자와 깨진 스캔 문서에서는 오류 발생",
-       "2B 모델 대량 처리 시 GPU 인프라 직접 운영 필요"
-      ],
-      "how": [
-       "110페이지 테스트 통과율: 2B 71%, 500M 64%",
-       "수식·스캔 문서 통과율: 구버전 7%에서 2B 69%로 향상",
-       "vLLM·Transformers·MLX로 로컬 실행해 DocLang 출력"
-      ],
-      "via": "agy"
-     }
-    ]
+    "hn": {
+     "id": "50901733",
+     "points": 9,
+     "comments": 0,
+     "url": "https://news.ycombinator.com/item?id=50901733",
+     "title": "Freefall – Open-source alternative to OpenAI Skydive"
+    },
+    "gh": {
+     "name": "walidboulanouar/freefall",
+     "stars": 43631,
+     "forks": 7258,
+     "issues": 2614,
+     "url": "https://github.com/walidboulanouar/freefall",
+     "stars_first": 41711,
+     "top_issues": [
+      {
+       "title": "Windows and Linux: help wanted",
+       "comments": 150,
+       "url": "https://github.com/walidboulanouar/freefall/issues/63",
+       "pr": false
+      },
+      {
+       "title": "feat(brain): add \"undo that\" instant command for the last typing action",
+       "comments": 2,
+       "url": "https://github.com/walidboulanouar/freefall/pull/270",
+       "pr": true
+      },
+      {
+       "title": "Docs: MCP setup for more clients, and an MCP registry entry",
+       "comments": 27,
+       "url": "https://github.com/walidboulanouar/freefall/issues/163",
+       "pr": false
+      },
+      {
+       "title": "Add cc-switch as a provider: use the proxy Claude Code and Codex already run",
+       "comments": 7,
+       "url": "https://github.com/walidboulanouar/freefall/pull/2366",
+       "pr": true
+      },
+      {
+       "title": "MCP: `freefall_observe` has no element table, and the Linux/Windows clients cannot stay connected fo",
+       "comments": 18,
+       "url": "https://github.com/walidboulanouar/freefall/issues/1510",
+       "pr": false
+      }
+     ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "MCP 설정 문서가 세 클라이언트만 다룸",
+      "MCP 관찰 결과에 접근성 요소 표가 없음",
+      "리눅스·윈도 클라이언트의 MCP 연결 유지에 문제"
+     ],
+     "uses": [
+      "리눅스에서 Claude Code로 Freefall MCP 제어를 시도"
+     ],
+     "one": "MCP 제어 시도에서 관찰 정보·연결 유지 한계가 보고됨",
+     "v": "r1",
+     "n": 5
+    }
    }
   },
   {
-   "id": "50f7e1f5f4f994f5",
+   "id": "900282ae60e4f29b",
    "kind": "discussion",
-   "orig_title": "Luxir - 전문 검색, 벡터 검색, 패싯 검색과 분석을 지원하는 오픈소스 검색 엔진",
-   "title": "Luxir - 전문 검색, 벡터 검색, 패싯 검색과 분석을 지원하는 오픈소스 검색 엔진",
-   "what": "키워드·벡터 검색과 패싯 집계를 함께 제공하는 검색 엔진이다.",
-   "use": "사내 위키 검색에 키워드·벡터 검색을 결합하고 문서 분류별 수를 제공한다.",
+   "orig_title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+   "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+   "what": "코딩 에이전트를 함께 쓰는 5가지 패턴을 작업 분리와 자동 검증 가능성에 따라 소개한다. Google·MIT 연구에서 독립 금융 과제 점수는 단일 에이전트보다…",
+   "use": "",
    "stars": null,
    "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39387&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "video": true,
    "video_rank": 2
   },
@@ -389,8 +408,8 @@
    "kind": "repo",
    "orig_title": "lymvista/DeskDive",
    "title": "lymvista/DeskDive",
-   "what": "여러 운영체제에서 모델·MCP와 연결하는 데스크톱 제어 도구다.",
-   "use": "MCP 에이전트로 장비 데이터 분석 프로그램의 반복 조작을 시험한다.",
+   "what": "DeskDive는 약 17MB 크기의 Rust 기반 오픈소스 Skydive 대안이다. 세 운영체제를 지원하며, 6ms 미만 화면 캡처와 다양한 모델·stdio…",
+   "use": "",
    "stars": 4527,
    "source": "GitHub",
    "link": "https://github.com/lymvista/DeskDive",
@@ -460,80 +479,52 @@
    }
   },
   {
-   "id": "93cf4478fe261413",
+   "id": "ef6dcc3c9de1346a",
    "kind": "discussion",
-   "orig_title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
-   "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
-   "what": "코드 구조와 의존성을 그래프로 저장하는 에이전트 탐색 도구다.",
-   "use": "사내 분석 코드의 호출 관계를 조회해 코딩 에이전트의 탐색을 줄인다.",
+   "orig_title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+   "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+   "what": "IBM Granite Docling V2 2B는 매개변수 22억 개로 문서 이미지의 내용과 구조를 함께 추출한다. 글을 읽는 순서와 표의 병합 셀을 보존하고,…",
+   "use": "",
    "stars": null,
    "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "react": {
+    "yt_reviews": [
+     {
+      "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+      "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+      "channel": "Sam Witteveen",
+      "what": "IBM Docling V2 2B·500M을 110페이지 문서로 비교 테스트",
+      "pros": [
+       "수식·스캔 문서 통과율이 구버전 대비 대폭 상승",
+       "표·레이아웃·읽기 순서를 한 번에 구조화해 추출",
+       "Apache 2.0 무료 오픈소스로 로컬 RAG에 적합"
+      ],
+      "cons": [
+       "기본 설정이 구버전 V1을 불러와 직접 지정 필요",
+       "손글씨 숫자와 깨진 스캔 문서에서는 오류 발생",
+       "2B 모델 대량 처리 시 GPU 인프라 직접 운영 필요"
+      ],
+      "how": [
+       "110페이지 테스트 통과율: 2B 71%, 500M 64%",
+       "수식·스캔 문서 통과율: 구버전 7%에서 2B 69%로 향상",
+       "vLLM·Transformers·MLX로 로컬 실행해 DocLang 출력"
+      ],
+      "via": "agy"
+     }
+    ]
+   }
   },
   {
-   "id": "3d6e81a4c81c53b7",
+   "id": "448dc186b2fad28f",
    "kind": "repo",
-   "orig_title": "xzx34/PaperDraw",
-   "title": "xzx34/PaperDraw",
-   "what": "에이전트의 논문 그림·표 제작과 검토를 조율하는 도구다.",
-   "use": "계측·검사 연구 보고서의 그림·표 초안 제작과 교정에 활용한다.",
-   "stars": 993,
+   "orig_title": "Bndrwe/bob",
+   "title": "Bndrwe/bob",
+   "what": "bob은 AI 에이전트용 3차원 모델링·조명·빛의 경로를 추적하는 렌더링 도구다. 외부 의존성 없이 1.08MB 파일 하나로 구성된다.",
+   "use": "",
+   "stars": 2400,
    "source": "GitHub",
-   "link": "https://github.com/xzx34/PaperDraw",
-   "react": {
-    "gh": {
-     "name": "xzx34/PaperDraw",
-     "stars": 1185,
-     "forks": 65,
-     "issues": 1,
-     "url": "https://github.com/xzx34/PaperDraw",
-     "stars_first": 1165,
-     "top_issues": [
-      {
-       "title": "chore: add test artifact exclusions to gitignore",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/5",
-       "pr": true
-      },
-      {
-       "title": "fix(interface): secure subprocess working directory using pathlib",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/4",
-       "pr": true
-      },
-      {
-       "title": "fix(codex): prevent command injection via strict session ID validation",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/3",
-       "pr": true
-      },
-      {
-       "title": "fix(interface): secure subprocess cwd with pathlib resolution",
-       "comments": 1,
-       "url": "https://github.com/xzx34/PaperDraw/pull/2",
-       "pr": true
-      },
-      {
-       "title": "Check the exponent when proofreading numbers in figures and tables",
-       "comments": 0,
-       "url": "https://github.com/xzx34/PaperDraw/pull/1",
-       "pr": true
-      }
-     ]
-    },
-    "summary": {
-     "pos": [],
-     "neg": [
-      "검사 브랜치에서 테스트 구조 미발견·산출물 제외 설정 미비",
-      "작업 경로·세션 ID 검증 누락으로 보안 우려",
-      "숫자 교정에서 지수를 놓쳐 1,000배 오류 통과"
-     ],
-     "uses": [],
-     "one": "테스트·입력 검증·숫자 교정 결함이 지적됨",
-     "v": "r1",
-     "n": 5
-    }
-   }
+   "link": "https://github.com/Bndrwe/bob"
   }
  ],
  "rest": [
@@ -681,19 +672,6 @@
    ],
    "mi": false,
    "link": "https://github.com/Jennifersoft1/toolhouse-ai"
-  },
-  {
-   "section": "AX 도구 깃허브",
-   "title": "Andrea-ellis1991/llamaindex",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [
-    "에이전트",
-    "LLM",
-    "문서·업무자동화"
-   ],
-   "mi": false,
-   "link": "https://github.com/Andrea-ellis1991/llamaindex"
   },
   {
    "section": "AX 도구 깃허브",
@@ -1396,6 +1374,19 @@
    "link": "https://commontraces.org/"
   },
   {
+   "section": "커뮤니티 화제",
+   "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+   "source": "GeekNews",
+   "date": "2026-12-21",
+   "tags": [
+    "에이전트",
+    "LLM",
+    "오픈모델"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
    "section": "AX 도구 깃허브",
    "title": "Motionsites-AI/walk-in-skill",
    "source": "GitHub",
@@ -1803,6 +1794,18 @@
   },
   {
    "section": "AX 도구 깃허브",
+   "title": "xzx34/PaperDraw",
+   "source": "GitHub",
+   "date": "2026-12-16",
+   "tags": [
+    "에이전트",
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://github.com/xzx34/PaperDraw"
+  },
+  {
+   "section": "AX 도구 깃허브",
    "title": "KhairallahA/awesome-free-ai",
    "source": "GitHub",
    "date": "2026-12-15",
@@ -1850,6 +1853,17 @@
    ],
    "mi": false,
    "link": "https://github.com/yyexee/stocks-agent"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Dust 9B - 사진/설명에서 부품별 편집이 가능한 3D 모델링 코드를 생성하는 모델",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39709&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
    "section": "주요 발표",
@@ -1952,17 +1966,6 @@
    "link": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
-   "section": "커뮤니티 화제",
-   "title": "약 1년간 놓친 Anacron 백도어, 이제 어떻게 해야 할까?",
-   "source": "GeekNews",
-   "date": "2026-12-25",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39692&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
    "section": "국내 AI 뉴스",
    "title": "[금융의 미래] ‘에이전트 AI’의 등장…판이 바뀐다",
    "source": "스트레이트뉴스",
@@ -1972,6 +1975,17 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCQXM3SFo3R0t2QXc2WC1tVlVKdHFjN2dGMVFBTkNnMFdOTWI2M1picC1mQnZvdm5nbnVvdjN0VWZJbXJydURGTzM0eWNEQ3lwcy15SWxkS0ZEUkFCRFlIbjJXeVNKQnR0NnJrZDhiQkcyTUHSAXdBVV95cUxONTdWM1l5Z1RqV21IQVNqYktvQllEdWZ6OF8yaEo4R3FpaXJHTGpSZnduTGpKa1U1cWZ0VER2cG1ScVV4UjFFaEFSaUVVR2laN0cxcVVLUjZhem5LQUhqZkE0cU83YnFPaWx6T21vMDZpVklHQnVKVQ?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
+   "title": "금융사 경쟁력 가르는 ‘AI’…핵심 업무 자동화·보안 고도화",
+   "source": "에너지경제신문",
+   "date": "2026-12-25",
+   "tags": [
+    "문서·업무자동화"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vT3RGTnhORmlqRDhibThUWE95VDRfdFZQZk94bGlpTER4UzcwMXhBN2dhMHBRT201a1JCSGduZnp2cG1uZ1RTOFQ3MHpYTWtsY1FqaDI1RG1xOUU?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
@@ -2060,17 +2074,6 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQclpkczZIdk1EQ3pHQl84dGR3NDZiLXM0Mno3dm1CRk1GWTVvTWx6cW9kZTdIRVlUQXlhSUpZVHNaOFBDLS1XbXZraGZuRnJvcVRHTTUyNVhHWGYxa3FzSVFPdWVyQmhXTEhpcWpsOFpLaGlVOUFwVllxTTZMVjhlem52SnpPMlZ6eTJ1LTlrMVRoQ2RzWUoyM2IybmNiTnBGeXhhRTJGOVB3RkxZVWY1MC1nVm1zbjJHV29UdA?oc=5"
-  },
-  {
-   "section": "주요 발표",
-   "title": "Claude Is Refusing to Do Math: Does AI Have a Mind?",
-   "source": "Brandsynario",
-   "date": "2026-12-24",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYWpUYlhzVDhRaGV6YXpOQzBEUmdfblgwQ0JvZk9KNC05cE5oVC1KbjlGdDBoZUpTcVJBSTJyYnV6cDU1TDZhSFJjT3R2U2FjWVhLS0E3YnU2SExESG04RGo2Vm4xZjl3RnotbGRZOVg1Y1p2dFE?oc=5"
   },
   {
    "section": "주요 발표",
@@ -2430,6 +2433,17 @@
   },
   {
    "section": "국내 AI 뉴스",
+   "title": "한화생명, 임직원이 만든 AI 에이전트 3415개… 업무혁신 가속",
+   "source": "한국보험신문",
+   "date": "2026-12-24",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DbXJ3ZnR2UUh4a092ZHJKaWIyOS1ldkZiaDIzMmZ6aXBJcDJaX1Q5emYydXUxeHlaczZEQWRFcThBTF9rLUhVeUFFWHRTZTlPbUo4eGhncUJtU2FrVl9WUXBadTVCbjQtOXFR0gFvQVVfeXFMTzNuSVJUbU5wQ3RmbGJSXzVpRDBOSFhVWTdicmZ1SWJ2cDloYUE5ektud0w4azFVNm94REJfNXNhMlNwYjByQ09QOW1aUmRaV00wV0N3Q3ZrQTNrNzJNZzhzaHdRWlFQOFVGYk5KVEFZ?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
    "title": "한화생명, AI 에이전트 3415개 개발…업무시간 단축·보험업무 생산성 혁신",
    "source": "폴리뉴스 Polinews",
    "date": "2026-12-24",
@@ -2449,6 +2463,17 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMZi1SbXdCUld0ZFNPWC1xSUVRSDMwdGJXQzY1cUkwOUtSUTlMU1VOTUJ2bDRqRjY3ZUxUczJPR2h0Xy1FSUMxdDJMcTJYakp5RDkxR0FwTExQMzlNdFRzRWdNb3lUSFFSdDBfVWdVYW44QQ?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
+   "title": "[금융 이모저모] 한화생명, 임직원 제작 AI 에이전트 3415개 확보",
+   "source": "굿모닝경제",
+   "date": "2026-12-24",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwT1ZrejU3Wm4wcWw2UGhSME02NThBczlRYmNhU1ExTzI4dFlGYV85cHRsYVdKbHNDY0J0RXJVZ0xGRFZRTWpJTXJMLUtSY2xVSDdIT2dMUzJmVks0VFFacWtMY2dCdTZyYTltZA?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
@@ -2825,6 +2850,17 @@
    ],
    "mi": false,
    "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "source": "Hacker News",
+   "date": "2026-12-23",
+   "tags": [
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://github.com/erfanzar/inferrex"
   },
   {
    "section": "커뮤니티 화제",
@@ -3512,6 +3548,17 @@
    "link": "https://github.com/erfanzar/inferrax"
   },
   {
+   "section": "새 오픈소스",
+   "title": "cscsearching/ai-api-price-calculator",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://github.com/cscsearching/ai-api-price-calculator"
+  },
+  {
    "section": "국내 AI 뉴스",
    "title": "은행원이 직접 AI 에이전트 만든다…하나금융, 독자 기술로 금융 AX 승부수",
    "source": "테크M",
@@ -3645,17 +3692,6 @@
   },
   {
    "section": "AX 도구 깃허브",
-   "title": "Celiknaledi1987/phidata",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [
-    "에이전트"
-   ],
-   "mi": false,
-   "link": "https://github.com/Celiknaledi1987/phidata"
-  },
-  {
-   "section": "AX 도구 깃허브",
    "title": "Ilhamyildiz62/make-mcp",
    "source": "GitHub",
    "date": "2026-12-22",
@@ -3664,6 +3700,17 @@
    ],
    "mi": false,
    "link": "https://github.com/Ilhamyildiz62/make-mcp"
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "title": "nugroho-jose/mcp-hub",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://github.com/nugroho-jose/mcp-hub"
   },
   {
    "section": "AX 도구 깃허브",
@@ -3697,6 +3744,17 @@
    ],
    "mi": false,
    "link": "https://github.com/GreenCoreFast/gpt-researcher"
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "title": "opencacheslow1987/anythingllm",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [
+    "문서·업무자동화"
+   ],
+   "mi": false,
+   "link": "https://github.com/opencacheslow1987/anythingllm"
   },
   {
    "section": "AX 도구 깃허브",
@@ -4041,6 +4099,18 @@
    ],
    "mi": false,
    "link": "https://news.hada.io/topic?id=39388&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Luxir - 전문 검색, 벡터 검색, 패싯 검색과 분석을 지원하는 오픈소스 검색 엔진",
+   "source": "GeekNews",
+   "date": "2026-12-21",
+   "tags": [
+    "문서·업무자동화",
+    "오픈모델"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39387&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
    "section": "새 오픈소스",
@@ -4829,17 +4899,6 @@
   },
   {
    "section": "새 오픈소스",
-   "title": "Bndrwe/bob",
-   "source": "GitHub",
-   "date": "2026-12-18",
-   "tags": [
-    "에이전트"
-   ],
-   "mi": false,
-   "link": "https://github.com/Bndrwe/bob"
-  },
-  {
-   "section": "새 오픈소스",
    "title": "vunokfertoas/artex",
    "source": "GitHub",
    "date": "2026-12-18",
@@ -5349,18 +5408,6 @@
    "link": "https://github.com/ethanplusai/tempu"
   },
   {
-   "section": "새 오픈소스",
-   "title": "walidboulanouar/freefall",
-   "source": "GitHub",
-   "date": "2026-12-15",
-   "tags": [
-    "에이전트",
-    "오픈모델"
-   ],
-   "mi": false,
-   "link": "https://github.com/walidboulanouar/freefall"
-  },
-  {
    "section": "화제 영상",
    "title": "What xQc Gets Right About AI",
    "source": "Matthew Berman",
@@ -5487,6 +5534,15 @@
   },
   {
    "section": "주요 발표",
+   "title": "Anthropic co-founder advises everyone to get plenty of sleep before 2027 as AI advances",
+   "source": "mobidevices.com",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQckxJeWRVQjdqWjc0TGlJSTIxbjJqcHhRdVhsLXVncjJ4RTFxMjAxaTZYUy1RMDVmZlRpVDlzcFRxU2pueGNucXNtdm54Q3Vnc0FTSktYSFE4Tmh3Q3RiekFFLUt1cFFzZ1dVOXJPSDBIcWVwazllTVlaQnRpNDUyeWNaWDJSRTB3Z2FLbDhrZDdyTnlWNWc?oc=5"
+  },
+  {
+   "section": "주요 발표",
    "title": "Chinese AI company StartLux announces it will not license to US-based Anthropic or its affiliates",
    "source": "WEEX",
    "date": "2026-12-25",
@@ -5532,21 +5588,21 @@
   },
   {
    "section": "커뮤니티 화제",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "source": "Hacker News",
+   "date": "2026-12-25",
+   "tags": [],
+   "mi": false,
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+  },
+  {
+   "section": "커뮤니티 화제",
    "title": "Inference Cooperative",
    "source": "Hacker News",
    "date": "2026-12-25",
    "tags": [],
    "mi": false,
    "link": "https://docs.inference.coop/"
-  },
-  {
-   "section": "커뮤니티 화제",
-   "title": "Opus 5.6이 내 결정에 반대하는 항목을 따로 기록하고 나 몰래 기능을 구현했다",
-   "source": "GeekNews",
-   "date": "2026-12-25",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39688&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
    "section": "국내 AI 뉴스",
@@ -5612,15 +5668,6 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk8xVzVqWXMxTS1McG5lTVR1eHFNUjNTeEtPbGg2SXFpa2xrSUxyRXNodWhuSEVJYmFTeV92RWxHa3NZYlVOZjZ2blpNcnhpRmN5MDhBX1ZidVZtZGt3YktwLS05T3JrWU9mRmFvYzRoNnJqSndfTTJkbkwyQTMzY2JSTDZpaDFqU3NmbE1MamMxa1AxLXlfNk5hUEdUSHNsTDRjblVaSmt5bmxa?oc=5"
-  },
-  {
-   "section": "주요 발표",
-   "title": "Anthropic is pushing for AI regulation through laws and audits, and is reportedly aiming for a 'hierarchical access system.'",
-   "source": "GIGAZINE",
-   "date": "2026-12-24",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MMF9DS3hEUXN5U0tzUWU5NWdOZXRVU0dxUGU2Q2oyajFZTTdER0ZPSUFueWNERVVGSERmeDhFdW5XaWprdHpKcXktZkJDUnN0ejBXMmM4WFF3S05DNk05by1LWVh1ekd6SmIwMkFRYWFwUUsw?oc=5"
   },
   {
    "section": "주요 발표",
@@ -5779,6 +5826,15 @@
   },
   {
    "section": "국내 AI 뉴스",
+   "title": "[마켓H] 제논, 상장 첫날 공모가 2.9배…AI 투자심리 살렸다",
+   "source": "한스경제",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLdmhGRXBCYlZ0YkhuaEdFZEN6YTBBak92cVNKbHY5Q3UzU1NXVWVQaVF5bXFzQzAxTVRJRW11WkFvZjFCam1ic3RrdWF3LVV5d1E2ZHNkS2U0OGU4UFFGS1FaUTBpSGNqenZqWTdaTdIBb0FVX3lxTFBLdmhGRXBCYlZ0YkhuaEdFZEN6YTBBak92cVNKbHY5Q3UzU1NXVWVQaVF5bXFzQzAxTVRJRW11WkFvZjFCam1ic3RrdWF3LVV5d1E2ZHNkS2U0OGU4UFFGS1FaUTBpSGNqenZqWTdaTQ?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
    "title": "제논, 24일 코스닥 시장 상장…“실적 기반 AI 경쟁력으로 플랫폼 사업 확대·수익성 보강”",
    "source": "더스탁(The Stock)",
    "date": "2026-12-24",
@@ -5821,6 +5877,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xRENqYW80dFp3a0FJRVlnVE5pTmdocWktY0lJYnVtcnhyb2M3QjRHOVJIbEtuc3Jqcnk5YXRHYW4tQzU5aGR0eEF5WlJQa2pPQ3UwWg?oc=5"
+  },
+  {
+   "section": "국내 AI 뉴스",
+   "title": "이모션글로벌, ‘웹어워드 코리아 2026’서 2관왕 달성",
+   "source": "디지털 인사이트 DIGITAL iNSIGHT",
+   "date": "2026-12-24",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQeWFNS3dfWmRPVDdybTl0WFREaFpOX1hqbkVGcTBoZkI0YlFUazA1OWJsNE9sQllncDFyclRpalBkMnZtQ0g5S2NrcXkteE1GYjBmYkJoZ21CdmNlZUNXU0UzNTNSMElDQWRzbXl1Q3A1RlF3NWdUQjV1NDFaRXdlS2VXclFZTmNQU2otUFk0X0xPak02dWFaeGx5ZmJnbGZ5aDhpSEtiMTVZRFh3TS1RY1BoWTVMOE5LRnkzUzJRZFFKWEdCMVdHS0pqU2pNMEQ5SDFNbE00ZHNyUEtVeEp6OXJ5X1hPWkVxaTI0UE5BZnJLZ1NqY3Y5TnFqaG5KeGdXbTZGRGhteEJxYkVjbXlYVGhISlNUUmJaZm9KVXRR?oc=5"
   },
   {
    "section": "국내 AI 뉴스",
@@ -6527,6 +6592,15 @@
    "link": "https://huggingface.co/papers/2612.39578"
   },
   {
+   "section": "화제 논문",
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "source": "HF Daily Papers",
+   "date": "2026-12-22",
+   "tags": [],
+   "mi": false,
+   "link": "https://huggingface.co/papers/2612.38130"
+  },
+  {
    "section": "에이전트·업무자동화 논문",
    "title": "Exploring Simple Emergent Intelligence through Organic Learning",
    "source": "arXiv",
@@ -6673,15 +6747,6 @@
   },
   {
    "section": "AX 도구 깃허브",
-   "title": "krishnaghosh502/refact-ai",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [],
-   "mi": false,
-   "link": "https://github.com/krishnaghosh502/refact-ai"
-  },
-  {
-   "section": "AX 도구 깃허브",
    "title": "Prasetyomedia/cherry-audio-voltage-modular-studio",
    "source": "GitHub",
    "date": "2026-12-22",
@@ -6706,6 +6771,15 @@
    "tags": [],
    "mi": false,
    "link": "https://github.com/ayse1847/cherry-audio-six-voice-poly"
+  },
+  {
+   "section": "AX 도구 깃허브",
+   "title": "gilangpereira07/cherry-audio-mg-1-plus",
+   "source": "GitHub",
+   "date": "2026-12-22",
+   "tags": [],
+   "mi": false,
+   "link": "https://github.com/gilangpereira07/cherry-audio-mg-1-plus"
   },
   {
    "section": "AX 도구 깃허브",
