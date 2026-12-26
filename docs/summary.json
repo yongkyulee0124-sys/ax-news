@@ -1,101 +1,90 @@
 {
- "generated_at": "2026-12-26T11:40+09:00",
+ "generated_at": "2026-12-27T08:40+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "url": "ai/",
    "counts": {
     "total": 157,
-    "new": 87
+    "new": 53
    },
-   "digest": "• 에이전트의 지시 위반 점검, 사용자 피드백에서 교훈 추출, 실행 틀의 자기 개선과 효과 검증이 주요 주제다.\n• RUA-R1은 시범 동작 없이 온라인 강화학습만으로 훈련하며, 7개 시뮬레이터·5개 물리 엔진·10종 로봇 형태의 시나리오를 학습한다.\n• LLaVA-OneVision-2.5는 같은 가중치로 저장 영상과 실시간 영상을 처리하며, 최대 초당 30프레임 스트리밍을 지원한다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
-     "link": "https://arxiv.org/abs/2612.41276",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "제한된 점검 예산이 LLM 에이전트의 지시 위반 유형별로 어떻게 배분되는지 분석한다. 환경 3개·모델 2개·판정 10,800건을 사용하며, 전체 위반 적발률은 유형별 결과를 평균낸 지표라는 한계를 짚는다."
-    },
-    {
-     "title": "Evolving Agent Expertise from Conversational Feedback",
-     "link": "https://arxiv.org/abs/2612.41207",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "대화 기록에 담긴 사용자 피드백으로 LLM 에이전트의 개선점을 찾는 문제를 다룬다. 피드백에는 절차 오류·지식 부족·기술의 잘못된 적용이 섞여 있어, 여러 의견을 모아 재사용할 교훈을 찾아야 한다."
-    },
-    {
-     "title": "한 시대의 끝 - 내 손으로 코드를 쓰는 건 내년이 마지막일지도",
-     "link": "https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
+     "link": "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
      "source": "GeekNews",
      "tags": [
-      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Microsoft Copilot Adds Claude Opus 5.6 and Sonnet 5.6 Across Word, Excel and PowerPoint",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGp4cml1YnhwYjZrd19zeHFDcmk0MElwZ2YtWGh3bVlXX0VmUzlTV1l4ZkZDZFJXcXdNaFpVbnpTcnU3bm9xQUlpNGVtZVlpVGdmdlhkUEZDLW1HVG9zZ0VCWjJNeEplNTdBZ1VSQXJWVXNKMmZkVFN0TWl0OWMzN2xPZEJZVWEycThIOGVIa1ZQSlhZM1V2YkllSFVjX25WeWNRdzRHRndXMFJ4T3dSbzU0WWw1SFVKWEF0Q253?oc=5",
+     "source": "KarloBag.eu",
+     "tags": [
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
+     "link": "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "2시간 업무가 13분으로…한화생명, AI 에이전트 3415개 가동",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdlJOMG5hSXVMXzlTYy1wM3FEenAyTkdrYVh3ZHEySEROUFVESUM0QkpKeU50QW5XTndDbVQtYWdEMy11S0Znc01pRVJVV3JyVWdlcGU0TVIwS2VyNnRkVnplZGtvcXd6cGxN0gFvQVVfeXFMUE1sMXFhRmVkMWt3R01Id1ZkWEhadm1hMGJlbzl2b2x0MjBVRUpIWEFNNUwxVjc2R2paOG5lMnFTa1BYcExBVWFWZFRuNjNEbFlqWGhtSGt3TXlpZUVURVZFVl9XNVJodjdoazd0c3pj?oc=5",
+     "source": "더퍼블릭",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
+     "link": "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
       "LLM"
      ],
      "ko_summary": null
     },
     {
-     "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
-     "link": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
+     "title": "[4th리포트] AI 에이전트의 거짓말…국민 일상·기업 업무 맡겨도 되나",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNTdiMXBRbEZiUHNHZVNJanlMRWZMZ2NEX2xvenlyamR4bGt2YWxNNjhNaDE2Ty1MTkxNQ3J1cnY1cDM0UDBpbi1KWmtWajYtTnVNQm9ELUtJb0dyX1hrdG5vamM?oc=5",
+     "source": "포쓰저널",
      "tags": [
-      "에이전트",
-      "LLM",
-      "오픈모델"
+      "에이전트"
      ],
-     "ko_summary": "Cinetic은 Claude Code·Codex가 설명을 받아 대본부터 애니메이션, 편집, 검수까지 진행하도록 돕는 오픈소스 스킬이다. 수정 가능한 소스 코드를 제공하며, 글자 간격 등을 계산한 애니메이션과 마스크·8가지 합성 효과를 지원한다."
+     "ko_summary": null
     },
     {
-     "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-     "link": "https://arxiv.org/abs/2612.41437",
-     "source": "arXiv",
+     "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
+     "source": "MLQ.ai",
      "tags": [
-      "에이전트",
-      "LLM",
-      "멀티모달"
-     ],
-     "ko_summary": "RUA-R1은 Qwen3.8-27B를 바탕으로 시범 동작 없이 온라인 강화학습만으로 훈련한 로봇 조작 에이전트다. 단일 시뮬레이터를 넘어 시뮬레이터 7개·물리 엔진 5개·로봇 형태 10종의 13,890개 시나리오를 학습한다."
-    },
-    {
-     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-     "link": "https://huggingface.co/papers/2612.41450",
-     "source": "HF Daily Papers",
-     "tags": [
-      "에이전트",
       "LLM"
      ],
-     "ko_summary": "RSIBench는 에이전트가 자신의 실행 틀을 개선할 수 있는지 평가하는 벤치마크다. 문맥·도구·피드백 사용 방식을 바꿨을 때 처음 보는 작업에도 효과가 이어지는지, 어떤 변경이 도움이 되는지 검증한다."
+     "ko_summary": null
     },
     {
-     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-     "link": "https://huggingface.co/papers/2612.41368",
-     "source": "HF Daily Papers",
+     "title": "Creator releases 3-hour anime on the life of Jesus made with Claude",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVVJUFpHaE5xMnBxVmp1UXVFOUM2WlhLSkYtOGVwLXF1WHRkamhXcThfd0RuN0dWZEVnOGU4T0E2OU1TXy1sSmpkeFBXMEUtbTV0ZzNwaW1ocmV2azBzRTJRQUFSMTFwbC1BV0ctQUNISTJFaWhYWHMxN0Vqd0RjOF9CcVhWTTNTb2M0Ni04dkM5TExZOW5VdXdhamM?oc=5",
+     "source": "Pasquale Pillitteri",
      "tags": [
-      "에이전트",
       "LLM"
      ],
-     "ko_summary": "RSI-Galaxy는 에이전트의 실행 틀을 진화·확장·내재화하는 3단계 자기 개선 체계다. 첫 단계에서는 기본 실행 루프를 고정하고, 작업별로 지시문·계획·도구·기억·문맥 압축 모듈을 선택해 생성·분석·개선 과정을 반복한다."
-    },
-    {
-     "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-     "link": "https://huggingface.co/papers/2612.38897",
-     "source": "HF Daily Papers",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "멀티모달"
-     ],
-     "ko_summary": "LLaVA-OneVision-2.5는 40억·90억 매개변수의 영상 이해 모델군이다. 같은 모델 가중치로 저장 영상과 실시간 영상을 처리하며, 코덱 기반으로 영상을 토큰으로 바꿔 최대 초당 30프레임의 스트리밍을 지원한다."
+     "ko_summary": null
     }
    ],
    "errors": 0
@@ -103,22 +92,23 @@
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "url": "semi/",
    "counts": {
-    "total": 105,
-    "new": 38
+    "total": 92,
+    "new": 31
    },
-   "digest": "• 반도체 초미세 결함 검사 기술에서 레이저를 25개로 나눠 극자외선 출력을 36배로 높였다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JTWQ0Tk02blM1emlTQ19uR1RQQWY5OFpRY1M5Ri1kQ3FGVDZweDd6TXVCS1c1cWJ6Zmh2VS1IMFA0NGp2NnBYem1tbXJuemZqZERFdlln?oc=5",
-     "source": "특허뉴스",
+     "title": "영우디에스피, 웨이퍼 검사장비 첫 출하…반도체 신사업 본격화",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16cFdnX3p3aEhJX2R2Um9OQWVzbEpMc05ET2g1YjI0Y0ZTb3pvSWhQT3VmRHB2WHpJMVVya3pBWFRkaUthcHFUeUs5MTFWNGNVVWc?oc=5",
+     "source": "매일경제",
      "tags": [
-      "결함검사"
+      "결함검사",
+      "계측·검사장비"
      ],
-     "ko_summary": "반도체 초미세 결함 검사 기술에서 레이저를 25개로 나눠 극자외선 출력을 36배로 높였다."
+     "ko_summary": null
     }
    ],
    "errors": 0
