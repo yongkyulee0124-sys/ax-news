@@ -6,21 +6,21 @@
  "range": "2026.12.21 ~ 12.27",
  "count": 676,
  "flow": [
-  "기업용 인공지능이 에이전트·기획 업무로 확장",
-  "새 모델은 성능·비용과 평가 조건을 함께 확인",
-  "에이전트 점검과 사용자 피드백 활용이 연구 과제"
+  "업무용 에이전트가 현장 제작·기획으로 확산",
+  "모델 평가는 과제별 성능·비용을 함께 비교",
+  "에이전트 점검과 사용자 피드백 관리에 주목"
  ],
- "for_team": "보고서 에이전트의 오류를 유형별로 점검하고, 사용자 수정 의견에서 재사용할 교훈을 모아보자.",
+ "for_team": "보고서 초안 자동화를 시범 적용하고, 오류 유형별 점검과 사용자 피드백을 함께 기록하자.",
  "team_label": "우리 팀이 해 볼 것",
  "highlight": {
   "app": "ai",
-  "kicker": "주요 발표",
-  "title": "클로드 5.6, 코딩 성능 개선",
-  "sub": "문서·코딩 업무에 쓸 모델의 비교 후보가 늘었다.",
+  "kicker": "클로드 신모델",
+  "title": "클로드 5.6, 무엇이 달라졌나",
+  "sub": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
   "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
-  "num": "52.1%",
-  "num_label": "소넷 5.6 코딩 점수",
-  "for_us": "검사 보고서 초안과 장비 데이터 분석 코드로 비교해 보자. 외부 점수와 별도로 사내 과제의 정확도·비용을 측정할 만하다.",
+  "num": "61점",
+  "num_label": "GPT-6.3 아스트라 · 아티피셜 애널리시스 지능 지수로 두 모델을 비교했다.",
+  "for_us": "사내 보고서 작성과 분석 코드 수정 과제로 후보 모델을 비교하자. 실제 업무의 정확도와 비용을 함께 측정하자.",
   "for_us_label": "우리 팀에게",
   "href": "feature/ai/2026-W52.html",
   "orig": "https://mobidevices.com/en/claude-opus-5-6-and-sonnet-5-6",
@@ -32,15 +32,15 @@
   ],
   "numbers": [
    {
-    "value": "42.2%",
-    "label": "소넷 5.5 코딩 점수"
+    "value": "65점",
+    "label": "오퍼스 5.6"
    },
    {
-    "value": "52.1%",
-    "label": "소넷 5.6 코딩 점수"
+    "value": "61점",
+    "label": "GPT-6.3 아스트라"
    }
   ],
-  "summary": "문서·코딩 업무에 쓸 모델의 비교 후보가 늘었다.",
+  "summary": "앤트로픽이 오퍼스 5.6과 소넷 5.6을 출시했다.",
   "id": "216256f2598b2451",
   "react": {
    "yt_reviews": [
@@ -70,10 +70,10 @@
  "top": [
   {
    "id": "a3f53d0904d88eeb",
-   "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+   "title": "한화생명, 직원 62.8% 에이전트 제작",
    "orig_title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
-   "line": "한화생명 임직원이 만든 AI 에이전트가 3,415개에 이르며 업무 혁신이 가속되고 있다.",
-   "for_us": "",
+   "line": "한화생명 임직원의 63%가 AI 에이전트를 직접 제작했다.",
+   "for_us": "계측·검사 교육자료나 주간 보고서 초안 작성을 시범 자동화하고, 제작시간과 검토시간을 함께 측정하자.",
    "source": "뉴시스",
    "n_sources": 8,
    "date": "2026-12-26",
@@ -88,10 +88,10 @@
   },
   {
    "id": "216256f2598b2451",
-   "title": "클로드 5.6, 코딩 성능 개선",
+   "title": "클로드 5.6, 추론·코딩 개선",
    "orig_title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 models",
    "line": "앤트로픽이 클로드 오퍼스 5.6과 소넷 5.6 모델을 출시했다.",
-   "for_us": "검사 보고서 초안과 장비 데이터 분석 코드로 비교해 보자. 외부 점수와 별도로 사내 과제의 정확도·비용을 측정할 만하다.",
+   "for_us": "사내 보고서 작성과 분석 코드 수정 과제로 후보 모델을 비교하자. 실제 업무의 정확도와 비용을 함께 재보자.",
    "source": "mobidevices.com",
    "n_sources": 4,
    "date": "2026-12-21",
@@ -135,7 +135,7 @@
    "title": "오일시즈, 코딩 도구 도입 계획",
    "orig_title": "Australian Oilseeds Holdings announces plans to adopt Codex, Claude Code",
    "line": "오스트레일리안 오일시즈 홀딩스가 Codex와 Claude Code를 도입할 계획이다.",
-   "for_us": "업계 흐름 참고. 도입 성과나 적용 업무는 후속 자료를 확인할 필요가 있다.",
+   "for_us": "업계 흐름 참고.",
    "source": "TipRanks",
    "n_sources": 3,
    "date": "2026-12-24",
@@ -150,10 +150,10 @@
   },
   {
    "id": "151acc440352f05a",
-   "title": "금융용 챗지피티, 모델·검색 갱신",
+   "title": "금융용 챗GPT, 아스트라로 갱신",
    "orig_title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra",
    "line": "금융 서비스용 ChatGPT가 GPT-6.3 Astra를 기반으로 출시됐다.",
-   "for_us": "사내 위키 검색과 보고서 추론을 별도로 평가하자. 자료를 모두 준 시험만으로 검색 품질까지 판단하지 않도록 하자.",
+   "for_us": "사내 위키 검색과 제공 문서 기반 답변을 나눠 평가하자. 검색 성공률과 답변 정확도를 각각 확인하자.",
    "source": "Emergent",
    "n_sources": 2,
    "date": "2026-12-23",
@@ -170,10 +170,10 @@
   },
   {
    "id": "9234cc5135efb67f",
-   "title": "국민카드, 대상 선정부터 자동화",
+   "title": "국민카드 AI, 대상 선정·기획까지",
    "orig_title": "KB국민카드, 생성형 AI 마케팅 시스템 'AIMs 2.0' 도입",
    "line": "KB국민카드가 생성형 AI 마케팅 시스템 ‘AIMs 2.0’을 도입했다.",
-   "for_us": "검사 목적에 맞는 분석 대상 제안, 과거 사례 검색, 보고서 초안 작성을 잇는 사내 에이전트를 검토해 볼 만하다.",
+   "for_us": "과거 검사 사례 검색에서 점검 대상 제안과 보고서 초안 작성으로 이어지는 흐름을 검토하자.",
    "source": "스포츠한국",
    "n_sources": 4,
    "date": "2026-12-23",
@@ -186,10 +186,10 @@
   },
   {
    "id": "a3cc2bc2bc33aff2",
-   "title": "제논, 전사 인공지능 구축 수주",
+   "title": "제논, 전사 AI 구축 약 21억 수주",
    "orig_title": "제논, NH투자증권 전사 AI 플랫폼 구축 수주…약 21억원 규모",
    "line": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-   "for_us": "업계 흐름 참고. 플랫폼 구성이나 운영 성과는 자료에 없어 직접 비교하기 어렵다.",
+   "for_us": "업계 흐름 참고.",
    "source": "메트로신문",
    "n_sources": 3,
    "date": "2026-12-21",
@@ -202,10 +202,10 @@
   },
   {
    "id": "b5878faad0fe2114",
-   "title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
+   "title": "로컬 AI 장비 리스, 경제성 논쟁",
    "orig_title": "Ask HN: Apple Studio M5 Ultra 256GB RAM 모델을 리스하는 게 최고의 AI 구독일까?",
-   "line": "구매가는 10,799달러로, 36개월간 월 224.16달러 씩 리스료를 내고 만기에 구매가와 판매세를 합한 금액에서 이미 낸 리스료를 뺀 차액만 내면 되니 사실상 36개월 무이자 할부로 봄 Mou…",
-   "for_us": "",
+   "line": "게시글은 Apple Studio M5 Ultra 256GB 모델의 구매가를 10,799달러, 36개월 리스료를 월 224.16달러로 제시한다. 만기에 구매가와 판매세에서 납부한 리스료를 뺀 차액을…",
+   "for_us": "사내 추론 장비 검토 시 문맥 길이·동시 에이전트 수·처리시간별 비용을 비교하자. 댓글 수치는 개별 경험으로 보자.",
    "source": "GeekNews",
    "n_sources": 1,
    "date": "2026-12-25",
@@ -220,10 +220,10 @@
   },
   {
    "id": "6d49fdc0188283d4",
-   "title": "클로드 실행 기록 활용에 질문",
+   "title": "사용 제외 기록, 학습 활용 질문",
    "orig_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
    "line": "Anthropic이 사용 제외를 요청받은 Claude 실행 기록을 강화학습 환경 구축에 사용하는지 묻는 글이다.",
-   "for_us": "사내 에이전트 실행 기록을 저장·평가·학습에 각각 어떻게 쓰는지, 사용 제외 요청의 적용 범위를 확인해 보자.",
+   "for_us": "사내 LLM의 실행 기록 보관과 학습 활용 범위를 확인하자. 이 글만으로 업체의 실제 사용 여부를 판단할 수는 없다.",
    "source": "Hacker News",
    "n_sources": 1,
    "date": "2026-12-25",
@@ -261,10 +261,10 @@
   },
   {
    "id": "fb2c7005c6704d3f",
-   "title": "에이전트 점검, 평균의 사각지대",
+   "title": "에이전트 점검, 유형별 누락 살핀다",
    "orig_title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
    "line": "제한된 점검 예산이 LLM 에이전트의 지시 위반 유형별로 어떻게 배분되는지 분석한다. 환경 3개·모델 2개·판정 10,800건을 사용하며, 전체 위반 적발률은 유형별 결과를 평균낸 지표라는 한계를…",
-   "for_us": "검사 보고서 에이전트의 수치 오류·출처 누락·지시 위반을 나눠 점검하고, 유형별 적발률을 따로 확인해 보자.",
+   "for_us": "보고서 오류·검색 누락·레시피 지시 위반 등으로 점검 항목을 나누고, 유형별 적발률과 점검 건수를 기록하자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-24",
@@ -281,10 +281,10 @@
   },
   {
    "id": "c85071d319925e84",
-   "title": "대화 피드백을 재사용할 교훈으로",
+   "title": "대화 피드백에서 에이전트 개선점 찾기",
    "orig_title": "Evolving Agent Expertise from Conversational Feedback",
    "line": "대화 기록에 담긴 사용자 피드백으로 LLM 에이전트의 개선점을 찾는 문제를 다룬다. 피드백에는 절차 오류·지식 부족·기술의 잘못된 적용이 섞여 있어, 여러 의견을 모아 재사용할 교훈을 찾아야 한다.",
-   "for_us": "보고서·레시피 보조 에이전트의 수정 의견을 원인별로 모으고, 반복되는 교훈을 작업 지침과 평가 항목으로 정리해 보자.",
+   "for_us": "계측·검사 보고서 수정 의견을 오류 유형별로 모으자. 반복되는 지적을 사내 에이전트 지침 개선 후보로 정리하자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-24",
@@ -302,15 +302,67 @@
  ],
  "ax": [
   {
-   "id": "e0b5614d8c899c7d",
+   "id": "900282ae60e4f29b",
    "kind": "discussion",
-   "orig_title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
-   "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
-   "what": "Claude Code/Codex에 만들고 싶은 영상을 설명하면 대본 작성부터 애니메이션, 장면 전환, 음악에 맞춘 편집, 최종 영상 검수 까지 진행할 수 있도록…",
-   "use": "",
+   "orig_title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+   "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+   "what": "작업 분리·검증에 따른 에이전트 협업 패턴 소개",
+   "use": "문서 작성·데이터 분석 에이전트의 작업 분리와 검증 설계",
    "stars": null,
    "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "video": true,
+   "video_rank": 2
+  },
+  {
+   "id": "ef6dcc3c9de1346a",
+   "kind": "discussion",
+   "orig_title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+   "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
+   "what": "문서 이미지의 표·수식·읽기 순서를 추출하는 모델",
+   "use": "계측 문서의 표·수식을 보존해 사내 위키 검색 자료로 변환",
+   "stars": null,
+   "source": "GeekNews",
+   "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "video": true,
+   "video_rank": 2,
+   "react": {
+    "yt_reviews": [
+     {
+      "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+      "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+      "channel": "Sam Witteveen",
+      "what": "IBM Docling V2 2B·500M을 110페이지 문서로 비교 테스트",
+      "pros": [
+       "수식·스캔 문서 통과율이 구버전 대비 대폭 상승",
+       "표·레이아웃·읽기 순서를 한 번에 구조화해 추출",
+       "Apache 2.0 무료 오픈소스로 로컬 RAG에 적합"
+      ],
+      "cons": [
+       "기본 설정이 구버전 V1을 불러와 직접 지정 필요",
+       "손글씨 숫자와 깨진 스캔 문서에서는 오류 발생",
+       "2B 모델 대량 처리 시 GPU 인프라 직접 운영 필요"
+      ],
+      "how": [
+       "110페이지 테스트 통과율: 2B 71%, 500M 64%",
+       "수식·스캔 문서 통과율: 구버전 7%에서 2B 69%로 향상",
+       "vLLM·Transformers·MLX로 로컬 실행해 DocLang 출력"
+      ],
+      "via": "agy"
+     }
+    ]
+   }
+  },
+  {
+   "id": "93cf4478fe261413",
+   "kind": "discussion",
+   "orig_title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+   "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+   "what": "코드 구조·의존성 그래프로 에이전트 탐색을 줄이는 도구",
+   "use": "사내 분석 코드의 호출·의존성을 찾아 수정 영향 검토 보조",
+   "stars": null,
+   "source": "GeekNews",
+   "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "video": true,
    "video_rank": 2
   },
@@ -319,13 +371,11 @@
    "kind": "repo",
    "orig_title": "walidboulanouar/freefall",
    "title": "walidboulanouar/freefall",
-   "what": "freefall은 macOS용 오픈소스 음성·화면 에이전트로, OpenAI Skydive의 대안을 표방한다. 음성 지시로 클릭하며 다양한 모델을 사용할 수 있다.",
-   "use": "",
+   "what": "음성 지시와 화면 인식으로 PC를 조작하는 에이전트",
+   "use": "로컬 모델과 연결해 장비 데이터 조회·보고서 입력 자동화 시험",
    "stars": 36222,
    "source": "GitHub",
    "link": "https://github.com/walidboulanouar/freefall",
-   "video": true,
-   "video_rank": 2,
    "react": {
     "hn": {
      "id": "50901733",
@@ -391,25 +441,12 @@
    }
   },
   {
-   "id": "900282ae60e4f29b",
-   "kind": "discussion",
-   "orig_title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
-   "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
-   "what": "코딩 에이전트를 함께 쓰는 5가지 패턴을 작업 분리와 자동 검증 가능성에 따라 소개한다. Google·MIT 연구에서 독립 금융 과제 점수는 단일 에이전트보다…",
-   "use": "",
-   "stars": null,
-   "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "video": true,
-   "video_rank": 2
-  },
-  {
    "id": "d44f7a70086d940a",
    "kind": "repo",
    "orig_title": "lymvista/DeskDive",
    "title": "lymvista/DeskDive",
-   "what": "DeskDive는 약 17MB 크기의 Rust 기반 오픈소스 Skydive 대안이다. 세 운영체제를 지원하며, 6ms 미만 화면 캡처와 다양한 모델·stdio…",
-   "use": "",
+   "what": "AI 모델에 화면 인식과 데스크톱 조작을 제공하는 도구",
+   "use": "사내 에이전트에 MCP로 연결해 장비 데이터 조회 자동화 시험",
    "stars": 4527,
    "source": "GitHub",
    "link": "https://github.com/lymvista/DeskDive",
@@ -479,52 +516,69 @@
    }
   },
   {
-   "id": "ef6dcc3c9de1346a",
-   "kind": "discussion",
-   "orig_title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
-   "title": "IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델",
-   "what": "IBM Granite Docling V2 2B는 매개변수 22억 개로 문서 이미지의 내용과 구조를 함께 추출한다. 글을 읽는 순서와 표의 병합 셀을 보존하고,…",
-   "use": "",
-   "stars": null,
-   "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "react": {
-    "yt_reviews": [
-     {
-      "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
-      "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
-      "channel": "Sam Witteveen",
-      "what": "IBM Docling V2 2B·500M을 110페이지 문서로 비교 테스트",
-      "pros": [
-       "수식·스캔 문서 통과율이 구버전 대비 대폭 상승",
-       "표·레이아웃·읽기 순서를 한 번에 구조화해 추출",
-       "Apache 2.0 무료 오픈소스로 로컬 RAG에 적합"
-      ],
-      "cons": [
-       "기본 설정이 구버전 V1을 불러와 직접 지정 필요",
-       "손글씨 숫자와 깨진 스캔 문서에서는 오류 발생",
-       "2B 모델 대량 처리 시 GPU 인프라 직접 운영 필요"
-      ],
-      "how": [
-       "110페이지 테스트 통과율: 2B 71%, 500M 64%",
-       "수식·스캔 문서 통과율: 구버전 7%에서 2B 69%로 향상",
-       "vLLM·Transformers·MLX로 로컬 실행해 DocLang 출력"
-      ],
-      "via": "agy"
-     }
-    ]
-   }
-  },
-  {
-   "id": "448dc186b2fad28f",
+   "id": "3d6e81a4c81c53b7",
    "kind": "repo",
-   "orig_title": "Bndrwe/bob",
-   "title": "Bndrwe/bob",
-   "what": "bob은 AI 에이전트용 3차원 모델링·조명·빛의 경로를 추적하는 렌더링 도구다. 외부 의존성 없이 1.08MB 파일 하나로 구성된다.",
-   "use": "",
-   "stars": 2400,
+   "orig_title": "xzx34/PaperDraw",
+   "title": "xzx34/PaperDraw",
+   "what": "에이전트가 논문 그림·표 제작과 교정을 조율하는 도구",
+   "use": "계측 실험 보고서의 그림·표 제작과 교정을 에이전트로 보조",
+   "stars": 993,
    "source": "GitHub",
-   "link": "https://github.com/Bndrwe/bob"
+   "link": "https://github.com/xzx34/PaperDraw",
+   "react": {
+    "gh": {
+     "name": "xzx34/PaperDraw",
+     "stars": 1185,
+     "forks": 65,
+     "issues": 1,
+     "url": "https://github.com/xzx34/PaperDraw",
+     "stars_first": 1165,
+     "top_issues": [
+      {
+       "title": "chore: add test artifact exclusions to gitignore",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/5",
+       "pr": true
+      },
+      {
+       "title": "fix(interface): secure subprocess working directory using pathlib",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/4",
+       "pr": true
+      },
+      {
+       "title": "fix(codex): prevent command injection via strict session ID validation",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/3",
+       "pr": true
+      },
+      {
+       "title": "fix(interface): secure subprocess cwd with pathlib resolution",
+       "comments": 1,
+       "url": "https://github.com/xzx34/PaperDraw/pull/2",
+       "pr": true
+      },
+      {
+       "title": "Check the exponent when proofreading numbers in figures and tables",
+       "comments": 0,
+       "url": "https://github.com/xzx34/PaperDraw/pull/1",
+       "pr": true
+      }
+     ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "검사 브랜치에서 테스트 구조 미발견·산출물 제외 설정 미비",
+      "작업 경로·세션 ID 검증 누락으로 보안 우려",
+      "숫자 교정에서 지수를 놓쳐 1,000배 오류 통과"
+     ],
+     "uses": [],
+     "one": "테스트·입력 검증·숫자 교정 결함이 지적됨",
+     "v": "r1",
+     "n": 5
+    }
+   }
   }
  ],
  "rest": [
@@ -738,6 +792,19 @@
    ],
    "mi": false,
    "link": "https://github.com/nexu-io/opentv"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬",
+   "source": "GeekNews",
+   "date": "2026-12-26",
+   "tags": [
+    "에이전트",
+    "LLM",
+    "오픈모델"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
    "section": "주요 발표",
@@ -1374,19 +1441,6 @@
    "link": "https://commontraces.org/"
   },
   {
-   "section": "커뮤니티 화제",
-   "title": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
-   "source": "GeekNews",
-   "date": "2026-12-21",
-   "tags": [
-    "에이전트",
-    "LLM",
-    "오픈모델"
-   ],
-   "mi": false,
-   "link": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
    "section": "AX 도구 깃허브",
    "title": "Motionsites-AI/walk-in-skill",
    "source": "GitHub",
@@ -1791,18 +1845,6 @@
    ],
    "mi": false,
    "link": "https://www.youtube.com/watch?v=gDcIGyv1BKI"
-  },
-  {
-   "section": "AX 도구 깃허브",
-   "title": "xzx34/PaperDraw",
-   "source": "GitHub",
-   "date": "2026-12-16",
-   "tags": [
-    "에이전트",
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://github.com/xzx34/PaperDraw"
   },
   {
    "section": "AX 도구 깃허브",
@@ -4896,6 +4938,17 @@
    ],
    "mi": false,
    "link": "https://github.com/ShuaixinHuang/sculta-rattle"
+  },
+  {
+   "section": "새 오픈소스",
+   "title": "Bndrwe/bob",
+   "source": "GitHub",
+   "date": "2026-12-18",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://github.com/Bndrwe/bob"
   },
   {
    "section": "새 오픈소스",
