@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:40+09:00",
+ "generated_at": "2026-12-27T09:54+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,18 +7,19 @@
    "date": "2026-12-27",
    "url": "ai/",
    "counts": {
-    "total": 157,
+    "total": 152,
     "new": 53
    },
    "digest": null,
    "highlights": [
     {
-     "title": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
-     "link": "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
+     "title": "[IT타임스 주간브리핑] 반도체 설계하는 GPT-에이다·에이전트끼리 협업하는 메타…산업용 AI 진화",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TODdfSHhiVjk2NzlDSFg2d2djZHBSaGwyU3lFNmY1Y3plQXpCNDA5dTYtc1VGSnFKZy1XaGJlNWtQNjZNV0sxeFFvaGdBY256bkhoZ1I0eldCLVRYd0Nrc0hmQzhuRmRH?oc=5",
+     "source": "IT타임스",
      "tags": [
+      "에이전트",
       "LLM",
-      "문서·업무자동화"
+      "제조·산업"
      ],
      "ko_summary": null
     },
@@ -33,9 +34,38 @@
      "ko_summary": null
     },
     {
-     "title": "바이브 코딩으로 만든 Go 서플리컨트로 와이파이에 접속했다",
-     "link": "https://news.hada.io/topic?id=39757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "title": "NVIDIA NOCA - 터미널 하나에서 여러 가상 머신을 동시에 조작하는 AI 에이전트",
+     "link": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
      "source": "GeekNews",
+     "tags": [
+      "에이전트",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Molmo3-8B - 사진에서 물체까지의 거리와 잡을 위치를 짚어 주는 비전 언어 모델",
+     "link": "https://news.hada.io/topic?id=39760&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "HDLab Lightning - RTX 3060에서 30B 모델을 초당 90토큰으로 돌리는 추론 엔진",
+     "link": "https://news.hada.io/topic?id=39759&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "source": "GeekNews",
+     "tags": [
+      "LLM",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "AI 에이전트 비용 절감 경쟁…솔트룩스·코난테크놀로지 매수 쏟아질까",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1M0FwOEtJMVNjTGczcURqY05IdEY4aENVSW95dGxMbDNNazEtYThmeFlVZGl2NmNLN3ZKaFpqOXlaTkkzY0pVZ000MVVPR1ZEWGRRN244LXIzS1A5Um5QcGlLUGYwcEtrYUNId1pFQlZlQ1HSAXdBVV95cUxNLTRkTFFfS3gxUDNDbngzQ2xOVVRaR1JUandjbEtNYVlhdW9ORzh2T3hVQmhmYTFnWkZJV3JDZmp6SFpJQXdjY19DcnlDLU8xWU5MTUhrd3FmZlFCVG4zaGp0RmNrR3h5dnZhQXFBZ2tISkhRMk1kZw?oc=5",
+     "source": "핀포인트뉴스",
      "tags": [
       "에이전트"
      ],
@@ -51,24 +81,6 @@
      "ko_summary": null
     },
     {
-     "title": "생물학의 쓰라린 교훈 - 연산량을 늘리는 게 항상 답은 아니다",
-     "link": "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "[4th리포트] AI 에이전트의 거짓말…국민 일상·기업 업무 맡겨도 되나",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mNTdiMXBRbEZiUHNHZVNJanlMRWZMZ2NEX2xvenlyamR4bGt2YWxNNjhNaDE2Ty1MTkxNQ3J1cnY1cDM0UDBpbi1KWmtWajYtTnVNQm9ELUtJb0dyX1hrdG5vamM?oc=5",
-     "source": "포쓰저널",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
      "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
      "source": "MLQ.ai",
@@ -76,18 +88,9 @@
       "LLM"
      ],
      "ko_summary": null
-    },
-    {
-     "title": "Creator releases 3-hour anime on the life of Jesus made with Claude",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVVJUFpHaE5xMnBxVmp1UXVFOUM2WlhLSkYtOGVwLXF1WHRkamhXcThfd0RuN0dWZEVnOGU4T0E2OU1TXy1sSmpkeFBXMEUtbTV0ZzNwaW1ocmV2azBzRTJRQUFSMTFwbC1BV0ctQUNISTJFaWhYWHMxN0Vqd0RjOF9CcVhWTTNTb2M0Ni04dkM5TExZOW5VdXdhamM?oc=5",
-     "source": "Pasquale Pillitteri",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": null
     }
    ],
-   "errors": 0
+   "errors": 1
   },
   {
    "id": "semi",
@@ -96,7 +99,7 @@
    "url": "semi/",
    "counts": {
     "total": 92,
-    "new": 31
+    "new": 34
    },
    "digest": null,
    "highlights": [
