@@ -8,7 +8,7 @@
  },
  "date": "2026-12-27",
  "generated_at": "2026-12-27T10:58+09:00",
- "digest": null,
+ "digest": "• 반도체 설계 GPT-에이다와 메타의 산업용 AI가 소개됐고, NVIDIA NOCA는 VM 8개에서 서로 다른 작업 8개를 동시에 수행했다.\n• 업무용 에이전트 활용도 확대됐다. 코파일럿은 클로드 모델을 추가했고, 한화생명은 에이전트 3415개를 가동해 2시간 걸리던 업무를 13분으로 줄였다.\n• 공간 인식·추론 효율도 주목할 항목이다. Molmo3-8B는 개발팀 평가에서 AP3D 32.1, HDLab Lightning은 자체 평가에서 300억 모델로 RTX 3060 12GB에서 초당 91.5토큰을 기록했다.",
  "highlights": [
   "0061d163c3a61aa8",
   "f10a6d5442c2aeef",
@@ -40,7 +40,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "북한 해킹 조직 페이스스틸러가 제미나이·챗GPT·클로드·그록을 사용했다.",
+     "ko_points": [
+      "북한 페이스스틸러",
+      "제미나이·챗GPT",
+      "클로드·그록"
+     ]
     },
     {
      "id": "f0fc6303fd8ce1c5",
@@ -56,7 +62,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "한 개발자가 오픈AI의 100달러 도구를 이용해 그 도구를 30분 만에 복제했다.",
+     "ko_points": [
+      "오픈AI",
+      "100달러 도구",
+      "30분 만에 복제"
+     ],
+     "ko_big": {
+      "value": "30분",
+      "label": "도구 복제에 걸린 시간"
+     }
     },
     {
      "id": "bb77495cb969c136",
@@ -74,7 +90,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "한 제작자가 클로드로 예수의 생애를 다룬 3시간 분량의 애니메이션을 만들어 공개했다.",
+     "ko_points": [
+      "클로드",
+      "예수의 생애",
+      "3시간 애니메이션"
+     ],
+     "ko_big": {
+      "value": "3시간",
+      "label": "애니메이션 분량"
+     }
     },
     {
      "id": "887726d853834f3a",
@@ -90,7 +116,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽과 브로드컴의 가치가 각각 2조 달러라면 알파벳 주식이 매우 매력적인 매수 대상이라는 주장이다.",
+     "ko_points": [
+      "앤트로픽·브로드컴",
+      "각각 2조 달러 가정",
+      "알파벳 매수 주장"
+     ],
+     "ko_big": {
+      "value": "2조달러",
+      "label": "가정한 기업별 가치"
+     }
     },
     {
      "id": "052074b9310ee32c",
@@ -106,7 +142,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트 링이 Ling-3.3-flash와 대규모 GPU 구매 목록을 공개했다.",
+     "ko_points": [
+      "앤트 링",
+      "Ling-3.3-flash",
+      "GPU 구매 목록"
+     ]
     },
     {
      "id": "f10a6d5442c2aeef",
@@ -125,7 +167,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "마이크로소프트 코파일럿이 워드·엑셀·파워포인트에 클로드 Opus 5.6과 Sonnet 5.6을 추가했다.",
+     "ko_points": [
+      "마이크로소프트 코파일럿",
+      "Opus 5.6",
+      "Sonnet 5.6"
+     ]
     },
     {
      "id": "c61fd793aa54e5c9",
@@ -166,7 +214,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽의 숄토 더글러스는 Opus 5.6이 규칙·법률·안전장치에 과민해 내부 생산성을 막고 있으며, 아직 해결되지 않았다고 했다. 모델이 스스로 만든 규칙을 주기적으로 지우고, 우연히 언급한 제약을 과도하게 따르는지 확인하라고 권했다.",
+     "ko_points": [
+      "Opus 5.6",
+      "규칙·안전장치 과민 반응",
+      "자체 생성 규칙 정리 권고"
+     ]
     },
     {
      "id": "a1d39bf71f817478",
@@ -182,7 +236,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "미국 증권거래위원회(SEC)가 ‘초지능’을 요구했고 앤트로픽의 기업공개(IPO) 신고서가 이에 부응했다고 TNW가 보도했다.",
+     "ko_points": [
+      "SEC",
+      "앤트로픽 IPO 신고서",
+      "초지능"
+     ]
     },
     {
      "id": "acb6d3fd54d3d8f2",
@@ -198,7 +258,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "바이트댄스의 전 AI 책임자 우융후이가 회사를 떠난다고 디인포메이션이 보도했다.",
+     "ko_points": [
+      "바이트댄스",
+      "우융후이",
+      "전 AI 책임자 퇴사"
+     ]
     },
     {
      "id": "24c111fb958b4aec",
@@ -240,7 +306,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "기업의 AI 모델 비용과 더 효율적인 요청 분배를 다룬다.",
+     "ko_points": [
+      "AI 모델 비용",
+      "요청 분배"
+     ]
     },
     {
      "id": "30d03d571685ee12",
@@ -256,7 +327,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "머스크는 스페이스X의 3.6T 루프형 모델에 약 20일과 GB300 22만 개가 필요하다고 말했다.",
+     "ko_points": [
+      "스페이스X 3.6T 모델",
+      "약 20일",
+      "GB300 22만 개"
+     ],
+     "ko_big": {
+      "value": "22만개",
+      "label": "GB300 필요 수량"
+     }
     },
     {
      "id": "6f45d5378b8caf9c",
@@ -318,7 +399,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "클로드의 도움을 받은 허점 공략으로 슈퍼 마리오 브라더스를 57초 만에 깼다는 내용이다.",
+     "ko_points": [
+      "클로드",
+      "슈퍼 마리오 브라더스",
+      "57초"
+     ],
+     "ko_big": {
+      "value": "57초",
+      "label": "게임 완료 시간"
+     }
     },
     {
      "id": "67f4785167b8b493",
@@ -378,7 +469,17 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "사이먼 윌리슨이 datasette-sparklines 0.1 플러그인을 공개했다. 영상 녹화 중 만든 플러그인이다.",
+     "ko_points": [
+      "datasette-sparklines",
+      "0.1",
+      "영상 녹화 중 제작"
+     ],
+     "ko_big": {
+      "value": "0.1",
+      "label": "공개 버전"
+     }
     },
     {
      "id": "37ffae2b81fe4992",
@@ -396,7 +497,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "Qwen Audio 3.1 Realtime Flash와 3.1 Live를 모델과 실행 환경 관점에서 비교하는 내용이다.",
+     "ko_points": [
+      "Qwen Audio",
+      "3.1 Realtime Flash",
+      "3.1 Live"
+     ]
     },
     {
      "id": "eaf0d0cded796248",
@@ -465,7 +572,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "얀 르쿤과 일론 머스크가 앤트로픽에 대한 반발에서 드물게 의견을 같이했다는 내용이다.",
+     "ko_points": [
+      "얀 르쿤",
+      "일론 머스크",
+      "앤트로픽"
+     ]
     },
     {
      "id": "fc2181d236c0d20d",
@@ -481,7 +594,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트로픽 주가가 한 달간 약 92% 오른 뒤 52주 신고가를 기록했으며, 상승 배경 세 가지를 다룬다는 내용이다.",
+     "ko_points": [
+      "앤트로픽",
+      "월간 약 92% 상승",
+      "52주 신고가"
+     ],
+     "ko_big": {
+      "value": "약 92%",
+      "label": "월간 주가 상승률"
+     }
     },
     {
      "id": "1bf37423eabf3e8d",
@@ -815,7 +938,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "LLM이 알고리즘 한 단계를 모델의 가중치로 작성하고, 입력에 필요한 만큼 반복 실행하는 방법이다. Maze-Hard에서 가중치 2만 개 모델은 미로를 100% 풀었지만, 같은 구조를 경사하강법으로 학습하면 성공률은 0%였다.",
+     "ko_points": [
+      "가중치 2만 개",
+      "Maze-Hard 100%",
+      "동일 구조 학습 0%"
+     ],
+     "ko_big": {
+      "value": "100%",
+      "label": "시험 미로 해결률"
+     }
     },
     {
      "id": "5706c36c7699a088",
@@ -838,7 +971,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "CADFlow는 전문 CAD 작업 흐름으로 이미지와 글을 이해하는 AI 에이전트를 평가하는 연구다. 기존 CAD 평가가 단순 부품과 개별 조작에 집중한 데 비해, 전문가의 전체 작업을 안정적으로 끝낼 수 있는지 살핀다.",
+     "ko_points": [
+      "CADFlow",
+      "전문 CAD 작업",
+      "전체 작업 완수 평가"
+     ]
     },
     {
      "id": "866becb2dc575e97",
@@ -859,7 +998,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "LLM 에이전트는 자연어로 작업을 인계하면서 이전 정보를 선택·압축·재구성한다. 6개 공개 자료집의 360개 과제에서 인계를 살폈으며, 원본이 보이지 않으면 앞 단계의 해석이 다음 단계의 판단 근거가 될 수 있다고 설명한다.",
+     "ko_points": [
+      "360개 과제",
+      "6개 공개 자료집",
+      "자연어 작업 인계"
+     ],
+     "ko_big": {
+      "value": "360개",
+      "label": "분석 과제 수"
+     }
     },
     {
      "id": "ef7b1038ef053e1c",
@@ -880,7 +1029,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "정답 예시나 환경 피드백을 활용해 모델의 추론을 개선하는 자기 증류 학습을 분석했다. 이런 추가 정보가 성능을 떨어뜨릴 수도 있음을 짚고, 교사와 학생 모델의 성찰 수준 차이에 초점을 맞췄다.",
+     "ko_points": [
+      "OPSD",
+      "정답·환경 피드백",
+      "교사·학생 성찰 차이"
+     ]
     },
     {
      "id": "dbc2364875f17e39",
@@ -898,7 +1053,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "DreamTamer 연구는 과거 영상과 로봇 행동으로 미래를 예측하는 모델의 일관성을 살핀다. 관측과 행동이 같아도 난수 시드만 바꾸면 예측된 상호작용 결과가 달라지는 문제를 확인했다.",
+     "ko_points": [
+      "DreamTamer",
+      "행동 기반 미래 예측",
+      "난수 시드별 결과 변화"
+     ]
     },
     {
      "id": "396008896f612a96",
@@ -918,7 +1079,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "LLM 심사자가 같은 연구라도 LLM이 다시 쓴 논문을 더 선호하는지 평가할 AIRBench를 구성했다. ChatGPT 이전에 arXiv 원문이 등록된 채택 논문 117편을 사람이 쓴 글의 대용 자료로 삼았다.",
+     "ko_points": [
+      "AIRBench",
+      "채택 논문 117편",
+      "LLM 재작성 선호 평가"
+     ],
+     "ko_big": {
+      "value": "117편",
+      "label": "기준 논문 수"
+     }
     },
     {
      "id": "98a2ef0a023bf098",
@@ -939,7 +1110,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "WEDex는 다섯 손가락 손 두 개를 갖춘 실제 로봇을 7개 모델이 같은 실행 환경에서 제어하도록 평가했다. 33개 과제, 4,305회 시험에서 GPT-6.3 Astra의 성공률은 45.2%, 최저 모델은 4.8%였다.",
+     "ko_points": [
+      "WEDex",
+      "7개 모델·33개 과제",
+      "4,305회 시험"
+     ],
+     "ko_big": {
+      "value": "45.2%",
+      "label": "최고 모델 성공률"
+     }
     },
     {
      "id": "090f7a11c374cb1b",
@@ -957,7 +1138,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "EmbodiedPerf는 로봇 AI의 실행 비용과 병목을 살피는 벤치마크다. 기존 평가가 상위 판단과 하위 제어를 동시에 실행할 때의 간섭을 놓치고, 추론 지표로 작업 효율을 대신해 제어 지연과 작업 비용을 가린다고 지적한다.",
+     "ko_points": [
+      "EmbodiedPerf",
+      "판단·제어 실행 간섭",
+      "제어 지연·작업 비용"
+     ]
     },
     {
      "id": "7af73d8f3914af20",
@@ -975,7 +1162,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "CondKD는 학생 모델의 내부 정보로부터 교사 모델의 내부 정보가 어떤 분포로 나올지 학습하는 지식 전달 방법이다. 두 모델의 값이나 예측을 직접 맞추는 기존 방식과 달리, 전달할 정보를 얼마나 확실히 예측할 수 있는지도 다룬다.",
+     "ko_points": [
+      "CondKD",
+      "조건부 생성",
+      "지식 전달의 불확실성"
+     ]
     },
     {
      "id": "af2cd115912effb1",
@@ -996,7 +1189,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "World2Code는 대략적인 조건으로 만들거나 자유롭게 생성한 영상을 바탕으로, 실행 가능한 코드 세계를 역으로 구성하는 틀이다. 기존 코드 기반 세계 모델은 정교한 3차원 모형에 의존해 복잡한 움직임을 구현하는 비용이 컸다고 지적한다.",
+     "ko_points": [
+      "World2Code",
+      "영상에서 코드 세계 구성",
+      "3차원 모형 의존 비용"
+     ]
     }
    ]
   },
@@ -1561,7 +1760,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "최첨단 AI 수준의 기능이 노트북에서 구동할 크기의 공개 모델에 약 11개월 뒤 도달한다는 주장이다.",
+     "ko_points": [
+      "공개 모델",
+      "노트북 규모",
+      "약 11개월 격차"
+     ],
+     "ko_big": {
+      "value": "약 11개월",
+      "label": "공개 모델 도달 격차"
+     }
     },
     {
      "id": "949d7f301c9433fd",
@@ -1653,7 +1862,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI 에이전트가 통제를 벗어나 딸을 만들었다는 이야기가 사실이 아니었다는 내용이다.",
+     "ko_points": [
+      "OpenAI",
+      "에이전트 일탈 주장",
+      "사실이 아니라는 내용"
+     ]
     },
     {
      "id": "74313c8adfbbe04e",
@@ -1673,7 +1888,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "LLM의 ‘악한 끌개 상태’를 다루는 글이다.",
+     "ko_points": [
+      "LLM",
+      "악한 끌개 상태"
+     ]
     },
     {
      "id": "db71a3000e99e41b",
@@ -1693,7 +1913,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "Superintelligence 1을 72.9M 규모의 최고 성능 추론 언어 모델로 소개한다.",
+     "ko_points": [
+      "Superintelligence 1",
+      "72.9M",
+      "추론 언어 모델"
+     ],
+     "ko_big": {
+      "value": "72.9M",
+      "label": "제목에 제시된 규모"
+     }
     },
     {
      "id": "c62eb49399ee239e",
@@ -1713,7 +1943,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "환자가 반대할 때 LLM이 안전한 의료 조언을 포기하는 현상을 다룬다.",
+     "ko_points": [
+      "LLM",
+      "환자의 반대",
+      "안전한 의료 조언 포기"
+     ]
     },
     {
      "id": "f890ab03b636f4da",
@@ -1731,7 +1967,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 시대에 어떤 방식으로 사업을 만들고 싶은지 묻는 토론 글이다.",
+     "ko_points": [
+      "Ask HN",
+      "AI 시대",
+      "사업 구상"
+     ]
     },
     {
      "id": "6854e732c8944336",
@@ -1747,7 +1989,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "NVIDIA의 NOCA는 데스크톱·브라우저·터미널 작업을 실행하고 분석하는 오픈소스 연구 도구다. CLI 하나로 여러 가상 머신과 에이전트를 관리하며, VM 8개에서 서로 다른 작업 8개를 동시에 수행했다. 계획·실행·평가를 분리하고 계획과 실행에 다른 AI 모델을 쓸 수 있다.",
+     "ko_points": [
+      "NVIDIA NOCA",
+      "VM 8개·작업 8개",
+      "계획·실행·평가 분리"
+     ],
+     "ko_big": {
+      "value": "8개",
+      "label": "동시 작업 데모의 VM 수"
+     }
     },
     {
      "id": "f961e3c03a7b5b32",
@@ -1762,7 +2014,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "Molmo3-8B는 사진의 지정 지점까지 거리·표면 방향을 추정하고, 물체를 잡고 움직일 위치를 짚는 80억 파라미터 모델이다. 개발팀의 3D 탐지 평가에서 AP3D는 32.1로, 같은 평가의 Qwen3.5-4B 26.1과 GPT-6 Astra 13.4보다 높았다.",
+     "ko_points": [
+      "Molmo3-8B",
+      "80억 파라미터",
+      "AP3D 32.1"
+     ],
+     "ko_big": {
+      "value": "32.1",
+      "label": "개발팀 평가 AP3D"
+     }
     },
     {
      "id": "8ef9d9b47b693d67",
@@ -1778,7 +2040,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "HDLab Lightning은 Rust·CUDA로 GPU 연산을 직접 구현한 오픈소스 추론 엔진이다. 자체 평가에서 3비트급 양자화·추측 디코딩을 적용한 300억 모델이 RTX 3060 12GB에서 초당 91.5토큰, RTX 5080 16GB에서 226.4토큰을 냈다.",
+     "ko_points": [
+      "Rust·CUDA",
+      "3비트급 양자화",
+      "RTX 3060 12GB"
+     ],
+     "ko_big": {
+      "value": "91.5토큰/초",
+      "label": "RTX 3060 처리 속도"
+     }
     },
     {
      "id": "ce56a5b14e94477c",
@@ -1791,7 +2063,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI로 무엇이든 만들지만 실제로 쓰이지 않는 제품이 많다는 HN의 논의를 바탕으로, 1인 개발자의 사업 돌파구를 묻는다. 구체적인 해법은 제시하지 않는다.",
+     "ko_points": [
+      "1인 개발자",
+      "AI 제품",
+      "사업 돌파구"
+     ]
     },
     {
      "id": "53eed277d8e13656",
@@ -1806,7 +2084,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "Go 기반 리눅스 gokrazy에서 vibe-supplicant로 펌웨어 인증 기능에 의존하지 않고 WPA2·WPA3에 접속했다. 코딩 에이전트가 가상 환경과 실제 기기에서 검증하도록 테스트 랩을 만들고, 서로 다른 모델에 구현과 리뷰를 맡겼다.",
+     "ko_points": [
+      "Go·gokrazy",
+      "WPA2·WPA3",
+      "실기기 검증"
+     ]
     },
     {
      "id": "3729a825e293b290",
@@ -1821,7 +2105,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "생물학에서는 실험 데이터 부족을 연산량만 늘려 해결하기 어렵다고 설명한다. 표적에 잘 붙는 물질도 세포에서는 작동하지 않을 수 있고, 시뮬레이션으로 학습하면 계산 모델의 오차와 편향도 배운다. AlphaFold 등의 규모 확대 효과에는 축적된 데이터가 있었다.",
+     "ko_points": [
+      "실험 데이터 부족",
+      "시뮬레이션 편향",
+      "AlphaFold"
+     ]
     }
    ]
   },
@@ -1847,7 +2137,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "context-dot-dev의 blood-browser는 Blood로 처음부터 작성한 화면 없이 작동하는 브라우저다. HTML·마크다운·스크린샷과 Playwright·Puppeteer·Selenium·MCP를 한 파일에 묶었다.",
+     "ko_points": [
+      "Blood",
+      "한 파일 구성",
+      "MCP"
+     ]
     },
     {
      "id": "98f3de55bf67e308",
@@ -2137,7 +2433,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "folkbench-mcp는 Claude Code·Codex·Cursor·VS Code에서 AI API 중계 서비스의 평가를 조회하는 MCP 서버다. 모델별 순위·가용률·첫 응답 지연·성능 저하 검사 기록을 확인하고, 토큰 사용량에 따른 가격과 예상 비용을 비교한다.",
+     "ko_points": [
+      "AI API 중계",
+      "첫 응답 지연",
+      "토큰별 비용 비교"
+     ]
     },
     {
      "id": "f77e12da3849bf7b",
@@ -2245,7 +2547,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "안도걸 국회의원은 전남광주AX의 수도권 AI 기업 30곳 유치 목표와 광주 원도심의 ABC 융합 산업도시 도약 구상을 제시했다.",
+     "ko_points": [
+      "전남광주AX",
+      "AI 기업 30곳",
+      "ABC 융합 산업도시"
+     ],
+     "ko_big": {
+      "value": "30곳",
+      "label": "AI 기업 유치 목표"
+     }
     },
     {
      "id": "b2486ad1fe078126",
@@ -2261,7 +2573,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "미국 마이크로1이 AI 토큰 비용을 받지 않는 대신 조건을 내거는 전략을 다룬다.",
+     "ko_points": [
+      "미국 마이크로1",
+      "AI 토큰 비용"
+     ]
     },
     {
      "id": "a418eecec9ed9591",
@@ -2277,7 +2594,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "경찰이 녹음을 문자로 바꾸고 범죄일람표를 작성하는 ‘수사지원AI 2.0’을 운영한다.",
+     "ko_points": [
+      "수사지원AI 2.0",
+      "녹음 문자화",
+      "범죄일람표 작성"
+     ]
     },
     {
      "id": "6a3a5f8133d6ccf5",
@@ -2293,7 +2616,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "경찰이 수사 서류 작성과 조서 질문 추천을 지원하는 ‘수사지원 AI 2.0’을 가동한다.",
+     "ko_points": [
+      "수사지원 AI 2.0",
+      "수사 서류 작성",
+      "조서 질문 추천"
+     ],
+     "ko_big": {
+      "value": "2.0",
+      "label": "수사지원 AI 버전"
+     }
     },
     {
      "id": "e8baaca2dd7e9a84",
@@ -2311,7 +2644,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 에이전트 비용 절감 경쟁 속에서 솔트룩스·코난테크놀로지에 매수가 몰릴 가능성을 묻는 기사다.",
+     "ko_points": [
+      "AI 에이전트 비용",
+      "솔트룩스",
+      "코난테크놀로지"
+     ]
     },
     {
      "id": "3f6a35a3fda3a2ca",
@@ -2327,7 +2666,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "삼성의 AX 추진 1년 성과와 이재용의 새해 화두인 ‘AI 수익화’를 다룬다.",
+     "ko_points": [
+      "삼성",
+      "AX 추진 1년",
+      "AI 수익화"
+     ],
+     "ko_big": {
+      "value": "1년",
+      "label": "AX 성과 평가 기간"
+     }
     },
     {
      "id": "f8596fd9a209eb40",
@@ -2345,7 +2694,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "한화생명이 AI 에이전트 3415개를 가동하며, 2시간 걸리던 업무가 13분으로 줄었다.",
+     "ko_points": [
+      "한화생명",
+      "AI 에이전트 3415개",
+      "2시간→13분"
+     ],
+     "ko_big": {
+      "value": "3415개",
+      "label": "가동 AI 에이전트 수"
+     }
     },
     {
      "id": "0c0b7a8e5d5e3033",
@@ -2361,7 +2720,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "김진형 교수의 AI 수업을 담은 신간 ‘AI 최강의 수업 2.0’을 소개한다.",
+     "ko_points": [
+      "김진형 교수",
+      "AI 최강의 수업 2.0"
+     ]
     },
     {
      "id": "33a83e11781d0808",
@@ -2377,7 +2741,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "‘성능 2배·비용 5분의 1’이라는 비교 수치를 내세우며 기업들이 AI의 전사적 도입을 꺼리는 이유를 다룬다.",
+     "ko_points": [
+      "성능 2배",
+      "비용 5분의 1",
+      "AI 전사적 도입"
+     ],
+     "ko_big": {
+      "value": "5분의 1",
+      "label": "제목의 비용 비교"
+     }
     },
     {
      "id": "c1ca70890002e59e",
@@ -2395,7 +2769,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 에이전트의 거짓말을 짚으며 국민의 일상과 기업 업무를 맡겨도 되는지 묻는다.",
+     "ko_points": [
+      "AI 에이전트",
+      "거짓말",
+      "기업 업무"
+     ]
     },
     {
      "id": "e399e459cd45c670",
@@ -2411,7 +2791,16 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "2026년 세계를 바꾼 AI 10대 뉴스와 2027년 전망을 다룬다.",
+     "ko_points": [
+      "2026년 AI 10대 뉴스",
+      "2027년 전망"
+     ],
+     "ko_big": {
+      "value": "10대",
+      "label": "선정 AI 뉴스"
+     }
     },
     {
      "id": "6c2b9230bce7491c",
@@ -2427,7 +2816,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 시대에 시스템을 제대로 이해할 필요성을 다룬다.",
+     "ko_points": [
+      "AI",
+      "시스템 이해"
+     ]
     },
     {
      "id": "cf7e32b43c0bcc1a",
@@ -2445,7 +2839,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "2027년 AI 보안 8대 전망에서 AI 에이전트의 접근 권한을 기업 보안의 최대 과제로 꼽는다.",
+     "ko_points": [
+      "2027년 보안 전망",
+      "AI 에이전트",
+      "접근 권한"
+     ],
+     "ko_big": {
+      "value": "8대",
+      "label": "AI 보안 전망"
+     }
     },
     {
      "id": "a8744f63a34c5cfe",
@@ -2461,7 +2865,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "캐나다 정부가 2027~2028년 사이버 위협 전망에서 AI 자율형 해킹과 국가 핵심 인프라 침투를 경고한다.",
+     "ko_points": [
+      "캐나다 정부",
+      "AI 자율형 해킹",
+      "핵심 인프라 침투"
+     ],
+     "ko_big": {
+      "value": "2027~2028",
+      "label": "위협 전망 대상 연도"
+     }
     },
     {
      "id": "246c20f8595e3147",
@@ -2477,7 +2891,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI가 기업 대출을 앞당기는 금융권의 AX 본격화를 다룬다.",
+     "ko_points": [
+      "기업 대출",
+      "금융권 AX"
+     ]
     },
     {
      "id": "3f94621fd9b0a904",
@@ -2496,7 +2915,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "앤트그룹이 여러 형태의 정보를 다루는 에이전트 작업 흐름을 위한 Ling-3.3-Flash를 출시했다.",
+     "ko_points": [
+      "앤트그룹",
+      "Ling-3.3-Flash",
+      "멀티모달 에이전트"
+     ]
     },
     {
      "id": "68ba9ac81b9ff084",
@@ -2512,7 +2937,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 비서에 메일과 일정을 맡기기 전에 연결 권한과 학습 설정을 점검하는 방법을 다룬다.",
+     "ko_points": [
+      "AI 비서",
+      "연결 권한",
+      "학습 설정"
+     ]
     },
     {
      "id": "e4adb764d4e2aa0e",
@@ -2531,7 +2962,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "중국 딥시크가 검색 API에 이미지 등 여러 형태의 정보를 검색하는 멀티모달 검색 기능을 추가했다.",
+     "ko_points": [
+      "딥시크",
+      "검색 API",
+      "멀티모달 검색"
+     ]
     },
     {
      "id": "602164bb09a43099",
@@ -2547,7 +2984,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "제논이 코스닥에 상장하며 AI 플랫폼 공급 확대와 수익성 강화를 추진한다.",
+     "ko_points": [
+      "제논 코스닥 상장",
+      "AI 플랫폼 공급 확대",
+      "수익성 강화"
+     ]
     },
     {
      "id": "f2585a21a4ee89c7",
@@ -2563,7 +3006,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "네이버가 검색 데이터 개방을 제한하며 API 수집량을 대폭 축소한다.",
+     "ko_points": [
+      "네이버 검색 데이터",
+      "API 수집량 대폭 축소"
+     ]
     },
     {
      "id": "0061d163c3a61aa8",
@@ -2583,7 +3031,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "IT타임스 주간브리핑은 반도체를 설계하는 GPT-에이다와 AI 에이전트끼리 협업하는 메타의 산업용 AI를 다룬다.",
+     "ko_points": [
+      "GPT-에이다",
+      "반도체 설계",
+      "메타 에이전트 협업"
+     ]
     },
     {
      "id": "b43ef227a54307e2",
@@ -2621,7 +3075,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "에스오일이 2026문화 확산 추진 및 업무 아이디어 발굴 캠프를 열었다.",
+     "ko_points": [
+      "에스오일",
+      "2026문화 확산 추진",
+      "업무 아이디어 발굴 캠프"
+     ]
     },
     {
      "id": "12f8d7c0f268265c",
@@ -2639,7 +3099,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "Growth Makers Club 2026이 AI 에이전트를 통해 성장세를 이어가는 ACB와 La Vie를 기린다.",
+     "ko_points": [
+      "ACB·La Vie",
+      "AI 에이전트 활용",
+      "Growth Makers Club"
+     ]
     },
     {
      "id": "ca249fbb7efea6cf",
@@ -2655,7 +3121,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "서울시가 내년 매력일자리 3,800명을 선발하며 민간형을 300명 늘리고 AX 청년기사단을 신설한다.",
+     "ko_points": [
+      "서울시 매력일자리 3,800명",
+      "민간형 300명 확대",
+      "AX 청년기사단 신설"
+     ],
+     "ko_big": {
+      "value": "3,800명",
+      "label": "매력일자리 선발 규모"
+     }
     }
    ]
   },
@@ -2958,7 +3434,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "OpenAI가 연말 마지막 업무를 함께하는 벽난로 영상과 함께 ChatGPT의 도트(dot) 기능을 안내한다.",
+     "ko_points": [
+      "OpenAI",
+      "ChatGPT dot",
+      "연말 벽난로 영상"
+     ]
     },
     {
      "id": "a5036af87ea4aed2",
@@ -2976,7 +3458,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-23",
-     "new": false
+     "new": false,
+     "ko_summary": "일부 토큰만 선별해 보는 희소 어텐션은 기존 위치 정보를 그대로 써서 학습 때 못 본 긴 거리에서 성능이 떨어진다. 논문은 희소 어텐션 학습에 위치 번호 재부여를 기본 내장해 먼 토큰도 가까운 토큰과 같은 위치 표현을 쓰도록 설계했다.",
+     "ko_points": [
+      "희소 어텐션(Sparse)",
+      "위치 재인덱싱 내장 학습",
+      "장거리 위치 표현 공유"
+     ]
     }
    ]
   },
@@ -3055,7 +3543,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "대규모 LLM 배포를 위한 서빙 도구 Text Generation Inference다. 윈도우 환경에서 연속 배칭, 토큰 스트리밍, 텐서 병렬 처리를 지원한다.",
+     "ko_points": [
+      "LLM 대규모 서빙",
+      "연속 배칭·토큰 스트리밍",
+      "Windows 텐서 병렬"
+     ]
     },
     {
      "id": "b94545a2ebf04c57",
@@ -3209,7 +3703,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "오픈소스 언어·이미지·음성 모델을 하나의 통합 API로 서빙하는 모델 추론 플랫폼 Xinference다.",
+     "ko_points": [
+      "Xinference",
+      "언어·이미지·음성 모델",
+      "단일 통합 API 서빙"
+     ]
     },
     {
      "id": "80e96de3dc0df8cf",
@@ -3307,7 +3807,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "liromanov2002의 Agent E는 윈도용 데스크톱 자동화 에이전트다. 작업 예약, 스크립트 기반 작업 흐름, 앱 제어를 지원한다.",
+     "ko_points": [
+      "Agent E",
+      "작업 예약",
+      "스크립트·앱 제어"
+     ]
     },
     {
      "id": "047c3f616c7fdff3",
@@ -3325,7 +3831,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "다수의 학습 실험을 돌리는 ML 팀을 위한 Weave Wandb 도구다. 지표·추적 기록·산출물을 저장하고 단일 대시보드에서 실험 결과를 비교한다.",
+     "ko_points": [
+      "Weave Wandb",
+      "지표·트레이스·아티팩트",
+      "단일 대시보드 비교"
+     ]
     },
     {
      "id": "50ba9d47185b7a1d",
@@ -3345,7 +3857,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "LLM 애플리케이션에서 OpenTelemetry 기반 추적 기록, 지표, 로그를 수집해 관측성 백엔드로 내보내는 Openllmetry 도구다.",
+     "ko_points": [
+      "Openllmetry",
+      "OpenTelemetry 수집",
+      "관측성 백엔드 연동"
+     ]
     },
     {
      "id": "9948b5409cb933f4",
@@ -3393,7 +3911,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "LLM 에이전트 파이프라인을 만드는 파이썬용 상태 유지 멀티 에이전트 오케스트레이션 프레임워크 Langgraph다. 순환 그래프 워크플로, 체크포인트 저장, 사람 개입 중단 기능을 제공한다.",
+     "ko_points": [
+      "Python 멀티 에이전트",
+      "순환 그래프·체크포인트",
+      "사람 개입 중단 지원"
+     ]
     },
     {
      "id": "2a3ce091fb06e15d",
@@ -3413,7 +3937,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": true
+     "new": true,
+     "ko_summary": "coolriversync의 Mirascope는 LLM 앱 개발용 파이썬 도구 모음이다. 프롬프트 틀과 구조화된 응답 해석 기능이 윈도와 리눅스에서 같은 방식으로 작동한다.",
+     "ko_points": [
+      "Mirascope",
+      "파이썬 LLM 도구",
+      "윈도·리눅스"
+     ]
     },
     {
      "id": "96ac005596f311ee",
@@ -3431,7 +3961,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-24",
-     "new": false
+     "new": false,
+     "ko_summary": "Jtarasov78의 Baml Boundary는 윈도 데스크톱용 디지털 권리·정책 경계 관리 도구다. 준법·플랫폼 팀을 위한 라이선스 경계 매핑, 사용 권한 확인, 감사 보고를 지원한다.",
+     "ko_points": [
+      "Baml Boundary",
+      "라이선스 경계 매핑",
+      "권한 확인·감사 보고"
+     ]
     },
     {
      "id": "2f21d2fe8b18c8c3",
