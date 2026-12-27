@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:54+09:00",
+ "generated_at": "2026-12-27T10:58+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,7 +8,7 @@
    "url": "ai/",
    "counts": {
     "total": 152,
-    "new": 53
+    "new": 55
    },
    "digest": null,
    "highlights": [
@@ -29,6 +29,16 @@
      "source": "KarloBag.eu",
      "tags": [
       "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "liromanov2002/agent-e",
+     "link": "https://github.com/liromanov2002/agent-e",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
       "문서·업무자동화"
      ],
      "ko_summary": null
@@ -79,15 +89,6 @@
       "에이전트"
      ],
      "ko_summary": null
-    },
-    {
-     "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
-     "source": "MLQ.ai",
-     "tags": [
-      "LLM"
-     ],
-     "ko_summary": null
     }
    ],
    "errors": 1
@@ -99,7 +100,7 @@
    "url": "semi/",
    "counts": {
     "total": 92,
-    "new": 34
+    "new": 38
    },
    "digest": null,
    "highlights": [

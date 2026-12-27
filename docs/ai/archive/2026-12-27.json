@@ -7,17 +7,17 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2026-12-27",
- "generated_at": "2026-12-27T09:54+09:00",
+ "generated_at": "2026-12-27T10:58+09:00",
  "digest": null,
  "highlights": [
   "0061d163c3a61aa8",
   "f10a6d5442c2aeef",
+  "94571110eaedac0d",
   "6854e732c8944336",
   "f961e3c03a7b5b32",
   "8ef9d9b47b693d67",
   "e8baaca2dd7e9a84",
-  "f8596fd9a209eb40",
-  "e14c9a64231b5917"
+  "f8596fd9a209eb40"
  ],
  "sections": [
   {
@@ -1554,8 +1554,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 750,
-      "comments": 319,
+      "points": 786,
+      "comments": 331,
       "discussion": "https://news.ycombinator.com/item?id=51062875"
      },
      "tags": [],
@@ -1645,7 +1645,7 @@
      "kind": "discussion",
      "extra": {
       "points": 248,
-      "comments": 140,
+      "comments": 141,
       "discussion": "https://news.ycombinator.com/item?id=51062008"
      },
      "tags": [
@@ -1665,7 +1665,7 @@
      "kind": "discussion",
      "extra": {
       "points": 246,
-      "comments": 170,
+      "comments": 171,
       "discussion": "https://news.ycombinator.com/item?id=51054983"
      },
      "tags": [
@@ -1684,8 +1684,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 218,
-      "comments": 134,
+      "points": 220,
+      "comments": 135,
       "discussion": "https://news.ycombinator.com/item?id=51062125"
      },
      "tags": [
@@ -1704,8 +1704,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 179,
-      "comments": 191,
+      "points": 182,
+      "comments": 197,
       "discussion": "https://news.ycombinator.com/item?id=51058031"
      },
      "tags": [
@@ -1724,8 +1724,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 161,
-      "comments": 200,
+      "points": 163,
+      "comments": 210,
       "discussion": "https://news.ycombinator.com/item?id=51063812"
      },
      "tags": [],
@@ -1838,7 +1838,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 2098,
+      "stars": 2140,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
@@ -1858,7 +1858,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1335,
+      "stars": 1352,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
@@ -1908,7 +1908,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1093,
+      "stars": 1094,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/thom-heinrich/piratecontextprotocol",
@@ -1935,7 +1935,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 854,
+      "stars": 859,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/erfanzar/inferrax",
@@ -1995,7 +1995,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 586,
+      "stars": 597,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/OnlyTerp/TerpPilot",
@@ -2021,7 +2021,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 447,
+      "stars": 448,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/danielwh2/dormer",
@@ -2045,7 +2045,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 429,
+      "stars": 437,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/cscsearching/ai-api-price-calculator",
@@ -2127,7 +2127,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 317,
+      "stars": 327,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/realMatthewhsu/folkbench-mcp",
@@ -2270,6 +2270,22 @@
      "summary": "",
      "published": "2026-12-27T00:00:03+00:00",
      "source": "이데일리",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": true
+    },
+    {
+     "id": "6a3a5f8133d6ccf5",
+     "title": "수사 서류 작성부터 조서 질문 추천까지…경찰 '수사지원 AI 2.0' 가동",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NaGxrTUdxVnNpZ0hHd2NpRzU5WVhUSTBmbEN5V3NERFp5VHdYc2s1enR3a1l6RjVqZVVYT2k5eE1RMlFXenhON3RmSXVzTS1WWXlPdVUxQWdMUlpLWFNOOUpDZDU?oc=5",
+     "summary": "",
+     "published": "2026-12-27T00:00:00+00:00",
+     "source": "뉴스1",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2640,22 +2656,6 @@
      "focus": 0,
      "first_seen": "2026-12-27",
      "new": true
-    },
-    {
-     "id": "ee3874939e96460c",
-     "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUmZEWlYxVzNaeW00Nk5BM1V4UzBCWjI0eFF3Y1Zic2FuZGZZRVdUMDBtemlLQ1FJNFFieDBRem9oZFBKc1VXaVRSci01RVhacnIxMEJSal9DM1pub0xodjROd2tLcWc?oc=5",
-     "summary": "",
-     "published": "2026-12-26T00:56:51+00:00",
-     "source": "인공지능신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": true
     }
    ]
   },
@@ -2672,8 +2672,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 1750205,
-      "heat": 13386
+      "views": 1750864,
+      "heat": 13284
      },
      "image": "https://i4.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
      "tags": [
@@ -2699,8 +2699,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 612736,
-      "heat": 4112
+      "views": 613280,
+      "heat": 4087
      },
      "image": "https://i4.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
      "tags": [
@@ -2729,8 +2729,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 228424,
-      "heat": 4085
+      "views": 229022,
+      "heat": 4020
      },
      "image": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
      "tags": [
@@ -2759,8 +2759,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 417351,
-      "heat": 3193
+      "views": 417499,
+      "heat": 3168
      },
      "image": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
      "tags": [
@@ -2789,8 +2789,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 298529,
-      "heat": 2952
+      "views": 298913,
+      "heat": 2925
      },
      "image": "https://i4.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
      "tags": [
@@ -2816,8 +2816,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 299564,
-      "heat": 2951
+      "views": 299796,
+      "heat": 2923
      },
      "image": "https://i2.ytimg.com/vi/eDYEtCdAZlA/hqdefault.jpg",
      "tags": [
@@ -2840,8 +2840,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 351283,
-      "heat": 2687
+      "views": 351520,
+      "heat": 2667
      },
      "image": "https://i1.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
      "tags": [
@@ -2870,8 +2870,8 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 122070,
-      "heat": 1176
+      "views": 122237,
+      "heat": 1166
      },
      "image": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
      "tags": [],
@@ -2897,8 +2897,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 90971,
-      "heat": 713
+      "views": 90999,
+      "heat": 707
      },
      "image": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
      "tags": [],
@@ -2925,8 +2925,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 59639,
-      "heat": 596
+      "views": 59725,
+      "heat": 591
      },
      "image": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
      "tags": [
@@ -2951,8 +2951,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 33250,
-      "heat": 434
+      "views": 33313,
+      "heat": 429
      },
      "image": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
      "tags": [],
@@ -2969,8 +2969,8 @@
      "source": "Yannic Kilcher",
      "kind": "video",
      "extra": {
-      "views": 34067,
-      "heat": 339
+      "views": 34143,
+      "heat": 336
      },
      "image": "https://i3.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
      "tags": [],
@@ -2993,7 +2993,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1218,
+      "stars": 1220,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/adaptyteam/paywall-expert",
@@ -3045,7 +3045,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 418,
+      "stars": 422,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/Harish-harrison06/huggingface-tgi",
@@ -3058,6 +3058,85 @@
      "new": true
     },
     {
+     "id": "b94545a2ebf04c57",
+     "title": "nugroho-jose/mcp-hub",
+     "link": "https://github.com/nugroho-jose/mcp-hub",
+     "summary": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
+     "published": "2026-12-22T23:27:01+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 420,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/nugroho-jose/mcp-hub",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "AI 클라이언트를 모델 컨텍스트 프로토콜(MCP) 서버에 연결해 주는 로컬 데스크톱 앱입니다. 여러 MCP 서버가 제공하는 도구들을 하나의 창에서 통합 관리할 수 있습니다.",
+     "ko_points": [
+      "로컬 데스크톱 앱",
+      "AI 클라이언트·MCP 연결",
+      "단일 창 도구 관리"
+     ]
+    },
+    {
+     "id": "995b3b051924ed82",
+     "title": "micha3l8/agent-os",
+     "link": "https://github.com/micha3l8/agent-os",
+     "summary": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
+     "published": "2026-12-22T22:44:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 420,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/micha3l8/agent-os",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "micha3l8의 agent-os는 Windows 개발자와 실험가를 위한 OS 스타일 작업 공간이다. 로컬 파일 색인 기능과 플러그인 기반 작업 실행기를 결합해 스크립트 자동화를 지원한다.",
+     "ko_points": [
+      "Windows OS형 작업 공간",
+      "로컬 파일 색인",
+      "플러그인 기반 스크립트 자동화"
+     ]
+    },
+    {
+     "id": "09e76b908fd943a6",
+     "title": "GreenCoreFast/gpt-researcher",
+     "link": "https://github.com/GreenCoreFast/gpt-researcher",
+     "summary": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+     "published": "2026-12-22T22:58:16+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 420,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/GreenCoreFast/gpt-researcher",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": false,
+     "ko_summary": "Gpt Researcher는 여러 단계의 웹 검색을 수행하는 AI 조사 도구다. 검색 결과를 모아 출처를 인용한 보고서를 만든다.",
+     "ko_points": [
+      "Gpt Researcher",
+      "다단계 웹 검색",
+      "출처 인용 보고서"
+     ]
+    },
+    {
      "id": "f18d1d09b56376b1",
      "title": "malhotradarya/chatdev",
      "link": "https://github.com/malhotradarya/chatdev",
@@ -3066,7 +3145,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 416,
+      "stars": 419,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/malhotradarya/chatdev",
@@ -3085,195 +3164,6 @@
      ]
     },
     {
-     "id": "0221dc8ba62cfb32",
-     "title": "forgwe958/claude-code-cli",
-     "link": "https://github.com/forgwe958/claude-code-cli",
-     "summary": "For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS.",
-     "published": "2026-12-22T22:53:03+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 416,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/forgwe958/claude-code-cli",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "Claude Code 사용 개발자를 위해 터미널에서 코딩 에이전트를 실행하는 CLI 도구다. Windows와 macOS 환경에서 파일 편집과 Git 작업을 처리한다.",
-     "ko_points": [
-      "Claude Code용 터미널 CLI",
-      "파일 편집 및 Git 지원",
-      "Windows·macOS 지원"
-     ]
-    },
-    {
-     "id": "b94545a2ebf04c57",
-     "title": "nugroho-jose/mcp-hub",
-     "link": "https://github.com/nugroho-jose/mcp-hub",
-     "summary": "Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.",
-     "published": "2026-12-22T23:27:01+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 415,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/nugroho-jose/mcp-hub",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "AI 클라이언트를 모델 컨텍스트 프로토콜(MCP) 서버에 연결해 주는 로컬 데스크톱 앱입니다. 여러 MCP 서버가 제공하는 도구들을 하나의 창에서 통합 관리할 수 있습니다.",
-     "ko_points": [
-      "로컬 데스크톱 앱",
-      "AI 클라이언트·MCP 연결",
-      "단일 창 도구 관리"
-     ]
-    },
-    {
-     "id": "1b83de0a5876059c",
-     "title": "mergedataold/synapse-audio-dune-4",
-     "link": "https://github.com/mergedataold/synapse-audio-dune-4",
-     "summary": "Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.",
-     "published": "2026-12-22T22:18:41+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 415,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/mergedataold/synapse-audio-dune-4",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "synapse-audio-dune-4는 Windows용 신시사이저 Synapse Audio Dune 4에서 저장된 파형을 쓰는 웨이브테이블 방식과 가상 아날로그 방식으로 음색을 합성한다. 두 층의 소리 발생기와 음색 변화의 연결 관계를 정하는 변조 행렬을 쓴다.",
-     "ko_points": [
-      "Synapse Audio Dune 4",
-      "웨이브테이블·가상 아날로그",
-      "이중 레이어·변조 행렬"
-     ]
-    },
-    {
-     "id": "9eefc61e13c5fe40",
-     "title": "OksanaSolutions35/xinference",
-     "link": "https://github.com/OksanaSolutions35/xinference",
-     "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
-     "published": "2026-12-22T23:40:46+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 413,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/OksanaSolutions35/xinference",
-     "tags": [
-      "멀티모달"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": true
-    },
-    {
-     "id": "9948b5409cb933f4",
-     "title": "masonzhou848/agno-agents",
-     "link": "https://github.com/masonzhou848/agno-agents",
-     "summary": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
-     "published": "2026-12-22T22:44:32+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 413,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/masonzhou848/agno-agents",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "AI 에이전트 팀을 구성하고 실행하는 멀티 에이전트 오픈소스 프레임워크입니다. 여러 에이전트의 작업 조율, 도구와 메모리 관리 기능을 갖추고 있으며 Windows 환경을 지원하는 개발자용 CLI를 함께 제공합니다.",
-     "ko_points": [
-      "멀티 에이전트 프레임워크",
-      "조율·도구·메모리 관리",
-      "Windows 개발자 CLI"
-     ]
-    },
-    {
-     "id": "047c3f616c7fdff3",
-     "title": "Querycomm1tdeploy/weave-wandb",
-     "link": "https://github.com/Querycomm1tdeploy/weave-wandb",
-     "summary": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
-     "published": "2026-12-22T23:32:32+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 413,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/Querycomm1tdeploy/weave-wandb",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": true
-    },
-    {
-     "id": "09e76b908fd943a6",
-     "title": "GreenCoreFast/gpt-researcher",
-     "link": "https://github.com/GreenCoreFast/gpt-researcher",
-     "summary": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-     "published": "2026-12-22T22:58:16+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 413,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/GreenCoreFast/gpt-researcher",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "Gpt Researcher는 여러 단계의 웹 검색을 수행하는 AI 조사 도구다. 검색 결과를 모아 출처를 인용한 보고서를 만든다.",
-     "ko_points": [
-      "Gpt Researcher",
-      "다단계 웹 검색",
-      "출처 인용 보고서"
-     ]
-    },
-    {
-     "id": "5312b1b1f19b56b1",
-     "title": "Mervew2003/langgraph",
-     "link": "https://github.com/Mervew2003/langgraph",
-     "summary": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.",
-     "published": "2026-12-22T23:30:57+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 413,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/Mervew2003/langgraph",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "focus": 3,
-     "first_seen": "2026-12-26",
-     "new": false
-    },
-    {
      "id": "9e6c3e10d713773f",
      "title": "margaretthompson1990/claude-code-skills",
      "link": "https://github.com/margaretthompson1990/claude-code-skills",
@@ -3282,7 +3172,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 413,
+      "stars": 419,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/margaretthompson1990/claude-code-skills",
@@ -3302,59 +3192,24 @@
      ]
     },
     {
-     "id": "c4aac17359ca887b",
-     "title": "Jennifersoft1/toolhouse-ai",
-     "link": "https://github.com/Jennifersoft1/toolhouse-ai",
-     "summary": "Toolhouse AI; LLM agent platform for the Windows desktop; tool calling, workflow automation and multi-step task execution. Developers and operations teams.",
-     "published": "2026-12-22T23:44:19+00:00",
+     "id": "9eefc61e13c5fe40",
+     "title": "OksanaSolutions35/xinference",
+     "link": "https://github.com/OksanaSolutions35/xinference",
+     "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+     "published": "2026-12-22T23:40:46+00:00",
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 413,
+      "stars": 418,
       "language": "Rust"
      },
-     "image": "https://opengraph.githubassets.com/1/Jennifersoft1/toolhouse-ai",
+     "image": "https://opengraph.githubassets.com/1/OksanaSolutions35/xinference",
      "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
+      "멀티모달"
      ],
-     "focus": 3,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "개발자와 운영팀을 위한 Windows 데스크톱용 LLM 에이전트 플랫폼입니다. 외부 도구 호출(Tool Calling), 워크플로우 자동화, 여러 단계로 이뤄진 복합 작업 실행을 지원합니다.",
-     "ko_points": [
-      "Windows 데스크톱 플랫폼",
-      "도구 호출·워크플로우 자동화",
-      "다단계 작업 실행"
-     ]
-    },
-    {
-     "id": "995b3b051924ed82",
-     "title": "micha3l8/agent-os",
-     "link": "https://github.com/micha3l8/agent-os",
-     "summary": "Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, combining a local file index with a plugin-based task runner for scripted automation.",
-     "published": "2026-12-22T22:44:27+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 412,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/micha3l8/agent-os",
-     "tags": [
-      "에이전트",
-      "문서·업무자동화"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "micha3l8의 agent-os는 Windows 개발자와 실험가를 위한 OS 스타일 작업 공간이다. 로컬 파일 색인 기능과 플러그인 기반 작업 실행기를 결합해 스크립트 자동화를 지원한다.",
-     "ko_points": [
-      "Windows OS형 작업 공간",
-      "로컬 파일 색인",
-      "플러그인 기반 스크립트 자동화"
-     ]
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": true
     },
     {
      "id": "80e96de3dc0df8cf",
@@ -3365,7 +3220,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 412,
+      "stars": 418,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/Mehmet-team16/llm-cli-simonw",
@@ -3383,6 +3238,96 @@
      ]
     },
     {
+     "id": "1b83de0a5876059c",
+     "title": "mergedataold/synapse-audio-dune-4",
+     "link": "https://github.com/mergedataold/synapse-audio-dune-4",
+     "summary": "Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.",
+     "published": "2026-12-22T22:18:41+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 418,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/mergedataold/synapse-audio-dune-4",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-24",
+     "new": false,
+     "ko_summary": "synapse-audio-dune-4는 Windows용 신시사이저 Synapse Audio Dune 4에서 저장된 파형을 쓰는 웨이브테이블 방식과 가상 아날로그 방식으로 음색을 합성한다. 두 층의 소리 발생기와 음색 변화의 연결 관계를 정하는 변조 행렬을 쓴다.",
+     "ko_points": [
+      "Synapse Audio Dune 4",
+      "웨이브테이블·가상 아날로그",
+      "이중 레이어·변조 행렬"
+     ]
+    },
+    {
+     "id": "0221dc8ba62cfb32",
+     "title": "forgwe958/claude-code-cli",
+     "link": "https://github.com/forgwe958/claude-code-cli",
+     "summary": "For developers using Claude Code, this CLI runs the coding agent from a terminal, handling file edits and git tasks on Windows and macOS.",
+     "published": "2026-12-22T22:53:03+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 418,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/forgwe958/claude-code-cli",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "Claude Code 사용 개발자를 위해 터미널에서 코딩 에이전트를 실행하는 CLI 도구다. Windows와 macOS 환경에서 파일 편집과 Git 작업을 처리한다.",
+     "ko_points": [
+      "Claude Code용 터미널 CLI",
+      "파일 편집 및 Git 지원",
+      "Windows·macOS 지원"
+     ]
+    },
+    {
+     "id": "94571110eaedac0d",
+     "title": "liromanov2002/agent-e",
+     "link": "https://github.com/liromanov2002/agent-e",
+     "summary": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.",
+     "published": "2026-12-22T22:44:27+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 417,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/liromanov2002/agent-e",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-27",
+     "new": true
+    },
+    {
+     "id": "047c3f616c7fdff3",
+     "title": "Querycomm1tdeploy/weave-wandb",
+     "link": "https://github.com/Querycomm1tdeploy/weave-wandb",
+     "summary": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
+     "published": "2026-12-22T23:32:32+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 416,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Querycomm1tdeploy/weave-wandb",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": true
+    },
+    {
      "id": "50ba9d47185b7a1d",
      "title": "julia-cox/openllmetry",
      "link": "https://github.com/julia-cox/openllmetry",
@@ -3391,7 +3336,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 412,
+      "stars": 416,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/julia-cox/openllmetry",
@@ -3399,6 +3344,92 @@
       "LLM"
      ],
      "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": false
+    },
+    {
+     "id": "9948b5409cb933f4",
+     "title": "masonzhou848/agno-agents",
+     "link": "https://github.com/masonzhou848/agno-agents",
+     "summary": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
+     "published": "2026-12-22T22:44:32+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 415,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/masonzhou848/agno-agents",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-24",
+     "new": false,
+     "ko_summary": "AI 에이전트 팀을 구성하고 실행하는 멀티 에이전트 오픈소스 프레임워크입니다. 여러 에이전트의 작업 조율, 도구와 메모리 관리 기능을 갖추고 있으며 Windows 환경을 지원하는 개발자용 CLI를 함께 제공합니다.",
+     "ko_points": [
+      "멀티 에이전트 프레임워크",
+      "조율·도구·메모리 관리",
+      "Windows 개발자 CLI"
+     ]
+    },
+    {
+     "id": "5312b1b1f19b56b1",
+     "title": "Mervew2003/langgraph",
+     "link": "https://github.com/Mervew2003/langgraph",
+     "summary": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.",
+     "published": "2026-12-22T23:30:57+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 415,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Mervew2003/langgraph",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "focus": 3,
+     "first_seen": "2026-12-26",
+     "new": false
+    },
+    {
+     "id": "2a3ce091fb06e15d",
+     "title": "coolriversync/mirascope",
+     "link": "https://github.com/coolriversync/mirascope",
+     "summary": "Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.",
+     "published": "2026-12-22T23:33:45+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 415,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/coolriversync/mirascope",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-27",
+     "new": true
+    },
+    {
+     "id": "96ac005596f311ee",
+     "title": "Jtarasov78/baml-boundary",
+     "link": "https://github.com/Jtarasov78/baml-boundary",
+     "summary": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams.",
+     "published": "2026-12-22T22:49:29+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 414,
+      "language": "Rust"
+     },
+     "image": "https://opengraph.githubassets.com/1/Jtarasov78/baml-boundary",
+     "tags": [],
+     "focus": 0,
      "first_seen": "2026-12-24",
      "new": false
     },
@@ -3411,7 +3442,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 411,
+      "stars": 414,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/Prasetyomedia/cherry-audio-voltage-modular-studio",
@@ -3424,56 +3455,6 @@
       "Cherry Audio",
       "Windows",
       "가상 랙·패치 케이블"
-     ]
-    },
-    {
-     "id": "5077f98cfb38506c",
-     "title": "jyotisidorov/haystack-ai",
-     "link": "https://github.com/jyotisidorov/haystack-ai",
-     "summary": "Haystack AI is a desktop search tool that indexes your local documents and email so you can find anything with a plain-language query.",
-     "published": "2026-12-22T22:58:39+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 411,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/jyotisidorov/haystack-ai",
-     "tags": [
-      "문서·업무자동화"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "jyotisidorov/haystack-ai는 로컬 문서와 이메일을 색인하는 데스크톱 검색 도구다. 자연어로 질의해 자료를 찾을 수 있다.",
-     "ko_points": [
-      "데스크톱 검색",
-      "로컬 문서·이메일",
-      "자연어 질의"
-     ]
-    },
-    {
-     "id": "507a1c5f07b87a27",
-     "title": "krishnaghosh502/refact-ai",
-     "link": "https://github.com/krishnaghosh502/refact-ai",
-     "summary": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
-     "published": "2026-12-22T23:21:02+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 410,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/krishnaghosh502/refact-ai",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-24",
-     "new": false,
-     "ko_summary": "refact-ai 저장소는 여러 저장소의 코드를 검토하고 구조를 개선하는 AI 코딩 도우미를 소개한다. 자동 PR 검토, 여러 파일에 걸친 코드 구조 개선, Windows 편집기 내 코드 제안을 지원한다.",
-     "ko_points": [
-      "자동 PR 검토",
-      "여러 파일 구조 개선",
-      "Windows"
      ]
     }
    ]
@@ -3597,8 +3578,8 @@
    "source": "gnews: (생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR ",
    "type": "gnews",
    "state": "ok",
-   "note": "50건",
-   "kept": 50
+   "note": "47건",
+   "kept": 47
   },
   {
    "section": "화제 영상",
@@ -3613,8 +3594,8 @@
    "source": "github: topic:mcp-server stars:>80",
    "type": "github",
    "state": "ok",
-   "note": "11건",
-   "kept": 11
+   "note": "12건",
+   "kept": 12
   },
   {
    "section": "AX 도구 깃허브",
@@ -3651,6 +3632,6 @@
  ],
  "counts": {
   "total": 152,
-  "new": 53
+  "new": 55
  }
 }
