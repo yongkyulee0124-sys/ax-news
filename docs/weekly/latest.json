@@ -7,7 +7,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 135,
+  "count": 136,
   "flow": [
    "제조 AX 교육과 현장 실증의 연결",
    "업무별 모델 선택과 다중 에이전트 협업",
@@ -37,56 +37,55 @@
   },
   "top": [
    {
-    "id": "af027fe27786a229",
-    "title": "웅진, ‘AWS AI 컴피턴시’ 2개 부문 인증 획득…기업 AX 컨설팅 역량 입증",
-    "orig_title": "웅진, ‘AWS AI 컴피턴시’ 2개 부문 인증 획득…기업 AX 컨설팅 역량 입증",
+    "id": "4603437ef35962bc",
+    "title": "웅진, AWS AI 전문성 인증 2개 부문 획득…기업 AX 컨설팅 강화",
+    "orig_title": "웅진, AWS AI 전문성 인증 2개 부문 획득…기업 AX 컨설팅 강화",
     "line": "",
     "for_us": "",
-    "source": "아시아투데이",
-    "n_sources": 3,
+    "source": "뉴스핌",
+    "n_sources": 4,
     "date": "2026-12-28",
     "tags": [],
-    "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010010793",
+    "link": "https://www.newspim.com/news/view/20261228000355",
     "kind": "news",
     "cat": "대기업 AX",
     "query": null,
     "aa": null
    },
    {
-    "id": "62adc532dd6672a5",
-    "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
-    "orig_title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
+    "id": "9791488b665ada03",
+    "title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
+    "orig_title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
     "line": "",
     "for_us": "",
-    "source": "뉴스탭",
+    "source": "머니투데이",
     "n_sources": 1,
     "date": "2026-12-28",
     "tags": [
-     "에이전트"
+     "제조·산업"
     ],
-    "link": "https://www.newstap.co.kr/news/articleView.html?idxno=341185",
+    "link": "https://www.mt.co.kr/policy/2026/12/28/2026122809415122567",
     "kind": "news",
     "cat": null,
     "query": null,
     "aa": null
    },
    {
-    "id": "f10a6d5442c2aeef",
-    "title": "코파일럿, 클로드 모델 선택 확대",
-    "orig_title": "Microsoft Copilot Adds Claude Opus 5.6 and Sonnet 5.6 Across Word, Excel and PowerPoint",
-    "line": "마이크로소프트 코파일럿이 워드·엑셀·파워포인트에 클로드 Opus 5.6과 Sonnet 5.6을 추가했다.",
-    "for_us": "검사 보고서 작성과 복잡한 차트 분석을 나눠 모델을 비교해 보자. 적용 전 조직별 데이터 처리 조건을 확인해야 한다.",
-    "source": "KarloBag.eu",
+    "id": "c8b42b778f07ddd3",
+    "title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
+    "orig_title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
+    "line": "",
+    "for_us": "",
+    "source": "물류신문",
     "n_sources": 1,
-    "date": "2026-12-26",
+    "date": "2026-12-28",
     "tags": [
-     "LLM",
-     "문서·업무자동화"
+     "에이전트"
     ],
-    "link": "https://karlobag.eu/en/technology/microsoft-copilot-adds-claude-opus-5-6-and-sonnet-5-6-across-word-excel-and-powe-zr9hi/",
+    "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324275",
     "kind": "news",
     "cat": null,
-    "query": "Claude 5.6",
+    "query": null,
     "aa": null
    },
    {
@@ -270,18 +269,18 @@
     }
    },
    {
-    "id": "4da4fd2913b3c02e",
-    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "line": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명…",
+    "id": "a6a97f1f59238b07",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "line": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code…",
     "for_us": "",
     "source": "GeekNews",
     "n_sources": 1,
     "date": "2026-12-28",
     "tags": [
-     "에이전트"
+     "LLM"
     ],
-    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "kind": "discussion",
     "cat": null,
     "query": null,
@@ -290,15 +289,15 @@
   ],
   "ax": [
    {
-    "id": "4da4fd2913b3c02e",
+    "id": "a6a97f1f59238b07",
     "kind": "discussion",
-    "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "what": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에…",
+    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "what": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시…",
     "use": "",
     "stars": null,
     "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "video": true,
     "video_rank": 2
    },
@@ -309,7 +308,7 @@
     "title": "context-dot-dev/blood-browser",
     "what": "context-dot-dev의 blood-browser는 Blood로 처음부터 작성한 화면 없이 작동하는 브라우저다. HTML·마크다운·스크린샷과 Playwri…",
     "use": "",
-    "stars": 3315,
+    "stars": 3360,
     "source": "GitHub",
     "link": "https://github.com/context-dot-dev/blood-browser",
     "video": true,
@@ -365,15 +364,15 @@
     }
    },
    {
-    "id": "a400535a03b45e98",
+    "id": "4da4fd2913b3c02e",
     "kind": "discussion",
-    "orig_title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
-    "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
-    "what": "인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 자신의 제품이나 주제에 맞게 재구성 하는 도구 참…",
+    "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "what": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에…",
     "use": "",
     "stars": null,
     "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "video": true,
     "video_rank": 2
    },
@@ -384,7 +383,7 @@
     "title": "pingdotgg/t3os",
     "what": "t3os는 에이전트를 위한 운영체제를 표방한다. 저장소 설명은 완성도가 낮은 초기 알파 단계라며 사용에 주의를 요구한다.",
     "use": "",
-    "stars": 1623,
+    "stars": 1633,
     "source": "GitHub",
     "link": "https://github.com/pingdotgg/t3os",
     "react": {
@@ -437,7 +436,7 @@
     "title": "erfanzar/inferrax",
     "what": "Apple Silicon용 독립형 LLM 추론·서빙 엔진 inferrax가 공개됐다. Rust와 Metal 4.1 기반으로 구현됐으며, 95B 규모 MoE 모델…",
     "use": "",
-    "stars": 960,
+    "stars": 966,
     "source": "GitHub",
     "link": "https://github.com/erfanzar/inferrax",
     "react": {
@@ -497,7 +496,7 @@
     "title": "zeeekh35k/deepseek-pojia",
     "what": "deepseek-pojia는 DeepSeek용 프롬프트·프리셋·규칙을 모은 저장소로, 설명에 v4.2.0을 명시한다. 자체 테스트에서 100% 통과했다고 주장한…",
     "use": "",
-    "stars": 710,
+    "stars": 713,
     "source": "GitHub",
     "link": "https://github.com/zeeekh35k/deepseek-pojia",
     "react": {
@@ -552,6 +551,31 @@
     ],
     "mi": false,
     "link": "https://arxiv.org/abs/2612.41207"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "Cli-red/autogen",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://github.com/Cli-red/autogen"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Microsoft Copilot Adds Claude Opus 5.6 and Sonnet 5.6 Across Word, Excel and PowerPoint",
+    "source": "KarloBag.eu",
+    "date": "2026-12-26",
+    "tags": [
+     "LLM",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGp4cml1YnhwYjZrd19zeHFDcmk0MElwZ2YtWGh3bVlXX0VmUzlTV1l4ZkZDZFJXcXdNaFpVbnpTcnU3bm9xQUlpNGVtZVlpVGdmdlhkUEZDLW1HVG9zZ0VCWjJNeEplNTdBZ1VSQXJWVXNKMmZkVFN0TWl0OWMzN2xPZEJZVWEycThIOGVIa1ZQSlhZM1V2YkllSFVjX25WeWNRdzRHRndXMFJ4T3dSbzU0WWw1SFVKWEF0Q253?oc=5"
    },
    {
     "section": "에이전트·업무자동화 논문",
@@ -640,6 +664,52 @@
     "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw"
    },
    {
+    "section": "AX 도구 깃허브",
+    "title": "brooks-fedor61/letta-memgpt",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "오픈모델"
+    ],
+    "mi": false,
+    "link": "https://github.com/brooks-fedor61/letta-memgpt"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Inworld announces OpenRouter launch with half-price DeepSeek V4.1 Flash 1214",
+    "source": "Digg",
+    "date": "2026-12-28",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3dFB4dlE4dWFNMVN2T1lFOEg4OEttUFhJS2d1SVNxbXVCSHlWMDR0WmMtVzgyXzNjQzhidlpVX2x2Zw?oc=5"
+   },
+   {
+    "section": "커뮤니티 화제",
+    "title": "소프트웨어 공장이 내놓는 코드는 적어야 한다",
+    "source": "GeekNews",
+    "date": "2026-12-28",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
+    "source": "뉴스탭",
+    "date": "2026-12-28",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcHVGb1JleUJtVGZocVdNcW9zRjdKZEJ1RFhOdDVlX2dfOFc0MXVsVnhTTkJvcUFYWmVMRVVrT1hQYXBaSWFHNHJSeE9YWjdlWU5yejhDUjBPQXVjbjBob3ZGaEhDcU11TkM1bQ?oc=5"
+   },
+   {
     "section": "국내 AI 뉴스",
     "title": "제논, AI 에이전트·피지컬 AI에 PQC 입힌다…'美 NIST 양자표준' 키페어와 플랫폼 개발 '맞손'",
     "source": "프라임경제",
@@ -660,6 +730,17 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BY2NnSk1ZRWFXVk1nT2l0NkJ4YjhkR2VZeENMUTJHSU9VQkR0THJmeDlEeFlwZGlDUjZ0Y2hTb3NuVFUtT0JuODljR0lOUQ?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+    "source": "Yahoo! Finance Canada",
+    "date": "2026-12-27",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXZpS2FJeHBKY0x6T2VEQVNmOE9OTE01X0JlSk4xdEtRSE5udEtJcVVtMEIxNnd0b0ZpVHM0QncwUW1HWGhqeDNFXzFhR2phVEFwbkNBLWFnQzBTN2Y1SkptUzhmYWdnVUo3U1U4N3BvclFlbVBXSzZfaEhXYUltZVpsbllfM09JUExxbA?oc=5"
    },
    {
     "section": "주요 발표",
@@ -751,28 +832,6 @@
    },
    {
     "section": "국내 AI 뉴스",
-    "title": "[내게 맞는 AI 비서는] '모두의 AI' 등 9종 경쟁 본격화…예약부터 문서 작성·대리 통화까지 생활 속으로",
-    "source": "뉴시안",
-    "date": "2026-12-27",
-    "tags": [
-     "문서·업무자동화"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KemZPNDhzcTlubUZKVHduMWR3UXdIRGhVeWhURVRwRmlmMnlHRWZOanhfc25LVU4ySTZ5aDZLUkhkVEY3TDdzMm9rVzQtY3ZFSHRzLWdKYWlfSGZVbXcyVWZwMGtHMm5Xcmg3MQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "와이즈넛, ‘뷰티 리테일 AI 에이전트’ 실증 ··· 리테일 AX 확대",
-    "source": "데이터넷",
-    "date": "2026-12-27",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcV9xMENNbXZOTU51X2dBUkxxcDdINDBuai1LcDY2UTROSkdPa2N6cHJvOTRtcS01ZDNzZzVhZVROYWdieXltT3M0bjNkMXRydjFhVXVXNUxXUlpSTlZXX2pMM0NRbHR0ME9vYQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
     "title": "한국공학대, 지역 중소기업 재직자 대상 ‘찾아가는 제조AX 실무’ 교육",
     "source": "한국대학신문",
     "date": "2026-12-27",
@@ -784,17 +843,6 @@
    },
    {
     "section": "국내 AI 뉴스",
-    "title": "펜타린크, 아티큘레이트 ‘Bivia’로 기업용 AI 에이전트 시장 공략",
-    "source": "테크월드",
-    "date": "2026-12-27",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmU3NmS0x4ZlRKdmVmTE4yQ2V0dzFGUDlmOW9HeW9PRXoxQzBWNWxNYlVVWlpZSUp0YTB2aW9fVGJvckI5OGlOS3c1MjlXR1FKSWh0N2xHRUhPZUpKNnpoMVA0alR5cmxo?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
     "title": "[서치 e종목] 와이즈넛, AI 에이전트 매출 비중 확대로 외형↑전망…주가 우상향?",
     "source": "데일리인베스트",
     "date": "2026-12-27",
@@ -803,39 +851,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3eDVsRGNJeGlGOS13X0cwcmV5ZkpDUDA2eHlsRFNXU3RyNERPbV84WWVsS0t0SG1PR3I2TVcwMktsbXFwWWdSZ3UxNm9URmZ1UnRSb0NNaXJxY3JkY1Z5UVUyUFZycjZ5SVRnT9IBb0FVX3lxTFBaSzR5a1Y2ZlBpY2NaZjFFaThLSGRuSEFheHJXMHJlMFZSV2hCTUhraUh6alBrdTZwUnVHREJDbHFPck1LNUR2QVhvQ2tYMmkzZlJEOUFkQXBFWkE0X195TGUwQzFfUVB3UlJmcG1ISQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "[AI핫이슈] 높아진 프런티어 AI 모델 문턱...AI 에이전트 연동 대형 변수로",
-    "source": "디지털투데이",
-    "date": "2026-12-27",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EUF82WEFoeHM5WFJkeVFiRGJOMmtDbmZzemZucU5qQWViazRZZXA5X3ZvRzJKUXVBUlFzaHZaVGJRRS1DaDZBYnIyZmN3enI4aVdoeXh6YjNDbG5nUUIybW9KUWdCbU1aZWV1M1QyeUJ3Ylk?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "AI 생성 콘텐츠, 링크 하나로 웹 게시·이기종 AI 에이전트 협업",
-    "source": "지티티코리아",
-    "date": "2026-12-27",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OMmRkZFlCcDAwQ1ItSTZJMUhURFVYakQxbjRqUDQzT1pTejlpbGdOVktYRGNhUHNFUWdGNl9UaGxYdkt4WWtTX2VHeXZReXBaenI4VmxXVVZRRUhHZXc0bXl0SElJcGZpeUE?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "[2027 AI 대전망 ①] AI 부리는 AI …에이전트 경제, 산업의 판 바꾼다",
-    "source": "뉴시안",
-    "date": "2026-12-27",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwU2dkTDRjZkxpR2NNVy1KaFJfd0lrZjN4cXRNNnhzUlROT3R4NWJCdnFoSUdjTWlfcEZYWmdvajFjNkRjNlJIa05QSjlWQk9yZ0RCVTBPLTBWRXVPRFJFbnlsekJ4LTNfOVQzcg?oc=5"
    },
    {
     "section": "화제 영상",
@@ -1161,14 +1176,14 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "redstardeploy137/turbopuffer",
+    "title": "DeployNet552/privategpt",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [
      "문서·업무자동화"
     ],
     "mi": false,
-    "link": "https://github.com/redstardeploy137/turbopuffer"
+    "link": "https://github.com/DeployNet552/privategpt"
    },
    {
     "section": "AX 도구 깃허브",
@@ -1180,17 +1195,6 @@
     ],
     "mi": false,
     "link": "https://github.com/nugroho-jose/mcp-hub"
-   },
-   {
-    "section": "AX 도구 깃허브",
-    "title": "julia-cox/openllmetry",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://github.com/julia-cox/openllmetry"
    },
    {
     "section": "AX 도구 깃허브",
@@ -1228,17 +1232,6 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "kevincarter5229/claude-code-hooks",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://github.com/kevincarter5229/claude-code-hooks"
-   },
-   {
-    "section": "AX 도구 깃허브",
     "title": "orlovbeatriz211/arize-phoenix",
     "source": "GitHub",
     "date": "2026-12-22",
@@ -1259,6 +1252,17 @@
     ],
     "mi": false,
     "link": "https://github.com/masonzhou848/agno-agents"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "rainworks1989/llama-cpp",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/rainworks1989/llama-cpp"
    },
    {
     "section": "화제 영상",
@@ -1301,16 +1305,52 @@
     "date": "2026-12-28",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTFRCai1POEVjbW52V0hFWVRqSUxBQWdTS05vQmVxSlJoRVRPcHZzbU5JeWFKLXJaU0l6blpPam9COU16bnI2NEFZLWlzYndoNHU1NnV1U09CaXdKQmZkUEdSQlMwcjB0T1JNS2Vn?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oUWpPcnMtMnBVbEZzNnVvdGY3NmhreG5KVlU4OWRseWc3b2x4YTB2QXRvTUNBZWk0dFlQWWFzLTA2NU9wUmUtVDctMmQ3S0RiTmRYaVVoRmIxeFpxc1ZsMGNxTUgtQQ?oc=5"
    },
    {
-    "section": "커뮤니티 화제",
-    "title": "TinyASR - 30메가 언어팩으로 웹/모바일에서 실시간 받아쓰기를 처리하는 음성 모델",
-    "source": "GeekNews",
+    "section": "국내 AI 뉴스",
+    "title": "한진, '언박싱데이'서 AI·글로컬 물류 전략 공개…K브랜드 글로벌 진출 지원",
+    "source": "전자신문",
     "date": "2026-12-28",
     "tags": [],
     "mi": false,
-    "link": "https://news.hada.io/topic?id=39826&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94d0dnWUtnMkpJWEowODRMZ0FvbmZ0VHFhc3QtNll5eE9OQk9tS2ZtdDE1ZzFaX011clh4bkI0WFpQNTNmdDBucEE0cnlLdw?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "[포커스] AI가 먼저 생각하고 알아서 움직인다…'능동형 AI 비서' 시대 개막",
+    "source": "CEONEWS",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JeHdQLXRrUGpqXzYtaXVadjZHeDZ0eTd2d3BnZ1lUU0NYTS1GOVd6ci05RHZQSFZGZU13ejNIVXJkelhRVXVjR0NIcEM4OEU5YUlpZkdzNkxTUWhQQjhN?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "웅진, 'AWS AI 컴피턴시' 생성형 AI·에이전틱 AI 부문 인증 획득",
+    "source": "이투데이",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtbnhkZ0lVXzZpWkNjMEdDOTVnVVVNcGJkODVtZV8tNWJhc0x0RGtxeTV4ekM4WlBmUnZrNFVuS3JTSzlSQ0t0SVpJS3J3QVBaNDBWSQ?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "[AI서머리] UKF, 美 진출 스타트업 뽑는 데모데이 개최‧경콘진, 게임 개발 AI 활용 가이드북 공개",
+    "source": "스타트업레시피",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VRF9fNHRyTUl0MjhWazRqRmxZREN1cU04V3VNSEpsdy02dGlzRWo2b2hUekVqQUhuSVJ6Y0FReGluTG5hNHhKdE15bkJ3VXd0d0o4NDBTVQ?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "웅진 \"아마존서 'AI 컨설팅 서비스' 전문성 인정\"",
+    "source": "뉴시스",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xX0tCQkJPX1hKbUg5ZHJJN1p3ejBPRWdFaW9WZXJ3WlRpSnVuNEU3d2g4ZXI3WWxJRE1XTXREOG8tMG43eHV5dGZzRTZQcG5seGNzU3JuQzdiTTF4MklHN9IBeEFVX3lxTE9XbUNSNzV4UENudnRWcnVTR1pic0R0VkdRNlhRLUZ2TVdJV0NxUU56NTZmS0ItNmJJOHVRdmNJcExfWXE2aS1taTEtT3R4NEtLcmQ5aXdHTDQzUXdqdmhCYmd0UVM0VkplNFBqWHBybHZDckx2OVJYdw?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -1359,12 +1399,12 @@
    },
    {
     "section": "국내 AI 뉴스",
-    "title": "한진, K브랜드 해외 진출 돕는다…AI 마케팅·물류 전략 공유",
-    "source": "헤럴드경제",
+    "title": "웅진, ‘AWS AI 컴피턴시’ 2개 부문 인증 획득…기업 AX 컨설팅 역량 입증",
+    "source": "아시아투데이",
     "date": "2026-12-28",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GN05LYmhvUjE1bjJDMEdwRi1KLTBKai1Lc0VSRDgwa0ZpWWxyaGlLQ2ZzYWlyTXcxUEloWFNXRVFRdFZKT3R1T2pva0VySXZ4aUk4aktB?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aHA2RV9vWEFnYzdXel9wcmdVbUNEZDZuUGRGOTZLbTZnTHAtR2UtVjhKdnZNNW55bE0wMkRIbnN5TnhjcEFDM0pVbU5fMkNVZ3NvNWV4bEE0cEZmNkdzSFktMFp3cHhkVkF4cF93?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -1497,15 +1537,6 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBja2t3YkdUamwzR3lRd2hOYWpUVlg3WFQtT0xMOFpKdW9aTEFIdlBnWFMwUWdHa0JuVWtFdkNMZ1ByVzUwcmVBUDVzR0hKMF80SHlOQ2dkRl8yM1JHZkxLaGFwcUpmZHFzMEF4NTJoMGZsMVk4dTR6Sm5iUUFSUQ?oc=5"
    },
    {
-    "section": "국내 AI 뉴스",
-    "title": "곽산업 KB저축銀 대표, AI로 생산성·비용 잡는다 [저축은행 AX 점검 ③]",
-    "source": "한국금융신문",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NNWx4YWU0YnBsSF9manNOQWl6VlYxY1pYb2wtMWNvSlVjTjA2NGt1UTQwcExUcW1McmxsOWlYZllmbm9CanVlcHhEQUp3YzZPRnpuNEF1VlpYUUFGdnJoNVU2NVFnaUpmN3hRUEY0SktHOERzaFFuQ1FtZmI?oc=5"
-   },
-   {
     "section": "화제 영상",
     "title": "Traditional X-Mas Stream",
     "source": "Yannic Kilcher",
@@ -1513,15 +1544,6 @@
     "tags": [],
     "mi": false,
     "link": "https://www.youtube.com/watch?v=lLYHbagSFko"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Sholto Douglas AI brief",
-    "source": "finance.biggo.com",
-    "date": "2026-12-26",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNnRYVldkekF4cnFONzdyMzVOQ1hBeHhZbVRNM3FCaXhsVnZIdXhqWHNhSzNINEZZWkZlVExYMDBNZ0MwbjkyeHdGS291ekt4WURKWUl4dTc5MWtVc0JtNXpJM1lZREVXYzhJ?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1722,32 +1744,21 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "chroy66/pgvector",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://github.com/chroy66/pgvector"
-   },
-   {
-    "section": "AX 도구 깃허브",
-    "title": "Querycomm1tdeploy/weave-wandb",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [],
-    "mi": false,
-    "link": "https://github.com/Querycomm1tdeploy/weave-wandb"
-   },
-   {
-    "section": "AX 도구 깃허브",
     "title": "krishnaghosh502/refact-ai",
     "source": "GitHub",
     "date": "2026-12-22",
     "tags": [],
     "mi": false,
     "link": "https://github.com/krishnaghosh502/refact-ai"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "labsdigital95/cherry-audio-voltage-modular-ignite",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [],
+    "mi": false,
+    "link": "https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite"
    },
    {
     "section": "AX 도구 깃허브",
@@ -1784,7 +1795,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 95,
+  "count": 101,
   "flow": [
    "범프 형상·결함 검사에 광학·고속 처리 적용",
    "검사장비 부품 공급과 지역 시장 전망 소식",
@@ -1819,6 +1830,25 @@
   },
   "top": [
    {
+    "id": "c3bdf46ff98cb7ca",
+    "title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
+    "orig_title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
+    "line": "",
+    "for_us": "",
+    "source": "디지털투데이",
+    "n_sources": 3,
+    "date": "2026-12-28",
+    "tags": [
+     "결함검사",
+     "계측·검사장비"
+    ],
+    "link": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725605",
+    "kind": "news",
+    "cat": null,
+    "query": null,
+    "aa": null
+   },
+   {
     "id": "e5606fb3a705a552",
     "title": "웨이퍼 범프 검사장비 첫 출하",
     "orig_title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
@@ -1833,24 +1863,6 @@
      "AI·ML"
     ],
     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
-    "kind": "news",
-    "cat": null,
-    "query": null,
-    "aa": null
-   },
-   {
-    "id": "4f054ed23f9aecc5",
-    "title": "호주 계측장비 시장 전망",
-    "orig_title": "Semiconductor Metrology Equipment Market in Australia: Size, Trends and Forecast to 2035",
-    "line": "호주 반도체 계측 장비 시장의 규모와 동향, 2035년까지의 전망을 다룬다.",
-    "for_us": "업계 흐름 참고. 제공 자료만으로 기술별 장비 수요나 새 측정 과제를 판단하기는 어렵다.",
-    "source": "IndexBox",
-    "n_sources": 1,
-    "date": "2026-12-27",
-    "tags": [
-     "계측·검사장비"
-    ],
-    "link": "https://www.indexbox.io/store/australia-semiconductor-metrology-equipment-market-analysis-forecast-size-trends-and-insights/",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -1917,7 +1929,7 @@
     "title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
     "orig_title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
     "line": "첨단 패키징과 고정밀 결함 검출 수요가 견인하며 반도체 광학 검사 장비 시장이 2026년 84억 4,800만 달러로 확대된다.",
-    "for_us": "첨단 패키징과 고정밀 결함 검출 수요가 광학 검사장비 시장 확대를 이끈다.",
+    "for_us": "",
     "source": "note",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -1934,7 +1946,7 @@
     "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
     "orig_title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
     "line": "ETRI가 400억원이 넘는 EUV 마스크 검사장비를 가상으로 구현해 AI 학습데이터를 생성했다.",
-    "for_us": "EUV 마스크 검사장비를 가상으로 구현해 AI 학습데이터를 생성했다.",
+    "for_us": "",
     "source": "AI타임스",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -1947,27 +1959,11 @@
     "kind": "news"
    },
    {
-    "id": "197a9c5a6bfd599b",
-    "title": "Youngwoo DSP Ships First Wafer Inspection Equipment as Semiconductor Business Expands",
-    "orig_title": "Youngwoo DSP Ships First Wafer Inspection Equipment as Semiconductor Business Expands",
-    "line": "영우디에스피가 반도체 사업을 확장하며 웨이퍼 검사장비를 처음 출하했다.",
-    "for_us": "영우디에스피가 첫 웨이퍼 검사장비를 출하했으며, 검사 성능은 자료에 없다.",
-    "source": "매일경제",
-    "n_sources": 1,
-    "date": "2026-12-23",
-    "tags": [
-     "결함검사",
-     "계측·검사장비"
-    ],
-    "link": "https://www.mk.co.kr/en/stock/12241246",
-    "kind": "news"
-   },
-   {
     "id": "b94e4788669bfcab",
     "title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "orig_title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "line": "노광·웨이퍼 검사 장비의 이동대를 빠르고 정밀하게 움직이도록 기구와 제어를 함께 설계하는 방법을 제안했다. 계산을 돕는 근사 모델을 활용해, 경량화할수록 진동 때문에 제어가 어려워지는 문제를 다룬…",
-    "for_us": "웨이퍼 검사 이동대의 고속·정밀 구동을 위해 경량화에 따른 진동을 기구·제어 공동설계로 다룬다.",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-09",
@@ -1983,7 +1979,7 @@
     "title": "Atomic-scale alignment with optical Fisher information routers",
     "orig_title": "Atomic-scale alignment with optical Fisher information routers",
     "line": "연구진은 나노 회절 구조층과 실리콘 나노 산란체로 만든 이중층 표식을 이용해 원자 수준의 광학 정렬 측정을 보였다. 두 층이 빛과 상호작용하는 방식에서 층 사이의 어긋남 정보를 읽는다.",
-    "for_us": "이중층 표식과 빛의 상호작용에서 층간 어긋남을 읽어 원자 수준의 광학 정렬을 측정한다.",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -1998,7 +1994,7 @@
     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
     "orig_title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
     "line": "반도체 제조 불량의 원인을 찾기 위해 여러 AI가 추론과 검증을 나누는 방법을 제안했다. 수율·계측 이상을 앞선 공정의 장비·센서까지 추적할 때 생기는 논리 오류와 긴 데이터 처리 문제를 다룬다.",
-    "for_us": "계측 이상을 앞선 공정의 장비·센서까지 추적할 때 AI가 추론과 검증을 나누는 방법을 제안했다.",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-12",
@@ -2011,6 +2007,30 @@
   ],
   "mi_count": 26,
   "rest": [
+   {
+    "section": "계측·검사 뉴스",
+    "title": "디아이, 반도체 검사장비 210억 원 공급계약…삼성 중국 법인과 체결",
+    "source": "파이낸스투데이",
+    "date": "2026-12-28",
+    "tags": [
+     "결함검사",
+     "계측·검사장비"
+    ],
+    "mi": true,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MelMwdzNfeVJjbmpvbXBSUnV6ZlR0cnBmbjJCOTR6SVJGLW1BN19IMXMyaUlnbnVrbHpZWnQzc2htbzlsTTFhTWxnc25aMzFldV9rNXU5VDJRZEdiU3Jva3E4eHByNWtWVEJ3NA?oc=5"
+   },
+   {
+    "section": "계측·검사 뉴스",
+    "title": "디아이, 210억원 규모 반도체 검사장비 공급계약",
+    "source": "데이터투자",
+    "date": "2026-12-28",
+    "tags": [
+     "결함검사",
+     "계측·검사장비"
+    ],
+    "mi": true,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90UHVLbVlYU3FsNWIyVWE2NDRUOFQyMUY1MkIxVzJrYnBWMFRxaUd4Z19HV05ZbHZ4WE5zMW1mMkpzb0xOSnJiMnduM1NEaFNMWkN4WWtENXlBUnRieFZQUnlJQ0RFYWl6cTNKTmRkVTdMMVU?oc=5"
+   },
    {
     "section": "계측·검사 뉴스",
     "title": "영우디에스피, DP장비→‘반도체 검사장비’ 확대",
@@ -2034,6 +2054,18 @@
     ],
     "mi": true,
     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TaHFzWHdlSGJiTzQtbkhod3d1dVdyR0lYbXJrLUNEX3FWOTU0UUNSNk14SzlHb3hLOTBqTTkzb1RGeXM4YzBFR3JmZmM0dEJReEMxUHIwS2RMNXIx?oc=5"
+   },
+   {
+    "section": "계측·검사 뉴스",
+    "title": "Youngwoo DSP Ships First Wafer Inspection Equipment as Semiconductor Business Expands",
+    "source": "매일경제",
+    "date": "2026-12-23",
+    "tags": [
+     "결함검사",
+     "계측·검사장비"
+    ],
+    "mi": true,
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LaWdRbjVDOWRqSHkybExhaWk0a09HTUdwaEF6ODRRcXFkVEc4bHp3Z0dhTlRkREJ3WWJxSmIzS21zSl96TmhFRWtVWmRobnc?oc=5"
    },
    {
     "section": "계측·검사 뉴스",
@@ -2087,6 +2119,17 @@
    },
    {
     "section": "계측·검사 뉴스",
+    "title": "Semiconductor Metrology Equipment Market in Australia: Size, Trends and Forecast to 2035",
+    "source": "IndexBox",
+    "date": "2026-12-27",
+    "tags": [
+     "계측·검사장비"
+    ],
+    "mi": true,
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORHJuUVpoX0F3TTRGOGFIZFB6U0lQaFpkVU9oZWhEb1BWUnc5U1JiSXJZX1JETi1VdWlBN291WlBRZUN5dHJNUUFLLUJ2Y3VNTGd2eDNOVHhDekZKd2VhZWViSUc2NzBYMlU5alBVaTF0RkxYd1ZlOUpZNW90dUticlRZZTEtc1ctNmktRUduOUU0Tmxvb1plcXo4ZFZIczJMYjFUcG1XWFhIM1RzQUxHMHJJeUVGZlpRcnh2aEZ0cDVPZw?oc=5"
+   },
+   {
+    "section": "계측·검사 뉴스",
     "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
     "source": "특허뉴스",
     "date": "2026-12-23",
@@ -2095,6 +2138,48 @@
     ],
     "mi": true,
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JTWQ0Tk02blM1emlTQ19uR1RQQWY5OFpRY1M5Ri1kQ3FGVDZweDd6TXVCS1c1cWJ6Zmh2VS1IMFA0NGp2NnBYem1tbXJuemZqZERFdlln?oc=5"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Samsung chip division data leaked after supplier hack",
+    "source": "Digitimes",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261228VL202/samsung-data-supplier-investigation-business.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Commentary: China's chip boom faces 2027 reckoning over memory prices, AI orders, tools",
+    "source": "Digitimes",
+    "date": "2026-12-28",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261228PD206/2027-chipmakers-capacity-market-expansion.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Albatron sees memory price hikes ease as consumer cost pressures drive K-shaped split in 2H26",
+    "source": "Digitimes",
+    "date": "2026-12-28",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261224PD232/price-2026-cost-albatron-training.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices",
+    "source": "Digitimes",
+    "date": "2026-12-28",
+    "tags": [
+     "HBM·패키징"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261228PD204/samsung-2027-operating-profit-hbm-dram.html"
    },
    {
     "section": "산업 뉴스",
@@ -2118,6 +2203,95 @@
     ],
     "mi": false,
     "link": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "삼성·SK하이닉스 영업익 1000조 시대…불붙는 HBM 패권 경쟁",
+    "source": "블로터",
+    "date": "2026-12-28",
+    "tags": [
+     "HBM·패키징"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05MndSRUFYVmVyUWp5MDZNMG5OUVBpRkJxZHBBdzR6aWRWcnZrZzh1XzZCb3h1TVo2SXBfVlh6YWpMc0VzN0U1enBHQU5VMG82cXVHUTc1YVIzZ3FtZW00Y1BFTVpjNEZS0gFsQVVfeXFMT1Y3bkFYaHlzTE9fb0psN1UydlhFUXFVV242LTVSWHFzS1dEVzhPN3pINWM1dnl4WlhRVFJUaFpaQXU3SWhXeU14ZXZydlBLaExhU3ZLclZzS0MtZm52SHVCYW5fUGJlUkFyeHBu?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "반도체 77조 투자하고도 40조 배당설…삼성전자, 달라진 현금 창출력",
+    "source": "뉴스핌",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fX3N6bWhoUVNEYnpweEU3b1ZVM01CVXhWTTZ2TWltMU5yQmV3T0JaTHFUWmJZeTRrVmRnbFE4RnlycWN0M3NFVG81R2g2N0w1M3pSY2FPRGJUN1ND?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "AI 수요에 파운드리 2.0 시장 30%대 고성장…TSMC 독주 굳히기",
+    "source": "테크월드",
+    "date": "2026-12-28",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81YkpLYjgzR2QzR1BGRkdPZHktQkxvM2djZnhWUTRNSTIzcURDemY5R19CLURwMWt5NEpUOG9EOVZoSE5nUC14Zm5wOE82UnFRSENoUktxWFhONGhoa3I1TmwtR2RHNGts?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "대기 규제에 주민 공청회까지…SK하이닉스 美 HBM 거점 인허가 안갯속",
+    "source": "블로터",
+    "date": "2026-12-28",
+    "tags": [
+     "HBM·패키징"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WTGpDeVQzaFBBYy1ZSTZkRnVtbnQ3OTVnWi1Sd05HMHB1OVBJYVdoQ2dsczQzYU1CRnA0M2c0WlhoS0Z2VkZONHJPcVM0TGlQOTI1TllIOGF5dmhzNGdBaXEyamZ1QlVE0gFsQVVfeXFMTXBiZUlLZU15emVMTnJXYmgyc1B6ek55QUhRNXNwem96R0J5ZVc2RnhUaDVUbU9ad1JNZ0ZfU0hJQkt4WFVSMEhWdnE4OXE5QVEzNE5ET3B0bTgxZU1KckY1MzRFS29wMGJzNl9t?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "한국 반도체와 소·부·장 '미국 수출통제법' 즉시 타격 아냐",
+    "source": "코리아리포트",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUlgwSU9iUzJWMXdxMllqMUVGdURVN1A2cnNmZmxSTU41NDVJb1FZdVpVTGJlUlFnNHBaVnA5Q2kzYzZrT09UN292NVA1aTJ0ei1wME13OEJCeGVqWWtIUDRySkk1ZF84djNhWFhnSng?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "삼성전자 반도체 부문 협력사 해킹… 임직원 연락처 등 유출",
+    "source": "Chosunbiz",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFBuX0NRcUdDbks2TmlNN3JJM0xUenFGZkRfbkNVMU5IQVQxYmoxNm1HeFpHV1liQUtrVGNRaW1QVlVfNGNQelY2MFFQMUZLR2NMSUQ0OVFFa3JiQ2RJcGJSYnZXb01CUjc0VnRPV1FlMThLZDdfUnRvUHh4d3dmVzdB0gGWAUFVX3lxTE1INE13TXJIckxNTGgtcGh6WnNkOTJpYmhScDB0Y3M4LXJCMzNGWGNmTncwMmgxVFlNYzA2VDZHSy1BYzFxZGdVcjNDdVFOczlaaEVtT1hMS3BGUlhzSVFHcFV2Ym1YdjBkeEpIZVZLSG05NlRKSEFMeVdlellwTUQ0bWw3eW5UQ1RzMjZrMEM5aFpyRUJ0Zw?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "트럼프, 대중 수출규제법 서명 안 한다는데…반도체株 왜 하락? [칩칩폭폭]",
+    "source": "조세일보",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BY1ZGME9GanB6VlphTlZ3aTYzUW1Da1Ezd2U5T3BsYzNOMXU2MVh2dFg4VWZjZktNemh4b25QempKMWhKNmptTVh6WVpmN2NNeGhfcjdrSmVmQjNlZXNfNEpQRDJPLTk5Y29BN213cHZwVmpG?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "SK하이닉스, 일본 미야기현 후공정 공장 검토…한일 반도체 협력 새 국면",
+    "source": "와이드경제",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xSC1CSEgycmZDVGladW1WZUVCYVZjZFBoc3NDYTNvYWR0clZLaEFSdkVQQU8yNnkwb09uWVRaaTVNV0lkb1ROQWhMLXpYQ0dKaDdZX2hxNmtnOHFtQlNMbUpYd25DVTl0c1Q4OQ?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "中 AI 반도체 공급 제약 심화..가속화되는 중국 장비·부품 국산화",
+    "source": "알파경제",
+    "date": "2026-12-28",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zSllqeUJyeEZfTVJZYVZ5azgtcWJBVDFHR252OG5KaExyT280R0FHUEJWbmZBMDZLVExWNGVEUk5iSzNyVVNaVkhSRzM2WTdsdHNIMkYtR2JvSmcybm9ZSjIxTkJNRUdKSi00MmVB?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -2168,6 +2342,15 @@
    },
    {
     "section": "국내 뉴스",
+    "title": "美 칩 통제법 성립 초읽기…동맹국에 150일 시한, 한국 장비업계도 영향권",
+    "source": "마켓잉크",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBREZ4QVpYY1JoU2ZEcktVZFBYRFhaNXpEdHRoZ1pSekVSUGZfSC03Y19DRGh1cXVra0FRMGJvWXBXclJNVDhZWmh5YkRrNXBaSmVKWUEwT01RVE1UY3dzZTlPZENJZkdnOTBQS2hmRQ?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
     "title": "미 ‘수출통제 현대화법’ 트럼프 서명시…한국 반도체·장비 업계 ‘명암’",
     "source": "논객닷컴",
     "date": "2026-12-28",
@@ -2195,6 +2378,15 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xVlNVQ2hTQjZkRWZOaGhtQzBIQUVYUDNMLV9ndUhHNDNVQXNZMV8xaC0wNG5WTkJPeW1pMEdVOFBibWFoT1lmRk1DNF8zU3Y1Q09F?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "삼성전자·SK하이닉스 취업 보장인데…합격하고도 10명 중 6명 떠난 이유",
+    "source": "위키트리",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BUFc1MDVXdzhVOGxucU1LWnlPMTQzTjdoWlpEbUZ6cnJzeHNVeFBzU01RR0dJRGUycmplZnJ3SFRDWjM5dHFTN3lEVHhnanJIT2lhTUJB?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -2264,6 +2456,15 @@
    },
    {
     "section": "산업 뉴스",
+    "title": "PDF Solutions: From a Niche Yield Improvement Software Company to a Toll Collector on Semiconductor Autonomy",
+    "source": "SemiWiki",
+    "date": "2026-12-27",
+    "tags": [],
+    "mi": false,
+    "link": "https://semiwiki.com/eda/pdf-solutions/377421-pdf-solutions-from-a-niche-yield-improvement-software-company-to-a-toll-collector-on-semiconductor-autonomy/"
+   },
+   {
+    "section": "산업 뉴스",
     "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
     "source": "Digitimes",
     "date": "2026-12-27",
@@ -2273,6 +2474,17 @@
     ],
     "mi": false,
     "link": "https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "How Hardware Labs Uses Traffic Emulators to Test AI Network Workloads",
+    "source": "SemiWiki",
+    "date": "2026-12-27",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://semiwiki.com/eda/keysight-eda/377862-how-hardware-labs-uses-traffic-emulators-to-test-ai-network-workloads/"
    },
    {
     "section": "산업 뉴스",
@@ -2358,109 +2570,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2aUZwRjFWNGFqNXNhU3ZXaGpXR3U3MlYtd2Z3RVpCOUpoeTUtZVJkVFpOQkwyVFRwQmNJc0FORGRvVEl0OE53TExJLU1mQk14NlHSAVNBVV95cUxNS1NoSVY1QWhyS1c1cXEtMGxrQjZRVnJXNE5qYnNOSDR3SVdtZXF0VmdPUk44aXY4eVlmN3daaFlneUxET3d1ZDJDQzNJQ0RkZ0t6cw?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "트럼프 \"서명은 안 해도 막지는 않는다\"…대중 반도체 수출통제법 새해 첫날 발효",
-    "source": "ISSUE ON (이슈온)",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13cVQySk1SVk10RkVqM2pTbC1xUlpod1YwSUxHWDVfelR1NkZWd0pkRkJiejBVUDQxdnpNelp1TUt5OFd2OGd0b2xuUUtzcnZtaUY4Sm56ZHJ2Znk5YkJfS0c4TDdlT2tPMjRR?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "삼성전자, 실적 추정치 하향에도 밸류에이션 매력 유효-iM證",
-    "source": "PRESS9",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V3dCckNfMmExYzhER2ZtV1VMUFpMUElYcElyZDUxR3JDb2VwUkQwZUR6dlNCdmV1ajZfMG9rc2g5cmJGSWtYOEdwWjdWZGhuc2pNcWFVQUdxQWE1cnBRbC1xVlBRQQ?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "'2026' 삼성전자, 분기 영업익 107조…99%를 반도체가 벌었다",
-    "source": "OBC 뉴스",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IOEdmMzlQSENsbWExSy1hc2hBRVdqQ2Z6RUo2eVNUMUZpS1ZDR09XenVNWDc3WHB1QXFuaDRfOXFOQWRXcFlmcVhBY0lZdnVPS3BURTBtaFZvUlhfZGJUQ2NYbGZ4VlF5bEE?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "삼성전자 반도체 협력사 해킹…임직원 개인정보 유출",
-    "source": "컨슈머타임스",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JdHNrZlpVd0FfSGNjUmFFczdpeHQyNUVhMGRKbWd5MGV1TC1VaHZReWVBelpST0ZLNWVnN0xVa1loRXl3NldYNGFWa3d0d25kWHFLbUxBMzh6LVc0Z1h6VFFSMkhlaXB1X3c?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "트럼프도 돌아섰다…美 반도체 규제에 삼성·SK 불확실성 가중",
-    "source": "한스경제",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5raEJJa1daY004WHBLVW1lMXhiTEVrNEZmQ2FZU3NscFpnaUN3YS1PMDBfa3ZBdEt2WHBOLWdDMjBKMWdaaFB2SW1EeDhpc3hJd3JCenB2Rks4OU1PbkFIVnpCcFpPVmtrclNN0gFvQVVfeXFMTzQxRWVHVGhpRDFiZEVYazN5c0l4ejBlT3RtdVNJVE5EYU43dko5MnE5VVNGeFhmbTd6WmxTWUVJMldVYy1DOGo3VW5USy01TzRZRG96amtsc0RPcG1hQUpCdnhySS1xX3kzc3lETENB?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "하나증권 \"SK하이닉스, 미·중 반도체 갈등에 공급 제약…목표가 280만원 유지\"",
-    "source": "블루밍비트",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjUmEtckhISjZvRkJoUjlmUTJERUhyWHp2ZVo2UTNMWDlwSTZyZ1BLWkw0czN3Rm1WV1RaRUZodS1rNTA5R2pJa3hBZjBzZEk4?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "ASML, 유럽 첫 시가총액 1조달러 기업 도전…차세대 반도체 장비 시장 선점",
-    "source": "제민일보",
-    "date": "2026-12-27",
-    "tags": [
-     "장비사"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPRmNmLWlyT3VuYndXOWtRZDVsamxmRHVaZ0tiYUdPSWF1Nk5qMW9scW9YcDduajlOOWp0T3MzM0lmcm9FVTh0NVlhZnZGOGY2NkcwcjJNeWFUdU5KTWhGSGt2dk9NTmM?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "[초점] 트럼프, 반도체 통제법 서명 거부…발효는 허용",
-    "source": "자본시장뉴스",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNmJFR0MweGxiZUhyOEhla1kwWldsNXIxU1FRWGIwa3NiTF9SemVQQ1NfYWVNRW9lZC1rM0NYT0lteUZNalpJMm5NS3R5cENUUkZ5LU9rRzlRdnVieVNINFVvS2NYVEQ2?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "트럼프, 대중 반도체 통제법 서명 거부…한미반도체 등 장비사 수혜 주목",
-    "source": "데이터투자",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLd25hWXNmZXNGX21YbkhDb2FKWDdsWWNYS1RzZFpId2t3dWtzU2FvQjRVTTg2R2hxcHBKZG5qbUpDd3IzNXZDOEdnTHdUQ1l3enVvUDFZV1BQOU1FVUFkYUhDdWFRelUtWE1tbENyTmsxalU?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, HBM4E 8단 32GB 양산 시작…속도 16Gbps 넘어",
-    "source": "AI 매터스",
-    "date": "2026-12-27",
-    "tags": [
-     "신공정"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfOFdtOVNZTVo3dU1VcWJWU1cyYk9IdnhrS1hfN2h5b0VMajVZMk0wWktjc0xQR3lZX3p2LU9oTmZkdWtMYUlEYW4tbUlnSm5tbG9Ybw?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, 내년 실적 성장 전망 유지…미중 갈등 변수-하나證",
-    "source": "PRESS9",
-    "date": "2026-12-27",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vMGY5R3RyT1dFMHFYWmRlOUZHV2JLNG0wcEpfTndkWjRTYXNiOTF6UXYybjF1YmhScV9WZU9zS2NpaTBMOWNZdl8waWNBWHlPZmhXOEtNUGhMSWFVVjF0X3JibWdKQQ?oc=5"
    },
    {
     "section": "화제 영상",
@@ -2653,37 +2762,6 @@
     ],
     "mi": true,
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xeE5QcjdiUXUtWEh3MWQtdUIxd1pBYTduTk5SdWZ2YzQ4OXhiSlBWd0VYeEwxVDZSbm1qOHpYUTN5LUJfUm1KQkdURzRHOVRkeF9JZFB6dkJsR05RSVVMRjVR?oc=5"
-   },
-   {
-    "section": "계측·검사 뉴스",
-    "title": "KLA Corp. Shares Decline 6.6% to $137.35 in Morning Trading",
-    "source": "재경일보",
-    "date": "2026-12-22",
-    "tags": [
-     "장비사"
-    ],
-    "mi": true,
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmZ3JpMHRzZjNUYjhONUNzZGQzMzE1OXRwODR0T1lUcTdHTUY5WmhQVDc2ZDRPMEM5MU1SWWtJWVBLNkhwd01MbEsyYzk1ZlByNHRvUnpEcTRjU1FvVmo0dEJR?oc=5"
-   },
-   {
-    "section": "계측·검사 뉴스",
-    "title": "What Could Metrology Growth Mean For ASML Holding (ENXTAM:ASML)?",
-    "source": "Yahoo Finance",
-    "date": "2026-12-22",
-    "tags": [
-     "장비사"
-    ],
-    "mi": true,
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOE1JVktuQ1RRUkNXWTJsMy1lZTRrZmxkRXAyY29sRWYzczV4SnZ1S0lsZTZZNFk5VGVqempnQzFwQ1FZT1dtWVVlS3JxbEF0djZRSmNuaHRtUFdOVllQQ2lhM2V5cU5LN09KWnBSNVRDUGFLclh5Q3VLd2lLUXoxLUFfU0pqa1QtVEpwZ0NoMDJDcnI2d09mdA?oc=5"
-   },
-   {
-    "section": "계측·검사 뉴스",
-    "title": "Nearfield Instruments and IBM Target Metrology Challenges of 3D Nanostack Technology",
-    "source": "Metrology and Quality News",
-    "date": "2026-12-22",
-    "tags": [],
-    "mi": true,
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmstcWdOeFEzemFjLUxzMlgwMjZwOW1fcEVHQnFGM2FIVVc1cTNPM19VYUVUQW9DcmhZaWljSS1OQ1hEcFd3emNIZlFWWV9pQlM3MmVzRUFRQ2NoeVpSSjRYWlk1aVIwOU95R215T0FObHBmR04yRUMtMTdIOEJJSUFDWWxzeTZmSmx0MDhUU3p3bjZjQ0xnU3JEbFp2R1V2d2FEYXUxNDNWaFk?oc=5"
    },
    {
     "section": "AI × 반도체",

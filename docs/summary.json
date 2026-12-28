@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T10:18+09:00",
+ "generated_at": "2026-12-28T11:26+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,8 +7,8 @@
    "date": "2026-12-28",
    "url": "ai/",
    "counts": {
-    "total": 135,
-    "new": 59
+    "total": 136,
+    "new": 60
    },
    "digest": "• AI 에이전트 평가는 전문 CAD의 전체 작업 흐름과 실행 틀의 자기 개선, 처음 보는 과제로의 개선 효과 전이까지 다룬다.\n• OpenFactory는 AI 간 제작·검토와 사용자 결정을 연결한다. 별도 파일 편집 실험에서는 Bash만으로 120회 모두 통과했고, 10개 과제 모두 입력 토큰이 20~38% 줄었다.\n• 한국공학대는 중소기업 재직자 대상 제조AX 교육을 진행한다. 인디 해킹을 떠나는 개발자는 AI로 제작은 쉬워졌지만 고객 관심 확보는 어려워졌다고 설명했다.",
    "highlights": [
@@ -67,29 +67,29 @@
      "ko_summary": "RSI-Galaxy는 AI 에이전트의 지시문·계획·도구·기억·문맥 관리를 반복 개선하는 체계다. 실행 틀의 진화·확장·내재화라는 세 단계를 묶으며, 진화 단계에서는 기본 실행 절차를 고정하고 과제별로 다섯 모듈을 선택해 최적화한다."
     },
     {
-     "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-     "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
+     "title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oQnZjZ2pMNEczYUYxRFhCRG1wdjVRTWMtSEtGRTNqUTdHcHVaN2lRVVhuR0w5YW9sVnFyaXo5QTNoYkVacDEzWFZJRnVmQVQydl9xVGhzaFdhUjczalduT3h5bnprNkRSQ0HSAW9BVV95cUxOcEZ3WTFDbG5Ja1A4enJ3YUZhN05QX0ZlVlctVTFpbmlQNlZ5a243NGhYTWRrMnlkTUNVb1BOZEthcFUxVFd6RDJsRzl2dFlHUDdhWm1SWl83aUNhdEpOQnRGX0RuUFBmQWlSNEZJYW8?oc=5",
+     "source": "머니투데이",
+     "tags": [
+      "제조·산업"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rTHJ2eVlrSXBLN29vRm14NjQ0LXB1V2txZ2tXTkxjaV9HbVFsTnJMUzRXbUpLLVZKbmhFaW9ubWhlOTNGWmR6XzlVVXBtaWlzRjRYbnRQSUtKcWJNc01WMktwV2tVNGxaaXFz?oc=5",
+     "source": "물류신문",
      "tags": [
       "에이전트"
      ],
      "ko_summary": null
     },
     {
-     "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
-     "link": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+     "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
      "source": "GeekNews",
      "tags": [
-      "에이전트"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcHVGb1JleUJtVGZocVdNcW9zRjdKZEJ1RFhOdDVlX2dfOFc0MXVsVnhTTkJvcUFYWmVMRVVrT1hQYXBaSWFHNHJSeE9YWjdlWU5yejhDUjBPQXVjbjBob3ZGaEhDcU11TkM1bQ?oc=5",
-     "source": "뉴스탭",
-     "tags": [
-      "에이전트"
+      "LLM"
      ],
      "ko_summary": null
     }
@@ -102,19 +102,40 @@
    "date": "2026-12-28",
    "url": "semi/",
    "counts": {
-    "total": 95,
-    "new": 41
+    "total": 101,
+    "new": 50
    },
    "digest": "• 호주 반도체 계측 장비 시장의 규모·동향과 2035년까지의 전망이 핵심 주제다.",
    "highlights": [
     {
-     "title": "Semiconductor Metrology Equipment Market in Australia: Size, Trends and Forecast to 2035",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORHJuUVpoX0F3TTRGOGFIZFB6U0lQaFpkVU9oZWhEb1BWUnc5U1JiSXJZX1JETi1VdWlBN291WlBRZUN5dHJNUUFLLUJ2Y3VNTGd2eDNOVHhDekZKd2VhZWViSUc2NzBYMlU5alBVaTF0RkxYd1ZlOUpZNW90dUticlRZZTEtc1ctNmktRUduOUU0Tmxvb1plcXo4ZFZIczJMYjFUcG1XWFhIM1RzQUxHMHJJeUVGZlpRcnh2aEZ0cDVPZw?oc=5",
-     "source": "IndexBox",
+     "title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nSEZqTmcyNWs5UjlRREF3SUVSQ0cxdnkybDVGbk54aF9XY0pRelhLOG53cXo2RGszTkRqeXVaa3pObkxSQjNWTGJJaFdHa2daQW9OVWhRUjI2Ml9aTm45NzhIZ2NoTk1ub0pOTjB2S2hFNDdGbEkwV1pCdw?oc=5",
+     "source": "디지털투데이",
      "tags": [
+      "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "호주 반도체 계측 장비 시장의 규모와 동향, 2035년까지의 전망을 다룬다."
+     "ko_summary": null
+    },
+    {
+     "title": "디아이, 반도체 검사장비 210억 원 공급계약…삼성 중국 법인과 체결",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MelMwdzNfeVJjbmpvbXBSUnV6ZlR0cnBmbjJCOTR6SVJGLW1BN19IMXMyaUlnbnVrbHpZWnQzc2htbzlsTTFhTWxnc25aMzFldV9rNXU5VDJRZEdiU3Jva3E4eHByNWtWVEJ3NA?oc=5",
+     "source": "파이낸스투데이",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "디아이, 210억원 규모 반도체 검사장비 공급계약",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90UHVLbVlYU3FsNWIyVWE2NDRUOFQyMUY1MkIxVzJrYnBWMFRxaUd4Z19HV05ZbHZ4WE5zMW1mMkpzb0xOSnJiMnduM1NEaFNMWkN4WWtENXlBUnRieFZQUnlJQ0RFYWl6cTNKTmRkVTdMMVU?oc=5",
+     "source": "데이터투자",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
     }
    ],
    "errors": 0
