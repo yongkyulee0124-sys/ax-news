@@ -9,39 +9,44 @@
   "range": "2026.12.28 ~ 01.03",
   "count": 136,
   "flow": [
-   "제조 AX 교육과 현장 실증의 연결",
-   "업무별 모델 선택과 다중 에이전트 협업",
-   "로컬 추론 최적화와 실행 틀 개선 평가"
+   "기업 AX가 도입부터 운영·통제까지 넓어진다",
+   "에이전트 평가는 전체 작업과 실행 틀로 확장된다",
+   "역할 분담·재사용 절차가 자동화 도구로 묶인다"
   ],
-  "for_team": "검사 보고서 자동화에서 작성·검토 역할을 나누고, 작업 기록으로 실행 절차를 개선해 보자.",
+  "for_team": "보고서 자동화에 작성·검토 역할과 인계 요약을 붙여 시험해 보자.",
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
-   "kicker": "커뮤니티 화제",
-   "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가",
-   "sub": "",
+   "kicker": "반복 업무 AX",
+   "title": "반복 업무, 요청부터 정리",
+   "sub": "구글의 AI 활용 팁 70가지를 문서·코딩 등 9개 주제로 정리했다.",
    "story": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-   "num": null,
-   "num_label": "",
-   "for_us": "",
-   "for_us_label": "우리에게",
+   "num": "최대 3,000개",
+   "num_label": "시트 웹 조사로 채우는 셀",
+   "for_us": "주간 계측·검사 보고서 요청에 결과물 형식과 수치 근거 조건을 넣어 보자. 반복 사용하는 프롬프트로 정리하자.",
+   "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W53.html",
    "orig": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "sources": [
     "GeekNews"
    ],
-   "numbers": [],
-   "summary": "",
+   "numbers": [
+    {
+     "value": "최대 3,000개",
+     "label": "시트 웹 조사로 채우는 셀"
+    }
+   ],
+   "summary": "구글의 AI 활용 팁 70가지를 문서·코딩 등 9개 주제로 정리했다.",
    "id": "5d518c3ff0ceea44",
    "react": null
   },
   "top": [
    {
     "id": "4603437ef35962bc",
-    "title": "웅진, AWS AI 전문성 인증 2개 부문 획득…기업 AX 컨설팅 강화",
+    "title": "웅진, AWS AI 인증 2개 획득",
     "orig_title": "웅진, AWS AI 전문성 인증 2개 부문 획득…기업 AX 컨설팅 강화",
-    "line": "",
-    "for_us": "",
+    "line": "웅진이 AWS AI 전문성 인증을 2개 부문에서 획득해 기업의 AI 전환 컨설팅을 강화한다.",
+    "for_us": "사내 위키 챗봇이나 보고서 에이전트 도입 시 데이터 연계와 운영·통제 항목을 함께 점검해 보자.",
     "source": "뉴스핌",
     "n_sources": 4,
     "date": "2026-12-28",
@@ -53,11 +58,29 @@
     "aa": null
    },
    {
+    "id": "9a0fe89eb43c01c6",
+    "title": "제미나이, 암호 악용 방지 강화",
+    "orig_title": "Google rolls out Gemini safeguards to curb cryptography risks",
+    "line": "구글이 암호 기술 관련 위험을 줄이기 위해 제미나이에 안전장치를 도입한다.",
+    "for_us": "사내 LLM 보안 지침에도 암호 악용 금지와 방어 목적의 라이브러리 적용 지원 범위를 구분해 보자.",
+    "source": "Yahoo! Finance Canada",
+    "n_sources": 1,
+    "date": "2026-12-27",
+    "tags": [
+     "LLM"
+    ],
+    "link": "https://ca.finance.yahoo.com/news/google-rolls-gemini-safeguards-curb-213637142.html",
+    "kind": "news",
+    "cat": "대기업 AX",
+    "query": null,
+    "aa": null
+   },
+   {
     "id": "9791488b665ada03",
-    "title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
+    "title": "제조 AX, 교육에서 현장 실증까지",
     "orig_title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
-    "line": "",
-    "for_us": "",
+    "line": "한국공학대가 시흥에서 중소기업 직원의 AI 역량을 높이기 위한 제조 현장 AI 전환 교육을 진행한다.",
+    "for_us": "검사 업무 한 가지를 골라 사례 분석→실습→개념검증으로 이어지는 팀 교육을 설계해 보자.",
     "source": "머니투데이",
     "n_sources": 1,
     "date": "2026-12-28",
@@ -72,10 +95,10 @@
    },
    {
     "id": "c8b42b778f07ddd3",
-    "title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
+    "title": "한진, 수출 실무 에이전트 시연",
     "orig_title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
-    "line": "",
-    "for_us": "",
+    "line": "한진이 AI 에이전트와 글로벌 물류를 통해 수출 지원 경쟁력을 강화한다.",
+    "for_us": "수출 실무 시연처럼 사내 보고서도 자료 수집부터 결과물 작성까지 이어지는 작업으로 시험해 보자.",
     "source": "물류신문",
     "n_sources": 1,
     "date": "2026-12-28",
@@ -90,10 +113,10 @@
    },
    {
     "id": "5d518c3ff0ceea44",
-    "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+    "title": "구글 AI 팁 70개, 반복 업무에 적용",
     "orig_title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-    "line": "구글이 2026년 한 해 동안 소개한 AI 활용 팁과 프롬프트 70가지 를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리 Chrome에서는 반복해서 쓰는 프롬프트를 Sk…",
-    "for_us": "",
+    "line": "구글의 2026년 AI 활용 팁·프롬프트 70가지를 문서·코딩 등 9개 주제로 정리했다. 크롬은 반복 프롬프트를 저장해 여러 탭에 적용하고, 시트는 웹 조사로 최대 3,000개 셀을 채우며 셀별…",
+    "for_us": "주간 계측·검사 보고서 프롬프트에 결과물 형식과 수치 근거 조건을 넣고 반복 사용해 보자.",
     "source": "GeekNews",
     "n_sources": 1,
     "date": "2026-12-28",
@@ -112,10 +135,10 @@
    },
    {
     "id": "b9edb1d47f73b13d",
-    "title": "CAD 에이전트, 전체 작업으로 평가",
+    "title": "CADFlow, 전체 설계 작업 평가",
     "orig_title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
     "line": "CADFlow는 이미지와 글을 함께 이해하는 AI 에이전트를 전문 CAD 설계 작업으로 평가한다. 기존 평가가 단순 부품과 개별 조작에 치우친 점을 짚고, 공간 이해와 여러 단계의 도구 사용이 필…",
-    "for_us": "레시피 셋업 보조도 개별 입력 정확도와 전체 절차 완료 여부를 함께 평가하는 방식으로 설계해 볼 만하다.",
+    "for_us": "레시피 셋업 보조 에이전트도 개별 답변뿐 아니라 자료 해석부터 설정안 작성까지 전체 흐름을 평가해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -132,10 +155,10 @@
    },
    {
     "id": "9a41e921adf76fce",
-    "title": "AI가 작성하고 다른 AI가 검토",
+    "title": "오픈팩토리, AI 작성·검토 분업",
     "orig_title": "AgentlyLabs/OpenFactory",
     "line": "AgentlyLabs의 OpenFactory는 이미 결제한 AI 요금제를 활용하는 AI 작업 공장용 개방형 표준이다. 한 터미널에 Claude Code·Codex·Grok 등을 연결해 한 AI가…",
-    "for_us": "장비 데이터 분석 코드 자동화에 작성·테스트·검토 역할을 나눠 적용해 보자. 권한 한계도 파일로 명시할 수 있다.",
+    "for_us": "장비 데이터 분석 코드 자동화에 작성·테스트·별도 검토 단계를 붙이고 운영 반영은 사람이 결정하도록 설계해 보자.",
     "source": "GitHub",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -194,10 +217,10 @@
    },
    {
     "id": "1824c517f67db02d",
-    "title": "에이전트 실행 틀, 스스로 개선할까",
+    "title": "RSIBench, 실행 틀 개선 평가",
     "orig_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "line": "RSIBench는 AI 에이전트가 자신의 실행 틀을 개선할 수 있는지 평가한다. 문맥·도구·피드백 사용을 조율하는 틀을 작업 기록으로 고치게 하고, 개선 효과가 처음 보는 과제에도 이어지는지 살핀…",
-    "for_us": "검사 보고서 자동화의 실패 기록으로 지시문·도구 사용 절차를 고친 뒤, 다른 장비 보고서에서도 효과를 평가해 보자.",
+    "for_us": "보고서 에이전트의 실패 기록으로 절차를 고친 뒤, 수정에 쓰지 않은 보고서 과제로 효과를 확인해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -213,10 +236,10 @@
    },
    {
     "id": "34add923d7e2ea21",
-    "title": "에이전트 실행 틀을 반복 최적화",
+    "title": "RSI갤럭시, 실행 틀 반복 개선",
     "orig_title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
     "line": "RSI-Galaxy는 AI 에이전트의 지시문·계획·도구·기억·문맥 관리를 반복 개선하는 체계다. 실행 틀의 진화·확장·내재화라는 세 단계를 묶으며, 진화 단계에서는 기본 실행 절차를 고정하고 과제…",
-    "for_us": "장비 데이터 분석 에이전트의 기본 절차를 고정하고, 지시문·도구·문맥 관리 등을 나눠 개선 효과를 비교해 보자.",
+    "for_us": "사내 위키 검색 에이전트의 기본 절차를 고정하고 지시문·도구·문맥 관리 항목을 나눠 개선해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -232,10 +255,10 @@
    },
    {
     "id": "9e6c3e10d713773f",
-    "title": "margaretthompson1990/claude-code-skills",
+    "title": "클로드 코드, 반복 절차를 스킬로",
     "orig_title": "margaretthompson1990/claude-code-skills",
     "line": "claude-code-skills는 Claude Code 개발자를 위한 스킬 묶음이다. 코딩 에이전트에 재사용 가능한 슬래시 명령 작업 흐름을 추가한다.",
-    "for_us": "",
+    "for_us": "보고서 작성·검토·인계 절차를 재사용 명령으로 만들고 팀 공통 설정과 미완료 항목을 함께 남겨 보자.",
     "source": "GitHub",
     "n_sources": 1,
     "date": "2026-12-22",
@@ -267,47 +290,16 @@
       ]
      }
     }
-   },
-   {
-    "id": "a6a97f1f59238b07",
-    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "line": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시 열어야 하고 Claude Code…",
-    "for_us": "",
-    "source": "GeekNews",
-    "n_sources": 1,
-    "date": "2026-12-28",
-    "tags": [
-     "LLM"
-    ],
-    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "kind": "discussion",
-    "cat": null,
-    "query": null,
-    "aa": null
    }
   ],
   "ax": [
-   {
-    "id": "a6a97f1f59238b07",
-    "kind": "discussion",
-    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "what": "여러 일을 한꺼번에 벌여 두고 쓰는 분들을 위한 맥 터미널입니다. 저는 워크스페이스 열 몇 개에 탭을 스무 개 안팎으로 늘 켜 두고 쓰는데, 재부팅하면 다 다시…",
-    "use": "",
-    "stars": null,
-    "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "video": true,
-    "video_rank": 2
-   },
    {
     "id": "189bc9058bc01510",
     "kind": "repo",
     "orig_title": "context-dot-dev/blood-browser",
     "title": "context-dot-dev/blood-browser",
-    "what": "context-dot-dev의 blood-browser는 Blood로 처음부터 작성한 화면 없이 작동하는 브라우저다. HTML·마크다운·스크린샷과 Playwri…",
-    "use": "",
+    "what": "웹 수집·자동화와 MCP를 지원하는 헤드리스 브라우저다.",
+    "use": "사내 LLM 에이전트에 연결해 웹 문서를 수집하고 브라우저 작업을 자동화한다.",
     "stars": 3360,
     "source": "GitHub",
     "link": "https://github.com/context-dot-dev/blood-browser",
@@ -364,65 +356,42 @@
     }
    },
    {
-    "id": "4da4fd2913b3c02e",
-    "kind": "discussion",
-    "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "what": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에…",
-    "use": "",
-    "stars": null,
-    "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "video": true,
-    "video_rank": 2
-   },
-   {
-    "id": "98f3de55bf67e308",
+    "id": "536e35e235b32fce",
     "kind": "repo",
-    "orig_title": "pingdotgg/t3os",
-    "title": "pingdotgg/t3os",
-    "what": "t3os는 에이전트를 위한 운영체제를 표방한다. 저장소 설명은 완성도가 낮은 초기 알파 단계라며 사용에 주의를 요구한다.",
-    "use": "",
-    "stars": 1633,
+    "orig_title": "Abomination81/magic-scraper",
+    "title": "Abomination81/magic-scraper",
+    "what": "웹·API·문서에서 JSON·CSV를 추출하는 로컬 수집 도구다.",
+    "use": "LLM 분석·보고서 작성에 쓸 웹·문서 데이터를 모으고 추출 근거를 확인한다.",
+    "stars": 603,
     "source": "GitHub",
-    "link": "https://github.com/pingdotgg/t3os",
+    "link": "https://github.com/Abomination81/magic-scraper",
+    "video": true,
+    "video_rank": 2,
     "react": {
      "gh": {
-      "name": "pingdotgg/t3os",
-      "stars": 1623,
-      "forks": 124,
-      "issues": 80,
-      "url": "https://github.com/pingdotgg/t3os",
-      "stars_first": 1623,
+      "name": "Abomination81/magic-scraper",
+      "stars": 601,
+      "forks": 80,
+      "issues": 2,
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "stars_first": 601,
       "top_issues": [
        {
-        "title": "fix(stick): Rust projects build faster, with the Rust project's own compiler",
-        "comments": 6,
-        "url": "https://github.com/pingdotgg/t3os/pull/115",
-        "pr": true
-       },
-       {
-        "title": "fix(doctor): mask PEM private keys in shared reports",
+        "title": "Windows: \"Result file changed during read\" — os.stat() vs os.fstat() st_ctime mismatch",
         "comments": 1,
-        "url": "https://github.com/pingdotgg/t3os/pull/235",
-        "pr": true
+        "url": "https://github.com/Abomination81/magic-scraper/issues/2",
+        "pr": false
        },
        {
-        "title": "fix(doctor): a process reading vite.log is not an orphan dev server",
-        "comments": 4,
-        "url": "https://github.com/pingdotgg/t3os/pull/116",
-        "pr": true
-       },
-       {
-        "title": "feat(setup): show progress during slow steps",
+        "title": "Windows: \"Result file changed during read\" — os.stat() vs os.fstat() st_ctime mismatch",
         "comments": 1,
-        "url": "https://github.com/pingdotgg/t3os/pull/24",
-        "pr": true
+        "url": "https://github.com/Abomination81/magic-scraper/issues/1",
+        "pr": false
        },
        {
-        "title": "fix(desktop): typed text keeps letters that are not on the US keyboard",
-        "comments": 2,
-        "url": "https://github.com/pingdotgg/t3os/pull/66",
+        "title": "Fix Windows false file-changed error on result read-back",
+        "comments": 0,
+        "url": "https://github.com/Abomination81/magic-scraper/pull/3",
         "pr": true
        }
       ]
@@ -434,11 +403,13 @@
     "kind": "repo",
     "orig_title": "erfanzar/inferrax",
     "title": "erfanzar/inferrax",
-    "what": "Apple Silicon용 독립형 LLM 추론·서빙 엔진 inferrax가 공개됐다. Rust와 Metal 4.1 기반으로 구현됐으며, 95B 규모 MoE 모델…",
-    "use": "",
+    "what": "Apple Silicon용 LLM 추론·서빙 엔진이다.",
+    "use": "Apple Silicon 맥에서 사내 문서 작성·검색용 LLM의 로컬 서빙을 시험한다.",
     "stars": 966,
     "source": "GitHub",
     "link": "https://github.com/erfanzar/inferrax",
+    "video": true,
+    "video_rank": 2,
     "react": {
      "hn": {
       "id": "51022963",
@@ -490,39 +461,121 @@
     }
    },
    {
-    "id": "60068d0bc4e5e5f9",
+    "id": "6c74b0cb80970dd7",
     "kind": "repo",
-    "orig_title": "zeeekh35k/deepseek-pojia",
-    "title": "zeeekh35k/deepseek-pojia",
-    "what": "deepseek-pojia는 DeepSeek용 프롬프트·프리셋·규칙을 모은 저장소로, 설명에 v4.2.0을 명시한다. 자체 테스트에서 100% 통과했다고 주장한…",
-    "use": "",
-    "stars": 713,
+    "orig_title": "OnlyTerp/TerpPilot",
+    "title": "OnlyTerp/TerpPilot",
+    "what": "음성 요청으로 앱을 조작하고 다른 AI에 일을 넘기는 비서다.",
+    "use": "자체 모델 서버를 연결해 Windows 앱의 반복 조작을 음성으로 요청한다.",
+    "stars": 665,
     "source": "GitHub",
-    "link": "https://github.com/zeeekh35k/deepseek-pojia",
+    "link": "https://github.com/OnlyTerp/TerpPilot",
     "react": {
      "gh": {
-      "name": "zeeekh35k/deepseek-pojia",
-      "stars": 706,
-      "forks": 18,
-      "issues": 2,
-      "url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "stars_first": 706,
+      "name": "OnlyTerp/TerpPilot",
+      "stars": 659,
+      "forks": 86,
+      "issues": 39,
+      "url": "https://github.com/OnlyTerp/TerpPilot",
+      "stars_first": 659,
       "top_issues": [
        {
-        "title": "Quick shoutout & feedback",
-        "comments": 1,
-        "url": "https://github.com/zeeekh35k/deepseek-pojia/issues/1",
-        "pr": false
+        "title": "Mac · verify chess outcomes, respect move approval and retain checked edits across scrolls",
+        "comments": 0,
+        "url": "https://github.com/OnlyTerp/TerpPilot/pull/182",
+        "pr": true
        },
        {
-        "title": "能一句话告诉我这是干什么的？是解决什么问题的？",
+        "title": "Linux: keep playing a requested chess game until the board confirms the result",
         "comments": 0,
-        "url": "https://github.com/zeeekh35k/deepseek-pojia/issues/2",
-        "pr": false
+        "url": "https://github.com/OnlyTerp/TerpPilot/pull/185",
+        "pr": true
+       },
+       {
+        "title": "Dictation: numbers, signs, lists, clean joins, and rewriting in steps",
+        "comments": 5,
+        "url": "https://github.com/OnlyTerp/TerpPilot/pull/68",
+        "pr": true
+       },
+       {
+        "title": "Windows · keep verified work going and stop dictation when the target changes",
+        "comments": 0,
+        "url": "https://github.com/OnlyTerp/TerpPilot/pull/144",
+        "pr": true
+       },
+       {
+        "title": "TerpPilot 0.4.6",
+        "comments": 8,
+        "url": "https://github.com/OnlyTerp/TerpPilot/pull/16",
+        "pr": true
        }
       ]
      }
     }
+   },
+   {
+    "id": "9a41e921adf76fce",
+    "kind": "repo",
+    "orig_title": "AgentlyLabs/OpenFactory",
+    "title": "AgentlyLabs/OpenFactory",
+    "what": "여러 AI 도구의 제작·검토 작업을 연결하는 개방형 표준이다.",
+    "use": "업무 자동화 코드의 작성·테스트·검토를 여러 에이전트의 역할로 구성한다.",
+    "stars": 580,
+    "source": "GitHub",
+    "link": "https://github.com/AgentlyLabs/OpenFactory",
+    "react": {
+     "gh": {
+      "name": "AgentlyLabs/OpenFactory",
+      "stars": 509,
+      "forks": 42,
+      "issues": 0,
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "stars_first": 509,
+      "top_issues": [
+       {
+        "title": "The Agently links say Agently, can be counted, and the setup report ends with who makes OpenFactory",
+        "comments": 2,
+        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/23",
+        "pr": true
+       },
+       {
+        "title": "1.19.0: a full chat, every command behind a slash, exact models",
+        "comments": 1,
+        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/28",
+        "pr": true
+       },
+       {
+        "title": "1.17.1: Backspace deletes again",
+        "comments": 1,
+        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/26",
+        "pr": true
+       },
+       {
+        "title": "Know what every agent is doing",
+        "comments": 1,
+        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/25",
+        "pr": true
+       },
+       {
+        "title": "Start by saying what you want, and connect your AI",
+        "comments": 1,
+        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/22",
+        "pr": true
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "a6a97f1f59238b07",
+    "kind": "discussion",
+    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "what": "재시작 후 탭과 Claude Code 대화를 복원하는 맥 터미널이다.",
+    "use": "Claude Code로 자동화 코드를 개발할 때 대화를 복원하고 질문·완료 알림을 받는다.",
+    "stars": null,
+    "source": "GeekNews",
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    }
   ],
   "rest": [
@@ -699,6 +752,17 @@
     "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    },
    {
+    "section": "커뮤니티 화제",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "source": "GeekNews",
+    "date": "2026-12-28",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   },
+   {
     "section": "국내 AI 뉴스",
     "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
     "source": "뉴스탭",
@@ -730,17 +794,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BY2NnSk1ZRWFXVk1nT2l0NkJ4YjhkR2VZeENMUTJHSU9VQkR0THJmeDlEeFlwZGlDUjZ0Y2hTb3NuVFUtT0JuODljR0lOUQ?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-    "source": "Yahoo! Finance Canada",
-    "date": "2026-12-27",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXZpS2FJeHBKY0x6T2VEQVNmOE9OTE01X0JlSk4xdEtRSE5udEtJcVVtMEIxNnd0b0ZpVHM0QncwUW1HWGhqeDNFXzFhR2phVEFwbkNBLWFnQzBTN2Y1SkptUzhmYWdnVUo3U1U4N3BvclFlbVBXSzZfaEhXYUltZVpsbllfM09JUExxbA?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1077,17 +1130,6 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "Abomination81/magic-scraper",
-    "source": "GitHub",
-    "date": "2026-12-24",
-    "tags": [
-     "문서·업무자동화"
-    ],
-    "mi": false,
-    "link": "https://github.com/Abomination81/magic-scraper"
-   },
-   {
-    "section": "AX 도구 깃허브",
     "title": "adaptyteam/paywall-expert",
     "source": "GitHub",
     "date": "2026-12-24",
@@ -1118,6 +1160,17 @@
     ],
     "mi": false,
     "link": "https://github.com/bharinosha/deepseek-harness-pojia"
+   },
+   {
+    "section": "새 오픈소스",
+    "title": "zeeekh35k/deepseek-pojia",
+    "source": "GitHub",
+    "date": "2026-12-23",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/zeeekh35k/deepseek-pojia"
    },
    {
     "section": "새 오픈소스",
@@ -1263,6 +1316,17 @@
     ],
     "mi": false,
     "link": "https://github.com/rainworks1989/llama-cpp"
+   },
+   {
+    "section": "새 오픈소스",
+    "title": "pingdotgg/t3os",
+    "source": "GitHub",
+    "date": "2026-12-21",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://github.com/pingdotgg/t3os"
    },
    {
     "section": "화제 영상",
@@ -1692,17 +1756,6 @@
     "link": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
    },
    {
-    "section": "새 오픈소스",
-    "title": "OnlyTerp/TerpPilot",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://github.com/OnlyTerp/TerpPilot"
-   },
-   {
     "section": "화제 영상",
     "title": "Create live music videos with Skydive",
     "source": "OpenAI",
@@ -1797,44 +1850,52 @@
   "range": "2026.12.28 ~ 01.03",
   "count": 101,
   "flow": [
-   "범프 형상·결함 검사에 광학·고속 처리 적용",
-   "검사장비 부품 공급과 지역 시장 전망 소식",
-   "정밀 이동대는 기구·제어 공동 설계 제안"
+   "검사장비·부품 공급과 웨이퍼 검사 신사업 확대",
+   "미세 범프 검사와 정밀 이동대 설계에 주목",
+   "대중 수출통제 우려로 국내 반도체주 하락"
   ],
-  "for_team": "미세 범프의 높이·직경·위치 편차 검사와 이동대의 속도·진동 제어에 주목",
+  "for_team": "범프 형상·결함의 고속 광학검사와 이동대 진동·위치 정밀도 검토",
   "team_label": "계측·검사 팀이 볼 것",
   "highlight": {
    "app": "semi",
-   "kicker": "계측·검사 뉴스",
-   "title": "네오셈, 검사부품 64억원대 계약",
-   "sub": "검사장비 관련 부품의 실제 공급 계약을 확인할 수 있다.",
-   "story": "네오셈 8.35% 상승…삼성전자와 64억원대 검사장비 부품 계약",
-   "num": "64억원대",
-   "num_label": "검사장비 부품 계약",
-   "for_us": "검사장비 부품 공급 흐름 참고. 자료에는 측정 대상이나 검사 성능 변화가 제시되지 않았다.",
+   "kicker": "범프 광학검사",
+   "title": "영우디에스피, 범프 검사 첫 출하",
+   "sub": "웨이퍼 범프 검사장비 베가 S-1000을 처음 출하했다.",
+   "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
+   "num": "8·12인치",
+   "num_label": "대응 웨이퍼 규격",
+   "for_us": "범프 형상과 이물을 함께 검사하는 사례다. 처리량은 제시됐지만 정밀도 수치는 없어, 두 성능을 함께 확인할 과제가 남는다.",
    "for_us_label": "계측·검사 관점",
    "href": "feature/semi/2026-W53.html",
-   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=247826",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
    "sources": [
-    "잡포스트"
+    "한스경제",
+    "뉴스핌",
+    "매일경제",
+    "와이드경제",
+    "AI 매터스"
    ],
    "numbers": [
     {
-     "value": "64억원대",
-     "label": "검사장비 부품 계약"
+     "value": "8·12인치",
+     "label": "대응 웨이퍼 규격"
+    },
+    {
+     "value": "103장/시간",
+     "label": "웨이퍼 검사 처리량"
     }
    ],
-   "summary": "검사장비 관련 부품의 실제 공급 계약을 확인할 수 있다.",
-   "id": "51df5eebcd688b3a",
+   "summary": "웨이퍼 범프 검사장비 베가 S-1000을 처음 출하했다.",
+   "id": "e5606fb3a705a552",
    "react": null
   },
   "top": [
    {
     "id": "c3bdf46ff98cb7ca",
-    "title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
+    "title": "디아이, 중국향 검사장비 210억원",
     "orig_title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
-    "line": "",
-    "for_us": "",
+    "line": "디아이가 삼성 중국 반도체법인과 210억원 규모의 반도체 검사장비 공급계약을 맺었다.",
+    "for_us": "검사장비 공급 수요를 확인할 소식이다. 검사 방식과 성능은 제시되지 않아 세부 측정 과제는 판단하기 어렵다.",
     "source": "디지털투데이",
     "n_sources": 3,
     "date": "2026-12-28",
@@ -1850,10 +1911,10 @@
    },
    {
     "id": "e5606fb3a705a552",
-    "title": "웨이퍼 범프 검사장비 첫 출하",
+    "title": "영우디에스피, 범프 검사장비 첫 출하",
     "orig_title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
     "line": "영우디에스피가 반도체 웨이퍼 검사장비를 처음 출하하며 신사업을 확장했다.",
-    "for_us": "범프 높이·직경·위치 편차와 이물질이 검사 대상이다. 공정별 검사 레시피와 광학검사의 속도·정밀도를 검토할 사례다.",
+    "for_us": "첨단 패키징의 미세 범프 형상과 결함이 검사 대상이다. 광학검사의 정밀도와 처리량을 함께 살필 사례다.",
     "source": "한스경제",
     "n_sources": 5,
     "date": "2026-12-23",
@@ -1870,10 +1931,10 @@
    },
    {
     "id": "51df5eebcd688b3a",
-    "title": "네오셈, 검사부품 64억원대 계약",
+    "title": "네오셈, 검사장비 부품 64억원대",
     "orig_title": "네오셈 8.35% 상승…삼성전자와 64억원대 검사장비 부품 계약",
     "line": "네오셈이 삼성전자와 64억 원대 검사장비 부품 계약을 맺으며 주가가 8.35% 상승했다.",
-    "for_us": "검사장비 부품 공급 흐름 참고. 자료에는 측정 대상이나 검사 성능 변화가 제시되지 않았다.",
+    "for_us": "검사장비 관련 부품 공급 흐름을 참고할 소식이다. 새 측정 항목이나 검사 성능 정보는 제시되지 않았다.",
     "source": "잡포스트",
     "n_sources": 1,
     "date": "2026-12-24",
@@ -1889,10 +1950,10 @@
    },
    {
     "id": "dab92962b94ca827",
-    "title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
+    "title": "대중 수출통제 우려에 반도체주 하락",
     "orig_title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
-    "line": "",
-    "for_us": "",
+    "line": "미국의 대중국 반도체 수출통제 우려로 삼성전자와 SK하이닉스 주가가 함께 하락했다.",
+    "for_us": "계측·검사 장비의 구체적 통제 범위나 수요 영향은 자료에 없다. 업계 흐름 참고.",
     "source": "데일리바이트",
     "n_sources": 2,
     "date": "2026-12-28",
@@ -1905,10 +1966,10 @@
    },
    {
     "id": "b94e4788669bfcab",
-    "title": "정밀 이동대, 기구·제어 함께 설계",
+    "title": "정밀 이동대, 기구·제어 공동설계",
     "orig_title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "line": "노광·웨이퍼 검사 장비의 이동대를 빠르고 정밀하게 움직이도록 기구와 제어를 함께 설계하는 방법을 제안했다. 계산을 돕는 근사 모델을 활용해, 경량화할수록 진동 때문에 제어가 어려워지는 문제를 다룬…",
-    "for_us": "웨이퍼 검사 이동대의 속도·정밀도와 진동을 함께 검토할 설계 접근이다. 제공 자료에는 정량 성능이 없다.",
+    "for_us": "웨이퍼 검사 이동대의 고속 이동 중 진동과 위치 정밀도를 함께 검토할 과제다. 성능 개선 수치는 제시되지 않았다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-09",
@@ -1929,7 +1990,7 @@
     "title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
     "orig_title": "반도체 광학 검사 장비 시장, 2026년 84억 4,800만 달러로 확대, 첨단 패키징과 고정밀 결함 검출이 수요 견인",
     "line": "첨단 패키징과 고정밀 결함 검출 수요가 견인하며 반도체 광학 검사 장비 시장이 2026년 84억 4,800만 달러로 확대된다.",
-    "for_us": "",
+    "for_us": "첨단 패키징의 고정밀 결함 검출 수요가 광학 검사장비 수요를 견인한다.",
     "source": "note",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -1946,7 +2007,7 @@
     "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
     "orig_title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
     "line": "ETRI가 400억원이 넘는 EUV 마스크 검사장비를 가상으로 구현해 AI 학습데이터를 생성했다.",
-    "for_us": "",
+    "for_us": "EUV 마스크 검사장비를 가상 구현해 AI 학습데이터를 생성했다.",
     "source": "AI타임스",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -1963,7 +2024,7 @@
     "title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "orig_title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "line": "노광·웨이퍼 검사 장비의 이동대를 빠르고 정밀하게 움직이도록 기구와 제어를 함께 설계하는 방법을 제안했다. 계산을 돕는 근사 모델을 활용해, 경량화할수록 진동 때문에 제어가 어려워지는 문제를 다룬…",
-    "for_us": "",
+    "for_us": "근사 모델을 활용한 기구·제어 공동 설계로 검사 이동대의 고속·정밀 구동과 진동 문제를 다룬다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-09",
@@ -1979,7 +2040,7 @@
     "title": "Atomic-scale alignment with optical Fisher information routers",
     "orig_title": "Atomic-scale alignment with optical Fisher information routers",
     "line": "연구진은 나노 회절 구조층과 실리콘 나노 산란체로 만든 이중층 표식을 이용해 원자 수준의 광학 정렬 측정을 보였다. 두 층이 빛과 상호작용하는 방식에서 층 사이의 어긋남 정보를 읽는다.",
-    "for_us": "",
+    "for_us": "이중층 표식과 빛의 상호작용에서 층간 어긋남을 원자 수준으로 광학 측정했다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-23",
@@ -1994,7 +2055,7 @@
     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
     "orig_title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
     "line": "반도체 제조 불량의 원인을 찾기 위해 여러 AI가 추론과 검증을 나누는 방법을 제안했다. 수율·계측 이상을 앞선 공정의 장비·센서까지 추적할 때 생기는 논리 오류와 긴 데이터 처리 문제를 다룬다.",
-    "for_us": "",
+    "for_us": "AI 추론·검증 분담으로 계측 이상 원인 추적의 논리 오류와 장시간 데이터 처리 문제를 다룬다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-12",
