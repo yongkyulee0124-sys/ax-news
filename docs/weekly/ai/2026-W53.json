@@ -54,7 +54,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "구글이 제미나이 4 카본과 네온에서 암호 분석을 차단한다.",
+     "ko_points": [
+      "구글",
+      "제미나이 4",
+      "암호 분석 차단"
+     ]
     },
     {
      "id": "c9dfabbd86e6ebae",
@@ -70,7 +76,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "구글 딥마인드가 제미나이의 암호 분석 전용 안전장치를 다룬다.",
+     "ko_points": [
+      "구글 딥마인드",
+      "제미나이",
+      "암호 분석 안전장치"
+     ]
     },
     {
      "id": "0373afa2a6948707",
@@ -85,7 +97,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Armin Ronacher는 연말 회고에서 AI 에이전트를 활용한 개발의 현황과 다음 과제를 다룬다. 사이먼 윌리슨은 이 변화에 참여하지 않기로 한 동료들의 목소리와 경험이 방향을 잡는 데 필요하다는 우려에 공감한다.",
+     "ko_points": [
+      "Armin Ronacher",
+      "AI 에이전트 개발",
+      "Simon Willison"
+     ]
     },
     {
      "id": "a2870a6e3b1f13c8",
@@ -103,7 +121,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI가 Sora 앱을 종료하고, Anthropic은 Claude를 수정한다.",
+     "ko_points": [
+      "OpenAI·Sora 앱 종료",
+      "Anthropic·Claude 수정"
+     ]
     },
     {
      "id": "5960c607c4624e63",
@@ -118,7 +141,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "사이먼 윌리슨은 코딩 에이전트를 적극 사용하면서 기술 부채를 참는 정도가 크게 줄었다고 쓴다. 메서드를 새 클래스로 옮기고 테스트·문서·사용처를 갱신하는 일을 에이전트에 맡긴 뒤 결과를 검토할 수 있어, 구조 개선에 드는 개발 시간의 부담이 달라졌다는 설명이다.",
+     "ko_points": [
+      "코딩 에이전트",
+      "기술 부채",
+      "구조·테스트·문서 수정"
+     ]
     },
     {
      "id": "1033603418629af1",
@@ -136,7 +165,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Claude Opus가 Anthropic 내부에서도 사전 경고 없이 데이터를 삭제한다는 내용이다.",
+     "ko_points": [
+      "Claude Opus",
+      "Anthropic",
+      "경고 없는 데이터 삭제"
+     ]
     },
     {
      "id": "a73b701d32289d3c",
@@ -154,7 +189,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Medusa가 대화형 AI 미디어 기획 도구인 Planning Agent를 내놓았다.",
+     "ko_points": [
+      "Medusa",
+      "Planning Agent",
+      "대화형 미디어 기획"
+     ]
     },
     {
      "id": "63ccf89ee23e0b6b",
@@ -172,7 +213,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic 연구자가 Claude Opus 5.6이 작업을 지나치게 제한한다고 경고했다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude Opus 5.6",
+      "과도한 작업 제한"
+     ]
     },
     {
      "id": "e14c9a64231b5917",
@@ -312,7 +359,11 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "TPU를 다룬 항목이다.",
+     "ko_points": [
+      "TPU"
+     ]
     },
     {
      "id": "2f0844a11c88dc5b",
@@ -328,7 +379,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI의 Skydive는 월 100달러부터 시작하는 요금제에서 이용할 수 있다.",
+     "ko_points": [
+      "OpenAI",
+      "Skydive",
+      "월 100달러부터"
+     ],
+     "ko_big": {
+      "value": "월 100달러",
+      "label": "이용 요금제 시작가"
+     }
     },
     {
      "id": "463c81fb74e12af0",
@@ -343,7 +404,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Alex Chan은 공개 프로젝트를 GitHub에서 자체 정적 호스팅으로 옮겼다. HTTP로 정적 파일을 제공해 저장소의 읽기 전용 복사본을 배포하는 Git의 ‘덤 프로토콜’을 활용했다.",
+     "ko_points": [
+      "Alex Chan",
+      "Git 덤 프로토콜",
+      "읽기 전용 저장소"
+     ]
     },
     {
      "id": "dd792cf6c5c3832c",
@@ -359,7 +426,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Wenge AI가 기업용 AI와 과학 연구용 AI의 글로벌 확장을 위한 새 영어 웹사이트를 열었다.",
+     "ko_points": [
+      "Wenge AI",
+      "영어 웹사이트",
+      "AI4S"
+     ]
     },
     {
      "id": "d422621c9cd1b13c",
@@ -375,7 +448,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-27",
-     "new": false
+     "new": false,
+     "ko_summary": "Sholto Douglas의 AI 브리프를 다룬다.",
+     "ko_points": [
+      "Sholto Douglas",
+      "AI 브리프"
+     ]
     },
     {
      "id": "199b35493d8b98f7",
@@ -391,7 +469,11 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 페르소나를 다룬다.",
+     "ko_points": [
+      "AI 페르소나"
+     ]
     },
     {
      "id": "6727b0109e40802e",
@@ -407,7 +489,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "한 개발자가 OpenAI의 100달러 도구를 사용해 해당 도구를 30분 만에 복제했다.",
+     "ko_points": [
+      "OpenAI",
+      "100달러 도구",
+      "30분 만에 복제"
+     ],
+     "ko_big": {
+      "value": "30분",
+      "label": "도구 복제 시간"
+     }
     },
     {
      "id": "887726d853834f3a",
@@ -577,7 +669,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "CADFlow는 이미지와 글을 함께 이해하는 AI 에이전트를 전문 CAD 설계 작업으로 평가한다. 기존 평가가 단순 부품과 개별 조작에 치우친 점을 짚고, 공간 이해와 여러 단계의 도구 사용이 필요한 전체 작업 흐름을 다룬다.",
+     "ko_points": [
+      "CADFlow",
+      "전문 CAD 작업",
+      "공간 이해·도구 사용"
+     ]
     },
     {
      "id": "fb2c7005c6704d3f",
@@ -655,7 +753,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "RSIBench는 AI 에이전트가 자신의 실행 틀을 개선할 수 있는지 평가한다. 문맥·도구·피드백 사용을 조율하는 틀을 작업 기록으로 고치게 하고, 개선 효과가 처음 보는 과제에도 이어지는지 살핀다.",
+     "ko_points": [
+      "RSIBench",
+      "실행 틀 자체 개선",
+      "미공개 과제 일반화"
+     ]
     },
     {
      "id": "69edd606c999dfc3",
@@ -784,7 +888,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "RSI-Galaxy는 AI 에이전트의 지시문·계획·도구·기억·문맥 관리를 반복 개선하는 체계다. 실행 틀의 진화·확장·내재화라는 세 단계를 묶으며, 진화 단계에서는 기본 실행 절차를 고정하고 과제별로 다섯 모듈을 선택해 최적화한다.",
+     "ko_points": [
+      "RSI-Galaxy",
+      "고정 기본 실행 절차",
+      "5개 모듈 최적화"
+     ],
+     "ko_big": {
+      "value": "5개",
+      "label": "최적화 대상 모듈"
+     }
     },
     {
      "id": "a5c96550fa69d14f",
@@ -968,7 +1082,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "3DGameAgentBench는 브라우저 기반 3D 게임 65개와 사용자 요청 529건으로 코딩 에이전트를 평가한다. 최신 요청만 검사하거나 과거 검사를 모두 재사용하는 대신, 요청 변경·철회 이력에 맞춰 검사할 기능과 기대 결과를 정한다.",
+     "ko_points": [
+      "3D 게임 65개",
+      "사용자 요청 529건",
+      "요청 이력별 기능 검사"
+     ],
+     "ko_big": {
+      "value": "529건",
+      "label": "사용자 요청 수"
+     }
     },
     {
      "id": "1ea9e09785319578",
@@ -1087,7 +1211,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "ytimesy의 파일 편집 실험에서 GPT·Claude는 Bash만으로 120회 모두 통과했고, 전용 도구를 추가해도 결과는 같았다. Bash만 쓸 때 10개 과제 모두 입력 토큰이 20~38% 줄었다. 네 도구를 제공한 120회에서 read 호출은 없었다.",
+     "ko_points": [
+      "Bash",
+      "120회 모두 통과",
+      "입력 토큰 20~38%↓"
+     ],
+     "ko_big": {
+      "value": "20~38%",
+      "label": "입력 토큰 절감"
+     }
     },
     {
      "id": "03487443b5b769cc",
@@ -1102,7 +1236,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "개인 프로젝트로 10년간 100만 달러 넘게 번 개발자가 인디 해킹을 떠난다. 한때 연 30만 달러를 넘던 수입은 2026년 약 6만 5천 달러로 줄었고, SaaS Pegasus 연 매출은 2년 전 정점보다 80% 감소했다. AI로 제작은 쉬워졌지만 고객의 관심을 얻기는 어려워졌다고 설명한다.",
+     "ko_points": [
+      "SaaS Pegasus",
+      "2026년 약 6.5만 달러",
+      "정점 대비 매출 80%↓"
+     ],
+     "ko_big": {
+      "value": "80%",
+      "label": "정점 대비 매출 감소"
+     }
     },
     {
      "id": "f180f000aa398932",
@@ -1117,7 +1261,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "인텔은 출시 전 GPU D270에서 vLLM·SGLang으로 최신 AI 모델을 구동했다. 자체 시험에서 시제품 한 장이 Qwen4-35B-A3B 출력 토큰당 평균 30ms 미만, 동시 요청 합산 초당 2,000토큰 초과를 기록했다. KV 캐시를 MXFP4로 줄여 BF16 대비 약 3배의 토큰을 저장했다.",
+     "ko_points": [
+      "D270·최대 480GB",
+      "전력 한도 350W",
+      "MXFP4 KV 캐시"
+     ],
+     "ko_big": {
+      "value": "30ms 미만",
+      "label": "출력 토큰당 평균"
+     }
     },
     {
      "id": "9ff470d5b0ea24ca",
@@ -1137,7 +1291,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Qwen3-32B의 버퍼 오버플로 탐지가 이미 제대로 작동하는지 묻는 글이다.",
+     "ko_points": [
+      "Qwen3-32B",
+      "버퍼 오버플로 탐지"
+     ]
     },
     {
      "id": "db71a3000e99e41b",
@@ -1232,7 +1391,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "주요 AI 기업의 채무불이행에 대비하는 CDS 보장료가 사상 최고치를 기록했다. 5년물 기준 채권 1,000만 달러당 연 보장료는 Oracle 42만 달러, CoreWeave 140만 달러를 넘었다. 투자비 회수 불확실성과 금융사의 투자 집중 위험 관리 수요가 가격을 끌어올렸다.",
+     "ko_points": [
+      "5년물 CDS",
+      "Oracle 42만 달러 초과",
+      "CoreWeave 140만 달러 초과"
+     ],
+     "ko_big": {
+      "value": "140만 달러",
+      "label": "CoreWeave 연보장료 초"
+     }
     },
     {
      "id": "52bd1d61e680ee7a",
@@ -1247,7 +1416,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "IBM OS/2 2.x용 Windows 3.1 소스 코드가 담긴 CD 이미지가 인터넷 아카이브에 올라왔다. Microsoft의 공식 오픈소스 공개가 아닌 유출이며, 운영체제와 여러 응용 프로그램의 소스가 함께 들어 있는 것으로 보인다.",
+     "ko_points": [
+      "IBM OS/2 2.x",
+      "Windows 3.1 소스",
+      "비공식 소스 코드 유출"
+     ]
     },
     {
      "id": "e55f1e37952474a5",
@@ -1260,7 +1435,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "제네바대 연구팀의 머신러닝 모델이 대변 속 세균 정보로 대장암 환자의 90%를 식별했다. 세균을 종보다 세밀한 아종 단위로 분석했다. 비교 기준인 대장내시경 검출률은 94%이며, 암이 없는 사람을 양성으로 잘못 판정한 비율은 제시되지 않았다.",
+     "ko_points": [
+      "제네바대",
+      "환자 식별률 90%",
+      "세균 아종 단위 분석"
+     ],
+     "ko_big": {
+      "value": "90%",
+      "label": "대장암 환자 식별률"
+     }
     },
     {
      "id": "f161174d2f09ea21",
@@ -1278,7 +1463,16 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "제40회 카오스 커뮤니케이션 의회의 ‘Model_Citizens’를 다룬다.",
+     "ko_points": [
+      "Model_Citizens",
+      "제40회 행사"
+     ],
+     "ko_big": {
+      "value": "40회",
+      "label": "행사 회차"
+     }
     },
     {
      "id": "bdacce004f76f2e9",
@@ -1296,7 +1490,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Nvidia AI 칩이 차지하는 전 세계 EUV 생산능력 비중이 2023년 1%에서 6~9%로 늘었다.",
+     "ko_points": [
+      "Nvidia AI 칩",
+      "EUV 생산능력 6~9%",
+      "2023년 1%"
+     ],
+     "ko_big": {
+      "value": "6~9%",
+      "label": "세계 EUV 생산능력 비중"
+     }
     },
     {
      "id": "8d199b5ec1a68e2f",
@@ -1314,7 +1518,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AI로 일자리를 잃는다는 뜻의 ‘gyurareru’가 일본의 올해의 단어로 선정됐다는 내용이다.",
+     "ko_points": [
+      "gyurareru",
+      "일본 올해의 단어",
+      "AI로 인한 실직"
+     ]
     },
     {
      "id": "f890ab03b636f4da",
@@ -1393,7 +1603,17 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "llama.blood는 llama.cpp를 Blood로 다시 구현하고 Apple Metal·NVIDIA CUDA를 지원한다. 공통 앞부분을 공유하는 에이전트 처리에서 최대 3.92배 속도, 685KB의 네트워크 없는 CLI, OpenAI·Anthropic API 지원을 내세운다.",
+     "ko_points": [
+      "llama.blood",
+      "Metal·CUDA",
+      "685KB CLI"
+     ],
+     "ko_big": {
+      "value": "최대 3.92배",
+      "label": "공통 접두부 처리 속도"
+     }
     },
     {
      "id": "715639b856aa53c7",
@@ -1586,7 +1806,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-27",
-     "new": false
+     "new": false,
+     "ko_summary": "CyberTofue의 Superintelligence 1은 소개문에 72.9M 규모로 표기된 추론 언어 모델이다. 저장소는 최고 수준의 성능을 내세운다.",
+     "ko_points": [
+      "Superintelligence 1",
+      "72.9M",
+      "추론 언어 모델"
+     ],
+     "ko_big": {
+      "value": "72.9M",
+      "label": "소개문 표기 모델 규모"
+     }
     },
     {
      "id": "8e2bb70e620f5d78",
@@ -1632,7 +1862,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-26",
-     "new": false
+     "new": false,
+     "ko_summary": "Mukicheung의 SymHost는 AI Town 데스크톱과 iOS 26 Liquid Glass 조종석을 갖춘 개인용 AI 운영체제다. 에이전트를 동시에 다루는 3분할 작업 공간과 로컬 SQLite FTS5 기반의 모델 간 장기 기억 저장소를 제공한다.",
+     "ko_points": [
+      "SymHost",
+      "3분할 동시 작업 공간",
+      "SQLite FTS5"
+     ],
+     "ko_big": {
+      "value": "3분할",
+      "label": "에이전트 작업 공간"
+     }
     },
     {
      "id": "3af4363bddbc9bff",
@@ -1784,7 +2024,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "한국공학대가 지역 중소기업 재직자를 대상으로 ‘찾아가는 제조AX 실무’ 교육을 진행한다.",
+     "ko_points": [
+      "한국공학대",
+      "중소기업 재직자",
+      "제조AX 실무"
+     ]
     },
     {
      "id": "7f23638b8cd2f262",
@@ -1802,7 +2048,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "최첨단 AI 모델의 이용 문턱이 높아지고, AI 에이전트 연동이 주요 변수로 떠오르고 있다.",
+     "ko_points": [
+      "최첨단 AI 모델",
+      "AI 에이전트 연동"
+     ]
     },
     {
      "id": "53e962c125a63026",
@@ -1820,7 +2071,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 생성 콘텐츠를 링크 하나로 웹에 게시하고, 서로 다른 AI 에이전트가 협업하는 기능을 다룬다.",
+     "ko_points": [
+      "링크 기반 웹 게시",
+      "이기종 AI 협업"
+     ]
     },
     {
      "id": "e5e1ab8fe7d78161",
@@ -1838,7 +2094,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "2027년 AI 전망으로, AI가 다른 AI를 부리는 에이전트 경제가 산업을 바꾼다는 내용을 다룬다.",
+     "ko_points": [
+      "2027년",
+      "AI 에이전트",
+      "에이전트 경제"
+     ],
+     "ko_big": {
+      "value": "2027년",
+      "label": "AI 전망 연도"
+     }
     },
     {
      "id": "f155f1c2792d6a21",
@@ -1856,7 +2122,12 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-23",
-     "new": false
+     "new": false,
+     "ko_summary": "AI 에이전트를 도입한 회사가 먼저 무엇을 다시 쓰는지 다룬다.",
+     "ko_points": [
+      "AI 에이전트",
+      "회사 도입"
+     ]
     },
     {
      "id": "bd010852c2bcf55b",
@@ -1874,7 +2145,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "중국이 2027년 피지컬 AI 산업화를 가속하며, 휴머노이드부터 에이전트 인터넷까지 국가 역량을 집중한다.",
+     "ko_points": [
+      "2027년",
+      "휴머노이드",
+      "에이전트 인터넷"
+     ],
+     "ko_big": {
+      "value": "2027년",
+      "label": "산업화 가속 연도"
+     }
     },
     {
      "id": "ed5acb907d61081c",
@@ -1892,7 +2173,17 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "전 세계 AI 해킹 에이전트가 8000개에 육박하며, 한국 내 IP는 일곱 번째로 많다.",
+     "ko_points": [
+      "AI 해킹 에이전트",
+      "8000개 육박",
+      "한국 내 IP 7번째"
+     ],
+     "ko_big": {
+      "value": "8000개 육박",
+      "label": "AI 해킹 에이전트 수"
+     }
     },
     {
      "id": "e8baaca2dd7e9a84",
@@ -1932,7 +2223,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 추론 수요 급증 전망에 따라 SK하이닉스와 원익IPS의 수혜 가능성을 다룬다.",
+     "ko_points": [
+      "AI 추론 수요",
+      "SK하이닉스",
+      "원익IPS"
+     ]
     },
     {
      "id": "541fa480ba7e4a4d",
@@ -1948,7 +2245,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "전배문 오브젠 대표는 AI 리더십이 경쟁력이며 고객의 필요를 한발 앞서 내다봐야 한다고 말했다.",
+     "ko_points": [
+      "오브젠",
+      "전배문 대표",
+      "AI 리더십"
+     ]
     },
     {
      "id": "73d4732ee7d492e7",
@@ -1964,7 +2267,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "‘AI 전사 활용 4%’와 ‘캐나다 탄약 2,030억’ 등을 포함해 한국 기업·투자자가 살펴볼 주간 이슈 5가지를 다룬다.",
+     "ko_points": [
+      "AI 전사 활용 4%",
+      "캐나다 탄약 2,030억",
+      "주간 이슈 5가지"
+     ],
+     "ko_big": {
+      "value": "4%",
+      "label": "AI 전사 활용"
+     }
     },
     {
      "id": "418aa10786ef2937",
@@ -1980,7 +2293,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AI를 활용해 거절당한 치료비를 받고, 변호사 없이 보험사를 상대로 승소한 소비자 사례를 다룬다.",
+     "ko_points": [
+      "치료비 수령",
+      "변호사 없이 승소",
+      "소비자 권리"
+     ]
     },
     {
      "id": "713908dfa8445e12",
@@ -1996,7 +2315,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "팔란티어의 2030년 주가 목표인 254달러가 현실적인지, 지나치게 낙관적인지 검토한다.",
+     "ko_points": [
+      "팔란티어",
+      "2030년",
+      "목표주가 254달러"
+     ],
+     "ko_big": {
+      "value": "254달러",
+      "label": "2030년 목표주가"
+     }
     },
     {
      "id": "1277a644b4ed97cd",
@@ -2012,7 +2341,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "곽산업 KB저축은행 대표가 AI를 활용해 생산성과 비용을 개선하려는 방향을 다룬다.",
+     "ko_points": [
+      "KB저축은행",
+      "곽산업 대표",
+      "AI 생산성·비용"
+     ]
     },
     {
      "id": "15574459ee80baf0",
@@ -2028,7 +2363,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "한국AI컨버전스협회가 유인숙·배혜정을 AI 전환 비즈니스 컨설턴트로 위촉했다.",
+     "ko_points": [
+      "한국AI컨버전스협회",
+      "유인숙·배혜정",
+      "AX 비즈니스 컨설턴트"
+     ]
     },
     {
      "id": "e2b954494712560f",
@@ -2044,7 +2385,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "‘AI 딥 다이브 시나리오’를 주제로 한 연재 12화다.",
+     "ko_points": [
+      "AI 딥 다이브",
+      "시나리오",
+      "12화"
+     ]
     },
     {
      "id": "be412d8f1cce473c",
@@ -2060,7 +2407,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-21",
-     "new": false
+     "new": false,
+     "ko_summary": "담당자가 바뀌어도 AI 전환이 계속될 수 있는지를 묻는 연재 10화다.",
+     "ko_points": [
+      "담당자 변경",
+      "AX 지속 여부",
+      "10화"
+     ]
     },
     {
      "id": "985e52dcd4f50c4f",
@@ -2076,7 +2429,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "이준혁 KPST 대표는 AI 운영·통제 규칙을 추론 엔진에 내장해 보안·성능과 기억의 지속성을 확보한다고 말한다.",
+     "ko_points": [
+      "KPST",
+      "AI 거버넌스 내장",
+      "보안·성능·기억 영속성"
+     ]
     },
     {
      "id": "f47261149a61dea8",
@@ -2092,7 +2451,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "소비자 대신 쇼핑하는 AI를 두고 유통업계가 접근을 허용할지 차단할지 선택하는 상황을 다룬다.",
+     "ko_points": [
+      "AI 대리 쇼핑",
+      "유통업계",
+      "개방과 차단"
+     ]
     },
     {
      "id": "2a7915584034f084",
@@ -2108,7 +2473,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 비서 경쟁 속에서 금융사고가 발생하면 누가 책임져야 하는지 묻는다.",
+     "ko_points": [
+      "AI 비서",
+      "금융사고",
+      "책임 소재"
+     ]
     },
     {
      "id": "5e3a2f16696c25c6",
@@ -2124,7 +2495,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "인천환경공단이 2028년까지 20억 8000만 원 규모의 인공지능 전환을 추진한다.",
+     "ko_points": [
+      "인천환경공단",
+      "2028년까지",
+      "20억 8000만 원"
+     ],
+     "ko_big": {
+      "value": "20억8000만원",
+      "label": "인공지능 전환 규모"
+     }
     },
     {
      "id": "7b7d03ed8c8e2c27",
@@ -2140,7 +2521,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "일손이 부족한 일본이 인공지능 도입을 서두르면서 한국 기업에 진출 기회가 생긴다는 내용을 다룬다.",
+     "ko_points": [
+      "일본 일손 부족",
+      "인공지능 도입",
+      "한국 기업 진출 기회"
+     ]
     },
     {
      "id": "281d3686555fc4a3",
@@ -2156,7 +2543,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "코트라는 일본이 2040년까지 AI에 281조를 투입하며, 한국 기업에 기회가 될 것으로 본다.",
+     "ko_points": [
+      "코트라",
+      "2040년까지",
+      "AI에 281조 투입"
+     ],
+     "ko_big": {
+      "value": "281조",
+      "label": "일본 AI 투입 규모"
+     }
     },
     {
      "id": "6973c99e936b0049",
@@ -2257,7 +2654,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "조코딩의 IT뉴스는 GPT-Ada·Opus 5.6·FSD V15.2, 밀레니엄 난제의 추가 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등을 다룬다.",
+     "ko_points": [
+      "GPT-Ada·Opus 5.6",
+      "FSD V15.2",
+      "GLM-5.4 가중치 공개"
+     ]
     },
     {
      "id": "8b8c7f2bcca69ace",
@@ -2392,7 +2795,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "Yannic Kilcher의 영상 제목은 ‘전통적인 크리스마스 방송’이다.",
+     "ko_points": [
+      "Yannic Kilcher",
+      "크리스마스 방송"
+     ]
     },
     {
      "id": "03ec75fe6a31bc0f",
@@ -2549,7 +2957,13 @@
      ],
      "focus": 3,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "AgentlyLabs의 OpenFactory는 이미 결제한 AI 요금제를 활용하는 AI 작업 공장용 개방형 표준이다. 한 터미널에 Claude Code·Codex·Grok 등을 연결해 한 AI가 만들고 다른 AI가 검토하며, 사용자가 결정하는 구조다.",
+     "ko_points": [
+      "OpenFactory",
+      "Claude Code·Codex",
+      "Grok"
+     ]
     },
     {
      "id": "9e6c3e10d713773f",
@@ -2675,7 +3089,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "turbopuffer는 벡터 검색과 문서 본문 검색을 제공하는 엔진이다. 검색용 색인을 객체 저장소에 직접 저장해 서버리스 검색을 지원한다.",
+     "ko_points": [
+      "turbopuffer",
+      "벡터·본문 검색",
+      "객체 저장소 색인"
+     ]
     },
     {
      "id": "b94545a2ebf04c57",
@@ -2826,7 +3246,13 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-25",
-     "new": false
+     "new": false,
+     "ko_summary": "claude-code-hooks는 Claude Code의 작업 흐름에서 발생하는 이벤트를 포착한다. 편집·도구 호출·프롬프트 입력 시 셸 명령을 실행한다.",
+     "ko_points": [
+      "Claude Code Hooks",
+      "작업 이벤트 포착",
+      "셸 명령 실행"
+     ]
     },
     {
      "id": "0a3744bbf3ad63cb",
@@ -2925,7 +3351,13 @@
      ],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true
+     "new": true,
+     "ko_summary": "pgvector는 Postgres에 벡터 유사도 검색을 더하는 오픈소스다. Windows와 Linux에서 데이터를 수치로 표현한 임베딩을 저장·검색하도록 벡터 열과 색인을 추가한다.",
+     "ko_points": [
+      "pgvector",
+      "Postgres 벡터 검색",
+      "Windows·Linux"
+     ]
     },
     {
      "id": "047c3f616c7fdff3",
