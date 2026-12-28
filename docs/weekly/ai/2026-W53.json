@@ -63,28 +63,6 @@
      ]
     },
     {
-     "id": "c9dfabbd86e6ebae",
-     "title": "Dedicated cryptanalysis safeguards for Gemini",
-     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "summary": "",
-     "published": "2026-12-27T14:50:31+00:00",
-     "source": "Google DeepMind",
-     "kind": "news",
-     "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "구글 딥마인드가 제미나이의 암호 분석 전용 안전장치를 다룬다.",
-     "ko_points": [
-      "구글 딥마인드",
-      "제미나이",
-      "암호 분석 안전장치"
-     ]
-    },
-    {
      "id": "0373afa2a6948707",
      "title": "Endings and Beginnings",
      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
@@ -346,11 +324,45 @@
      ]
     },
     {
+     "id": "6ba08e6a222241fd",
+     "title": "\"They Grew on Open Research\": Is AI Giant Anthropic \"Kicking Away the Ladder\"?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTFRCai1POEVjbW52V0hFWVRqSUxBQWdTS05vQmVxSlJoRVRPcHZzbU5JeWFKLXJaU0l6blpPam9COU16bnI2NEFZLWlzYndoNHU1NnV1U09CaXdKQmZkUEdSQlMwcjB0T1JNS2Vn?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:02:02+00:00",
+     "source": "news.sbs.co.kr",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "4269dfd156781ad0",
+     "title": "Arena announces job-specific AI leaderboards and a Multimodal Index",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ZNmhmNkVLd0FQM0RCWmRSV3YtUk9MTlBVQ2RUR0ptVkhfMVk5aE5ybmFNdURyeDdjQUJOd0Fua1hVZw?oc=5",
+     "summary": "",
+     "published": "2026-12-27T22:52:02+00:00",
+     "source": "Digg",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
      "id": "e4faf15a8c9351df",
      "title": "TPU",
      "link": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5VZnlnQ2d4VVBkY19vTEFpdjNxbEsyMXVwMTNqMHdSZlZVZTVZUjYxd3BZZ2w5VnF5?oc=5",
      "summary": "",
-     "published": "2026-12-27T19:01:47+00:00",
+     "published": "2026-12-27T19:11:51+00:00",
      "source": "PPC Land",
      "kind": "news",
      "extra": {
@@ -439,7 +451,7 @@
      "title": "Sholto Douglas AI brief",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNnRYVldkekF4cnFONzdyMzVOQ1hBeHhZbVRNM3FCaXhsVnZIdXhqWHNhSzNINEZZWkZlVExYMDBNZ0MwbjkyeHdGS291ekt4WURKWUl4dTc5MWtVc0JtNXpJM1lZREVXYzhJ?oc=5",
      "summary": "",
-     "published": "2026-12-26T21:30:38+00:00",
+     "published": "2026-12-26T22:28:45+00:00",
      "source": "finance.biggo.com",
      "kind": "news",
      "extra": {
@@ -1198,37 +1210,28 @@
    "title": "커뮤니티 화제",
    "items": [
     {
-     "id": "45e2349df5558429",
-     "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
-     "link": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "ytimesy의 파일 편집 실험에서 GPT와 Claude는 Bash만으로 120회 모두 통과 했고, read , write , edit 를 추가로 제공해도 결과는 같았음 Bash만 쓴 쪽이 10개 과제 모두에서 입력 토큰을 덜 썼고, 절감 폭은 20~38% 네 가지 도구를 모두 제공한 120회 중 read 를 호출한 경우는 한 번도 없었음 8주간의 실제 Claude Code 작업 기록에서도 Opus 5.6은 코드를 수정할 때 edit 를 한 번도 쓰지 않음 ytimesy는 파일 작업 전용 도구 세 개를 삭제 하고 코드 모드와 계획 수립 등 다른 도구는 유지함 셸 편집이 까다로운 과제 10개로 비교 이전 모델 …",
-     "published": "2026-12-27T21:53:30+00:00",
+     "id": "5d518c3ff0ceea44",
+     "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+     "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "구글이 2026년 한 해 동안 소개한 AI 활용 팁과 프롬프트 70가지 를 문서 작성과 회의, 코딩, 학습, 여행, 사진 편집 등 9개 주제로 정리 Chrome에서는 반복해서 쓰는 프롬프트를 Skills 에 저장해 여러 탭에 적용하고, Sheets에서는 웹에서 조사한 자료로 최대 3,000개 셀을 한 번에 채우고 셀별로 출처 확인 가능 Gemini 앱에서는 대화와 파일, 프로젝트별 지침을 노트북에 모으고, Agent 에 일정 정리와 메일 초안 작성을 맡긴 뒤 같은 대화에서 다른 질문도 가능 개발자는 Antigravity의 /swarm 으로 큰 변경을 여러 에이전트에 나눠 맡기 …",
+     "published": "2026-12-28T00:30:03+00:00",
      "source": "GeekNews",
      "kind": "discussion",
      "tags": [
       "에이전트",
-      "LLM"
+      "LLM",
+      "문서·업무자동화"
      ],
-     "focus": 2,
+     "focus": 3,
      "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "ytimesy의 파일 편집 실험에서 GPT·Claude는 Bash만으로 120회 모두 통과했고, 전용 도구를 추가해도 결과는 같았다. Bash만 쓸 때 10개 과제 모두 입력 토큰이 20~38% 줄었다. 네 도구를 제공한 120회에서 read 호출은 없었다.",
-     "ko_points": [
-      "Bash",
-      "120회 모두 통과",
-      "입력 토큰 20~38%↓"
-     ],
-     "ko_big": {
-      "value": "20~38%",
-      "label": "입력 토큰 절감"
-     }
+     "new": true
     },
     {
-     "id": "03487443b5b769cc",
-     "title": "10년간 100만 달러 넘게 번 내가 인디 해킹을 떠나는 이유",
-     "link": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "한때 연 30만 달러를 넘던 개인 프로젝트 수입이 2026년에는 약 6만 5천 달러 로 줄어듦 AI가 코드를 대신 짜 주는 시대가 되면서 웹 앱 개발용 코드를 판매하는 SaaS Pegasus의 연 매출은 2년 전 정점보다 80% 감소 제품은 몇 시간 만에 만들 수 있지만, AI가 쏟아내는 홍보물 사이에서 공들여 쓴 글로 고객의 눈길을 끌기는 더 어려워짐 AI로 사업을 다시 키울 수 있을지는 몰라도, 유행을 좇아 단기간에 최대한 벌어들이는 식의 사업은 즐기기 어려워 인디 해킹을 떠나기로 함 오히려 스타트업에서 시간당 보수를 받으며 AI 에이전트를 …",
-     "published": "2026-12-27T22:37:42+00:00",
+     "id": "4da4fd2913b3c02e",
+     "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+     "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "SaaStr 창업자 Jason Lemkin이 2027년부터 B2B 서비스에 월 단위 요금제 를 기본으로 적용하자고 제안함. 제품을 찾고 시험하는 AI 에이전트에게는 예산이 있어도 연간 계약에 서명할 권한은 없기 때문 사람 3명과 에이전트 20여 개가 일하는 SaaStr에서는 에이전트가 실제 데이터로 제품을 시험해 추천하면 상위 두 후보 안에서 거의 모든 구매가 결정됨 매출을 총괄하는 에이전트 10K는 전환 실적을 제시하지 않고 여러 달 약정을 요구한 업체를 12시간 안에 후보에서 제외했고, 업체는 협상할 기회조차 얻지 못함 1년 치를 선납한 핵심 …",
+     "published": "2026-12-28T00:40:03+00:00",
      "source": "GeekNews",
      "kind": "discussion",
      "tags": [
@@ -1236,42 +1239,42 @@
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "개인 프로젝트로 10년간 100만 달러 넘게 번 개발자가 인디 해킹을 떠난다. 한때 연 30만 달러를 넘던 수입은 2026년 약 6만 5천 달러로 줄었고, SaaS Pegasus 연 매출은 2년 전 정점보다 80% 감소했다. AI로 제작은 쉬워졌지만 고객의 관심을 얻기는 어려워졌다고 설명한다.",
-     "ko_points": [
-      "SaaS Pegasus",
-      "2026년 약 6.5만 달러",
-      "정점 대비 매출 80%↓"
-     ],
-     "ko_big": {
-      "value": "80%",
-      "label": "정점 대비 매출 감소"
-     }
+     "new": true
     },
     {
-     "id": "f180f000aa398932",
-     "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
-     "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "인텔이 출시를 앞둔 GPU D270에서 vLLM과 SGLang으로 최신 AI 모델을 구동 하고 초기 추론 성능을 공개함 Xe3P 아키텍처 기반으로 최대 480GB의 LPDDR5X 메모리 를 지원하며, 전력 한도는 350W로 설계됨 인텔 자체 시험 에서 Qwen4-35B-A3B를 실행한 D270 시제품 한 장이 출력 토큰당 평균 30ms 미만을 유지하며 동시 요청을 합쳐 초당 2,000토큰 넘게 생성함 Qwen4의 KV 캐시를 MXFP4로 양자화해 같은 용량에 저장할 수 있는 토큰 수가 BF16 대비 약 3배로 늘어남 Qwen4와 DeepSeek 등 4개 모델에 자전거를 탄 펠리컨을 SVG로 그리게 하는 …",
-     "published": "2026-12-27T21:41:30+00:00",
+     "id": "a400535a03b45e98",
+     "title": "Popost - SNS 게시물 링크로 편집 가능한 영상과 카드뉴스를 만드는 AI 에이전트 스킬",
+     "link": "https://news.hada.io/topic?id=39828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "인스타/틱톡/유튜브/X/쓰레드/링크드인/레딧 등 10개 이상의 플랫폼에서 영상이나 이미지 게시물 링크를 가져와 자신의 제품이나 주제에 맞게 재구성 하는 도구 참고 영상의 화면 구성, 전개 방식, 편집 리듬과 움직임을 분석 하고 새로운 인물이나 제품, 소재를 적용해 영상을 제작 이미지 게시물은 원본의 레이아웃을 참고 해 자신의 문구와 이미지로 여러 장의 카드뉴스나 캐러셀을 만들 수 있음 게시물의 각 요소를 코드로 표현 해 결과물과 함께 계속 수정할 수 있는 프로젝트를 제공 AI 에이전트와 대화를 이어가며 수정하거나 내장 편 …",
+     "published": "2026-12-28T00:20:02+00:00",
      "source": "GeekNews",
      "kind": "discussion",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "a53b22a724bce83a",
+     "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "summary": "",
+     "published": "2026-12-27T15:01:07+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 167,
+      "comments": 196,
+      "discussion": "https://news.ycombinator.com/item?id=51074534"
+     },
      "tags": [
       "LLM"
      ],
      "focus": 1,
      "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "인텔은 출시 전 GPU D270에서 vLLM·SGLang으로 최신 AI 모델을 구동했다. 자체 시험에서 시제품 한 장이 Qwen4-35B-A3B 출력 토큰당 평균 30ms 미만, 동시 요청 합산 초당 2,000토큰 초과를 기록했다. KV 캐시를 MXFP4로 줄여 BF16 대비 약 3배의 토큰을 저장했다.",
-     "ko_points": [
-      "D270·최대 480GB",
-      "전력 한도 350W",
-      "MXFP4 KV 캐시"
-     ],
-     "ko_big": {
-      "value": "30ms 미만",
-      "label": "출력 토큰당 평균"
-     }
+     "new": true
     },
     {
      "id": "9ff470d5b0ea24ca",
@@ -1307,7 +1310,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 246,
+      "points": 247,
       "comments": 159,
       "discussion": "https://news.ycombinator.com/item?id=51062125"
      },
@@ -1337,7 +1340,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 272,
+      "points": 275,
       "comments": 147,
       "discussion": "https://news.ycombinator.com/item?id=51062008"
      },
@@ -1363,8 +1366,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 215,
-      "comments": 228,
+      "points": 216,
+      "comments": 229,
       "discussion": "https://news.ycombinator.com/item?id=51058031"
      },
      "tags": [
@@ -1381,71 +1384,35 @@
      ]
     },
     {
-     "id": "7636bd1f46f91d40",
-     "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
-     "link": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "Oracle, Amazon, Nvidia 등 주요 AI 기업의 채무불이행에 대비하는 신용부도스와프(CDS) 프리미엄이 사상 최고치 를 기록함 5년물 CDS 기준으로 채권 1,000만 달러당 보장 비용이 Oracle은 연 42만 달러, CoreWeave는 연 140만 달러 를 넘어섬 AI 기업들이 빚을 내 사들인 설비의 가치는 떨어지는데, AI로 투자비를 회수할 만큼 수익을 낼 수 있을지는 불확실함 채무불이행 우려뿐 아니라 소수 AI 기업에 투자가 집중된 금융사들의 위험 관리 수요도 CDS 가격을 끌어올림 2026년 하이퍼스케일러 관련 CDS의 주간 평균 거래액은 전년의 6배 를 …",
-     "published": "2026-12-27T23:32:15+00:00",
+     "id": "2e24fbd7cc0e26f9",
+     "title": "TinyASR - 30메가 언어팩으로 웹/모바일에서 실시간 받아쓰기를 처리하는 음성 모델",
+     "link": "https://news.hada.io/topic?id=39826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+     "summary": "필요한 언어팩만 내려받고 메모리에서도 가중치를 4비트로 유지 해 약 46MB의 메모리로 기기 안에서 음성을 텍스트로 변환 한국어, 영어, 일본어 등 언어와 표기 방식 75종을 38개 음성 인식 팩으로 제공하며 한국어 팩은 압축 기준 36MiB 말하는 동안 현재 문장을 계속 갱신하고 녹음이 끝나면 전체 문맥을 반영해 한 번 더 인식 가능 문장부호와 단어별 타임스탬프를 붙이고 긴 녹취는 별도 소형 모델로 문단까지 자동 분리 함께 제공하는 언어 식별 모델 tinylid 는 음성 활동 감지기가 골라낸 발화 구간에서 78개 언어 판별 ARM과 x86- …",
+     "published": "2026-12-28T00:10:01+00:00",
      "source": "GeekNews",
      "kind": "discussion",
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "주요 AI 기업의 채무불이행에 대비하는 CDS 보장료가 사상 최고치를 기록했다. 5년물 기준 채권 1,000만 달러당 연 보장료는 Oracle 42만 달러, CoreWeave 140만 달러를 넘었다. 투자비 회수 불확실성과 금융사의 투자 집중 위험 관리 수요가 가격을 끌어올렸다.",
-     "ko_points": [
-      "5년물 CDS",
-      "Oracle 42만 달러 초과",
-      "CoreWeave 140만 달러 초과"
-     ],
-     "ko_big": {
-      "value": "140만 달러",
-      "label": "CoreWeave 연보장료 초"
-     }
+     "new": true
     },
     {
-     "id": "52bd1d61e680ee7a",
-     "title": "IBM OS/2 2.x에 포함된 Windows 3.1 소스 코드 유출",
-     "link": "https://news.hada.io/topic?id=39820&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "크리스마스 연휴에 누군가 IBM OS/2 2.x용 Windows 3.1 소스 코드가 담긴 CD 이미지 를 인터넷 아카이브에 올림 Microsoft가 공식적으로 오픈소스로 공개한 것이 아니라 소스 코드가 유출된 사례 CD에는 운영체제와 여러 응용 프로그램의 소스 코드 가 함께 들어 있는 것으로 보임 OS/2에서는 가상 DOS 머신을 통해 Windows 3.x와 MS-DOS를 여러 개씩 동시에 실행 할 수 있었음 OS/2에 의존하지 않고 최신 하드웨어를 지원하는 오픈소스 버전의 Windows 3.x가 나오길 기대함 유출된 소스 코드의 범위 Microsoft가 언젠가 Windows 3.x와 Wind …",
-     "published": "2026-12-27T22:34:42+00:00",
-     "source": "GeekNews",
+     "id": "b7ea0fe948518b64",
+     "title": "AI debt insurance cost surges to record level",
+     "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+     "summary": "",
+     "published": "2026-12-27T19:28:49+00:00",
+     "source": "Hacker News",
      "kind": "discussion",
-     "tags": [
-      "오픈모델"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "IBM OS/2 2.x용 Windows 3.1 소스 코드가 담긴 CD 이미지가 인터넷 아카이브에 올라왔다. Microsoft의 공식 오픈소스 공개가 아닌 유출이며, 운영체제와 여러 응용 프로그램의 소스가 함께 들어 있는 것으로 보인다.",
-     "ko_points": [
-      "IBM OS/2 2.x",
-      "Windows 3.1 소스",
-      "비공식 소스 코드 유출"
-     ]
-    },
-    {
-     "id": "e55f1e37952474a5",
-     "title": "대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델",
-     "link": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "summary": "제네바대 연구팀 이 개발한 머신러닝 모델은 대변 속 세균 정보만으로 대장암 환자의 90%를 식별 함 같은 종에 속한 세균도 암 발생에 미치는 영향이 다를 수 있어, 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석함 연구팀이 비교 기준으로 제시한 대장내시경의 암 검출률은 94%이며, 보도자료에는 암이 없는 사람의 위양성률이 제시되지 않음 연구팀은 대변 검사를 1차 선별에 쓰고 양성이 나오면 대장내시경으로 암 여부를 확인 하는 방식을 구상 중 암의 진행 단계와 병변 유형에 따라 얼마나 잘 검출하는지 확인하기 위해 제네 …",
-     "published": "2026-12-27T21:47:30+00:00",
-     "source": "GeekNews",
-     "kind": "discussion",
+     "extra": {
+      "points": 174,
+      "comments": 105,
+      "discussion": "https://news.ycombinator.com/item?id=51077249"
+     },
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "제네바대 연구팀의 머신러닝 모델이 대변 속 세균 정보로 대장암 환자의 90%를 식별했다. 세균을 종보다 세밀한 아종 단위로 분석했다. 비교 기준인 대장내시경 검출률은 94%이며, 암이 없는 사람을 양성으로 잘못 판정한 비율은 제시되지 않았다.",
-     "ko_points": [
-      "제네바대",
-      "환자 식별률 90%",
-      "세균 아종 단위 분석"
-     ],
-     "ko_big": {
-      "value": "90%",
-      "label": "대장암 환자 식별률"
-     }
+     "new": true
     },
     {
      "id": "f161174d2f09ea21",
@@ -1456,8 +1423,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 204,
-      "comments": 98,
+      "points": 222,
+      "comments": 99,
       "discussion": "https://news.ycombinator.com/item?id=51074580"
      },
      "tags": [],
@@ -1483,8 +1450,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 334,
-      "comments": 265,
+      "points": 350,
+      "comments": 279,
       "discussion": "https://news.ycombinator.com/item?id=51073598"
      },
      "tags": [],
@@ -1511,8 +1478,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 491,
-      "comments": 246,
+      "points": 514,
+      "comments": 250,
       "discussion": "https://news.ycombinator.com/item?id=51072023"
      },
      "tags": [],
@@ -1535,8 +1502,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 213,
-      "comments": 347,
+      "points": 216,
+      "comments": 349,
       "discussion": "https://news.ycombinator.com/item?id=51063812"
      },
      "tags": [],
@@ -1559,8 +1526,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1166,
-      "comments": 463,
+      "points": 1171,
+      "comments": 465,
       "discussion": "https://news.ycombinator.com/item?id=51062875"
      },
      "tags": [],
@@ -1585,37 +1552,6 @@
    "title": "새 오픈소스",
    "items": [
     {
-     "id": "33e88fedd93e4382",
-     "title": "Heman10x-NGU/llama.blood",
-     "link": "https://github.com/Heman10x-NGU/llama.blood",
-     "summary": "llama.cpp, rebuilt in Blood — Apple Metal & NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI & Anthropic APIs",
-     "published": "2026-12-25T12:11:51+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 229,
-      "language": "Python"
-     },
-     "image": "https://opengraph.githubassets.com/1/Heman10x-NGU/llama.blood",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "llama.blood는 llama.cpp를 Blood로 다시 구현하고 Apple Metal·NVIDIA CUDA를 지원한다. 공통 앞부분을 공유하는 에이전트 처리에서 최대 3.92배 속도, 685KB의 네트워크 없는 CLI, OpenAI·Anthropic API 지원을 내세운다.",
-     "ko_points": [
-      "llama.blood",
-      "Metal·CUDA",
-      "685KB CLI"
-     ],
-     "ko_big": {
-      "value": "최대 3.92배",
-      "label": "공통 접두부 처리 속도"
-     }
-    },
-    {
      "id": "715639b856aa53c7",
      "title": "realMatthewhsu/folkbench-mcp",
      "link": "https://github.com/realMatthewhsu/folkbench-mcp",
@@ -1624,7 +1560,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 398,
+      "stars": 490,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/realMatthewhsu/folkbench-mcp",
@@ -1651,7 +1587,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 3271,
+      "stars": 3315,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
@@ -1737,7 +1673,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 706,
+      "stars": 710,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/zeeekh35k/deepseek-pojia",
@@ -1767,7 +1703,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 956,
+      "stars": 960,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/erfanzar/inferrax",
@@ -1797,7 +1733,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 291,
+      "stars": 293,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/CyberTofue/Superintelligence-1",
@@ -1827,7 +1763,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 480,
+      "stars": 544,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/cscsearching/ai-api-price-calculator",
@@ -1853,7 +1789,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 271,
+      "stars": 272,
       "language": "Swift"
      },
      "image": "https://opengraph.githubassets.com/1/Mukicheung/SymHost",
@@ -1883,7 +1819,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 273,
+      "stars": 276,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/quanliew28/baremetal.llm",
@@ -1901,32 +1837,6 @@
      ]
     },
     {
-     "id": "38d40119916b7f9f",
-     "title": "abdelrahmanwesamgad/agentaudit",
-     "link": "https://github.com/abdelrahmanwesamgad/agentaudit",
-     "summary": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
-     "published": "2026-12-21T18:30:36+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 264,
-      "language": "Rust"
-     },
-     "image": "https://opengraph.githubassets.com/1/abdelrahmanwesamgad/agentaudit",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-25",
-     "new": false,
-     "ko_summary": "agentaudit는 저장소를 열기 전에 숨은 자동 실행 작업, 위장 악성코드, 훅, 위험한 MCP 서버, 에이전트 권한과 노출된 키를 검사한다. Rust로 작성됐으며 외부 의존성 없이 읽기 전용으로 동작한다.",
-     "ko_points": [
-      "저장소 사전 검사",
-      "Rust·외부 의존성 없음",
-      "읽기 전용"
-     ]
-    },
-    {
      "id": "98f3de55bf67e308",
      "title": "pingdotgg/t3os",
      "link": "https://github.com/pingdotgg/t3os",
@@ -1935,7 +1845,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1618,
+      "stars": 1623,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/pingdotgg/t3os",
@@ -1961,7 +1871,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 469,
+      "stars": 470,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/danielwh2/dormer",
@@ -1977,6 +1887,42 @@
      ]
     },
     {
+     "id": "c70356f493e26c7e",
+     "title": "yyexee/fanzhongli-pojia",
+     "link": "https://github.com/yyexee/fanzhongli-pojia",
+     "summary": "反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。",
+     "published": "2026-12-23T22:15:21+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 272,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/yyexee/fanzhongli-pojia",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": false
+    },
+    {
+     "id": "583bdcb43b93bbd4",
+     "title": "khang99kl/antigravity-pojia",
+     "link": "https://github.com/khang99kl/antigravity-pojia",
+     "summary": "Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。",
+     "published": "2026-12-23T22:15:10+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 272,
+      "language": "Python"
+     },
+     "image": "https://opengraph.githubassets.com/1/khang99kl/antigravity-pojia",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": false
+    },
+    {
      "id": "6c74b0cb80970dd7",
      "title": "OnlyTerp/TerpPilot",
      "link": "https://github.com/OnlyTerp/TerpPilot",
@@ -1985,7 +1931,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 659,
+      "stars": 663,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/OnlyTerp/TerpPilot",
@@ -2009,6 +1955,114 @@
    "title": "국내 AI 뉴스",
    "items": [
     {
+     "id": "62adc532dd6672a5",
+     "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcHVGb1JleUJtVGZocVdNcW9zRjdKZEJ1RFhOdDVlX2dfOFc0MXVsVnhTTkJvcUFYWmVMRVVrT1hQYXBaSWFHNHJSeE9YWjdlWU5yejhDUjBPQXVjbjBob3ZGaEhDcU11TkM1bQ?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:15:55+00:00",
+     "source": "뉴스탭",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "54731ae1045431dd",
+     "title": "제논, AI 에이전트·피지컬 AI에 PQC 입힌다…'美 NIST 양자표준' 키페어와 플랫폼 개발 '맞손'",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSWjhmMVpBVE5LOU9qeVo5ekpKUjQ5eVFxUU9Jb3JUOWxKSjdvZEVQa0QtTThtb0RUdTNWQ2VtODhmTUhmbXlmbTJFQWJVSmNsdmp5cmIzUFNWeGtjMnR1ckZZZXJqMXlOMWVyUg?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:09:16+00:00",
+     "source": "프라임경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "cf196ec434b55bfc",
+     "title": "한국공학대, 시흥 중소기업 재직자 'AI 실무교육'…제조혁신 뒷받침",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BY2NnSk1ZRWFXVk1nT2l0NkJ4YjhkR2VZeENMUTJHSU9VQkR0THJmeDlEeFlwZGlDUjZ0Y2hTb3NuVFUtT0JuODljR0lOUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:05:32+00:00",
+     "source": "전자신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "제조·산업"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "69f8a870aabe3433",
+     "title": "펜타린크, 아티큘레이트 ‘비비아’ 앞세워 기업용 AI 에이전트 시장 공략",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IUVJtWFVLVS1CSkZ2VGFmcjdfS3Fkd0lmWTU0RXpTNmFuQkNQeC1ERnVWbG1EaTNLT3h6cmNfZzN6cW14SGQtRkFWR0d5dG15QUlCbjlwZHFwekw4RFlONExSSDNWLTVXeHNLLQ?oc=5",
+     "summary": "",
+     "published": "2026-12-27T23:52:32+00:00",
+     "source": "데이터넷",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "3c31c2cdb25cbe1d",
+     "title": "[내게 맞는 AI 비서는] '모두의 AI' 등 9종 경쟁 본격화…예약부터 문서 작성·대리 통화까지 생활 속으로",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KemZPNDhzcTlubUZKVHduMWR3UXdIRGhVeWhURVRwRmlmMnlHRWZOanhfc25LVU4ySTZ5aDZLUkhkVEY3TDdzMm9rVzQtY3ZFSHRzLWdKYWlfSGZVbXcyVWZwMGtHMm5Xcmg3MQ?oc=5",
+     "summary": "",
+     "published": "2026-12-27T23:52:12+00:00",
+     "source": "뉴시안",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "문서·업무자동화"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "741322d049ccc563",
+     "title": "와이즈넛, ‘뷰티 리테일 AI 에이전트’ 실증 ··· 리테일 AX 확대",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZcV9xMENNbXZOTU51X2dBUkxxcDdINDBuai1LcDY2UTROSkdPa2N6cHJvOTRtcS01ZDNzZzVhZVROYWdieXltT3M0bjNkMXRydjFhVXVXNUxXUlpSTlZXX2pMM0NRbHR0ME9vYQ?oc=5",
+     "summary": "",
+     "published": "2026-12-27T23:50:10+00:00",
+     "source": "데이터넷",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
      "id": "d5a531d322dcd732",
      "title": "한국공학대, 지역 중소기업 재직자 대상 ‘찾아가는 제조AX 실무’ 교육",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WNk85LTdwaG5aMXU0SzVqQkdmYmg5WXJxTkc3eXlsMENIS0V4bmRCNURzbFNoSzhQczBKVkg2eXI0akZDWnVkUGJCMUNPcG9FbUVfdXdsd2VDOTcyZ0VKQXIzQzhVZw?oc=5",
@@ -2031,6 +2085,42 @@
       "중소기업 재직자",
       "제조AX 실무"
      ]
+    },
+    {
+     "id": "2cbb50f8121f44dc",
+     "title": "펜타린크, 아티큘레이트 ‘Bivia’로 기업용 AI 에이전트 시장 공략",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmU3NmS0x4ZlRKdmVmTE4yQ2V0dzFGUDlmOW9HeW9PRXoxQzBWNWxNYlVVWlpZSUp0YTB2aW9fVGJvckI5OGlOS3c1MjlXR1FKSWh0N2xHRUhPZUpKNnpoMVA0alR5cmxo?oc=5",
+     "summary": "",
+     "published": "2026-12-27T23:18:20+00:00",
+     "source": "테크월드",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "aebb66ffac3e65d5",
+     "title": "[서치 e종목] 와이즈넛, AI 에이전트 매출 비중 확대로 외형↑전망…주가 우상향?",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3eDVsRGNJeGlGOS13X0cwcmV5ZkpDUDA2eHlsRFNXU3RyNERPbV84WWVsS0t0SG1PR3I2TVcwMktsbXFwWWdSZ3UxNm9URmZ1UnRSb0NNaXJxY3JkY1Z5UVUyUFZycjZ5SVRnT9IBb0FVX3lxTFBaSzR5a1Y2ZlBpY2NaZjFFaThLSGRuSEFheHJXMHJlMFZSV2hCTUhraUh6alBrdTZwUnVHREJDbHFPck1LNUR2QVhvQ2tYMmkzZlJEOUFkQXBFWkE0X195TGUwQzFfUVB3UlJmcG1ISQ?oc=5",
+     "summary": "",
+     "published": "2026-12-27T23:05:00+00:00",
+     "source": "데일리인베스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-28",
+     "new": true
     },
     {
      "id": "7f23638b8cd2f262",
@@ -2107,115 +2197,12 @@
      }
     },
     {
-     "id": "f155f1c2792d6a21",
-     "title": "AI 에이전트를 들인 회사가 먼저 다시 쓰는 것",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PVHNsOXBFeWxoY2M2Y3FTZlQwMW5hd0tsc0J1SENVdUZLaE9BbFZuMVUwTHBPZlBmMkRGZFphcE05NlNRSmQyTmVR?oc=5",
+     "id": "30b8b8c18ebff8ed",
+     "title": "경찰청, ‘수사지원AI 2.0’ 정식 운영…수사 서류 작성부터 조서 질문 추천까지",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95UzlBcDNTb3ZDTkVQcHl5UjljSDZlVTZXeTd6RjZNbVN1X2xzYkliajl6VzBhZU9zcm9IamxaV0RQd1FOTHd2eDQzWTJ0Qm51VWdzZG4xLXRpNjJnaGJ4eUN2QnVpNzQ?oc=5",
      "summary": "",
-     "published": "2026-12-27T08:51:33+00:00",
-     "source": "브런치",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-23",
-     "new": false,
-     "ko_summary": "AI 에이전트를 도입한 회사가 먼저 무엇을 다시 쓰는지 다룬다.",
-     "ko_points": [
-      "AI 에이전트",
-      "회사 도입"
-     ]
-    },
-    {
-     "id": "bd010852c2bcf55b",
-     "title": "중국, 2027년 피지컬 AI 산업화 가속…휴머노이드부터 에이전트 인터넷까지 국가 역량 집중",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnbVRxNjRSZnY4NDdPU2JWUklFSFhjbkhJblBNNExGajg4N2Q1N3pQbDVMNTdGTWwwbmNXNTZ4c0lER29qYzlPZWUzUVF5NmM1bjlTQVJTZV92Q0o1TE9kN0hYMVN4NFE?oc=5",
-     "summary": "",
-     "published": "2026-12-27T07:21:04+00:00",
+     "published": "2026-12-28T01:10:59+00:00",
      "source": "인공지능신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "중국이 2027년 피지컬 AI 산업화를 가속하며, 휴머노이드부터 에이전트 인터넷까지 국가 역량을 집중한다.",
-     "ko_points": [
-      "2027년",
-      "휴머노이드",
-      "에이전트 인터넷"
-     ],
-     "ko_big": {
-      "value": "2027년",
-      "label": "산업화 가속 연도"
-     }
-    },
-    {
-     "id": "ed5acb907d61081c",
-     "title": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56T2FPcHVhZmFURW1ESUhhR0lHMWZkRmYwUjlXQjhMdzc4NnY4T2hxdFdDby1KNFBoWkxocTBlRW5TTF9tNFZleUFUT3pIZw?oc=5",
-     "summary": "",
-     "published": "2026-12-27T02:00:27+00:00",
-     "source": "전자신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "전 세계 AI 해킹 에이전트가 8000개에 육박하며, 한국 내 IP는 일곱 번째로 많다.",
-     "ko_points": [
-      "AI 해킹 에이전트",
-      "8000개 육박",
-      "한국 내 IP 7번째"
-     ],
-     "ko_big": {
-      "value": "8000개 육박",
-      "label": "AI 해킹 에이전트 수"
-     }
-    },
-    {
-     "id": "e8baaca2dd7e9a84",
-     "title": "AI 에이전트 비용 절감 경쟁…솔트룩스·코난테크놀로지 매수 쏟아질까",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1M0FwOEtJMVNjTGczcURqY05IdEY4aENVSW95dGxMbDNNazEtYThmeFlVZGl2NmNLN3ZKaFpqOXlaTkkzY0pVZ000MVVPR1ZEWGRRN244LXIzS1A5Um5QcGlLUGYwcEtrYUNId1pFQlZlQ1HSAXdBVV95cUxNLTRkTFFfS3gxUDNDbngzQ2xOVVRaR1JUandjbEtNYVlhdW9ORzh2T3hVQmhmYTFnWkZJV3JDZmp6SFpJQXdjY19DcnlDLU8xWU5MTUhrd3FmZlFCVG4zaGp0RmNrR3h5dnZhQXFBZ2tISkhRMk1kZw?oc=5",
-     "summary": "",
-     "published": "2026-12-26T23:39:43+00:00",
-     "source": "핀포인트뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-27",
-     "new": false,
-     "ko_summary": "AI 에이전트 비용 절감 경쟁 속에서 솔트룩스·코난테크놀로지에 매수가 몰릴 가능성을 묻는 기사다.",
-     "ko_points": [
-      "AI 에이전트 비용",
-      "솔트룩스",
-      "코난테크놀로지"
-     ]
-    },
-    {
-     "id": "152cda66f747e422",
-     "title": "AI 추론 수요 폭증 전망… SK하이닉스·원익IPS 수혜 '모락모락'",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80Vm5QMkhXQW9WQmV3ZXFyLW9lRGRJUU42cnVjQTZIRlBhRFlPVGxKajVlOG84Sk9ybGJCX2ZEYl9VeEpNaHRCUU1qMWZxSE9LWnQtZi1BSi1GYzc4UHFxbDQ5YmF3SlBWcERPeEhObVV6ZDTSAXdBVV95cUxOazU1UmlHLTlsSkxPaWROUnlGMG9EanJxckxxNS1IV2QwbDE1NjhVNDZ6N09mVzFqekdWMmNLaDdyV0NYUHJGTnJ1bEM0MDh5d2ZTX2RxNnRuLUU3cEpIdmpWX1JvVk9PbWJSWHFGb1VFaGkyTUdMOA?oc=5",
-     "summary": "",
-     "published": "2026-12-27T23:31:28+00:00",
-     "source": "핀포인트뉴스",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2223,13 +2210,167 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "AI 추론 수요 급증 전망에 따라 SK하이닉스와 원익IPS의 수혜 가능성을 다룬다.",
-     "ko_points": [
-      "AI 추론 수요",
-      "SK하이닉스",
-      "원익IPS"
-     ]
+     "new": true
+    },
+    {
+     "id": "690ba4e6ace096c6",
+     "title": "웅진, 'AWS AI 컴피턴시' 2개 부문 인증 획득",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iV3VYUlc0aUpEZVk1QnBXdDJqRExHLXk4T0xhaXFPWHlJQ3BLMEYyX01OUjZqT2x3YXFWN1R0NjNTdEJnT2ZZXzlYeXhWbElzSWVfZXJGR3F3ZG_SAWBBVV95cUxNU3JDVzk5cERqN1hWMVZJQXhBQnlSUjRxRlpRQzdIYUNhQzNYMHpidVBXTGFWOWZva3ZRT0ZJUE0xWmRMd3A5aTFYNDdNcHVfazUxMDhSZV9xLUpPbjBlMVQ?oc=5",
+     "summary": "",
+     "published": "2026-12-28T01:05:55+00:00",
+     "source": "연합뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "d1d01c6952dd95a7",
+     "title": "제논·키페어, 양자내성암호 결합 AI 보안 플랫폼 공동 개발",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YZzJNTDN3bkpWcjFvRXJnQnE4MVpVa1dydV90U214cmIzdHZxZG9NMmEyZmdYWnpYUGJIenhMZU9PV09QOTBOSUM2VGQzOHJIYTVIYzFTQnduQ1NtNllORlYxRGl4NXVyendZOURxTGpfRTQtUlVfTA?oc=5",
+     "summary": "",
+     "published": "2026-12-28T01:01:27+00:00",
+     "source": "로이슈",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "f948f810f0338263",
+     "title": "웅진, 생성형·에이전틱 AI 컨설팅 역량 입증",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ld2c3YWJuX2xiSF9HbEVZblFTaERMYU9RZGVJNDlEdFduQkN4UDN6bU80Zm9NR2F3cWUxaHd5R1I1XzlnOEVJTDI1VFVDV1Q3UFowcThWSV9qNGRsWjVKQ29Fbjc?oc=5",
+     "summary": "",
+     "published": "2026-12-28T01:00:11+00:00",
+     "source": "매일일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "348e08bef41793ec",
+     "title": "홍성완 클루커스 대표, ‘2026 벤처창업진흥유공’ 중소벤처기업부 장관 표창",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54RWhkUWxqT052ZThIdGgyVnpybDU3U2NiYVdZVUtINGt1cE1BVWNGRUk2TC1JSmNhM1ZpX1hORUhmYlZvQTJRWmlxZTdaNTVPUjdXdUFTMUpqamFLRkFOTnJJZGNudFN4XzlieQ?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:56:22+00:00",
+     "source": "데이터넷",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "af027fe27786a229",
+     "title": "웅진, ‘AWS AI 컴피턴시’ 2개 부문 인증 획득…기업 AX 컨설팅 역량 입증",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aHA2RV9vWEFnYzdXel9wcmdVbUNEZDZuUGRGOTZLbTZnTHAtR2UtVjhKdnZNNW55bE0wMkRIbnN5TnhjcEFDM0pVbU5fMkNVZ3NvNWV4bEE0cEZmNkdzSFktMFp3cHhkVkF4cF93?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:53:51+00:00",
+     "source": "아시아투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "e141b7bdb07c015a",
+     "title": "한진, K브랜드 해외 진출 돕는다…AI 마케팅·물류 전략 공유",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GN05LYmhvUjE1bjJDMEdwRi1KLTBKai1Lc0VSRDgwa0ZpWWxyaGlLQ2ZzYWlyTXcxUEloWFNXRVFRdFZKT3R1T2pva0VySXZ4aUk4aktB?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:31:49+00:00",
+     "source": "헤럴드경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "c7bbdd75c65eec3a",
+     "title": "제논, 키페어와 양자내성암호 기반 AI 플랫폼 공동 개발",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcF9RN1lmd3l5YXJCSlhUUDZKbkVRUXBId29Lem1WRndlcXp2anI3WE5fa29FRjRuOFpKNkFFOG5qUWxYcDRtVGtScmhMWG8wMjlpUjNLbDZqSVJpVDMtQWtGNjNPcTBnUDFVZnpWaVdnbTVqeXNURFdDNGxxTjduSEVR0gGWAUFVX3lxTE1od0hIR0l6SkJEYzhPVWh3YzdWV0paU3RncWdtNDQtdnE3MFFKNWNoRFRsVUhRMVQtVVRJeHlhbFFHR0RFZHgxU0Q0N1hFaFVlaHlzQjE1YXd2RGZ6V2dIeUNWUmZIRGdPMGJDeWRhYXZBQXZXeUxvSGJHdWM5VXlET2QyMFFHQmhTcXhXTDZ0YUlFVmtZUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:18:00+00:00",
+     "source": "Chosunbiz",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "9e93468d74930d39",
+     "title": "웅진, ‘AWS AI 컴피턴시’ 2개 부문 인증 획득…기업 AX 컨설팅 강화",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DeF9xUDlrZnpSMTgxMW0xaUlTSlZMNEJ5YzlPRVVibldqWHc4RVI1cUd5ZE9BYmhjTnNLdE42bTVVN0FPcFFGRC1PMWExcTlGNGpqZ1ZSSk9YeGlxdy1SX3RwSWRWX3A1YlHSAW5BVV95cUxNemwxUlppeGlsV21SRzN4MHpnTm1kOTBJMzNDYlRWZG1yZFpiRGRabTRmd1ljVXNjeE1FUGRTMjlwbTdTQjFuWFhxMEhGOEx3bjlWR0gzZUt2Z2RaZGZ2UkJqM0g5X3RCYTdKSDBZQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:13:20+00:00",
+     "source": "파이낸셜투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "57f4a81c2d1f9d97",
+     "title": "웅진, AWS 생성형·에이전틱 AI 컨설팅 인증 획득",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZkJIQ3BGZHJBQWRzUG9NNUlvMGFzdnpsenhfMnJ6WmlIbWlyM2pMbWRjSnA0Zy1vREwyNk1VVVRlNVVCVW9saGdEVHRDRnowT2pnaG9TRXIwS01WcnowVTA0MGNlNS1Q?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:08:29+00:00",
+     "source": "경인매일",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
+    },
+    {
+     "id": "a303944ad9ac11d7",
+     "title": "제논, 키페어와 양자내성암호 기반 AI 플랫폼 개발",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hR2VYckRDNU1ySnBKWTdBdmhMRE1INnVrUkExNnlJSVZDUFQ5aXhFVEp2Rlo3WjNsUktjNFNVc0dHX2Z2UjdNcEJGaERrRUZnS3ppQVNtVWZwU3gtV201c0liNEtxeXhCSXpPWVNRZkE1UG8?oc=5",
+     "summary": "",
+     "published": "2026-12-28T00:08:09+00:00",
+     "source": "디지털투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": true
     },
     {
      "id": "541fa480ba7e4a4d",
@@ -2254,80 +2395,6 @@
      ]
     },
     {
-     "id": "73d4732ee7d492e7",
-     "title": "[글로벌 주간 브리핑] ‘AI 전사 활용 4%’부터 ‘캐나다 탄약 2,030억’까지…이번 주 韓 기업·투자자가 볼 5가지",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wNDdzVWNwNFdfRXJ2c3BVNUlxRWxOcloxdk5LVDN4cTZ5UGpYNmVrRVFHcEp4WWFtUUpNVlljSDVrRFR3cy1Fbm1n?oc=5",
-     "summary": "",
-     "published": "2026-12-27T22:46:13+00:00",
-     "source": "얼리어답터뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "‘AI 전사 활용 4%’와 ‘캐나다 탄약 2,030억’ 등을 포함해 한국 기업·투자자가 살펴볼 주간 이슈 5가지를 다룬다.",
-     "ko_points": [
-      "AI 전사 활용 4%",
-      "캐나다 탄약 2,030억",
-      "주간 이슈 5가지"
-     ],
-     "ko_big": {
-      "value": "4%",
-      "label": "AI 전사 활용"
-     }
-    },
-    {
-     "id": "418aa10786ef2937",
-     "title": "거절 당한 치료비 수령·변호사 없이 보험사에 승소…소비자 권리 되찾은 AI",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjlxVXZXZzk1cVpXVnQtVUxuNmVhanRlQnBJU2c1eWJiVG9Vb0JqWlA4dEg2Ylpabk5XQWEtMHlzQWtKX1N3WFhkWS00SEhHYkZCRC1aUi1aSHJHbU5yczFORUxxbm15bWtwTlAxQWpjVlAtZ2U3emlSaGhEdXh5aA?oc=5",
-     "summary": "",
-     "published": "2026-12-27T20:21:02+00:00",
-     "source": "이데일리",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "AI를 활용해 거절당한 치료비를 받고, 변호사 없이 보험사를 상대로 승소한 소비자 사례를 다룬다.",
-     "ko_points": [
-      "치료비 수령",
-      "변호사 없이 승소",
-      "소비자 권리"
-     ]
-    },
-    {
-     "id": "713908dfa8445e12",
-     "title": "팔란티어 주식 2030: $254 목표가는 현실적인가 아니면 지나치게 낙관적인가?",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ3dOaThzSy1Vc0piTmR6VHZORW9LN1ZDMnBFQzY2VVlSZER3dFN3Qjh1SmJSNjhzcmFuT2tJbURCM2xWZHF3Yy00TU1NQzNkTTVTNWFOWGJ1UEJIRmRraGRqMTVyQ3NvNWMtb1czUkNyZzVRSG84TEp5ZUhvUzJqM1dtUm1BMEdFX29QaENKaEtOVmlKR1RKZkNtRDYwZ0lweWlCTXJaM1M5ZzVGUFZueENDTjVFMHFsdy1uOXgzdFNQaFdvTFE2Zi1jc3JGM3gyRWZqRVd5WEZOdXhza3VqaA?oc=5",
-     "summary": "",
-     "published": "2026-12-27T17:08:03+00:00",
-     "source": "TradingKey",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "팔란티어의 2030년 주가 목표인 254달러가 현실적인지, 지나치게 낙관적인지 검토한다.",
-     "ko_points": [
-      "팔란티어",
-      "2030년",
-      "목표주가 254달러"
-     ],
-     "ko_big": {
-      "value": "254달러",
-      "label": "2030년 목표주가"
-     }
-    },
-    {
      "id": "1277a644b4ed97cd",
      "title": "곽산업 KB저축銀 대표, AI로 생산성·비용 잡는다 [저축은행 AX 점검 ③]",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NNWx4YWU0YnBsSF9manNOQWl6VlYxY1pYb2wtMWNvSlVjTjA2NGt1UTQwcExUcW1McmxsOWlYZllmbm9CanVlcHhEQUp3YzZPRnpuNEF1VlpYUUFGdnJoNVU2NVFnaUpmN3hRUEY0SktHOERzaFFuQ1FtZmI?oc=5",
@@ -2348,260 +2415,6 @@
       "곽산업 대표",
       "AI 생산성·비용"
      ]
-    },
-    {
-     "id": "15574459ee80baf0",
-     "title": "한국AI컨버전스협회, 유인숙·배혜정 AX 비즈니스 컨설턴트 위촉",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1STXNUVjJfT201SkJrcnV0N0lib1BLSjU2aFFzYkUwVWcyOGt6OTJHaGRfVG9vdC0zNW1pYThPSmZBUEpLNnlzQXFDZk5PQXBfZVBkTklERnZ5VzFUUTRCS0pOUkxMV1U?oc=5",
-     "summary": "",
-     "published": "2026-12-27T14:42:54+00:00",
-     "source": "파이낸스투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "한국AI컨버전스협회가 유인숙·배혜정을 AI 전환 비즈니스 컨설턴트로 위촉했다.",
-     "ko_points": [
-      "한국AI컨버전스협회",
-      "유인숙·배혜정",
-      "AX 비즈니스 컨설턴트"
-     ]
-    },
-    {
-     "id": "e2b954494712560f",
-     "title": "12화 AI 딥 다이브 시나리오",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13bWJBOEI2bmdIaDZHdGMyeXFUSzJhMy1hNFRudnRFWmdvQ28wdjJoVk1UaERHcWV0ZWhQZndTNC1lcE9OZ1JtMzIzdW5odw?oc=5",
-     "summary": "",
-     "published": "2026-12-27T14:31:16+00:00",
-     "source": "브런치",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "‘AI 딥 다이브 시나리오’를 주제로 한 연재 12화다.",
-     "ko_points": [
-      "AI 딥 다이브",
-      "시나리오",
-      "12화"
-     ]
-    },
-    {
-     "id": "be412d8f1cce473c",
-     "title": "10화 담당자가 바뀌어도 AX는 계속되는가",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLdEtxOWE0UzBqUTA0eGhsMzhHWFFWWVllbEdmS05GWTM4c28zeDdQT3BHRTJFY3Z1aHJyOGFvWkktMFNKeS1fQXdSSQ?oc=5",
-     "summary": "",
-     "published": "2026-12-27T08:53:13+00:00",
-     "source": "브런치",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-21",
-     "new": false,
-     "ko_summary": "담당자가 바뀌어도 AI 전환이 계속될 수 있는지를 묻는 연재 10화다.",
-     "ko_points": [
-      "담당자 변경",
-      "AX 지속 여부",
-      "10화"
-     ]
-    },
-    {
-     "id": "985e52dcd4f50c4f",
-     "title": "[인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보”",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PNy0xc1ZGMExEcExxb1oxekZKOTZpbFVaMWtVX0Q1d3JUWUlaWDVkODh4R3h1ektZWWpQcVBGS1ZkNXYzVkJmeHh6a0tyZw?oc=5",
-     "summary": "",
-     "published": "2026-12-27T07:00:00+00:00",
-     "source": "전자신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "이준혁 KPST 대표는 AI 운영·통제 규칙을 추론 엔진에 내장해 보안·성능과 기억의 지속성을 확보한다고 말한다.",
-     "ko_points": [
-      "KPST",
-      "AI 거버넌스 내장",
-      "보안·성능·기억 영속성"
-     ]
-    },
-    {
-     "id": "f47261149a61dea8",
-     "title": "소비자 대신 쇼핑하는 AI…유통업계 ‘개방과 차단’ 갈림길",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrSEYzR0REa0ZTS2ItRGtLVVRVbmhwZnJ2TnJ2cnFwWWozSHBnbnIxcy1tTV9LeXBDODBScHRaU2hZdUdnb1ZVZFRGNXdnNmo0SWhDSWdYRFZFcFJVcFVsSA?oc=5",
-     "summary": "",
-     "published": "2026-12-27T06:01:25+00:00",
-     "source": "메트로신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "소비자 대신 쇼핑하는 AI를 두고 유통업계가 접근을 허용할지 차단할지 선택하는 상황을 다룬다.",
-     "ko_points": [
-      "AI 대리 쇼핑",
-      "유통업계",
-      "개방과 차단"
-     ]
-    },
-    {
-     "id": "2a7915584034f084",
-     "title": "AI 비서 각축전…금융사고 땐 누구 책임?",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqb1U5QzU2cmJTblYwZDNjVmlNNmJtdVUwSHNIR1E1QmRybDBENWlrZnVwOVlTX24wQU9oRWVSWTFlUzNIYzJ1dVpTVGcxNVdIYXJJbHM0VW9uSDBBb3BjakFxSHLSAWhBVV95cUxPT2VjT1NMd3BoWXVFV09DU19zTGVCeEJ6MFcxMXJSYTlPRGZVendvNW8za19oVVE2b2JkTV9kU3ZEVGw5UkkxTmlEMG4zWENXdXd3RmVhek1CUHBaV1VVZ0hhT085NVU5QQ?oc=5",
-     "summary": "",
-     "published": "2026-12-27T04:14:52+00:00",
-     "source": "법치뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "AI 비서 경쟁 속에서 금융사고가 발생하면 누가 책임져야 하는지 묻는다.",
-     "ko_points": [
-      "AI 비서",
-      "금융사고",
-      "책임 소재"
-     ]
-    },
-    {
-     "id": "5e3a2f16696c25c6",
-     "title": "인천환경공단, 2028년까지 20억 8000만 원 규모 인공지능 전환 추진",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wYTJwZHJ6a0pONkkxTThpX0QyMXB2dktpR1B3WDRzX1FhazJsVm1meXZRdVhBcVEzaHd3NlVFbkVoaS03Z01UVlkwOFkyaUdrNFpPZFRfaG0yVmJXNksxRURB?oc=5",
-     "summary": "",
-     "published": "2026-12-27T02:08:21+00:00",
-     "source": "경기신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "인천환경공단이 2028년까지 20억 8000만 원 규모의 인공지능 전환을 추진한다.",
-     "ko_points": [
-      "인천환경공단",
-      "2028년까지",
-      "20억 8000만 원"
-     ],
-     "ko_big": {
-      "value": "20억8000만원",
-      "label": "인공지능 전환 규모"
-     }
-    },
-    {
-     "id": "7b7d03ed8c8e2c27",
-     "title": "일손 부족한 일본, 인공지능 도입 박차…\"K기업에 진출 기회\"",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pY0c5TzQ1MWdILUM4NnlFMXBoZk5XdVd4cU0wN3htYjJuUjZOVzh2Zm1sd3JpWkdwbEdsRklsbjlSSkQ0VjhfNkJiSjZhVjkySy13SE5LX1VaSjBBQThactIBYEFVX3lxTE5pY0c5TzQ1MWdILUM4NnlFMXBoZk5XdVd4cU0wN3htYjJuUjZOVzh2Zm1sd3JpWkdwbEdsRklsbjlSSkQ0VjhfNkJiSjZhVjkySy13SE5LX1VaSjBBQThacg?oc=5",
-     "summary": "",
-     "published": "2026-12-27T02:02:29+00:00",
-     "source": "연합뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "일손이 부족한 일본이 인공지능 도입을 서두르면서 한국 기업에 진출 기회가 생긴다는 내용을 다룬다.",
-     "ko_points": [
-      "일본 일손 부족",
-      "인공지능 도입",
-      "한국 기업 진출 기회"
-     ]
-    },
-    {
-     "id": "281d3686555fc4a3",
-     "title": "코트라 “日, 2040년까지 AI에 281조 투입…韓 기업에 기회”",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10WDRkTW9BbFM2RVNLalNKY2tha0JNVFVqQVUwS1F1QmlGZHlmeWtMTFFaZHV5T0ZLZDU5ajBuQi1TakFCMjhxWV9taFhraFhobDVCcUZtSGRNeEp1MFlNRA?oc=5",
-     "summary": "",
-     "published": "2026-12-27T02:00:00+00:00",
-     "source": "아시아경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": true,
-     "ko_summary": "코트라는 일본이 2040년까지 AI에 281조를 투입하며, 한국 기업에 기회가 될 것으로 본다.",
-     "ko_points": [
-      "코트라",
-      "2040년까지",
-      "AI에 281조 투입"
-     ],
-     "ko_big": {
-      "value": "281조",
-      "label": "일본 AI 투입 규모"
-     }
-    },
-    {
-     "id": "6973c99e936b0049",
-     "title": "안도걸 국회의원 “전남광주AX, 수도권 AI 기업 30곳 유치 목표…광주 원도심, ABC 융합 산업도시로 도약”",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xMmRFNG5JSHR3ZUpVclpxbW9IN3Q5M2RIUFdhN2U1U1JTemxUTFh6bHBGeUxYcUNZNXhKbTZpbHV6M20zS2tiSFUwYVdLaE5KVjFnTnZoNVRyU1JUdHJoNEFXNUtqNmw3d0R4TU1fZTQ?oc=5",
-     "summary": "",
-     "published": "2026-12-27T00:41:58+00:00",
-     "source": "산경일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": false,
-     "ko_summary": "안도걸 국회의원은 전남광주AX의 수도권 AI 기업 30곳 유치 목표와 광주 원도심의 ABC 융합 산업도시 도약 구상을 제시했다.",
-     "ko_points": [
-      "전남광주AX",
-      "AI 기업 30곳",
-      "ABC 융합 산업도시"
-     ],
-     "ko_big": {
-      "value": "30곳",
-      "label": "AI 기업 유치 목표"
-     }
-    },
-    {
-     "id": "a418eecec9ed9591",
-     "title": "녹음 문자화하고 범죄일람표 작성…경찰, '수사지원AI 2.0' 운영",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkx4UTB2aHR6MTFkVlVZYWktbEcwM1lxLW9mbVVTc2g4Q1lla0VnekNqaEt2R2dNU2pCeGgzLTRyYzN2a1FEb3lQYy1RZmNTNzgwM3hVbGh1eS1fWW93bl9kLWJiTGxFdXh3ZWUycndhWXYtQ1NzenBRdjN4c0JOYw?oc=5",
-     "summary": "",
-     "published": "2026-12-27T00:00:03+00:00",
-     "source": "이데일리",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": false,
-     "ko_summary": "경찰이 녹음을 문자로 바꾸고 범죄일람표를 작성하는 ‘수사지원AI 2.0’을 운영한다.",
-     "ko_points": [
-      "수사지원AI 2.0",
-      "녹음 문자화",
-      "범죄일람표 작성"
-     ]
     }
    ]
   },
@@ -2618,8 +2431,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 307998,
-      "heat": 2482
+      "views": 308370,
+      "heat": 2456
      },
      "image": "https://i4.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
      "tags": [
@@ -2645,8 +2458,8 @@
      "source": "조코딩 JoCoding",
      "kind": "video",
      "extra": {
-      "views": 39866,
-      "heat": 3240
+      "views": 40748,
+      "heat": 2967
      },
      "image": "https://i3.ytimg.com/vi/jkTDRrznhd8/hqdefault.jpg",
      "tags": [
@@ -2671,8 +2484,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 244744,
-      "heat": 3103
+      "views": 245427,
+      "heat": 3056
      },
      "image": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
      "tags": [
@@ -2701,8 +2514,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 421586,
-      "heat": 2743
+      "views": 421820,
+      "heat": 2719
      },
      "image": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
      "tags": [
@@ -2731,8 +2544,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 356756,
-      "heat": 2321
+      "views": 357024,
+      "heat": 2301
      },
      "image": "https://i1.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
      "tags": [
@@ -2761,8 +2574,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 1767836,
-      "heat": 11501
+      "views": 1768665,
+      "heat": 11400
      },
      "image": "https://i4.ytimg.com/vi/k6k-l4MAPCg/hqdefault.jpg",
      "tags": [
@@ -2788,8 +2601,8 @@
      "source": "Yannic Kilcher",
      "kind": "video",
      "extra": {
-      "views": 5219,
-      "heat": 757
+      "views": 5797,
+      "heat": 696
      },
      "image": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
      "tags": [],
@@ -2811,8 +2624,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 35072,
-      "heat": 352
+      "views": 35170,
+      "heat": 348
      },
      "image": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
      "tags": [],
@@ -2835,8 +2648,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 62154,
-      "heat": 505
+      "views": 62287,
+      "heat": 501
      },
      "image": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
      "tags": [
@@ -2861,8 +2674,8 @@
      "source": "Yannic Kilcher",
      "kind": "video",
      "extra": {
-      "views": 35490,
-      "heat": 287
+      "views": 35553,
+      "heat": 284
      },
      "image": "https://i3.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
      "tags": [],
@@ -2885,8 +2698,8 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 124983,
-      "heat": 986
+      "views": 125214,
+      "heat": 977
      },
      "image": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
      "tags": [],
@@ -2912,8 +2725,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 91737,
-      "heat": 609
+      "views": 91781,
+      "heat": 604
      },
      "image": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
      "tags": [],
@@ -2946,7 +2759,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 509,
+      "stars": 546,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/AgentlyLabs/OpenFactory",
@@ -3459,14 +3272,14 @@
   }
  ],
  "highlights": [
+  "5d518c3ff0ceea44",
   "b9edb1d47f73b13d",
   "9a41e921adf76fce",
-  "45e2349df5558429",
-  "33e88fedd93e4382",
   "1824c517f67db02d",
   "34add923d7e2ea21",
-  "d5a531d322dcd732",
-  "03487443b5b769cc"
+  "4da4fd2913b3c02e",
+  "a400535a03b45e98",
+  "62adc532dd6672a5"
  ],
  "dates": [
   "2026-12-28"

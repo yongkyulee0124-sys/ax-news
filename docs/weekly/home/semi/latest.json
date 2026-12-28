@@ -4,7 +4,7 @@
  "week": "2026-W53",
  "monday": "2026-12-28",
  "range": "2026.12.28 ~ 01.03",
- "count": 90,
+ "count": 95,
  "flow": [
   "범프 형상·결함 검사에 광학·고속 처리 적용",
   "검사장비 부품 공급과 지역 시장 전망 소식",
@@ -14,39 +14,27 @@
  "team_label": "계측·검사 팀이 볼 것",
  "highlight": {
   "app": "semi",
-  "kicker": "웨이퍼 범프 검사",
-  "title": "범프 검사장비, 첫 출하",
-  "sub": "영우디에스피가 자체 개발한 베가 S-1000을 처음 출하했다.",
-  "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-  "num": "103장/시간",
-  "num_label": "웨이퍼 검사 처리량",
-  "for_us": "고객 공정별 검사 솔루션도 제공한다. 범프 높이·직경·위치 편차와 이물질을 기준으로, 공정별 레시피와 광학검사의 속도·정밀도를 함께 검토할 사례다.",
+  "kicker": "계측·검사 뉴스",
+  "title": "네오셈, 검사부품 64억원대 계약",
+  "sub": "검사장비 관련 부품의 실제 공급 계약을 확인할 수 있다.",
+  "story": "네오셈 8.35% 상승…삼성전자와 64억원대 검사장비 부품 계약",
+  "num": "64억원대",
+  "num_label": "검사장비 부품 계약",
+  "for_us": "검사장비 부품 공급 흐름 참고. 자료에는 측정 대상이나 검사 성능 변화가 제시되지 않았다.",
   "for_us_label": "계측·검사 관점",
   "href": "feature/semi/2026-W53.html",
-  "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
+  "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=247826",
   "sources": [
-   "한스경제",
-   "뉴스핌",
-   "매일경제",
-   "와이드경제",
-   "AI 매터스"
+   "잡포스트"
   ],
   "numbers": [
    {
-    "value": "103장/시간",
-    "label": "웨이퍼 검사 처리량"
-   },
-   {
-    "value": "8인치",
-    "label": "대응 웨이퍼"
-   },
-   {
-    "value": "12인치",
-    "label": "대응 웨이퍼"
+    "value": "64억원대",
+    "label": "검사장비 부품 계약"
    }
   ],
-  "summary": "영우디에스피가 자체 개발한 베가 S-1000을 처음 출하했다.",
-  "id": "e5606fb3a705a552",
+  "summary": "검사장비 관련 부품의 실제 공급 계약을 확인할 수 있다.",
+  "id": "51df5eebcd688b3a",
   "react": null
  },
  "top": [
@@ -108,32 +96,16 @@
    "aa": null
   },
   {
-   "id": "2ef2a2c41090be68",
-   "title": "트럼프, 반도체 통제법 발효 허용",
-   "orig_title": "[초점] 트럼프, 반도체 통제법 서명 거부…발효는 허용",
-   "line": "트럼프는 반도체 통제법에 서명하지 않되 발효는 허용한다.",
-   "for_us": "업계 흐름 참고. 자료만으로 계측·검사 장비 수요에 미칠 영향은 판단하기 어렵다.",
-   "source": "자본시장뉴스",
-   "n_sources": 3,
-   "date": "2026-12-27",
-   "tags": [],
-   "link": "https://www.jabon.co.kr/news/articleView.html?idxno=10611",
-   "kind": "news",
-   "cat": null,
-   "query": null,
-   "aa": null
-  },
-  {
-   "id": "4bf546c29859dcf2",
-   "title": "협력사 해킹, 개인정보 1618건 유출",
-   "orig_title": "삼성전자 반도체 협력사 해킹…임직원 개인정보 유출",
-   "line": "삼성전자 반도체 협력사가 해킹을 당해 임직원 개인정보가 유출됐다.",
-   "for_us": "검사 데이터·레시피에 접근하는 인증서와 계정 권한도 점검할 사안이다.",
-   "source": "컨슈머타임스",
+   "id": "dab92962b94ca827",
+   "title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
+   "orig_title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
+   "line": "",
+   "for_us": "",
+   "source": "데일리바이트",
    "n_sources": 2,
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "tags": [],
-   "link": "https://www.cstimes.com/news/articleView.html?idxno=733448",
+   "link": "https://www.mydailybyte.com/littlebit/news/54147e7d-d532-497a-a443-89c177bd6733?iscd=005930",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -257,7 +229,7 @@
    "kind": "paper"
   }
  ],
- "mi_count": 27,
+ "mi_count": 26,
  "rest": [
   {
    "section": "계측·검사 뉴스",
@@ -335,18 +307,6 @@
   },
   {
    "section": "계측·검사 뉴스",
-   "title": "미래산업, 중국 넥스메모리와 136억 원 규모 반도체 검사장비 공급계약",
-   "source": "글로벌 비즈 뉴스",
-   "date": "2026-12-21",
-   "tags": [
-    "결함검사",
-    "계측·검사장비"
-   ],
-   "mi": true,
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVM2g0OEVhTEdzZXNEZkNRTFQ1cEhGUVdHemU2ZXBVQlJxNFJkTF8xOHdqVkM5aXoyXzhtZDNSUnZxejdDTmJ0dFFKMHlzMWJIcjJJRUJGNW9KSS16T2xoa3hKdUMwd9IBakFVX3lxTE1LMU55UGZ4VnJ3SXNoVndsMmZyT19EWHYxbGJpaEFLbElxV25hTzVpRXJMOVRPQUFyN0dLM0x4TUZxaHIxR1kxQUtrV3d1RHZDREw0UHdiT081MnVXM1BWZ2IzeVNRamFpa0E?oc=5"
-  },
-  {
-   "section": "계측·검사 뉴스",
    "title": "“레이저를 25개로 나눴더니 극자외선 출력 36배”... 반도체 초미세 결함 검사 기술 혁신",
    "source": "특허뉴스",
    "date": "2026-12-23",
@@ -358,12 +318,181 @@
   },
   {
    "section": "산업 뉴스",
-   "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+   "title": "Trump drops pledge to sign chip export bill but lets it become law",
+   "source": "Digitimes",
+   "date": "2026-12-28",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC",
+   "source": "Digitimes",
+   "date": "2026-12-28",
+   "tags": [
+    "신공정",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[개장시황] 코스피 1%대 약세…美 반도체법 새해 발효",
+   "source": "자본시장뉴스",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JRXFCa3U0T25MWUpYRjRibExVT2Vnbmx6cTc4cTdQQXJPSXlyc3czRXZBVGRSZ2x2NThRMk02eEFQSUl4ZnNYZmdTY01lVkdpNTVYYWJkLVVyOUJlaDZzejRySW1RVTVY?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락",
+   "source": "뉴스핌",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peFRFbTU5VGlyeEd6RVpWeDcyRnhVQTliNzd0Rnh6U3Y1TC1rMmtGUG1SZ1hlX3RSWHhxejdWbjBld191Y2R5Zl9odzRjUGxsRm9qTFRobVcwODQw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "HBM 시장 다변화…삼성·SK 주도권 경쟁 가열",
+   "source": "내외뉴스통신",
+   "date": "2026-12-28",
+   "tags": [
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40dEFTQjMtemY2cWJIOHFtc3FjaVNBOGNBWmRkbmdGdE9ncEg4STgtdC1sX2RYU0RYQWNTWW8zMEJOZllUVWpYZHgwNzJ4TXFIWUs0LXEtaEVwb3dxTTdCWmthb0J4bktjM0kzWNIBcEFVX3lxTFBJV3hQa1V5c0NGV1ExUHF3RHZEWmtNbk9WQVdMeDl1WkRxOG5WMWNYaDlOcGdGb2NUYzlNOGFfN1JxUGtiTlNscGpRTUZpdWFSaTBMMm9YaUlUYVlxcUlDNFNkbEdTUmNBQVdNaVBaUVA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "코스피, 美 대중 반도체 수출통제 우려에 약세…5200선 하회",
+   "source": "녹색경제신문",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pekM0YkNwak1tOXFCZEx2bzNnVXBNMFMtbE1iTUl5Z2VyZ0x1UzJEMk1reVhBaC1pRVU0bU5mOFJWR21VXzhiNldmMXgxYWJRUjcxakw3WGVYSWNDaHZhcEdidU5QRDVn?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "美 반도체법 발효 수순···코스피 1%대 하락 출발",
+   "source": "서울파이낸스",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEM0x6bnpZRkpSaU4xR1VkZVdzUXozQW1aREFZaC1OZ3RzUzdZbjViSnZwMWdINDlCdkliS3Y4bjBIUEc3VDF6RnIwUmJSdEYzYWllSGdTTUNUOTBxcDJVemNOSExSMTF5ZXc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "미 ‘수출통제 현대화법’ 트럼프 서명시…한국 반도체·장비 업계 ‘명암’",
+   "source": "논객닷컴",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zMUZkZzZDVFBfaWJ2WEMteUZ4bUtsQk5GcW9KTTZKUW1sYnFDWGNqOERwRHl1QkdBMkhwcW5aSkxwanBnck82YUtYeHBfZldHVVBvbVY5cjVuODAtQXAtbmFPdEtfcS1I0gFrQVVfeXFMTklFZFdfM3VCVmhsZnI0VDdHRkVLbk43S2xaUUYyckJSX3RVOFlMUUNBYXlHU2FrYWpYUldoLTFBdFRTYzI2UnFSU2pGVGZjTjlpTDVUbXZqSGdRR2ZWNHlnMkI0Z0hQV2txWlU?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "태성, JWMT에 글래스기판 핵심 장비 공급…2.0mm 고두께 기술 상용화",
+   "source": "중앙이코노미뉴스",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qcDhSZ1kxdWxwd0U5a05jNjh1clEzM3IyOUFJM0xhVUNiSzB1X2tMY204SzhnOXo0bExjS3BLNnN3bGtRempsaEg2bW12dm42VVdXeHBMTlZTRU1aZThTY0h4YzF4TlE0TzBWeVBrNlhGUQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "AI 반도체 주도권 경쟁 - SK하이닉스 HBM4E 8단 조기 양산, 美 수출통제법 자동 발효 눈앞",
+   "source": "유스연합",
+   "date": "2026-12-28",
+   "tags": [
+    "신공정",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xVlNVQ2hTQjZkRWZOaGhtQzBIQUVYUDNMLV9ndUhHNDNVQXNZMV8xaC0wNG5WTkJPeW1pMEdVOFBibWFoT1lmRk1DNF8zU3Y1Q09F?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Goldman Sachs to Acquire 81.5% Stake in TMAP Mobility",
+   "source": "THE ELEC",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16784"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "Naver Cloud Hacked, Revokes Temporary Credentials for All Customers",
+   "source": "THE ELEC",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16783"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "KT Cloud's BizOffice Hacked, Putting 39 Customers on Alert",
+   "source": "THE ELEC",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.thelec.net/news/articleView.html?idxno=16763"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "엔비디아·삼성·TSMC, 반도체 왕좌를 차지할 자는 누구인가?",
+   "source": "얼리어답터뉴스",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83OXd1V2FIbDVFWkNaRHlrdTN6OS11T29Ra0ZFRlRRd1Y2ZGJ1ejlHWXlhdkNtUW1RSWNTSnk2VE81eFpVUTlMZHFR?oc=5"
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "title": "Ultraviolet-Visible Imaging Spectroscopy Market Growth Builds by 2035 on Demand for Automated Quality Inspection - News and Statistics",
+   "source": "IndexBox",
+   "date": "2026-12-27",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcEV5OTdTR3JLN2p2TUo2VTYwVGgxWUpKZExDbmh1ODEzeXNESEdXSVZsbWhHOHNwN1Q1UmJYV3ctZWdFSjBSLUJnWWZUVlVBT29XdUdWNlkxTjBIZ2RtTkNrSW1rVjc1eFA0TnBZRzNrbWdmZ3lkU3BqNDVzMVpieExXSjRjVXRWaXRwU28xU2lmZHA4SFBiUGs3SXRFUVB3OUc1cW82QkRxNkxRRlY2a21yYWJDeERVdi15X19XbzRXRVRwRE91dmJXSGl0VmVHYXQ5MlJQSjQ3ZDA?oc=5"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Japanese researchers develop TSV-free memory stacking to cut AI chip costs",
+   "source": "Digitimes",
+   "date": "2026-12-27",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261224VL220/ai-chip-hbm-dram-technology-capacity.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
    "source": "Tom's Hardware",
    "date": "2026-12-27",
    "tags": [],
    "mi": false,
    "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply",
+   "source": "Digitimes",
+   "date": "2026-12-27",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html"
   },
   {
    "section": "산업 뉴스",
@@ -393,6 +522,44 @@
    "tags": [],
    "mi": false,
    "link": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성전자·SK하이닉스 취업 기회에도…연세대·고려대 반도체학과 합격자 60% 등록 포기",
+   "source": "키즈맘",
+   "date": "2026-12-27",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oeVYzZnpPOUdwTV81RnlMT0ZxQmtXNjBMdDhpczgzaE9ZTlBfOXlqMllpSFh6Nzl1T1dlUm9LMW43SWNLbHQtTjNEQ3owT2R0LUtNcVFtLVRXcjgzQmx0REcxRmVjNFB2?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세",
+   "source": "제민일보",
+   "date": "2026-12-27",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1dG5SYjZWNGVqNnBzd2d5LV8xSGhZNWM0cEhZbUhvTFI1UDkyR21Rdzc2TXNIdHlfZ0xqTmJYOWc4OGhxenFJbHU3czB6dENvS2dvdkxWVHFfU3ctWHVnMDhjQWp2dw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "미국 반도체 수출 규제 강화에 코스피 하락? '삼성전자-SK하이닉스 매도 우위'",
+   "source": "베이비타임즈",
+   "date": "2026-12-27",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0T1V2RE1pdWp0R2FKWHBjRXVfdTRRMk15TXhQdjlYZG5ROFRxWWY2LUJBQ3lsTm1BUFNBNDdReEFmVU5rbTJlWDRhMXVBVGN0ZjUxSkxNdUVtTUhSclNNb0pBU0JUX1V4eng3TA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[2026 결산 삼성] 이재용 삼성전자 회장, AI 반도체 승부수 통했다...‘초격차 경쟁력’ 재도약",
+   "source": "한양경제",
+   "date": "2026-12-27",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RUnlNX1N4V0pwY0Q5dFkwRVpLSDNnMlVXblZpYThmSWYySmRnTmJVa21VUW9PQmVQdEk2Z3REeF9tdkJaUHdyMWU3U2JqaVVEWmVYWkRQNkZFT2Vud2FZZ1NUUkltZXR3aGVNU0lQX1ZOZw?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -441,6 +608,15 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "삼성전자 반도체 협력사 해킹…임직원 개인정보 유출",
+   "source": "컨슈머타임스",
+   "date": "2026-12-27",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JdHNrZlpVd0FfSGNjUmFFczdpeHQyNUVhMGRKbWd5MGV1TC1VaHZReWVBelpST0ZLNWVnN0xVa1loRXl3NldYNGFWa3d0d25kWHFLbUxBMzh6LVc0Z1h6VFFSMkhlaXB1X3c?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "트럼프도 돌아섰다…美 반도체 규제에 삼성·SK 불확실성 가중",
    "source": "한스경제",
    "date": "2026-12-27",
@@ -467,6 +643,15 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPRmNmLWlyT3VuYndXOWtRZDVsamxmRHVaZ0tiYUdPSWF1Nk5qMW9scW9YcDduajlOOWp0T3MzM0lmcm9FVTh0NVlhZnZGOGY2NkcwcjJNeWFUdU5KTWhGSGt2dk9NTmM?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[초점] 트럼프, 반도체 통제법 서명 거부…발효는 허용",
+   "source": "자본시장뉴스",
+   "date": "2026-12-27",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNmJFR0MweGxiZUhyOEhla1kwWldsNXIxU1FRWGIwa3NiTF9SemVQQ1NfYWVNRW9lZC1rM0NYT0lteUZNalpJMm5NS3R5cENUUkZ5LU9rRzlRdnVieVNINFVvS2NYVEQ2?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -498,166 +683,13 @@
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vMGY5R3RyT1dFMHFYWmRlOUZHV2JLNG0wcEpfTndkWjRTYXNiOTF6UXYybjF1YmhScV9WZU9zS2NpaTBMOWNZdl8waWNBWHlPZmhXOEtNUGhMSWFVVjF0X3JibWdKQQ?oc=5"
   },
   {
-   "section": "국내 뉴스",
-   "title": "공장 불 곧 켜지는데···한미반도체, 차세대 본더 수주 ‘아직’",
-   "source": "뉴스프리존",
+   "section": "화제 영상",
+   "title": "Looking Back at 2026",
+   "source": "Asianometry",
    "date": "2026-12-27",
    "tags": [],
    "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yd2EwM1htenZvQjlsb1ZLWWpsaHlTWGJ3amhvdGFGWHExU2YxRHNYbUV4RFhwX2JjS2pNTGR5dzBxTzFHMXd3ZlM1RkxLTGdnRzFaWDJpOTlNaUtEWGZIVUtKMlNSb2dGM0ljNFYxdDBQbFXSAXdBVV95cUxOdjRqWmwzNFducGZhS1gya3VabmFWM1c2cGNZZDJncVN5QTNycUk2TFBOaE5sWkJ5Nm5ieHR0Y3V0TVdnMjJDTlNDaGxnY1c2eEhkWk5tOXc4Y2w0cXc1QlgzR09Qa2w4c2YzdURucEdVbE5HRmZudw?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "[반도체] SK하이닉스, 7세대 HBM4E 개발 완료…8단 세계 첫 양산",
-   "source": "리뷰타임스",
-   "date": "2026-12-27",
-   "tags": [
-    "신공정"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzdzYtdEoydGNTY194cTQwY2ZCeEM5NkZfNUpaTjJNWHpPRkpDSkgwdElPZWp5d0hwR1Z3WEllNUFaLW42U0lqUkhoOEp1TkR5a3A5S2dZZEFYTFRTbzk2bDlLSXEybGNZNUxUNXdPQW8?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "미국은 중국 견제, 중국은 반도체 자립…한미반도체·주성엔지니어링 수혜 기대",
-   "source": "핀포인트뉴스",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OcVNpbDNGZUJGUkN1bS1TN0JPal9aNTVBQ243Ym9qc2R0ZndWOHVrNjlua2pLZmJac0xRc19yVG1mU1J2YlhLZlFESGJQbWJCZGJPQjZfb2N4d2JaTlBJTHVKVTVoSno0YkllN2VSV2RBSWvSAXdBVV95cUxQV2lPaTZJbFM5TzdLQXkzbmFTNXBFRERkT0I1bzZjbnRXN2ktazIxalhTUldDeTZxN1FpOGpwanphUHBnaGtmUXg1cUw2Q2xLR1N1X2trSkNxUTdocGp2anQzY1ItOVN0VHZYaTI1cTN6U3ZjYklGOA?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
-   "source": "블록미디어",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UbFdZTTYtbHktd0pDUWdRMm0tQVVSclExMWxQdERId1Q5UE9mMUhCeGI4aEhOVHJzY2twNDljLTBoQ0hyejFiTHhhdTEzTmdSS3RDM0dwTXM?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "오라클·ASML까지 번진 美 반도체 규제…글로벌 AI 산업 흔든다",
-   "source": "알파경제",
-   "date": "2026-12-27",
-   "tags": [
-    "장비사",
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfalExVHlWRGdaWnJlTTVKeGZmb1loRW1jOUVwVDNibDZwMmtuOThWeXhjTndydndKX3Q4cERNWHlnXzlJQjVVZDNBTUZBQ0pWVXh0NVlSb2t5T1NnRlJpQ3dYMkdaNHctYUpVZEJR?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "하나증권 \"SK하이닉스, 내년 영업익 449조…미중 반도체 갈등 주시\"",
-   "source": "팝콘뉴스",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pd25aWk5PRm4xY0FLVjNINzEwVDlKN00xUDN4aG5UdUx0Mm8yTzBVbzBERHdxNkREVEpuc3BTWW50WUdFc2pzSnRsTmFxNU13ZTNxRDh5WFdMOV9XR1lOOGg2R1dCTFdZb1FxYkk5SQ?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "트럼프 “반도체 수출통제법 서명 안 한다”… 거부권 없이 내년 1월 법률 확정 전망",
-   "source": "https://www.theconnectmoney.com/",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iT1NBOTBkc09aV3VVWTl4QXhlOGxlcXpPVmExYUl4YUhfOHZqRW50ZnZacnAyUkM0QjdyblVxdDlwbnVhT2t4OUpoX3cwLXpwRUlta3B0OXlOdWZSZGk5cg?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "트럼프, 칩통제법 서명 없이 발효 허용 방침…삼성전자·SK하이닉스 촉각",
-   "source": "톱스타뉴스",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rbmRNVElybW9BQ2MyT3Y3cjRQQzQ0elhFZFlfOXladm5QZHc1UV80QkR5UmpMa2lOT2NmUUpCaXFOcDBuaXhxcnZRRUszejlFYmxSVmY2bmdsUF9fWm5iV1BQY0NkaUUyQnR6S3ZsMTNGQQ?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "김준형 “엔비디아 독주 흔들려… 삼성전자 조정 시 저가 매수 기회”",
-   "source": "천지일보",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IeVFNcXljM2RwRW41WXZ3YmZ1N0hid0kyZVpxLVh3dHFqdUFYRm82TFFSRjBLeFhqWFpqaFRYS1p4TWxPTGZUZ0pfSFNDMXBtZEQ3NWZHN1hzUktweVl5TERKVXUtVlBvSXc?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "작년 매출 벌써 다 넘겼다…삼전닉스 덕에 수주 '잭팟'",
-   "source": "한국경제",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90c2Q3T0dlb2IweHdpbG0wekxlTU9XZlQ3OHMxbkY2NmMxNGNzVkl5cjZONm54UVNoRkZ0aE92eDlvVFlOWndKeW5vOS14U3dYVTNYR3p4TUR5dw?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "이재용 삼성전자 회장, 2655조원 결단…반도체 호황, 미래 투자로[올해의 CEO]",
-   "source": "한경매거진",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yWk43ZmhFMUhWWGdJOVcyRUdmR2NVVlBGTlVhZkhiRzczdVJpUWpyMko4bzVGQkhwZldDUlczc0hDLVdYMzdEeU5ESHVVSjVNaVlkQUJWbXpJVlUyMW1fYk5SOWtpZ3VRd21UZA?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "[전날 애프터마켓] 반도체 투톱 희비⋯삼성전자 오름폭↑·하이닉스 반락",
-   "source": "이투데이",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kZ3BsdjR2SDVRZTAwZHdUU1hPc3VGYlZQdnF2T1ZBaWY1Y2JnUURFRUZHVU5oZHV3NFNkSzJTSm9MbkhYOGxWeFdPN0hVd3JnVEpXYw?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "[종합] 美 트럼프, 대중 반도체 통제법 서명 거부…거부권은 안 쓸 듯",
-   "source": "파이낸셜포스트",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvVWtCdlZBcGlxZjVkS0VlTnJYdkxXZ24yTE1TMVU2NG5TOW5wOWw2TFZJd1Z3cjdIRUtZVEoxSEtzclRsZWNPazFiS2s3cGU5bDVManlOOHBDMXpTU1BZR0IxRU02RjVtVUJNVXAtM24wbTVW?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "삼성전자 반도체 협력사 해킹에 임직원 개인정보 1,625건 유출…토스도 4,507명 피해",
-   "source": "톱뉴스",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hY1p0RUs2T3NabVpSc1ZkYWxvOE9KZG9Xc09TemZjdVpfLUxSc2NaMS1SU1ZqeEEtX25taS0zVUQzV0dqalZ3d2FJNjl5dHdkcE9wSWFfTlNZNHNnclkzb25kUTJMVzNMTTBsZ3dSZw?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "[미리 보는 2027]HBM 왕좌 바뀌나…삼성 '반격'·하이닉스 '수성전'",
-   "source": "비즈워치",
-   "date": "2026-12-27",
-   "tags": [
-    "HBM·패키징"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WaFNGa2dEeUl1MW5WUHY0VnNwYWhFSW5FQzlaREsxM2Zya2lJYVcxd2hqOVRJYmpZQ0l1T0JadXU1bW9SNGRMWUFLZzhKdVc3bmRBTkZobWw0eTVLQWt6MDZ3X1VYMk1ZWVd6Sw?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "SK하이닉스는 왜 일본에 입성하려 할까?…어떤 메리트 있길래",
-   "source": "뉴시스",
-   "date": "2026-12-27",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzd3FRb3FDMnRjX0tPZk05U1h0emVLcUtsejJZOXk5T3llVzJ6WWNnOWctM0lyMGRRSENTalR3V3dVaGJfRmVLNFotUC1ZZDNBd3lPNUNwQm0tZmdhMHg0UNIBeEFVX3lxTFBoQVhyZ1gyZlhBN0VWOERNdzFiaG9OU3hrV040UnI2VGpHbGVUNXJyeFlLVjBRT0tUaTFJcEloS3d5Zl9BNkFKbHRBMTBBYTdaYy1aTExtVWN4VVJFVzl5c3NVUGFSdnFNOW5CTC1KcXVGMGRvS0RjWQ?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "[김근동 위원의 경제칼럼] 한국의 많은 국민들이 걱정하는 최근의 AI 산업계 대응은 무엇일까",
-   "source": "아웃소싱타임스",
-   "date": "2026-12-27",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWYlNoeTR1TDFES0ppYnZIOGNXWFNjX0ZoZDZoOVE0STg5Zy0zSkxCNTJETHhvUGdBME5ScW1EQXVRX0Z1RGpwZlhKQXRSRktzSGNwM0FIWHhxdEppWmttWkRBaDZDemYtSy1BbmNCMHM4UQ?oc=5"
+   "link": "https://www.youtube.com/watch?v=so5AeaU7srU"
   },
   {
    "section": "계측·검사 뉴스",

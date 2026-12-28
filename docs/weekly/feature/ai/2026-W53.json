@@ -1,63 +1,16 @@
 {
  "week": "2026-W53",
- "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
- "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+ "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+ "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
  "sources": [
   "GeekNews"
  ],
- "kicker": "D270 추론 시연",
+ "kicker": "커뮤니티 화제",
  "scenes": [
   {
    "type": "hook",
-   "text": "추론 성능, 세 지표로 보자",
-   "sub": "인텔이 출시 전 D270에서 최신 AI 모델을 구동했다.",
-   "facts": [
-    "출시 전 GPU D270 시제품으로 시연",
-    "추론 구동에 vLLM·SGLang 사용",
-    "공개 수치는 인텔 자체 시험 결과"
-   ]
-  },
-  {
-   "type": "number",
-   "value": "2,000토큰/초 초과",
-   "label": "동시 요청 합산 처리량",
-   "caption": "시제품 한 장에서 여러 요청을 합친 처리량이다.",
-   "facts": [
-    "D270 시제품 한 장으로 시험",
-    "동시 요청의 토큰 처리량을 합산",
-    "인텔 자체 시험에서 초당 2,000토큰 초과"
-   ]
-  },
-  {
-   "type": "number",
-   "value": "30밀리초 미만",
-   "label": "출력 토큰당 평균 시간",
-   "caption": "Qwen4-35B-A3B 구동에서 출력 토큰당 평균 시간을 제시했다.",
-   "facts": [
-    "시험 모델: Qwen4-35B-A3B",
-    "D270 시제품 한 장에서 측정",
-    "출력 토큰당 평균 시간 30밀리초 미만"
-   ]
-  },
-  {
-   "type": "number",
-   "value": "약 3배",
-   "label": "BF16 대비 캐시 저장량",
-   "caption": "KV 캐시를 MXFP4로 줄여 저장 가능한 토큰을 늘렸다.",
-   "facts": [
-    "KV 캐시에 MXFP4 적용",
-    "비교 기준은 BF16",
-    "저장 토큰 수는 BF16 대비 약 3배"
-   ]
-  },
-  {
-   "type": "insight",
-   "label": "우리 팀에게",
-   "text": "사내 위키 검색의 동시 요청 시험에 적용해 보자. 지연 시간·합산 처리량·캐시 용량을 함께 측정해 사내 LLM 운영 조건을 점검하자.",
-   "facts": [
-    "동시 요청에서 지연 시간과 합산 처리량 측정",
-    "같은 시험에서 캐시 용량도 함께 확인"
-   ]
+   "text": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가",
+   "sub": ""
   }
  ]
 }

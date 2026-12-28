@@ -1,14 +1,26 @@
 [
  {
-  "title": "한국공학대, 지역 중소기업 재직자 대상 ‘찾아가는 제조AX 실무’ 교육",
-  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WNk85LTdwaG5aMXU0SzVqQkdmYmg5WXJxTkc3eXlsMENIS0V4bmRCNURzbFNoSzhQczBKVkg2eXI0akZDWnVkUGJCMUNPcG9FbUVfdXdsd2VDOTcyZ0VKQXIzQzhVZw?oc=5",
-  "source": "한국대학신문",
+  "title": "웅진, ‘AWS AI 컴피턴시’ 2개 부문 인증 획득…기업 AX 컨설팅 역량 입증",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2aHA2RV9vWEFnYzdXel9wcmdVbUNEZDZuUGRGOTZLbTZnTHAtR2UtVjhKdnZNNW55bE0wMkRIbnN5TnhjcEFDM0pVbU5fMkNVZ3NvNWV4bEE0cEZmNkdzSFktMFp3cHhkVkF4cF93?oc=5",
+  "source": "아시아투데이",
   "section": "국내 AI 뉴스",
   "sources": [
-   "한국대학신문"
+   "아시아투데이",
+   "파이낸셜투데이",
+   "연합뉴스"
+  ],
+  "tags": []
+ },
+ {
+  "title": "AI 에이전트의 통신도 양자보안으로…제논·키페어, 차세대 AI 플랫폼 공동 개발",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcHVGb1JleUJtVGZocVdNcW9zRjdKZEJ1RFhOdDVlX2dfOFc0MXVsVnhTTkJvcUFYWmVMRVVrT1hQYXBaSWFHNHJSeE9YWjdlWU5yejhDUjBPQXVjbjBob3ZGaEhDcU11TkM1bQ?oc=5",
+  "source": "뉴스탭",
+  "section": "국내 AI 뉴스",
+  "sources": [
+   "뉴스탭"
   ],
   "tags": [
-   "제조·산업"
+   "에이전트"
   ]
  },
  {
@@ -25,15 +37,17 @@
   ]
  },
  {
-  "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
-  "link": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+  "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
   "source": "GeekNews",
   "section": "커뮤니티 화제",
   "sources": [
    "GeekNews"
   ],
   "tags": [
-   "LLM"
+   "에이전트",
+   "LLM",
+   "문서·업무자동화"
   ]
  },
  {
@@ -66,29 +80,6 @@
   ]
  },
  {
-  "title": "AI 기업의 채무불이행에 대비하는 비용이 사상 최고치로 급등",
-  "link": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-  "source": "GeekNews",
-  "section": "커뮤니티 화제",
-  "sources": [
-   "GeekNews"
-  ],
-  "tags": []
- },
- {
-  "title": "Heman10x-NGU/llama.blood",
-  "link": "https://github.com/Heman10x-NGU/llama.blood",
-  "source": "GitHub",
-  "section": "새 오픈소스",
-  "sources": [
-   "GitHub"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM"
-  ]
- },
- {
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
   "link": "https://arxiv.org/abs/2612.41450",
   "source": "arXiv",
@@ -115,16 +106,29 @@
   ]
  },
  {
-  "title": "What's new in ChatGPT for Financial Services",
-  "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-  "source": "OpenAI",
-  "section": "화제 영상",
+  "title": "margaretthompson1990/claude-code-skills",
+  "link": "https://github.com/margaretthompson1990/claude-code-skills",
+  "source": "GitHub",
+  "section": "AX 도구 깃허브",
   "sources": [
-   "OpenAI"
+   "GitHub"
   ],
   "tags": [
+   "에이전트",
    "LLM",
    "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+  "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+  "source": "GeekNews",
+  "section": "커뮤니티 화제",
+  "sources": [
+   "GeekNews"
+  ],
+  "tags": [
+   "에이전트"
   ]
  }
 ]
