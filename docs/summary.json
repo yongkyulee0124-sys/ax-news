@@ -1,141 +1,141 @@
 {
- "generated_at": "2026-12-28T11:26+09:00",
+ "generated_at": "2026-12-29T11:57+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "url": "ai/",
    "counts": {
-    "total": 136,
-    "new": 60
+    "total": 137,
+    "new": 91
    },
-   "digest": "• AI 에이전트 평가는 전문 CAD의 전체 작업 흐름과 실행 틀의 자기 개선, 처음 보는 과제로의 개선 효과 전이까지 다룬다.\n• OpenFactory는 AI 간 제작·검토와 사용자 결정을 연결한다. 별도 파일 편집 실험에서는 Bash만으로 120회 모두 통과했고, 10개 과제 모두 입력 토큰이 20~38% 줄었다.\n• 한국공학대는 중소기업 재직자 대상 제조AX 교육을 진행한다. 인디 해킹을 떠나는 개발자는 AI로 제작은 쉬워졌지만 고객 관심 확보는 어려워졌다고 설명했다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-     "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "구글의 2026년 AI 활용 팁·프롬프트 70가지를 문서·코딩 등 9개 주제로 정리했다. 크롬은 반복 프롬프트를 저장해 여러 탭에 적용하고, 시트는 웹 조사로 최대 3,000개 셀을 채우며 셀별 출처를 확인할 수 있다."
-    },
-    {
-     "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-     "link": "https://arxiv.org/abs/2612.41332",
+     "title": "Materialist: From Baked Appearance to Editable 3D Assets",
+     "link": "https://arxiv.org/abs/2612.41872",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
       "문서·업무자동화",
-      "멀티모달"
+      "멀티모달",
+      "오픈모델"
      ],
-     "ko_summary": "CADFlow는 이미지와 글을 함께 이해하는 AI 에이전트를 전문 CAD 설계 작업으로 평가한다. 기존 평가가 단순 부품과 개별 조작에 치우친 점을 짚고, 공간 이해와 여러 단계의 도구 사용이 필요한 전체 작업 흐름을 다룬다."
+     "ko_summary": null
     },
     {
-     "title": "AgentlyLabs/OpenFactory",
-     "link": "https://github.com/AgentlyLabs/OpenFactory",
-     "source": "GitHub",
+     "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+     "link": "https://arxiv.org/abs/2612.41831",
+     "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
-      "제조·산업"
+      "문서·업무자동화",
+      "멀티모달",
+      "오픈모델"
      ],
-     "ko_summary": "AgentlyLabs의 OpenFactory는 이미 결제한 AI 요금제를 활용하는 AI 작업 공장용 개방형 표준이다. 한 터미널에 Claude Code·Codex·Grok 등을 연결해 한 AI가 만들고 다른 AI가 검토하며, 사용자가 결정하는 구조다."
+     "ko_summary": null
     },
     {
-     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-     "link": "https://arxiv.org/abs/2612.41450",
+     "title": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
+     "link": "https://arxiv.org/abs/2612.41945",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM"
      ],
-     "ko_summary": "RSIBench는 AI 에이전트가 자신의 실행 틀을 개선할 수 있는지 평가한다. 문맥·도구·피드백 사용을 조율하는 틀을 작업 기록으로 고치게 하고, 개선 효과가 처음 보는 과제에도 이어지는지 살핀다."
+     "ko_summary": null
     },
     {
-     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-     "link": "https://arxiv.org/abs/2612.41368",
-     "source": "arXiv",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHVLZWhtTnVqM1ROeGE5eG9FUGRtY2YyVFVleldLczQ3RGxhdjR3blpndHdmRkQ0YVBXSDg1c01Rb2toQ0p2UWlMUHRFQzA2eXRTZ3E4eG1ESngtbzB5OWFPWUs0U2FITUtZOG1lbFdPQktUY0hveEFwd2FHaWFVUV9objVJM0hRUWtKRm55TFpMNFV4U3VTQXNWMHdEd190ZXdXTDRWaDlJWmF0bzNBeDdFZTFBbTJkWng1bg?oc=5",
+     "source": "AsiaOne.com",
      "tags": [
-      "에이전트",
-      "LLM"
+      "문서·업무자동화"
      ],
-     "ko_summary": "RSI-Galaxy는 AI 에이전트의 지시문·계획·도구·기억·문맥 관리를 반복 개선하는 체계다. 실행 틀의 진화·확장·내재화라는 세 단계를 묶으며, 진화 단계에서는 기본 실행 절차를 고정하고 과제별로 다섯 모듈을 선택해 최적화한다."
+     "ko_summary": null
     },
     {
-     "title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oQnZjZ2pMNEczYUYxRFhCRG1wdjVRTWMtSEtGRTNqUTdHcHVaN2lRVVhuR0w5YW9sVnFyaXo5QTNoYkVacDEzWFZJRnVmQVQydl9xVGhzaFdhUjczalduT3h5bnprNkRSQ0HSAW9BVV95cUxOcEZ3WTFDbG5Ja1A4enJ3YUZhN05QX0ZlVlctVTFpbmlQNlZ5a243NGhYTWRrMnlkTUNVb1BOZEthcFUxVFd6RDJsRzl2dFlHUDdhWm1SWl83aUNhdEpOQnRGX0RuUFBmQWlSNEZJYW8?oc=5",
-     "source": "머니투데이",
-     "tags": [
-      "제조·산업"
-     ],
-     "ko_summary": "한국공학대가 시흥에서 중소기업 직원의 AI 역량을 높이기 위한 제조 현장 AI 전환 교육을 진행한다."
-    },
-    {
-     "title": "한진, AI 에이전트부터 글로벌 물류까지…수출 지원 경쟁력 강화",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rTHJ2eVlrSXBLN29vRm14NjQ0LXB1V2txZ2tXTkxjaV9HbVFsTnJMUzRXbUpLLVZKbmhFaW9ubWhlOTNGWmR6XzlVVXBtaWlzRjRYbnRQSUtKcWJNc01WMktwV2tVNGxaaXFz?oc=5",
-     "source": "물류신문",
+     "title": "삼성전자, DX부문에 업무용 AI 에이전트 '스피카' 도입",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wYVlnMEZ0d1RmZjVXMHo3a09TNjhkUW83d3pSeVFES1JsYzN4dHhCLTdvWGRJUUJRRFUxZVVSTmJMcXc5REx4d21PamkzRm5aeFhyOGdQOFJuQlY1SmhGU0g0Z3FzaDBNNTRHdmxUMVRPQQ?oc=5",
+     "source": "중앙이코노미뉴스",
      "tags": [
       "에이전트"
      ],
-     "ko_summary": "한진이 AI 에이전트와 글로벌 물류를 통해 수출 지원 경쟁력을 강화한다."
+     "ko_summary": null
     },
     {
-     "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-     "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-     "source": "GeekNews",
+     "title": "메가존클라우드, 클라우드 운영 넘어 ‘AI 에이전트 통합관리’…공공 AX 시장 겨냥",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03MEc1dlRBQnV5V2lRZ3NRLVhmVlByWEFGbFpPU2lFb2RmRjh1bjBjcS1KbWFRbXdQTm1hTHJ5Y1NfZjRQSEpYM3FSR0pNRTRGc1BRTldwSmRONENRTWFQUTZhT0xWeENk?oc=5",
+     "source": "테크월드",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "[해설] “가게에 전화해 예약해줘” 구글 제미나이 에이전트 핵심 기능과 실전 사용법",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jeGRxbnI5MlFUOGZoWWVzeTN1SzZjeVZtNF9xTUxUVF9mNWxQYkJzLWd5WDQtdWljb19kNm1TNXNpMXZZUDFYSk9DTHg0a1pnZ1NMdmltZ1pLVmFiTnZydGo5YmpFQjZzRFFkMUROZVBHUQ?oc=5",
+     "source": "아웃소싱타임스",
+     "tags": [
+      "에이전트"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "link": "https://github.com/LayoutXML/Umber-Finch-check",
+     "source": "Hacker News",
      "tags": [
       "LLM"
      ],
-     "ko_summary": "pipden은 앱 종료나 맥 재부팅 뒤 창·작업공간·탭·폴더와 Claude Code 대화를 복원하는 맥 터미널이다. 탭마다 작업·질문·대기 상태를 표시하며, 완료나 질문 알림을 누르면 해당 탭으로 이동한다."
+     "ko_summary": null
     }
    ],
-   "errors": 1
+   "errors": 0
   },
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "url": "semi/",
    "counts": {
-    "total": 101,
-    "new": 50
+    "total": 113,
+    "new": 63
    },
-   "digest": "• 호주 반도체 계측 장비 시장의 규모·동향과 2035년까지의 전망이 핵심 주제다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nSEZqTmcyNWs5UjlRREF3SUVSQ0cxdnkybDVGbk54aF9XY0pRelhLOG53cXo2RGszTkRqeXVaa3pObkxSQjNWTGJJaFdHa2daQW9OVWhRUjI2Ml9aTm45NzhIZ2NoTk1ub0pOTjB2S2hFNDdGbEkwV1pCdw?oc=5",
-     "source": "디지털투데이",
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "ko_summary": "디아이가 삼성 중국 반도체법인과 210억원 규모의 반도체 검사장비 공급계약을 맺었다."
-    },
-    {
-     "title": "디아이, 반도체 검사장비 210억 원 공급계약…삼성 중국 법인과 체결",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MelMwdzNfeVJjbmpvbXBSUnV6ZlR0cnBmbjJCOTR6SVJGLW1BN19IMXMyaUlnbnVrbHpZWnQzc2htbzlsTTFhTWxnc25aMzFldV9rNXU5VDJRZEdiU3Jva3E4eHByNWtWVEJ3NA?oc=5",
+     "title": "디아이, 종속사 241억 원 반도체 검사장비 공급… SK하이닉스 충칭과 계약",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Q1BLRTlWTHpITWNyVllXZDJmZXotbUxZYVQxbVZDcXZDU2tzVkROUUFaN1Y2QzQ5M3o2bjE0R0cwT2hMd2M1MWJNeHprMnlBd3RCTldrM2dhVTVzSUNYU1c5T1JodmNiNnRzVA?oc=5",
      "source": "파이낸스투데이",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "디아이가 삼성 중국 법인과 210억원 규모의 반도체 검사장비 공급계약을 체결했다."
+     "ko_summary": null
     },
     {
-     "title": "디아이, 210억원 규모 반도체 검사장비 공급계약",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90UHVLbVlYU3FsNWIyVWE2NDRUOFQyMUY1MkIxVzJrYnBWMFRxaUd4Z19HV05ZbHZ4WE5zMW1mMkpzb0xOSnJiMnduM1NEaFNMWkN4WWtENXlBUnRieFZQUnlJQ0RFYWl6cTNKTmRkVTdMMVU?oc=5",
-     "source": "데이터투자",
+     "title": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odEhJQjdkQW9qM2FGZGkwOXI0U0JHMjY4LVUxODRNTk1QRGd0N0NJZTlSSnFndm1wdGJuWGNKMkhDT2ZKdHUwSEp0R05Jalg1Z3RIZVF5X0c1cEZXbkhSUdIBb0FVX3lxTE01S3VFV1doNVpta2locGg0ZU9sdXVUSHNpbVN4SUlqb2tQZEVXQ2pTYWEtY2ZiclJaQ1VCT3c5bnAzMEoxcEM2OTJlcm5LMzMyd2xZeDhtV0gtYlRrN3RZdjJTcTR2SDZfN3QzZnBrbw?oc=5",
+     "source": "토요경제",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "디아이가 210억원 규모의 반도체 검사장비 공급계약을 맺었다."
+     "ko_summary": null
+    },
+    {
+     "title": "디아이, 삼성 중국 반도체 법인에 210억 규모 반도체 검사장비 공급",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14R1RobWpmTXRURjRlN2JjN3NaeUR2aHZYS1h6TlRWb2VuUWt5cjhON0RDYlpRemhoWjBlREVTT3VaVFJCZmpYS0QtMzdodTBwSUxDb3ZsSWY3NTFmZkRJMGRpT1lqZFpCLXBJ?oc=5",
+     "source": "FA저널",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
     }
    ],
    "errors": 0
