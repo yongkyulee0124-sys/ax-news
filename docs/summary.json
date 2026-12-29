@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T11:57+09:00",
+ "generated_at": "2026-12-29T12:45+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,53 +7,49 @@
    "date": "2026-12-29",
    "url": "ai/",
    "counts": {
-    "total": 137,
+    "total": 135,
     "new": 91
    },
    "digest": null,
    "highlights": [
     {
-     "title": "Materialist: From Baked Appearance to Editable 3D Assets",
-     "link": "https://arxiv.org/abs/2612.41872",
+     "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+     "link": "https://arxiv.org/abs/2612.42491",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
-      "문서·업무자동화",
-      "멀티모달",
-      "오픈모델"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
-     "link": "https://arxiv.org/abs/2612.41831",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화",
-      "멀티모달",
-      "오픈모델"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "ImiAgent: Geometry-Grounded Agentic Imitation for Robotic Manipulation",
-     "link": "https://arxiv.org/abs/2612.41945",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHVLZWhtTnVqM1ROeGE5eG9FUGRtY2YyVFVleldLczQ3RGxhdjR3blpndHdmRkQ0YVBXSDg1c01Rb2toQ0p2UWlMUHRFQzA2eXRTZ3E4eG1ESngtbzB5OWFPWUs0U2FITUtZOG1lbFdPQktUY0hveEFwd2FHaWFVUV9objVJM0hRUWtKRm55TFpMNFV4U3VTQXNWMHdEd190ZXdXTDRWaDlJWmF0bzNBeDdFZTFBbTJkWng1bg?oc=5",
-     "source": "AsiaOne.com",
-     "tags": [
       "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+     "link": "https://arxiv.org/abs/2612.42483",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+     "link": "https://arxiv.org/abs/2612.42406",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "정부, AI 데이터 구축·활용 가이드 발간…AI 에이전트까지 지원",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWjRETHl3aVRfQk1xdGhwZGo1eTQwdkxWalJLSGFaSDVnLS1UM2ZPclVVR21hcE9YdDNPVGFiU1J1ajRUTjV4b2tCOVpUengyc0JkMUFYb29GZU5lMWhWN2tKQ09RcTNkMlFMRzlCQXFDbU1BbmNxQkhnNTFDV041dg?oc=5",
+     "source": "이데일리",
+     "tags": [
+      "에이전트"
      ],
      "ko_summary": null
     },
@@ -76,11 +72,11 @@
      "ko_summary": null
     },
     {
-     "title": "[해설] “가게에 전화해 예약해줘” 구글 제미나이 에이전트 핵심 기능과 실전 사용법",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jeGRxbnI5MlFUOGZoWWVzeTN1SzZjeVZtNF9xTUxUVF9mNWxQYkJzLWd5WDQtdWljb19kNm1TNXNpMXZZUDFYSk9DTHg0a1pnZ1NMdmltZ1pLVmFiTnZydGo5YmpFQjZzRFFkMUROZVBHUQ?oc=5",
-     "source": "아웃소싱타임스",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVhCWjY3VHBlRVBZeTVFYnV2S3NDUmNFZktReXhMZDd4b290ajJKOWRSelJoYmJkYUJSb2xxUlpqWXhVcHAzN191Vk0ySmgyQ0JmTE5seURiS0Vzc1ZsWDVnR2dhcU9rc0FRV21Ob0FKTEx0VzBBVUl1OFBZNjVBajcxWWxhTlJxMEtrSUNVNkhXay1BdkdVdGY0WUQ5RDNhLUctQmFR?oc=5",
+     "source": "Crypto Briefing",
      "tags": [
-      "에이전트"
+      "문서·업무자동화"
      ],
      "ko_summary": null
     },
@@ -102,8 +98,8 @@
    "date": "2026-12-29",
    "url": "semi/",
    "counts": {
-    "total": 113,
-    "new": 63
+    "total": 108,
+    "new": 62
    },
    "digest": null,
    "highlights": [
