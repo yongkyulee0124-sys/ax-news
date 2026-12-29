@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2026-12-29",
- "generated_at": "2026-12-29T12:45+09:00",
+ "generated_at": "2026-12-29T13:26+09:00",
  "digest": null,
  "highlights": [
   "57a104a83d5df152",
@@ -642,6 +642,37 @@
    "title": "산업 뉴스",
    "items": [
     {
+     "id": "643977967cebe80d",
+     "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+     "link": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
+     "summary": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey Institute for Advanced Studies urges Samsung Electronics and SK Hynix to co-develop products with customers from the early stages of AI chip design and explore a new \"memory foundry\" business model as HBM prices rise and bottlenecks in power consumption and data transfer emerge.",
+     "published": "2026-12-29T03:55:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261228pd213_files/2_b.jpg",
+     "tags": [
+      "HBM·패키징",
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
+    {
+     "id": "ecc785f5227dda0d",
+     "title": "Soaring memory prices fuel chip theft in South Korea",
+     "link": "https://www.digitimes.com/news/a20261229VL212/equipment-loss-sk-hynix-2026-production.html",
+     "summary": "Surging memory prices have made even used computer components attractive targets for thieves in South Korea, exposing manufacturers to potential production disruptions and the loss of sensitive corporate data.",
+     "published": "2026-12-29T03:20:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261229vl212_files/2_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
+    {
      "id": "f6fa1b4df435b0c0",
      "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
      "link": "https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
@@ -1009,36 +1040,6 @@
      "new": true
     },
     {
-     "id": "5c7b1c6694dd6d07",
-     "title": "Samsung Display patent filing proposes replacing cover glass with dual-layer films",
-     "link": "https://www.digitimes.com/news/a20261228PD225/sdc-cover-glass-patent-panel-technology.html",
-     "summary": "Samsung Display (SDC) is exploring a new panel structure that uses dual-layer protective films instead of traditional cover glass, aiming to combine impact resistance with a thinner design. As the panel market continues to pursue thinner, more durable and differentiated products, technology competition may extend beyond strengthened glass to high-performance resins, composite protective films and new bonding processes.",
-     "published": "2026-12-28T08:20:00+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261228pd225_files/2_b.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-29",
-     "new": true
-    },
-    {
-     "id": "76c3cdf53ebfc200",
-     "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
-     "link": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html",
-     "summary": "SK Hynix is seeking to expand its research partnerships in Taiwan beyond Taiwan Semiconductor Manufacturing Company (TSMC) to work more closely with local chip designers and server manufacturers.",
-     "published": "2026-12-28T06:20:08+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261228vl217_files/6_b.jpg",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-29",
-     "new": true
-    },
-    {
      "id": "821df8c5036bf0ba",
      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
      "link": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
@@ -1122,6 +1123,22 @@
    "id": "korea",
    "title": "국내 뉴스",
    "items": [
+    {
+     "id": "ef6b84c7fd1042ee",
+     "title": "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcDFqR2FhNElCcDB5UEI2T3pLZjR6eU1ZNURneEoyRUxUSHEwZk1KTlJ4WXJNVzdGUkZNa2RJZEVsaUgyUU1WZjRMWXNoZjAxRFdWdm5sNXZ4LTd2OGNiWmVEcnZoQQ?oc=5",
+     "summary": "",
+     "published": "2026-12-29T04:10:03+00:00",
+     "source": "디일렉",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
     {
      "id": "911800eb59fc2039",
      "title": "[기자수첩] 삼성 파운드리가 놓친 작은 고객 : 네이버 블로그",
@@ -1216,6 +1233,40 @@
       "via": "Google News"
      },
      "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
+    {
+     "id": "895c7a7dc240afc0",
+     "title": "기보, 재기보증 500억원 공급…재도전 기업 지원 강화",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfei1zbmlveHJxd2FvN2I5amdhY1lJd1NZZWhNOTRNeTlNQmpKRGV5Rmh1cHM3RFpEY1ZDMWQzS3pvZUw1UzZrc1R3ZDR1ZkFPc0hUWW5NYjFXa19RWEF3LXgyVlh6R2dza0djeGZjdWZocGs?oc=5",
+     "summary": "",
+     "published": "2026-12-29T02:34:17+00:00",
+     "source": "핀포인트뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
+    {
+     "id": "a48ed391901428c2",
+     "title": "[이슈 직썰] 美 반도체 통제 강화에 中 희토류로 맞불…AI 공급망 전면전 확산",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yUDFDRE9RWUcwVmQxNmhJMTVOVkR1aGJQbkJUWjVydVQzbVVDTnlpVjloUWFPVjVyOU1nUjBDM0szWnQyOVlBT3Njb09MRmcxcGF5Zm00Q0Z1aEpCcF9kRVhCN0xacG1U0gFsQVVfeXFMUDI2cWRzN2xRVGowaXd5aERxMWJHZklNV055VDViREZiSWdMSmM4SUc5QTgyMS1EcFhxN1c3UW1NbFRKZHhFZjFkMjhySEMwVy1wVk5pTmNNOHVtTDljUzZDUEdQcVhVNVh0NkhN?oc=5",
+     "summary": "",
+     "published": "2026-12-29T02:01:18+00:00",
+     "source": "직썰",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
      "focus": 0,
      "first_seen": "2026-12-29",
      "new": true
@@ -1399,12 +1450,12 @@
      "new": true
     },
     {
-     "id": "caa0ac5b29f86cc8",
+     "id": "3a7203d3b077eee0",
      "title": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lZmRUekFnLVIxa0p5RzVienFtb0VqaWNNcHFHMk1xX3V3cUtIUjJ3eTVzaDhvS3RTUUY2OTFOdlhRRDc0WFE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42UWZYMVhHVWF1bmtWcmUtb3BZTnVhbDBKbllQM0x4T2ZmdmxJVDE0Z0R3OUdLNHRGTFNFQl9SbWlMUEZNMXZMM3d2Wks2TmN4OXc?oc=5",
      "summary": "",
      "published": "2026-12-29T00:26:01+00:00",
-     "source": "매일경제",
+     "source": "매일경제 마켓",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -1557,56 +1608,6 @@
      "focus": 0,
      "first_seen": "2026-12-29",
      "new": true
-    },
-    {
-     "id": "747cb8a89d7e81a2",
-     "title": "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wa1hZSUM5UmNxSi1FLTJ3ODM2WFVicWgwSGd0VXNFaDVHd0g1Tkp5d1k5TFlkd0xVTmViOXg2b3dndjFkeVMydFhEbnpvSnZSOHBvT3Y0S0JYN0pNQTdUd0s4LTRkRlJr?oc=5",
-     "summary": "",
-     "published": "2026-12-28T23:49:53+00:00",
-     "source": "키즈맘",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-29",
-     "new": true
-    },
-    {
-     "id": "c8e9a6277e50b3c4",
-     "title": "美 반도체 통제법 파장...세계 제조업 공급망과 안보까지",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RTXoyRTRPWm1KSGJGNUdKbkNCWjlWakNDMlFRc1BySHY5NGx0ckZxMjZTcDVGcXEtZjlMR2YwRFRBRUJZLTFkYjIzcVFraVJ6SkNUV19vS2pVQnJlZ1E3ejNRNVhaekJ4eXJBaklJSdIBc0FVX3lxTE1XSVVPWG0wSUltandHekxKdjdiNHh6NWU0cjBRcDVwcHJxaUt1dlI3SWF5SjhyUDVQcktRUk1zYmRfaTB2djkxTkEzaWxLaGVSY0NQQ2k2TTFPeDdkeVNndjVKbzdXX3ZCWDZKeTRhRHZKMlk?oc=5",
-     "summary": "",
-     "published": "2026-12-28T23:38:28+00:00",
-     "source": "초이스경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-29",
-     "new": true
-    },
-    {
-     "id": "a36d946972e2a95a",
-     "title": "\"서진시스템, ESS·반도체·수소연료전지 고른 성장-병목 해소 적임자\"-SK",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0ZrR243NzFReHdJa2o4UDFTQzl3YndyeHlURlNWZmVIWkFBVVJ0Nmw1NlhhOVZHUlJjV1VjN01mTWFkZDg0M21CSU1ZVlJWeTlPczV2RTUxbF9BaFQ3eGhYNEdYMWpHRmxwUk5JQ1B1UUN0VGZsaUdfdXhnYk8wZQ?oc=5",
-     "summary": "",
-     "published": "2026-12-28T23:35:45+00:00",
-     "source": "이데일리",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-29",
-     "new": true
     }
    ]
   },
@@ -1696,6 +1697,25 @@
    "id": "ai_semi",
    "title": "AI × 반도체",
    "items": [
+    {
+     "id": "d9e7e11553e4f0be",
+     "title": "EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning",
+     "link": "https://arxiv.org/abs/2612.42749",
+     "summary": "Refining logic-to-tier assignments in three-dimensional integrated circuits (3D ICs) requires optimizing physical quality beyond structural cut objectives. Structural proxies are inexpensive but offer limited physical fidelity, whereas detailed evaluation incurs substantial computational cost. The challenge is to identify promising edits and use physical feedback to guide subsequent search. We present EvoPart-Agent, an artifact-grounded agent whose large language model (LLM) makes design-specific decisions by adapting expert strategies to circuit structure and measured feedback. Multi-fidelit…",
+     "published": "2026-12-26T11:52:32+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Haoyu Wang, Zixuan Li, Fan Hu, Xinyue Wu 외",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
     {
      "id": "d35fac5103a05e1c",
      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
@@ -2172,6 +2192,137 @@
    "title": "화제 영상",
    "items": [
     {
+     "id": "1ba86265e5fd673b",
+     "title": "Looking Back at 2026",
+     "link": "https://www.youtube.com/watch?v=so5AeaU7srU",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
+     "published": "2026-12-27T23:00:31+00:00",
+     "source": "Asianometry",
+     "kind": "video",
+     "extra": {
+      "views": 66119,
+      "heat": 2245
+     },
+     "image": "https://i4.ytimg.com/vi/so5AeaU7srU/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": false,
+     "ko_summary": "Asianometry가 2026년을 돌아보는 영상이다.",
+     "ko_points": [
+      "Asianometry",
+      "2026년 회고"
+     ],
+     "ko_big": {
+      "value": "2026년",
+      "label": "회고 연도"
+     }
+    },
+    {
+     "id": "a905540a11a85442",
+     "title": "파운드리 2나노 시대, 옛날 방식 안먹힌다 | 파운드리 경쟁의 룰이 완전히 뒤바뀐 이유 | 패치의 칩문학 EP.07",
+     "link": "https://www.youtube.com/watch?v=2UTSnGpnVyc",
+     "summary": "누가 먼저 2나노를 양산하는지, 1.8나노가 2나노보다 앞서는지가 반도체 패권의 전부처럼 이야기되곤 합니다. 하지만 2나노 시대에 접어들면서 그동안 반도체를 움직여온 미세화의 공식과 파운드리 경쟁의 기준은 완전히 달라지고 있습니다. 칩문학 7편에서는 우리가 당연하게 믿어온 공정 숫자에 대한 오해부터 하나씩 짚어봅니다. 현재 2나노 공정에서 실제 트랜지스터의 게이트 길이는 12~15나노미터 수준이며, 공정 숫자는 국제 표준이 아니라 각 파운드리가 붙이는 이름표에 가깝습니다. 그래서 인텔 18A와 TSMC, 삼성의 2나노를 비교할 때는 단순 숫자 대신 트랜지스터 밀도와 게이트 간격(CPP), 금속 배선 간격(MMP) 같은 실제 물리 지표를 함께 봐야 합니다. 신공정 발표에 등장하는 성능 15% 향상과 전력 30% 절감 역시 동시에 얻는 결과가 아니라 설계상 선택(OR)이며, SRAM이 잘 줄어들지 않아 칩 크기도 기대만큼 작아지지 않습니다. 전압을 더 낮추기 어려워지면서 전력 효율이 좋아지는데도 단위 면적당 발열 밀도가 높아지는 역설도 함께 설명합니다. 이어서 FinFET에서 4면을 감싸는 GAA로 넘어온 이유와 기생 정전용량 증가 같은 부작용을 살피고, 선제…",
+     "published": "2026-12-24T02:19:08+00:00",
+     "source": "안될공학 - IT 테크 신기술",
+     "kind": "video",
+     "extra": {
+      "views": 250626,
+      "heat": 2052
+     },
+     "image": "https://i3.ytimg.com/vi/2UTSnGpnVyc/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "영상은 2나노 공정의 실제 게이트 길이가 12~15나노미터이며, 공정명 대신 밀도·게이트 간격·배선 간격을 함께 비교해야 한다고 설명한다. 성능 15% 향상과 전력 30% 절감은 동시에 얻는 수치가 아니라 설계상 선택이라고 짚는다.",
+     "ko_points": [
+      "게이트 길이 12~15nm",
+      "CPP·MMP",
+      "성능·전력 선택"
+     ],
+     "ko_big": {
+      "value": "12~15nm",
+      "label": "실제 게이트 길이"
+     }
+    },
+    {
+     "id": "af9469557a9ff3ad",
+     "title": "테슬라 현실판 GTA 기능 구현 충격... 피지컬AI 시대 새로운 조종법 등장 | 손가락으로 화면 누르면 자동차 움직여 | 테슬라가 현실을 똑같이 복제한 진짜 이유",
+     "link": "https://www.youtube.com/watch?v=L-RNJ_4cApU",
+     "summary": "최근 테슬라가 FSD 15.2 업데이트를 통해 화면을 터치해 차량의 이동 위치와 주차 방향을 지정하는 Tap to Go 기능을 선보였습니다. 단순한 주차 보조를 넘어 도로변 정차와 차고 탈출 등 저속 구간에서 운전자의 세밀한 의도를 직접 전달하는 기능입니다. 현재는 AI4 차량의 얼리 액세스 차주를 대상으로 배포가 시작되었으며, 제한속도 40km/h 이하 도로에서 시속 25km 미만일 때 운전자 감독 아래 작동합니다. 이번 영상에서는 테슬라가 왜 굳이 자율주행 컴퓨터의 연산 자원을 써가며 생성형 AI 기반의 리얼리티 뷰를 구현했는지 그 구조를 살펴봅니다. 약 30억 파라미터의 주행 판단 모델과 약 10억 파라미터의 조건부 평균 흐름 생성 모델이 범용 비전 인코더의 시각 정보를 공유하는 방식을 짚어보고, AI4 칩의 SRAM과 TRIP 가속기를 활용한 최적화와 지연시간 한계도 함께 정리했습니다. 이어서 화면 위의 단순한 2차원 터치 좌표가 로봇공학에서 말하는 위치와 방향, 즉 목표 자세로 이어지는 개념을 알기 쉽게 풀어봤습니다. 또한 드라이브스루를 시도한 개별 차주 시연 사례와 이번 업데이트에 함께 들어간 Grok 음성 제어를 바탕으로, 화면과 음성이 결합된…",
+     "published": "2026-12-28T04:07:19+00:00",
+     "source": "안될공학 - IT 테크 신기술",
+     "kind": "video",
+     "extra": {
+      "views": 38049,
+      "heat": 1564
+     },
+     "image": "https://i1.ytimg.com/vi/L-RNJ_4cApU/hqdefault.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": true
+    },
+    {
+     "id": "3e73819d3de2bef2",
+     "title": "앤트로픽, 떼돈 버는 설계… 과학자 특허 안 뺏고도 평생 돈줄 쥐는 앤트로픽 | 엄청난 돈을 벌 계획을 몰래 심어 놨습니다 | Claude Conjectures",
+     "link": "https://www.youtube.com/watch?v=TXIdYTBGCEc",
+     "summary": "지난 12월 17일 앤트로픽은 수천 개의 클로드 에이전트로 찾은 생물학 가설 270개를 공개하고, 최대 1억 달러 규모의 연구비를 지원하는 클로드 컨젝처스 프로젝트를 발표했습니다. 겉으로 보면 과학계를 위한 통 큰 지원처럼 보이지만, 나흘 뒤 국제 학술지 네이처가 공개 가설 중 8개와 관련해 이미 특허가 출원되어 있고 연구비 약관에도 이해충돌 소지가 있다고 보도하면서 논란이 일었습니다. 이번 영상에서는 공식 발표와 기술논문, 8개 가설 페이지, 연구비 지원 약관을 바탕으로 이 1억 달러의 판이 어떤 사실관계와 수익 구조 위에 짜여 있는지 살펴봅니다. 우선 230만 개의 초기 단서가 270개로 압축되는 과정을 통해 가설 생성 비용은 빠르게 낮아졌지만, 실제 인간 검토와 실험 검증은 여전히 큰 병목으로 남아 있음을 짚습니다. 현금 12만 달러와 클로드 크레딧 10만 달러로 묶인 지원 조건은 앤트로픽의 현금 부담을 줄이면서, 자체 실험실을 짓지 않고도 외부 연구 인프라와 생태계를 활용하게 만드는 구조입니다. 특허 출원 고지가 붙은 8개 가설은 아직 등록이 아닌 출원 및 가출원 단계지만, tRNA와 유전암호, 새로운 유전자 편집 후보 효소 등 향후 로열티와 라이선…",
+     "published": "2026-12-26T10:16:58+00:00",
+     "source": "안될공학 - IT 테크 신기술",
+     "kind": "video",
+     "extra": {
+      "views": 94110,
+      "heat": 1422
+     },
+     "image": "https://i1.ytimg.com/vi/TXIdYTBGCEc/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": false,
+     "ko_summary": "앤트로픽은 수천 개 클로드 에이전트로 찾은 생물학 가설 270개를 공개하고 최대 1억달러 연구비 지원을 내걸었다. 네이처는 8개 가설 관련 특허 출원과 지원 약관의 이해충돌 소지를 보도했다. 가설 생성 비용은 낮아졌지만 인간 검토와 실험 검증은 병목으로 남았다.",
+     "ko_points": [
+      "생물학 가설 270개",
+      "최대 1억달러 지원",
+      "8개 가설 특허 출원"
+     ],
+     "ko_big": {
+      "value": "1억달러",
+      "label": "연구비 지원 상한"
+     }
+    },
+    {
+     "id": "35569762864ce3c2",
+     "title": "This went about as well as expected",
+     "link": "https://www.youtube.com/watch?v=zsYdrr2iXfM",
+     "summary": "Welcome to Segfault and Friends, the tech-comedy hybrid where the jokes are underclocked and the warranty is long gone. Join us as we ply three fan-favorite YouTubers - Jeff from Craft Computing, Wendell from Level1Techs, and Luke from Linus Media Group - with comedic inputs to test their technical funny bones. From the high-stakes pressure of \"Questions Only\" to the \"emotionally irresponsible\" prompts of \"Scenes from a Hat,\" our cast navigates the degeneracy of the tech industry. Watch as they attempt to unbox an 8GB GPU while sitting on each other’s laps, explain PCIe to a child, and reveal…",
+     "published": "2026-12-25T18:19:28+00:00",
+     "source": "TechTechPotato",
+     "kind": "video",
+     "extra": {
+      "views": 13984,
+      "heat": 170
+     },
+     "image": "https://i3.ytimg.com/vi/zsYdrr2iXfM/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": false,
+     "ko_summary": "기술 코미디 프로그램 ‘Segfault and Friends’에 제프·웬델·루크 등 유튜버 3명이 출연한다. 서로의 무릎에 앉아 8GB GPU를 개봉하고, 아이에게 PCIe를 설명하는 상황극을 진행한다.",
+     "ko_points": [
+      "유튜버 3명",
+      "8GB GPU 개봉",
+      "PCIe 설명"
+     ],
+     "ko_big": {
+      "value": "8GB",
+      "label": "GPU 메모리 용량"
+     }
+    },
+    {
      "id": "0e95aabd66d1274d",
      "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
      "link": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
@@ -2180,8 +2331,8 @@
      "source": "SemiAnalysis",
      "kind": "video",
      "extra": {
-      "views": 10152,
-      "heat": 159
+      "views": 10164,
+      "heat": 157
      },
      "image": "https://i3.ytimg.com/vi/rfLgMnNM0JY/hqdefault.jpg",
      "tags": [
@@ -2294,7 +2445,7 @@
    "source": "Digitimes",
    "type": "rss",
    "state": "ok",
-   "note": "35건",
+   "note": "41건",
    "kept": 15
   },
   {
@@ -2358,12 +2509,12 @@
    "source": "youtube: ",
    "type": "youtube",
    "state": "ok",
-   "note": "2건",
-   "kept": 2
+   "note": "7건",
+   "kept": 7
   }
  ],
  "counts": {
-  "total": 108,
-  "new": 62
+  "total": 114,
+  "new": 64
  }
 }

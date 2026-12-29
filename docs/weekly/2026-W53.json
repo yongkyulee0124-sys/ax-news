@@ -132,10 +132,10 @@
     "video_rank": 0
    },
    {
-    "id": "0ac5c44b5013632e",
-    "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
-    "orig_title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
-    "line": "Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and ag…",
+    "id": "083f40e43be3bd06",
+    "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
+    "orig_title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
+    "line": "Finding a collaborator, a supplier or a customer online takes hours of searching, screening and repeating the…",
     "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
@@ -145,27 +145,7 @@
      "LLM",
      "문서·업무자동화"
     ],
-    "link": "https://arxiv.org/abs/2612.42491",
-    "kind": "paper",
-    "cat": null,
-    "query": null,
-    "aa": null
-   },
-   {
-    "id": "adacacad1aa79316",
-    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-    "orig_title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-    "line": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distribu…",
-    "for_us": "",
-    "source": "arXiv",
-    "n_sources": 1,
-    "date": "2026-12-26",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "문서·업무자동화"
-    ],
-    "link": "https://arxiv.org/abs/2612.42483",
+    "link": "https://arxiv.org/abs/2612.42621",
     "kind": "paper",
     "cat": null,
     "query": null,
@@ -265,11 +245,30 @@
     }
    },
    {
-    "id": "f245322d3c91b54e",
-    "title": "라마 스택, 모델·에이전트 API 통합",
-    "orig_title": "ramonw18/llama-stack",
-    "line": "ramonw18/llama-stack은 공개 모델 추론과 에이전트 실행을 하나의 API로 묶는다. 제공자별 차이를 공통 방식으로 다루며, 도구 호출·평가 작업 흐름과 Windows 설치 스크립트를…",
-    "for_us": "사내 LLM과 다른 모델을 같은 계측·검사 문항으로 비교해 보자. 제공자 설정과 평가 결과를 함께 관리하는 방식도 참고할 만하다.",
+    "id": "d265b1a8627ea42d",
+    "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+    "orig_title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+    "line": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollou…",
+    "for_us": "",
+    "source": "arXiv",
+    "n_sources": 1,
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "link": "https://arxiv.org/abs/2612.42984",
+    "kind": "paper",
+    "cat": null,
+    "query": null,
+    "aa": null
+   },
+   {
+    "id": "9e6c3e10d713773f",
+    "title": "클로드 코드, 반복 절차를 스킬로",
+    "orig_title": "margaretthompson1990/claude-code-skills",
+    "line": "claude-code-skills는 Claude Code 개발자를 위한 스킬 묶음이다. 코딩 에이전트에 재사용 가능한 슬래시 명령 작업 흐름을 추가한다.",
+    "for_us": "보고서 작성·검토·인계 절차를 재사용 명령으로 만들고 팀 공통 설정과 미완료 항목을 함께 남겨 보자.",
     "source": "GitHub",
     "n_sources": 1,
     "date": "2026-12-22",
@@ -278,24 +277,24 @@
      "LLM",
      "문서·업무자동화"
     ],
-    "link": "https://github.com/ramonw18/llama-stack",
+    "link": "https://github.com/margaretthompson1990/claude-code-skills",
     "kind": "repo",
     "cat": null,
     "query": null,
     "aa": null,
     "react": {
      "gh": {
-      "name": "ramonw18/llama-stack",
-      "stars": 482,
+      "name": "margaretthompson1990/claude-code-skills",
+      "stars": 475,
       "forks": 0,
       "issues": 1,
-      "url": "https://github.com/ramonw18/llama-stack",
-      "stars_first": 90,
+      "url": "https://github.com/margaretthompson1990/claude-code-skills",
+      "stars_first": 441,
       "top_issues": [
        {
-        "title": "[phantomstars] Automated fake-engagement analysis — for information only",
+        "title": "Quick note from a fellow agent-skills builder (VirilePeak)",
         "comments": 0,
-        "url": "https://github.com/ramonw18/llama-stack/issues/1",
+        "url": "https://github.com/margaretthompson1990/claude-code-skills/issues/1",
         "pr": false
        }
       ]
@@ -410,7 +409,7 @@
     "title": "LiteLoaderCC/LiteloaderCC",
     "what": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
     "use": "",
-    "stars": 2583,
+    "stars": 2607,
     "source": "GitHub",
     "link": "https://github.com/LiteLoaderCC/LiteloaderCC",
     "react": {
@@ -557,19 +556,6 @@
    },
    {
     "section": "AX 도구 깃허브",
-    "title": "margaretthompson1990/claude-code-skills",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "문서·업무자동화"
-    ],
-    "mi": false,
-    "link": "https://github.com/margaretthompson1990/claude-code-skills"
-   },
-   {
-    "section": "AX 도구 깃허브",
     "title": "Cli-red/autogen",
     "source": "GitHub",
     "date": "2026-12-22",
@@ -595,63 +581,161 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+    "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
     "source": "arXiv",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42961"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42955"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42946"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Convention Consistency Matters: Reliable Answer Selection in Financial Document Question Answering",
+    "source": "arXiv",
+    "date": "2026-12-26",
     "tags": [
      "에이전트",
      "문서·업무자동화"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.42406"
+    "link": "https://arxiv.org/abs/2612.42942"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Teaching Coding Agents Engineering Judgment",
+    "title": "Reducing Hallucination in Turkish Tax-Ruling Question Answering: Agentic versus Vanilla RAG at Two Model Scales",
     "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42393"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "How Good Must a Detector Be? Graded Failure Detection for LLM Multi-Agent Systems",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42216"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Enhancing Learned Relevance Eviction with Temporal Optimization and Semantic Decision Models",
-    "source": "arXiv",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "tags": [
      "에이전트",
      "문서·업무자동화"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.42192"
+    "link": "https://arxiv.org/abs/2612.42876"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Large language models as knowledge-guided optimizers for interpretable small-sample tabular learning",
+    "title": "When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents",
     "source": "arXiv",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "tags": [
      "에이전트",
      "LLM"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.42039"
+    "link": "https://arxiv.org/abs/2612.42852"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42782"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42749"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "RICA: Retrospectively Informed Credit Attribution for Agentic Reinforcement Learning",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42666"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42603"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42596"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Reproducible Is Not Faithful: Shift-Left CPU Checks Before GPU Replay",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42587"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "InquiryDx: Diagnostic-State-Guided Active Evidence Acquisition for Clinical Diagnosis",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42580"
    },
    {
     "section": "에이전트·업무자동화 논문",
@@ -896,6 +980,17 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVhCWjY3VHBlRVBZeTVFYnV2S3NDUmNFZktReXhMZDd4b290ajJKOWRSelJoYmJkYUJSb2xxUlpqWXhVcHAzN191Vk0ySmgyQ0JmTE5seURiS0Vzc1ZsWDVnR2dhcU9rc0FRV21Ob0FKTEx0VzBBVUl1OFBZNjVBajcxWWxhTlJxMEtrSUNVNkhXay1BdkdVdGY0WUQ5RDNhLUctQmFR?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Gemini quota reset announced for Antigravity, minus the weekly timer shuffle",
+    "source": "Digg",
+    "date": "2026-12-28",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pNjV6V0p3Zl91ZFItSXBMUjlpMUpGR2VLUUp1aUhfM1NXVFQyaVNCSHJrTS15eGNRUUo2dWloT0paNEgz?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1185,6 +1280,17 @@
    },
    {
     "section": "국내 AI 뉴스",
+    "title": "AI 에이전트란 무엇인가? 핵심 원리부터 주요 6종 비교까지",
+    "source": "오픈애즈",
+    "date": "2026-12-28",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHWFpXUXl5R25Sc2dLVWhoS3FxZXhUSU0wZWt3RXRtMHBFb3ZxZ3hGQnFUa01IZWJPTHoyR3RSdnlFYkFhdnJkbkNia2hPRnlPQ1BEVFFrdzI5X01yel81WGF3SnQxdVhQTkNnX2pn?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
     "title": "중기 직원 AI 역량 현장으로…한국공학대, 시흥서 제조AX 교육",
     "source": "머니투데이",
     "date": "2026-12-28",
@@ -1416,25 +1522,60 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Curvature-Aware Federated Edge Fine-Tuning: An Adaptive Sparse Framework with Fisher Information for Wireless Embodied Agents",
+    "title": "AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search",
     "source": "arXiv",
     "date": "2026-12-26",
     "tags": [
-     "에이전트"
+     "에이전트",
+     "멀티모달"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.42494"
+    "link": "https://arxiv.org/abs/2612.42894"
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "How Much Review Is Left for the Teacher? Checkable Rules for Small Offline Models That Adapt Reading and Math Materials",
+    "title": "AdMuse Playable: An Agent for Automated Interactive Ad Production",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "에이전트",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42888"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "EEG-Council: Knowledge-Constrained and Audited Multi-Agent Systems for Trustworthy EEG Analysis",
     "source": "arXiv",
     "date": "2026-12-26",
     "tags": [
      "에이전트"
     ],
     "mi": false,
-    "link": "https://arxiv.org/abs/2612.42486"
+    "link": "https://arxiv.org/abs/2612.42760"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42716"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "SpeechScript: Text-to-Speech as Program Generation",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42632"
    },
    {
     "section": "커뮤니티 화제",
@@ -1513,119 +1654,6 @@
     ],
     "mi": false,
     "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Where Rewards Lie",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42432"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Code2World2Action: Code-Guided World Action Models",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42338"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "The Do-No-Harm Contract: Towards Modular Updating in Machine Learning Pipelines",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42330"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Agentic AI for Wireless Communications Research: Current State, Domain Challenges, and Future Horizons",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42315"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "DexHarness: Harness Learning for Dexterous Manipulation",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42300"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Merged, but Maintained? Refactoring and Code Quality in Agent-Authored Pull Requests",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트",
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42292"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Data-Efficient Sim-to-Real Transfer for Multi-Agent Trajectory Generation in Professional Soccer",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42244"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Lookup Is Not All You Need",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42224"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42089"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42043"
    },
    {
     "section": "AX 도구 깃허브",
@@ -2019,6 +2047,17 @@
     "link": "https://github.com/rainworks1989/llama-cpp"
    },
    {
+    "section": "AX 도구 깃허브",
+    "title": "ravilab619/braintrust-data",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/ravilab619/braintrust-data"
+   },
+   {
     "section": "화제 영상",
     "title": "The future of game development",
     "source": "OpenAI",
@@ -2069,17 +2108,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FCVktTSE9BRXkyOUVlMGI1VXBrbDJ1S0UwN0JGbk9ZVkp4dHhFVVlYdzVTVE5PS3RvZVBpN0N6dlRudDlITW4xUnJ3UGlONVJDY2djWW9nd0VieHZNQmF0ZURtUjdJa2xaNUlEcVJUT09Rek9sOXpXRXNnZDMzS1JMLUUzZzdVbjdGc2JobUhDdXNzUDJOdzBMRjFYSWxaZU5FY2Q4eGlYczhEVkJ4WmVWeGdJb3NMd3I4dGVnUzZNQ0ZocC11YTVNVQ?oc=5"
-   },
-   {
-    "section": "커뮤니티 화제",
-    "title": "fframes - Rust 코드로 애니메이션과 동영상을 만드는 오픈소스 프레임워크",
-    "source": "GeekNews",
-    "date": "2026-12-29",
-    "tags": [
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://news.hada.io/topic?id=39904&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    },
    {
     "section": "국내 AI 뉴스",
@@ -2220,15 +2248,6 @@
    },
    {
     "section": "주요 발표",
-    "title": "From Hacking Scandals To Death Threats To Mathocalypse A Look Back At 2026 In AI",
-    "source": "Mena FN",
-    "date": "2026-12-28",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcE0yX3lFMnJBSDlBWnhyeFVsUEhaVllGdVFIMVNzc0NuUm9BaGUtdEF5OWMxX3YwSUU2aENZeHNUODBhdW9pZ3lwR1FrUHF0ZDN0X0puWWRWcG1jV3FMNk8xRTdXZ1BEZW56Z3l1ZU5GMm5rdGFITTdiSTV5YjRocHlZQmpxNklXTy04eFFsb0JZTVhmNml2VTVleFJ1T2k5M280cVN2cjRrcE5fLUxB?oc=5"
-   },
-   {
-    "section": "주요 발표",
     "title": "\"They Grew on Open Research\": Is AI Giant Anthropic \"Kicking Away the Ladder\"?",
     "source": "news.sbs.co.kr",
     "date": "2026-12-28",
@@ -2262,6 +2281,15 @@
     "tags": [],
     "mi": false,
     "link": "https://twitter.com/centendwiz/status/2137249654743941211"
+   },
+   {
+    "section": "커뮤니티 화제",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "source": "Hacker News",
+    "date": "2026-12-28",
+    "tags": [],
+    "mi": false,
+    "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
    },
    {
     "section": "새 오픈소스",
@@ -2370,15 +2398,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBodUpJbTZsRnd2ZkQ1cm9xenU5LUstaEE0S1RJMlJzTGk5cGlPN054ampnQ3dEd0lBMkxraUlRWEdUdFpUWWVuRjhxYTI3LWVjQ0RiSzNxX09IcndiRTA0VDEzN3R1SUhLMUFrTGdFTQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "직원이 만든 AI 도구, 퇴사해도 남는다…기업 AI 시장 진화",
-    "source": "이데일리",
-    "date": "2026-12-28",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZi1XNDJMcmVpb1Y5ZDk4R0hpRDFvTGpvZnNxdHBudFhQNml5Vzkzc19idWRuLU05cjJFLWliU0p5MVhwYVo1bmR3NldtU0NZZFN4WVdsVUFLYnpWVlNQQ1JVM28tWkZGZHVKdFgwOVJmaU1NRXRvZnpHd3JYUmp3NQ?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -2721,15 +2740,6 @@
    },
    {
     "section": "에이전트·업무자동화 논문",
-    "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
-    "source": "arXiv",
-    "date": "2026-12-25",
-    "tags": [],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.42163"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
     "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
     "source": "arXiv",
     "date": "2026-12-24",
@@ -2913,7 +2923,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 163,
+  "count": 165,
   "flow": [
    "검사장비·부품 공급과 웨이퍼 검사 신사업 확대",
    "미세 범프 검사와 정밀 이동대 설계에 주목",
@@ -3000,22 +3010,6 @@
      "계측·검사장비"
     ],
     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247826",
-    "kind": "news",
-    "cat": null,
-    "query": null,
-    "aa": null
-   },
-   {
-    "id": "790fae8068e38eac",
-    "title": "[애널픽] 서진시스템, 반도체·ESS·연료전지 전부문 고성장",
-    "orig_title": "[애널픽] 서진시스템, 반도체·ESS·연료전지 전부문 고성장",
-    "line": "",
-    "for_us": "",
-    "source": "뷰어스",
-    "n_sources": 2,
-    "date": "2026-12-29",
-    "tags": [],
-    "link": "https://theviewers.co.kr/View.aspx?No=4377707",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -3308,6 +3302,27 @@
    },
    {
     "section": "산업 뉴스",
+    "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+    "source": "Digitimes",
+    "date": "2026-12-29",
+    "tags": [
+     "HBM·패키징",
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Soaring memory prices fuel chip theft in South Korea",
+    "source": "Digitimes",
+    "date": "2026-12-29",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261229VL212/equipment-loss-sk-hynix-2026-production.html"
+   },
+   {
+    "section": "산업 뉴스",
     "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
     "source": "Digitimes",
     "date": "2026-12-29",
@@ -3417,6 +3432,15 @@
    },
    {
     "section": "국내 뉴스",
+    "title": "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
+    "source": "디일렉",
+    "date": "2026-12-29",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcDFqR2FhNElCcDB5UEI2T3pLZjR6eU1ZNURneEoyRUxUSHEwZk1KTlJ4WXJNVzdGUkZNa2RJZEVsaUgyUU1WZjRMWXNoZjAxRFdWdm5sNXZ4LTd2OGNiWmVEcnZoQQ?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
     "title": "[기자수첩] 삼성 파운드리가 놓친 작은 고객 : 네이버 블로그",
     "source": "Naver Blog",
     "date": "2026-12-29",
@@ -3470,6 +3494,26 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxVk5EV1dKaTF3R0RMLVFNal9makJfYm1zVEZoZTkxdWVHT2thZmptYUFHc09XMnR4SENKald0djJUZHVxMmdSOWtNQ2JJU3dGTnJaaU5nV1R4Y0k3dGttN3RZU1c1Qk0yZ0lPd0hwNEg5UzZ4R3A2bHRFY9IBgAFBVV95cUxPazJNWlNvd3ZKa2QtSFlBaHF2RnUwMWhBRkhCeENBdVB6ZnpnQzJzbVR5UUJNWC1NeE5nZnBmel9CV2tOdTFpSTZfZ2xOQ2FCQW5ERzJhRmtkQ1JJX0YtTUk1R1dieE0xREFMOHlUc1lSWVRROEpRajc5M2Zyemk3Rg?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "기보, 재기보증 500억원 공급…재도전 기업 지원 강화",
+    "source": "핀포인트뉴스",
+    "date": "2026-12-29",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfei1zbmlveHJxd2FvN2I5amdhY1lJd1NZZWhNOTRNeTlNQmpKRGV5Rmh1cHM3RFpEY1ZDMWQzS3pvZUw1UzZrc1R3ZDR1ZkFPc0hUWW5NYjFXa19RWEF3LXgyVlh6R2dza0djeGZjdWZocGs?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "[이슈 직썰] 美 반도체 통제 강화에 中 희토류로 맞불…AI 공급망 전면전 확산",
+    "source": "직썰",
+    "date": "2026-12-29",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yUDFDRE9RWUcwVmQxNmhJMTVOVkR1aGJQbkJUWjVydVQzbVVDTnlpVjloUWFPVjVyOU1nUjBDM0szWnQyOVlBT3Njb09MRmcxcGF5Zm00Q0Z1aEpCcF9kRVhCN0xacG1U0gFsQVVfeXFMUDI2cWRzN2xRVGowaXd5aERxMWJHZklNV055VDViREZiSWdMSmM4SUc5QTgyMS1EcFhxN1c3UW1NbFRKZHhFZjFkMjhySEMwVy1wVk5pTmNNOHVtTDljUzZDUEdQcVhVNVh0NkhN?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -3575,11 +3619,11 @@
    {
     "section": "국내 뉴스",
     "title": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복",
-    "source": "매일경제",
+    "source": "매일경제 마켓",
     "date": "2026-12-29",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lZmRUekFnLVIxa0p5RzVienFtb0VqaWNNcHFHMk1xX3V3cUtIUjJ3eTVzaDhvS3RTUUY2OTFOdlhRRDc0WFE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42UWZYMVhHVWF1bmtWcmUtb3BZTnVhbDBKbllQM0x4T2ZmdmxJVDE0Z0R3OUdLNHRGTFNFQl9SbWlMUEZNMXZMM3d2Wks2TmN4OXc?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -3625,6 +3669,15 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiZDJybi1sYXkwNUlsUlhoa0dfQ1FjRHB5ZlVReTUyeGxlZUdPTUhvWTRXM0U3N0M4VmVsMG5PYnZCc1A1RDlHMUxjRV9yMzRZbTFob3diLWRya1NjNzdHbVE1WGRQOEZ0Wng4?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "[애널픽] 서진시스템, 반도체·ESS·연료전지 전부문 고성장",
+    "source": "뷰어스",
+    "date": "2026-12-29",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yMEhjNlBUc3NteWRFWDYzT3BzNXhKdnB4UFlybmtTbFlqdGswVXBJZlZoR05zV2pMTzNleUt2Zk5McFl4OEhkYnZueHBoSFBuUVd1NlRTR0Q?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -3805,26 +3858,6 @@
    },
    {
     "section": "산업 뉴스",
-    "title": "Samsung Display patent filing proposes replacing cover glass with dual-layer films",
-    "source": "Digitimes",
-    "date": "2026-12-28",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.digitimes.com/news/a20261228PD225/sdc-cover-glass-patent-panel-technology.html"
-   },
-   {
-    "section": "산업 뉴스",
-    "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
-    "source": "Digitimes",
-    "date": "2026-12-28",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html"
-   },
-   {
-    "section": "산업 뉴스",
     "title": "Samsung chip division data leaked after supplier hack",
     "source": "Digitimes",
     "date": "2026-12-28",
@@ -3896,35 +3929,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80QXhHa3FYWjBLWVhmLTNrNFMzXy1sVm1QeVN6M2ZLRVcyS0MwQ3lZYWNmUUVlMkZXaDZSWC1kUkRtdHg3Y21MVDVySXdnSmd0YzRHREhJREpFUQ?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "삼성전자·네이버부터 AI 반도체·로봇까지…국민성장펀드 34.7조원 지원",
-    "source": "키즈맘",
-    "date": "2026-12-28",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wa1hZSUM5UmNxSi1FLTJ3ODM2WFVicWgwSGd0VXNFaDVHd0g1Tkp5d1k5TFlkd0xVTmViOXg2b3dndjFkeVMydFhEbnpvSnZSOHBvT3Y0S0JYN0pNQTdUd0s4LTRkRlJr?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "美 반도체 통제법 파장...세계 제조업 공급망과 안보까지",
-    "source": "초이스경제",
-    "date": "2026-12-28",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RTXoyRTRPWm1KSGJGNUdKbkNCWjlWakNDMlFRc1BySHY5NGx0ckZxMjZTcDVGcXEtZjlMR2YwRFRBRUJZLTFkYjIzcVFraVJ6SkNUV19vS2pVQnJlZ1E3ejNRNVhaekJ4eXJBaklJSdIBc0FVX3lxTE1XSVVPWG0wSUltandHekxKdjdiNHh6NWU0cjBRcDVwcHJxaUt1dlI3SWF5SjhyUDVQcktRUk1zYmRfaTB2djkxTkEzaWxLaGVSY0NQQ2k2TTFPeDdkeVNndjVKbzdXX3ZCWDZKeTRhRHZKMlk?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "\"서진시스템, ESS·반도체·수소연료전지 고른 성장-병목 해소 적임자\"-SK",
-    "source": "이데일리",
-    "date": "2026-12-28",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0ZrR243NzFReHdJa2o4UDFTQzl3YndyeHlURlNWZmVIWkFBVVJ0Nmw1NlhhOVZHUlJjV1VjN01mTWFkZDg0M21CSU1ZVlJWeTlPczV2RTUxbF9BaFQ3eGhYNEdYMWpHRmxwUk5JQ1B1UUN0VGZsaUdfdXhnYk8wZQ?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -4147,6 +4151,17 @@
     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83OXd1V2FIbDVFWkNaRHlrdTN6OS11T29Ra0ZFRlRRd1Y2ZGJ1ejlHWXlhdkNtUW1RSWNTSnk2VE81eFpVUTlMZHFR?oc=5"
    },
    {
+    "section": "화제 영상",
+    "title": "테슬라 현실판 GTA 기능 구현 충격... 피지컬AI 시대 새로운 조종법 등장 | 손가락으로 화면 누르면 자동차 움직여 | 테슬라가 현실을 똑같이 복제한 진짜 이유",
+    "source": "안될공학 - IT 테크 신기술",
+    "date": "2026-12-28",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.youtube.com/watch?v=L-RNJ_4cApU"
+   },
+   {
     "section": "계측·검사 뉴스",
     "title": "Ultraviolet-Visible Imaging Spectroscopy Market Growth Builds by 2035 on Demand for Automated Quality Inspection - News and Statistics",
     "source": "IndexBox",
@@ -4360,6 +4375,17 @@
     "tags": [],
     "mi": false,
     "link": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html"
+   },
+   {
+    "section": "AI × 반도체",
+    "title": "EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning",
+    "source": "arXiv",
+    "date": "2026-12-26",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.42749"
    },
    {
     "section": "화제 영상",
