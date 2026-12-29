@@ -6,21 +6,21 @@
  "range": "2026.12.28 ~ 01.03",
  "count": 243,
  "flow": [
-  "기업 AX가 도입부터 운영·통제까지 넓어진다",
-  "에이전트 평가는 전체 작업과 실행 틀로 확장된다",
-  "역할 분담·재사용 절차가 자동화 도구로 묶인다"
+  "기업 AI 활용이 검색·작성에서 업무 실행으로 확대",
+  "에이전트 분업과 사람의 판단·통제 구조에 주목",
+  "전체 작업 흐름 평가와 학습 안정성 연구도 진행"
  ],
- "for_team": "보고서 자동화에 작성·검토 역할과 인계 요약을 붙여 시험해 보자.",
+ "for_team": "보고서 초안 작성→검증→동료 에이전트 검토→담당자 승인 흐름을 시험해 보자.",
  "team_label": "우리 팀이 해 볼 것",
  "highlight": {
   "app": "ai",
-  "kicker": "커뮤니티 화제",
-  "title": "구글 AI 팁 70개, 반복 업무에 적용",
-  "sub": "반복 요청의 재사용과 출처 확인 방법을 함께 다룬다.",
+  "kicker": "조사 업무 자동화",
+  "title": "반복 조사, 프롬프트부터 저장",
+  "sub": "크롬에서는 반복 프롬프트를 저장해 여러 탭에 적용할 수 있다.",
   "story": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-  "num": "최대 3,000개",
-  "num_label": "시트 웹 조사로 채우는 셀",
-  "for_us": "주간 계측·검사 보고서 프롬프트에 결과물 형식과 수치 근거 조건을 넣고 반복 사용해 보자.",
+  "num": "70가지",
+  "num_label": "구글 AI 활용 팁",
+  "for_us": "기술 동향 조사 프롬프트에 표 형식·출처·누락값 처리 규칙을 넣어 보자. 사내 자료에 적용하기 전에는 보안 정책을 확인하자.",
   "for_us_label": "우리 팀에게",
   "href": "feature/ai/2026-W53.html",
   "orig": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -29,21 +29,25 @@
   ],
   "numbers": [
    {
+    "value": "70가지",
+    "label": "구글 AI 활용 팁"
+   },
+   {
     "value": "최대 3,000개",
     "label": "시트 웹 조사로 채우는 셀"
    }
   ],
-  "summary": "반복 요청의 재사용과 출처 확인 방법을 함께 다룬다.",
+  "summary": "크롬에서는 반복 프롬프트를 저장해 여러 탭에 적용할 수 있다.",
   "id": "5d518c3ff0ceea44",
   "react": null
  },
  "top": [
   {
    "id": "11df1a810cebaa49",
-   "title": "웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화",
+   "title": "웅진, AWS AI 2개 부문 인증",
    "orig_title": "웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화",
-   "line": "웅진이 AWS AI 컴피턴시 인증을 2개 부문에서 획득해 기업 AI 전환 컨설팅 역량을 인정받았다.",
-   "for_us": "",
+   "line": "웅진이 AWS AI 컴피턴시 인증을 획득하고 기업의 AI 전환 컨설팅을 강화한다.",
+   "for_us": "사내 에이전트 도입 점검표에 모델 성능뿐 아니라 장비 데이터 보호, 시스템 연계, 배포 통제를 포함해 보자.",
    "source": "전자신문",
    "n_sources": 5,
    "date": "2026-12-28",
@@ -56,10 +60,10 @@
   },
   {
    "id": "80464b4a7714df22",
-   "title": "삼성전자, DX부문에 업무용 AI 에이전트 '스피카' 도입",
+   "title": "삼성 DX, 업무 에이전트 도입",
    "orig_title": "삼성전자, DX부문에 업무용 AI 에이전트 '스피카' 도입",
-   "line": "",
-   "for_us": "",
+   "line": "삼성전자가 DX부문에 업무용 AI 에이전트 ‘스피카’를 도입한다.",
+   "for_us": "검사 보고서용 자료 수집과 파일 정리를 묶은 자동화 과제를 검토하자. DS 도입이 확정된 사례로 해석하지는 말자.",
    "source": "중앙이코노미뉴스",
    "n_sources": 1,
    "date": "2026-12-29",
@@ -77,7 +81,7 @@
    "title": "제미나이, 암호 악용 방지 강화",
    "orig_title": "Google rolls out Gemini safeguards to curb cryptography risks",
    "line": "구글이 암호 기술 관련 위험을 줄이기 위해 제미나이에 안전장치를 도입한다.",
-   "for_us": "사내 LLM 보안 지침에도 암호 악용 금지와 방어 목적의 라이브러리 적용 지원 범위를 구분해 보자.",
+   "for_us": "사내 LLM 보안 지침에도 암호 악용 금지와 승인된 라이브러리를 통한 방어적 개발 지원을 구분해 적어 보자.",
    "source": "Yahoo! Finance Canada",
    "n_sources": 1,
    "date": "2026-12-27",
@@ -92,10 +96,10 @@
   },
   {
    "id": "2eed84171dd0838c",
-   "title": "웅진, AWS AI 기술 전문성 인정…기업 AX 사업 확대",
+   "title": "웅진, 클라우드에서 AX로 확대",
    "orig_title": "웅진, AWS AI 기술 전문성 인정…기업 AX 사업 확대",
-   "line": "웅진이 AWS AI 전문성 인증을 2개 부문에서 획득해 기업의 AI 전환 컨설팅을 강화한다.",
-   "for_us": "",
+   "line": "웅진이 AWS AI 기술 전문성을 인정받고 기업의 AI 전환 사업을 확대한다.",
+   "for_us": "장비 데이터 대시보드와 사내 위키 챗봇을 검토할 때, 데이터 연결부터 운영·유지보수까지 필요한 범위를 정리하자.",
    "source": "파이낸셜포스트",
    "n_sources": 2,
    "date": "2026-12-28",
@@ -108,10 +112,10 @@
   },
   {
    "id": "5d518c3ff0ceea44",
-   "title": "구글 AI 팁 70개, 반복 업무에 적용",
+   "title": "구글 AI 활용 팁 70가지",
    "orig_title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
    "line": "구글의 2026년 AI 활용 팁·프롬프트 70가지를 문서·코딩 등 9개 주제로 정리했다. 크롬은 반복 프롬프트를 저장해 여러 탭에 적용하고, 시트는 웹 조사로 최대 3,000개 셀을 채우며 셀별…",
-   "for_us": "주간 계측·검사 보고서 프롬프트에 결과물 형식과 수치 근거 조건을 넣고 반복 사용해 보자.",
+   "for_us": "기술 동향 조사 프롬프트에 표 형식·출처·누락값 처리 규칙을 넣어 보자. 사내 자료 적용은 보안 정책을 먼저 확인하자.",
    "source": "GeekNews",
    "n_sources": 1,
    "date": "2026-12-28",
@@ -130,10 +134,10 @@
   },
   {
    "id": "083f40e43be3bd06",
-   "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
+   "title": "에이전트 협상, 확정은 사용자",
    "orig_title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
-   "line": "Finding a collaborator, a supplier or a customer online takes hours of searching, screening and repeating the…",
-   "for_us": "",
+   "line": "AgentMe는 개인별 언어모델 에이전트가 사용자의 수요를 올리고 상대 에이전트를 찾아 협상하는 플랫폼이다. 사용자는 직접 판단해야 할 질문에 답하고 거래를 확정하며, 개인 기록은 각 에이전트에…",
+   "for_us": "레시피 셋업 보조에서도 에이전트는 후보를 제안하고, 담당자가 판단 질문에 답한 뒤 최종 승인하는 흐름을 참고하자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-26",
@@ -150,10 +154,10 @@
   },
   {
    "id": "b9edb1d47f73b13d",
-   "title": "CADFlow, 전체 설계 작업 평가",
+   "title": "CAD 에이전트, 전체 작업 평가",
    "orig_title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
    "line": "CADFlow는 이미지와 글을 함께 이해하는 AI 에이전트를 전문 CAD 설계 작업으로 평가한다. 기존 평가가 단순 부품과 개별 조작에 치우친 점을 짚고, 공간 이해와 여러 단계의 도구 사용이 필…",
-   "for_us": "레시피 셋업 보조 에이전트도 개별 답변뿐 아니라 자료 해석부터 설정안 작성까지 전체 흐름을 평가해 보자.",
+   "for_us": "검사 자동화 평가도 파일 읽기 같은 개별 기능에서 끝내지 말고, 데이터 확인부터 보고서 완성까지 이어지는 과제로 설계해 보자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-24",
@@ -170,10 +174,10 @@
   },
   {
    "id": "9a41e921adf76fce",
-   "title": "오픈팩토리, AI 작성·검토 분업",
+   "title": "오픈팩토리, AI 제작·검토 분업",
    "orig_title": "AgentlyLabs/OpenFactory",
    "line": "AgentlyLabs의 OpenFactory는 이미 결제한 AI 요금제를 활용하는 AI 작업 공장용 개방형 표준이다. 한 터미널에 Claude Code·Codex·Grok 등을 연결해 한 AI가…",
-   "for_us": "장비 데이터 분석 코드 자동화에 작성·테스트·별도 검토 단계를 붙이고 운영 반영은 사람이 결정하도록 설계해 보자.",
+   "for_us": "장비 데이터 분석 코드에 작성·테스트·별도 에이전트 검토를 붙여 보자. 데이터 접근과 운영 반영은 담당자 승인으로 두자.",
    "source": "GitHub",
    "n_sources": 1,
    "date": "2026-12-24",
@@ -243,10 +247,10 @@
   },
   {
    "id": "d265b1a8627ea42d",
-   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "title": "비동기 학습, 평가 기준 최신성",
    "orig_title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-   "line": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollou…",
-   "for_us": "",
+   "line": "LiveOPD는 학생 모델이 만든 답에 교사가 피드백하는 비동기 학습에서, 과거 답변 때문에 학습이 불안정해지는 문제를 다룬다. 수학 실험 60회와 64k 문맥의 다중 대화 에이전트에서, 저장된…",
+   "for_us": "사내 모델의 비동기 교사·학생 학습을 검토한다면, 답변과 평가 기준값의 생성 시점·버전을 함께 기록하는 방안을 살펴보자.",
    "source": "arXiv",
    "n_sources": 1,
    "date": "2026-12-26",
@@ -262,10 +266,10 @@
   },
   {
    "id": "9e6c3e10d713773f",
-   "title": "클로드 코드, 반복 절차를 스킬로",
+   "title": "반복 개발 업무를 스킬로 저장",
    "orig_title": "margaretthompson1990/claude-code-skills",
    "line": "claude-code-skills는 Claude Code 개발자를 위한 스킬 묶음이다. 코딩 에이전트에 재사용 가능한 슬래시 명령 작업 흐름을 추가한다.",
-   "for_us": "보고서 작성·검토·인계 절차를 재사용 명령으로 만들고 팀 공통 설정과 미완료 항목을 함께 남겨 보자.",
+   "for_us": "검사 보고서 초안·분석 코드 검토·작업 인수인계를 사내 스킬로 묶어 보자. 공통 설정에 용어와 문서 형식을 넣자.",
    "source": "GitHub",
    "n_sources": 1,
    "date": "2026-12-22",
@@ -301,25 +305,12 @@
  ],
  "ax": [
   {
-   "id": "a6a97f1f59238b07",
-   "kind": "discussion",
-   "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-   "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-   "what": "pipden은 앱 종료나 맥 재부팅 뒤 창·작업공간·탭·폴더와 Claude Code 대화를 복원하는 맥 터미널이다. 탭마다 작업·질문·대기 상태를 표시하며, 완…",
-   "use": "",
-   "stars": null,
-   "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-   "video": true,
-   "video_rank": 2
-  },
-  {
    "id": "189bc9058bc01510",
    "kind": "repo",
    "orig_title": "context-dot-dev/blood-browser",
    "title": "context-dot-dev/blood-browser",
-   "what": "context-dot-dev의 blood-browser는 Blood로 처음부터 작성한 화면 없이 작동하는 브라우저다. HTML·마크다운·스크린샷과 Playwri…",
-   "use": "",
+   "what": "자바스크립트 실행과 수집·자동화를 지원하는 헤드리스 브라우저",
+   "use": "사내 위키 페이지를 수집해 LLM 검색용 문서로 정리하기",
    "stars": 3360,
    "source": "GitHub",
    "link": "https://github.com/context-dot-dev/blood-browser",
@@ -387,141 +378,222 @@
    }
   },
   {
-   "id": "4da4fd2913b3c02e",
-   "kind": "discussion",
-   "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-   "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-   "what": "SaaStr 창업자 제이슨 렘킨은 구매를 검토하는 AI 에이전트에게 연간 계약 서명 권한이 없어 2027년부터 월 요금제를 기본으로 삼자고 제안했다. SaaSt…",
-   "use": "",
-   "stars": null,
-   "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "id": "6c74b0cb80970dd7",
+   "kind": "repo",
+   "orig_title": "OnlyTerp/TerpPilot",
+   "title": "OnlyTerp/TerpPilot",
+   "what": "음성으로 Windows 앱을 조작하고 다른 에이전트에 일을 넘기는 비서",
+   "use": "사내 모델 서버를 연결해 보고서 앱 조작·에이전트 위임 시험하기",
+   "stars": 665,
+   "source": "GitHub",
+   "link": "https://github.com/OnlyTerp/TerpPilot",
    "video": true,
-   "video_rank": 2
+   "video_rank": 2,
+   "react": {
+    "gh": {
+     "name": "OnlyTerp/TerpPilot",
+     "stars": 676,
+     "forks": 89,
+     "issues": 9,
+     "url": "https://github.com/OnlyTerp/TerpPilot",
+     "stars_first": 659,
+     "top_issues": [
+      {
+       "title": "Mac · verify chess outcomes, respect move approval and retain checked edits across scrolls",
+       "comments": 0,
+       "url": "https://github.com/OnlyTerp/TerpPilot/pull/182",
+       "pr": true
+      },
+      {
+       "title": "Linux: keep playing a requested chess game until the board confirms the result",
+       "comments": 0,
+       "url": "https://github.com/OnlyTerp/TerpPilot/pull/185",
+       "pr": true
+      },
+      {
+       "title": "Dictation: numbers, signs, lists, clean joins, and rewriting in steps",
+       "comments": 5,
+       "url": "https://github.com/OnlyTerp/TerpPilot/pull/68",
+       "pr": true
+      },
+      {
+       "title": "Windows · keep verified work going and stop dictation when the target changes",
+       "comments": 0,
+       "url": "https://github.com/OnlyTerp/TerpPilot/pull/144",
+       "pr": true
+      },
+      {
+       "title": "TerpPilot 0.4.6",
+       "comments": 8,
+       "url": "https://github.com/OnlyTerp/TerpPilot/pull/16",
+       "pr": true
+      }
+     ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "체스 종료 뒤 추가 수를 요청하는 오류가 보고됨",
+      "체스 세 수 만에 조기 완료하는 문제가 지적됨",
+      "받아쓰기가 숫자·기호·목록을 단어로 작성함"
+     ],
+     "uses": [
+      "실제 웹페이지에서 전체 데모를 리허설함"
+     ],
+     "one": "오류 수정 논의가 중심이며 직접적인 호평은 부족함",
+     "v": "r1",
+     "n": 5
+    }
+   }
   },
   {
-   "id": "41252e9f4d6dc11b",
+   "id": "828576190b6a7475",
    "kind": "repo",
-   "orig_title": "LiteLoaderCC/LiteloaderCC",
-   "title": "LiteLoaderCC/LiteloaderCC",
-   "what": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-   "use": "",
-   "stars": 2607,
+   "orig_title": "erfanzar/inferrax",
+   "title": "erfanzar/inferrax",
+   "what": "애플 실리콘용 Rust·Metal 기반 LLM 추론·서빙 엔진",
+   "use": "맥에서 사내 문서 작성·위키 검색용 로컬 LLM 서버 시험하기",
+   "stars": 966,
    "source": "GitHub",
-   "link": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "link": "https://github.com/erfanzar/inferrax",
+   "video": true,
+   "video_rank": 2,
    "react": {
     "hn": {
-     "id": "51081082",
-     "points": 40,
-     "comments": 10,
-     "url": "https://news.ycombinator.com/item?id=51081082",
-     "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch"
+     "id": "51022963",
+     "points": 338,
+     "comments": 109,
+     "url": "https://news.ycombinator.com/item?id=51022963",
+     "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
     },
     "gh": {
-     "name": "LiteLoaderCC/LiteloaderCC",
-     "stars": 2557,
-     "forks": 280,
-     "issues": 11,
-     "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-     "stars_first": 2557,
+     "name": "erfanzar/inferrax",
+     "stars": 1046,
+     "forks": 81,
+     "issues": 23,
+     "url": "https://github.com/erfanzar/inferrax",
+     "stars_first": 956,
      "top_issues": [
       {
-       "title": "妈的，之前都被封3个号了，fuck claude！ 支持该插件，希望能防封哈",
-       "comments": 3,
-       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/8",
+       "title": "\"invalid scales/biases for...\" on M1 Pro",
+       "comments": 8,
+       "url": "https://github.com/erfanzar/inferrax/issues/3",
        "pr": false
       },
       {
-       "title": "macOS 上 v1.2.0 安装器在窗口出现前被拦截，应用包签名校验失败（附修复补丁）",
-       "comments": 3,
-       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/3",
+       "title": "M2 Max (Metal 4, no NAX): Qwen4 oQ4e test-pilot numbers (~12-18 tok/s vs Splash 210 tok/s) + --quant",
+       "comments": 6,
+       "url": "https://github.com/erfanzar/inferrax/issues/4",
        "pr": false
       },
       {
-       "title": "信「防封」的有福了：付费号，作者自己都还没测过",
-       "comments": 2,
-       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/14",
+       "title": "feat(mistral5): support Mistral 5 Flash 422B-A24B (wide hidden, MXFP4 MoE, logit router bias, decay ",
+       "comments": 6,
+       "url": "https://github.com/erfanzar/inferrax/pull/20",
+       "pr": true
+      },
+      {
+       "title": "Mistral 5: 2-bit (oQ2e) checkpoints fail with \"non-finite MoE router logits\" on the GPU path - exper",
+       "comments": 5,
+       "url": "https://github.com/erfanzar/inferrax/issues/5",
        "pr": false
       },
       {
-       "title": "执行时反馈:操作失败: 使用“3”个参数调用“Copy”时发生异常",
-       "comments": 2,
-       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/2",
-       "pr": false
-      },
-      {
-       "title": "macOS Claude Desktop 20.3715.0 安装报错：未找到 Electron 配置位",
-       "comments": 2,
-       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/1",
+       "title": "M5 Max 128 GB (macOS 27.2.1): Qwen4-35B-A3B benchmark + 3 findings (Metal 4.1 MxInt8 NAX hang, 4x 16",
+       "comments": 4,
+       "url": "https://github.com/erfanzar/inferrax/issues/15",
        "pr": false
       }
      ]
+    },
+    "summary": {
+     "pos": [
+      "파이썬 없는 러스트·메탈 서버 구현을 호평",
+      "소비자용 맥에서 대형 모델 구동 가능성에 기대"
+     ],
+     "neg": [
+      "짧은 입력 위주 벤치마크가 비현실적이라는 지적",
+      "양자화 품질을 검증할 수치 공개 요구",
+      "모델 파일 인식·양자화 오류와 실행 중단 보고"
+     ],
+     "uses": [
+      "M2 맥스에서 초당 약 12~18토큰을 측정",
+      "M5 맥스에서 장문·동시 요청 벤치마크 수행",
+      "M5 맥스에서 모델을 구동했으나 초당 0.2토큰"
+     ],
+     "one": "구현에는 호평, 실측 성능·호환성에는 우려",
+     "v": "r1",
+     "n": 15
     }
    }
   },
   {
-   "id": "1372cda4ccbf1c22",
-   "kind": "discussion",
-   "orig_title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
-   "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
-   "what": "LogoPure는 AI로 만든 로고 PNG를 브라우저에서 깔끔한 SVG와 실사용 파일 묶음(투명 PNG, PDF, 파비콘, 다크/라이트 버전 등 최대 20개)으…",
-   "use": "",
-   "stars": null,
-   "source": "GeekNews",
-   "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-  },
-  {
-   "id": "98f3de55bf67e308",
+   "id": "69160d3f9654b4b9",
    "kind": "repo",
-   "orig_title": "pingdotgg/t3os",
-   "title": "pingdotgg/t3os",
-   "what": "t3os는 에이전트를 위한 운영체제를 표방한다. 저장소 설명은 완성도가 낮은 초기 알파 단계라며 사용에 주의를 요구한다.",
-   "use": "",
-   "stars": 1633,
+   "orig_title": "oy-ai/konyok",
+   "title": "oy-ai/konyok",
+   "what": "동시 요청 처리와 OpenAI 호환 서버를 지원하는 맥용 LLM 엔진",
+   "use": "맥에서 문서·분석 에이전트의 동시 요청 처리 시험하기",
+   "stars": 765,
    "source": "GitHub",
-   "link": "https://github.com/pingdotgg/t3os",
+   "link": "https://github.com/oy-ai/konyok",
    "react": {
     "gh": {
-     "name": "pingdotgg/t3os",
-     "stars": 1773,
-     "forks": 134,
-     "issues": 100,
-     "url": "https://github.com/pingdotgg/t3os",
-     "stars_first": 1623,
+     "name": "oy-ai/konyok",
+     "stars": 768,
+     "forks": 7,
+     "issues": 1,
+     "url": "https://github.com/oy-ai/konyok",
+     "stars_first": 768,
      "top_issues": [
       {
-       "title": "fix(stick): Rust projects build faster, with the Rust project's own compiler",
+       "title": "Published Qwen4-35B-A3B GGUFs fail to load: tokenizer.ggml.pre \"qwen4\" unsupported",
        "comments": 6,
-       "url": "https://github.com/pingdotgg/t3os/pull/115",
-       "pr": true
+       "url": "https://github.com/oy-ai/konyok/issues/1",
+       "pr": false
       },
       {
-       "title": "fix(doctor): mask PEM private keys in shared reports",
+       "title": "Memory guard counts active file cache as used, refuses Qwen4 on a 64 GB Mac with 92% memory free",
        "comments": 1,
-       "url": "https://github.com/pingdotgg/t3os/pull/235",
-       "pr": true
-      },
-      {
-       "title": "fix(doctor): a process reading vite.log is not an orphan dev server",
-       "comments": 4,
-       "url": "https://github.com/pingdotgg/t3os/pull/116",
-       "pr": true
-      },
-      {
-       "title": "feat(setup): show progress during slow steps",
-       "comments": 1,
-       "url": "https://github.com/pingdotgg/t3os/pull/24",
-       "pr": true
-      },
-      {
-       "title": "fix(desktop): typed text keeps letters that are not on the US keyboard",
-       "comments": 2,
-       "url": "https://github.com/pingdotgg/t3os/pull/66",
-       "pr": true
+       "url": "https://github.com/oy-ai/konyok/issues/2",
+       "pr": false
       }
      ]
     }
    }
+  },
+  {
+   "id": "09a7db8ef81f59a6",
+   "kind": "repo",
+   "orig_title": "sherwinvishesh/bungee",
+   "title": "sherwinvishesh/bungee",
+   "what": "음성·텍스트로 앱을 조작하고 작업을 되감는 데스크톱 에이전트",
+   "use": "로컬 모델로 보고서 작성 앱 조작과 작업 되감기 시험하기",
+   "stars": 695,
+   "source": "GitHub",
+   "link": "https://github.com/sherwinvishesh/bungee",
+   "react": {
+    "gh": {
+     "name": "sherwinvishesh/bungee",
+     "stars": 695,
+     "forks": 112,
+     "issues": 0,
+     "url": "https://github.com/sherwinvishesh/bungee",
+     "stars_first": 695,
+     "top_issues": []
+    }
+   }
+  },
+  {
+   "id": "a6a97f1f59238b07",
+   "kind": "discussion",
+   "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+   "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+   "what": "맥 재시작 후 탭과 Claude Code 대화를 복원하는 터미널",
+   "use": "맥에서 문서·분석 자동화용 Claude Code 대화를 이어가기",
+   "stars": null,
+   "source": "GeekNews",
+   "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   }
  ],
  "rest": [
@@ -1254,6 +1326,17 @@
    "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
+   "section": "커뮤니티 화제",
+   "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+   "source": "GeekNews",
+   "date": "2026-12-28",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+  },
+  {
    "section": "국내 AI 뉴스",
    "title": "[해설] “가게에 전화해 예약해줘” 구글 제미나이 에이전트 핵심 기능과 실전 사용법",
    "source": "아웃소싱타임스",
@@ -1820,27 +1903,15 @@
    "link": "https://github.com/zeeekh35k/deepseek-pojia"
   },
   {
-   "section": "새 오픈소스",
-   "title": "sherwinvishesh/bungee",
+   "section": "AX 도구 깃허브",
+   "title": "LiteLoaderCC/LiteloaderCC",
    "source": "GitHub",
    "date": "2026-12-23",
-   "tags": [
-    "에이전트",
-    "오픈모델"
-   ],
-   "mi": false,
-   "link": "https://github.com/sherwinvishesh/bungee"
-  },
-  {
-   "section": "새 오픈소스",
-   "title": "erfanzar/inferrax",
-   "source": "GitHub",
-   "date": "2026-12-22",
    "tags": [
     "LLM"
    ],
    "mi": false,
-   "link": "https://github.com/erfanzar/inferrax"
+   "link": "https://github.com/LiteLoaderCC/LiteloaderCC"
   },
   {
    "section": "새 오픈소스",
@@ -1863,17 +1934,6 @@
    ],
    "mi": false,
    "link": "https://github.com/cscsearching/ai-api-price-calculator"
-  },
-  {
-   "section": "새 오픈소스",
-   "title": "oy-ai/konyok",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://github.com/oy-ai/konyok"
   },
   {
    "section": "새 오픈소스",
@@ -2055,6 +2115,17 @@
    "link": "https://github.com/ravilab619/braintrust-data"
   },
   {
+   "section": "새 오픈소스",
+   "title": "pingdotgg/t3os",
+   "source": "GitHub",
+   "date": "2026-12-21",
+   "tags": [
+    "에이전트"
+   ],
+   "mi": false,
+   "link": "https://github.com/pingdotgg/t3os"
+  },
+  {
    "section": "화제 영상",
    "title": "The future of game development",
    "source": "OpenAI",
@@ -2105,6 +2176,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FCVktTSE9BRXkyOUVlMGI1VXBrbDJ1S0UwN0JGbk9ZVkp4dHhFVVlYdzVTVE5PS3RvZVBpN0N6dlRudDlITW4xUnJ3UGlONVJDY2djWW9nd0VieHZNQmF0ZURtUjdJa2xaNUlEcVJUT09Rek9sOXpXRXNnZDMzS1JMLUUzZzdVbjdGc2JobUhDdXNzUDJOdzBMRjFYSWxaZU5FY2Q4eGlYczhEVkJ4WmVWeGdJb3NMd3I4dGVnUzZNQ0ZocC11YTVNVQ?oc=5"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+   "source": "GeekNews",
+   "date": "2026-12-29",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
   },
   {
    "section": "국내 AI 뉴스",
@@ -2788,17 +2868,6 @@
    "tags": [],
    "mi": false,
    "link": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
-  },
-  {
-   "section": "새 오픈소스",
-   "title": "OnlyTerp/TerpPilot",
-   "source": "GitHub",
-   "date": "2026-12-22",
-   "tags": [
-    "오픈모델"
-   ],
-   "mi": false,
-   "link": "https://github.com/OnlyTerp/TerpPilot"
   },
   {
    "section": "화제 영상",
