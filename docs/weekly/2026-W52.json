@@ -377,17 +377,23 @@
      },
      "gh": {
       "name": "walidboulanouar/freefall",
-      "stars": 45397,
-      "forks": 7473,
-      "issues": 2559,
+      "stars": 46275,
+      "forks": 7570,
+      "issues": 2577,
       "url": "https://github.com/walidboulanouar/freefall",
       "stars_first": 41711,
       "top_issues": [
        {
         "title": "Windows and Linux: help wanted",
-        "comments": 157,
+        "comments": 159,
         "url": "https://github.com/walidboulanouar/freefall/issues/63",
         "pr": false
+       },
+       {
+        "title": "Release Freefall 0.4.0",
+        "comments": 0,
+        "url": "https://github.com/walidboulanouar/freefall/pull/3558",
+        "pr": true
        },
        {
         "title": "feat(brain): add \"undo that\" instant command for the last typing action",
@@ -405,12 +411,6 @@
         "title": "Add cc-switch as a provider: use the proxy Claude Code and Codex already run",
         "comments": 7,
         "url": "https://github.com/walidboulanouar/freefall/pull/2366",
-        "pr": true
-       },
-       {
-        "title": "macOS: speech fallback uses the recording its error is about",
-        "comments": 22,
-        "url": "https://github.com/walidboulanouar/freefall/pull/1788",
         "pr": true
        }
       ]
@@ -451,15 +451,15 @@
      },
      "gh": {
       "name": "lymvista/DeskDive",
-      "stars": 6684,
-      "forks": 761,
-      "issues": 64,
+      "stars": 6896,
+      "forks": 771,
+      "issues": 32,
       "url": "https://github.com/lymvista/DeskDive",
       "stars_first": 5875,
       "top_issues": [
        {
         "title": "[Bug]: macOS pauses the task after clicking Confirm for Enter without explaining why",
-        "comments": 18,
+        "comments": 19,
         "url": "https://github.com/lymvista/DeskDive/issues/149",
         "pr": false
        },
@@ -482,9 +482,9 @@
         "pr": true
        },
        {
-        "title": "overlay_annotate draws nothing visible and session stays in running state (0.3.0, Windows)",
+        "title": "[Bug]: Windows open_url/launch leaves the browser behind other windows, so the session pauses after ",
         "comments": 12,
-        "url": "https://github.com/lymvista/DeskDive/issues/134",
+        "url": "https://github.com/lymvista/DeskDive/issues/161",
         "pr": false
        }
       ]
@@ -519,8 +519,8 @@
     "react": {
      "gh": {
       "name": "xzx34/PaperDraw",
-      "stars": 1270,
-      "forks": 70,
+      "stars": 1290,
+      "forks": 71,
       "issues": 1,
       "url": "https://github.com/xzx34/PaperDraw",
       "stars_first": 1165,

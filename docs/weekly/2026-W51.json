@@ -248,8 +248,8 @@
     "react": {
      "gh": {
       "name": "warpdotdev/open-factory-spec",
-      "stars": 1908,
-      "forks": 143,
+      "stars": 1928,
+      "forks": 144,
       "issues": 9,
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "stars_first": 1811,
@@ -315,9 +315,9 @@
     "react": {
      "gh": {
       "name": "future-agi/omega",
-      "stars": 6766,
-      "forks": 146,
-      "issues": 126,
+      "stars": 7258,
+      "forks": 163,
+      "issues": 132,
       "url": "https://github.com/future-agi/omega",
       "stars_first": 4645,
       "top_issues": [
@@ -387,17 +387,23 @@
      },
      "gh": {
       "name": "walidboulanouar/freefall",
-      "stars": 45397,
-      "forks": 7473,
-      "issues": 2559,
+      "stars": 46275,
+      "forks": 7570,
+      "issues": 2577,
       "url": "https://github.com/walidboulanouar/freefall",
       "stars_first": 41711,
       "top_issues": [
        {
         "title": "Windows and Linux: help wanted",
-        "comments": 157,
+        "comments": 159,
         "url": "https://github.com/walidboulanouar/freefall/issues/63",
         "pr": false
+       },
+       {
+        "title": "Release Freefall 0.4.0",
+        "comments": 0,
+        "url": "https://github.com/walidboulanouar/freefall/pull/3558",
+        "pr": true
        },
        {
         "title": "feat(brain): add \"undo that\" instant command for the last typing action",
@@ -415,12 +421,6 @@
         "title": "Add cc-switch as a provider: use the proxy Claude Code and Codex already run",
         "comments": 7,
         "url": "https://github.com/walidboulanouar/freefall/pull/2366",
-        "pr": true
-       },
-       {
-        "title": "macOS: speech fallback uses the recording its error is about",
-        "comments": 22,
-        "url": "https://github.com/walidboulanouar/freefall/pull/1788",
         "pr": true
        }
       ]
@@ -461,15 +461,15 @@
      },
      "gh": {
       "name": "lymvista/DeskDive",
-      "stars": 6684,
-      "forks": 761,
-      "issues": 64,
+      "stars": 6896,
+      "forks": 771,
+      "issues": 32,
       "url": "https://github.com/lymvista/DeskDive",
       "stars_first": 5875,
       "top_issues": [
        {
         "title": "[Bug]: macOS pauses the task after clicking Confirm for Enter without explaining why",
-        "comments": 18,
+        "comments": 19,
         "url": "https://github.com/lymvista/DeskDive/issues/149",
         "pr": false
        },
@@ -492,9 +492,9 @@
         "pr": true
        },
        {
-        "title": "overlay_annotate draws nothing visible and session stays in running state (0.3.0, Windows)",
+        "title": "[Bug]: Windows open_url/launch leaves the browser behind other windows, so the session pauses after ",
         "comments": 12,
-        "url": "https://github.com/lymvista/DeskDive/issues/134",
+        "url": "https://github.com/lymvista/DeskDive/issues/161",
         "pr": false
        }
       ]
@@ -529,8 +529,8 @@
     "react": {
      "gh": {
       "name": "xzx34/PaperDraw",
-      "stars": 1270,
-      "forks": 70,
+      "stars": 1290,
+      "forks": 71,
       "issues": 1,
       "url": "https://github.com/xzx34/PaperDraw",
       "stars_first": 1165,
@@ -601,9 +601,9 @@
      },
      "gh": {
       "name": "web-casa/divemakeup",
-      "stars": 1528,
-      "forks": 114,
-      "issues": 12,
+      "stars": 1557,
+      "forks": 118,
+      "issues": 6,
       "url": "https://github.com/web-casa/divemakeup",
       "stars_first": 1478,
       "top_issues": [
@@ -626,15 +626,15 @@
         "pr": false
        },
        {
-        "title": "Linux KDE Wayland: portal screencast fails with 'ambiguous multi-monitor stream mapping' under fract",
+        "title": "Llama.cpp model vision support",
         "comments": 3,
-        "url": "https://github.com/web-casa/divemakeup/issues/23",
+        "url": "https://github.com/web-casa/divemakeup/issues/46",
         "pr": false
        },
        {
-        "title": "--mcp-stdio fails on Windows: \"apply owner-only DACL to ...\\l.sock: The file cannot be accessed by t",
+        "title": "Linux Wayland (KDE): approved click is refused as \"Not approved\" when the approval dialog covered th",
         "comments": 3,
-        "url": "https://github.com/web-casa/divemakeup/issues/16",
+        "url": "https://github.com/web-casa/divemakeup/issues/42",
         "pr": false
        }
       ]

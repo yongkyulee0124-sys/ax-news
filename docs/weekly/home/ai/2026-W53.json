@@ -172,9 +172,9 @@
    "react": {
     "gh": {
      "name": "AgentlyLabs/OpenFactory",
-     "stars": 509,
-     "forks": 42,
-     "issues": 0,
+     "stars": 934,
+     "forks": 114,
+     "issues": 1,
      "url": "https://github.com/AgentlyLabs/OpenFactory",
      "stars_first": 509,
      "top_issues": [
@@ -209,6 +209,17 @@
        "pr": true
       }
      ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "1.17.0의 백스페이스 오류를 1.17.1에서 수정",
+      "룸 전용 페이지가 404 오류를 반환함"
+     ],
+     "uses": [],
+     "one": "기능 변경·오류 설명 위주이며 실제 사용 평가는 부족",
+     "v": "r1",
+     "n": 5
     }
    }
   },
@@ -272,7 +283,7 @@
    "react": {
     "gh": {
      "name": "margaretthompson1990/claude-code-skills",
-     "stars": 441,
+     "stars": 475,
      "forks": 0,
      "issues": 1,
      "url": "https://github.com/margaretthompson1990/claude-code-skills",
@@ -312,9 +323,9 @@
     },
     "gh": {
      "name": "context-dot-dev/blood-browser",
-     "stars": 3272,
-     "forks": 222,
-     "issues": 170,
+     "stars": 4253,
+     "forks": 294,
+     "issues": 281,
      "url": "https://github.com/context-dot-dev/blood-browser",
      "stars_first": 3272,
      "top_issues": [
@@ -322,6 +333,18 @@
        "title": "test: harden JS tooling fixture handling",
        "comments": 1,
        "url": "https://github.com/context-dot-dev/blood-browser/pull/122",
+       "pr": true
+      },
+      {
+       "title": "cdp: add shared-memory RGBA8 framebuffer and pointerState protocol",
+       "comments": 7,
+       "url": "https://github.com/context-dot-dev/blood-browser/pull/547",
+       "pr": true
+      },
+      {
+       "title": "Complete native Windows x64 port",
+       "comments": 11,
+       "url": "https://github.com/context-dot-dev/blood-browser/pull/303",
        "pr": true
       },
       {
@@ -335,20 +358,19 @@
        "comments": 3,
        "url": "https://github.com/context-dot-dev/blood-browser/pull/333",
        "pr": true
-      },
-      {
-       "title": "Complete native Windows x64 port",
-       "comments": 8,
-       "url": "https://github.com/context-dot-dev/blood-browser/pull/303",
-       "pr": true
-      },
-      {
-       "title": "Let agents fork a tab into parallel branches replayed from a network tape",
-       "comments": 3,
-       "url": "https://github.com/context-dot-dev/blood-browser/pull/173",
-       "pr": true
       }
      ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [],
+     "uses": [
+      "팝오버 수정 후 마우스 입력 테스트 8개 통과 확인",
+      "CDP 프로덕션 빌드로 대화상자 닫힘 동작 검증"
+     ],
+     "one": "기능 추가·버그 검증 중심이며 실사용 평가는 부족",
+     "v": "r1",
+     "n": 6
     }
    }
   },
@@ -367,8 +389,8 @@
    "react": {
     "gh": {
      "name": "Abomination81/magic-scraper",
-     "stars": 601,
-     "forks": 80,
+     "stars": 616,
+     "forks": 82,
      "issues": 2,
      "url": "https://github.com/Abomination81/magic-scraper",
      "stars_first": 601,
@@ -392,6 +414,19 @@
        "pr": true
       }
      ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "윈도에서 오프라인 데모와 저장 결과 재검증 실패",
+      "파일 시각 비교 차이로 파일 변경 오류 발생"
+     ],
+     "uses": [
+      "윈도에서 오프라인 데모와 결과 재검증 실행"
+     ],
+     "one": "윈도 결과 읽기 오류가 보고됐고 수정안이 제시됨",
+     "v": "r1",
+     "n": 3
     }
    }
   },
@@ -417,43 +452,62 @@
     },
     "gh": {
      "name": "erfanzar/inferrax",
-     "stars": 956,
-     "forks": 71,
-     "issues": 20,
+     "stars": 1046,
+     "forks": 81,
+     "issues": 23,
      "url": "https://github.com/erfanzar/inferrax",
      "stars_first": 956,
      "top_issues": [
       {
        "title": "\"invalid scales/biases for...\" on M1 Pro",
-       "comments": 7,
+       "comments": 8,
        "url": "https://github.com/erfanzar/inferrax/issues/3",
        "pr": false
       },
       {
        "title": "M2 Max (Metal 4, no NAX): Qwen4 oQ4e test-pilot numbers (~12-18 tok/s vs Splash 210 tok/s) + --quant",
-       "comments": 5,
+       "comments": 6,
        "url": "https://github.com/erfanzar/inferrax/issues/4",
        "pr": false
       },
       {
+       "title": "feat(mistral5): support Mistral 5 Flash 422B-A24B (wide hidden, MXFP4 MoE, logit router bias, decay ",
+       "comments": 6,
+       "url": "https://github.com/erfanzar/inferrax/pull/20",
+       "pr": true
+      },
+      {
        "title": "Mistral 5: 2-bit (oQ2e) checkpoints fail with \"non-finite MoE router logits\" on the GPU path - exper",
-       "comments": 4,
+       "comments": 5,
        "url": "https://github.com/erfanzar/inferrax/issues/5",
        "pr": false
       },
       {
-       "title": "Full Java transpilation of inferrax 0.1.0 completed (transpiled + replica, 697 tok/s on CUDA) - bind",
-       "comments": 3,
-       "url": "https://github.com/erfanzar/inferrax/issues/18",
-       "pr": false
-      },
-      {
        "title": "M5 Max 128 GB (macOS 27.2.1): Qwen4-35B-A3B benchmark + 3 findings (Metal 4.1 MxInt8 NAX hang, 4x 16",
-       "comments": 3,
+       "comments": 4,
        "url": "https://github.com/erfanzar/inferrax/issues/15",
        "pr": false
       }
      ]
+    },
+    "summary": {
+     "pos": [
+      "파이썬 없는 러스트·메탈 서버 구현을 호평",
+      "소비자용 맥에서 대형 모델 구동 가능성에 기대"
+     ],
+     "neg": [
+      "짧은 입력 위주 벤치마크가 비현실적이라는 지적",
+      "양자화 품질을 검증할 수치 공개 요구",
+      "모델 파일 인식·양자화 오류와 실행 중단 보고"
+     ],
+     "uses": [
+      "M2 맥스에서 초당 약 12~18토큰을 측정",
+      "M5 맥스에서 장문·동시 요청 벤치마크 수행",
+      "M5 맥스에서 모델을 구동했으나 초당 0.2토큰"
+     ],
+     "one": "구현에는 호평, 실측 성능·호환성에는 우려",
+     "v": "r1",
+     "n": 15
     }
    }
   },
@@ -470,9 +524,9 @@
    "react": {
     "gh": {
      "name": "OnlyTerp/TerpPilot",
-     "stars": 659,
-     "forks": 86,
-     "issues": 39,
+     "stars": 676,
+     "forks": 89,
+     "issues": 9,
      "url": "https://github.com/OnlyTerp/TerpPilot",
      "stars_first": 659,
      "top_issues": [
@@ -507,6 +561,20 @@
        "pr": true
       }
      ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "체스 종료 뒤 추가 수를 요청하는 오류가 보고됨",
+      "체스 세 수 만에 조기 완료하는 문제가 지적됨",
+      "받아쓰기가 숫자·기호·목록을 단어로 작성함"
+     ],
+     "uses": [
+      "실제 웹페이지에서 전체 데모를 리허설함"
+     ],
+     "one": "오류 수정 논의가 중심이며 직접적인 호평은 부족함",
+     "v": "r1",
+     "n": 5
     }
    }
   },
@@ -523,9 +591,9 @@
    "react": {
     "gh": {
      "name": "AgentlyLabs/OpenFactory",
-     "stars": 509,
-     "forks": 42,
-     "issues": 0,
+     "stars": 934,
+     "forks": 114,
+     "issues": 1,
      "url": "https://github.com/AgentlyLabs/OpenFactory",
      "stars_first": 509,
      "top_issues": [
@@ -560,6 +628,17 @@
        "pr": true
       }
      ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "1.17.0의 백스페이스 오류를 1.17.1에서 수정",
+      "룸 전용 페이지가 404 오류를 반환함"
+     ],
+     "uses": [],
+     "one": "기능 변경·오류 설명 위주이며 실제 사용 평가는 부족",
+     "v": "r1",
+     "n": 5
     }
    }
   },
