@@ -1010,6 +1010,97 @@
    "title": "산업 뉴스",
    "items": [
     {
+     "id": "cec7d9b67cc55254",
+     "title": "Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone",
+     "link": "https://www.digitimes.com/news/a20261230VL205/apple-sdc-iphone-materials-lg-display.html",
+     "summary": "Apple has approved M17, Samsung Display's next-generation OLED material set, for its 20th-anniversary iPhone, The Elec reported on Dec. 29. The approval covers materials only. Finished panels still have to win approval, and two other display upgrades once considered for the phone are now expected to be postponed.",
+     "published": "2026-12-30T02:31:12+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261230vl205_files/2_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "b640410d3598f06c",
+     "title": "Samsung reportedly reshapes software talent evaluation around AI",
+     "link": "https://www.digitimes.com/news/a20261229PD219/software-samsung-talent-development-certification.html",
+     "summary": "The rapid proliferation of generative artificial intelligence (GenAI) in software development has led companies to reconsider how they evaluate their software engineers, with Samsung Electronics reportedly scrapping an internal software competency certification exam used for 13 years, along with annual allowances of up to KRW6 million (about US$4,500). The company plans to shift its talent evaluation focus from programming proficiency toward AI applications and the ability to validate development results.",
+     "published": "2026-12-30T02:19:51+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261229pd219_files/1_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "c4acaa67de44f52b",
+     "title": "India's northeastern state approves INR16.18 billion SiC wafer plant by newly formed Silwerk",
+     "link": "https://www.digitimes.com/news/a20261230VL201/sic-plant-wafer-2026-production.html",
+     "summary": "The northeastern Indian state of Assam has approved a plan by Silwerk Private Limited, a Gujarat-based company incorporated in January 2026, to build an INR16.18 billion (US$172.98 million) silicon carbide (SiC) wafer plant. Chief Minister Himanta Biswa Sarma announced the state cabinet's decision on December 29.",
+     "published": "2026-12-30T01:45:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261230vl201_files/1_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "fa5ff75e6f10510e",
+     "title": "US data center boom boosts DRAM outlook",
+     "link": "https://www.digitimes.com/news/a20261229VL219/data-center-dram-outlook-2026-2027.html",
+     "summary": "US data center permit filings tracked by research platform MLQ.ai rose 83% in 2026, while capital expenditure (capex) forecasts for the country's five largest hyperscalers reached approximately US$1.15 trillion for 2027. The increases reinforce the outlook for dynamic random-access memory (DRAM) demand despite growing opposition to data center construction.",
+     "published": "2026-12-30T01:35:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261229vl219_files/2_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "13cc43fe0de6ca6c",
+     "title": "ChipMOS invests NT$227.8 million in Jtron Technology to strengthen equipment tech",
+     "link": "https://www.digitimes.com/news/a20261229PD232/equipment-ic-chipmos-technology-osat.html",
+     "summary": "Outsourced semiconductor assembly and test (OSAT) provider ChipMOS Technologies announced plans to invest NT$227.8 million (US$6.90 million) in semiconductor equipment service provider Jtron Technology, subscribing to its private placement of common shares through a cash capital increase to acquire an expected 7.74% stake. The investment will deepen the strategic partnership between the two Taiwanese companies in semiconductor test equipment technology services, maintenance and repair capacity, and smart manufacturing system integration.",
+     "published": "2026-12-30T01:20:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261229pd232_files/2_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "8ee6900c177e3dbb",
+     "title": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
+     "link": "https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html",
+     "summary": "South Korea's semiconductor exports are forecast to rise 29.9% to US$669 billion in 2027 as global investment in artificial intelligence (AI) data centers drives demand for high-bandwidth memory (HBM) and server memory, according to the Korea Institute for Industrial Economics and Trade (KIET). The industry's growing dependence on AI spending by major technology companies, however, leaves it vulnerable to an investment slowdown.",
+     "published": "2026-12-30T01:00:39+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261229pd210_files/3_b.jpg",
+     "tags": [
+      "HBM·패키징",
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
      "id": "4b879685be73b3d6",
      "title": "Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms",
      "link": "https://www.digitimes.com/news/a20261229PD221/security-ic-design-2026-taiwan-hardware.html",
@@ -1134,7 +1225,7 @@
      "id": "2d5aabacd583087e",
      "title": "2026 review: AI boom drives multiyear memory deals for Samsung, SK Hynix and Micron",
      "link": "https://www.digitimes.com/news/a20261222VL219/samsung-micron-sk-hynix-2026-dram.html",
-     "summary": "Samsung Electronics, SK Hynix and Micron Technology expanded multiyear supply agreements in 2026 as the race to build artificial intelligence (AI) data centers prompted major technology companies to commit billions of dollars to secure memory supplies. The deals have strengthened suppliers' bargaining power while giving them greater certainty over demand as they invest in new manufacturing capacity.",
+     "summary": "Samsung Electronics, SK Hynix and Micron Technology expanded multiyear memory supply agreements in 2026 as major technology companies committed billions of dollars to secure supplies years in advance. The deals are strengthening suppliers' bargaining power and reducing investment risks as chipmakers expand manufacturing capacity.",
      "published": "2026-12-30T00:56:58+00:00",
      "source": "Digitimes",
      "kind": "news",
@@ -1245,26 +1336,6 @@
      }
     },
     {
-     "id": "45f8e4744ef1d9cb",
-     "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
-     "link": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html",
-     "summary": "US President Donald Trump recently indicated his willingness to sign the Export Control Modernization Act of 2026 but reversed his position on December 27, saying he would neither sign nor veto the legislation. As a result, the bill is expected to automatically become law in early January 2027.",
-     "published": "2026-12-29T08:59:00+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261229pd218_files/1_b.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "트럼프 미국 대통령은 12월 27일 수출통제 현대화법에 서명도 거부권 행사도 하지 않겠다고 입장을 바꿨다. 법안은 2027년 1월 초 자동으로 법률이 될 전망이다. 대만 IC 설계업체의 직접 영향은 제한적이나 중국의 대응은 위험 요인이다.",
-     "ko_points": [
-      "수출통제 현대화법",
-      "2027년 1월 초",
-      "중국 대응 위험"
-     ]
-    },
-    {
      "id": "eb24db579030f8b2",
      "title": "Semiconductor Engineering’s Top Tech Videos",
      "link": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
@@ -1284,32 +1355,6 @@
       "메모리·데이터 이동",
       "설계·제조·검사 AI"
      ]
-    },
-    {
-     "id": "740ed80a13bac9f7",
-     "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
-     "link": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html",
-     "summary": "Shanghai wants its artificial intelligence industry to exceed CNY850 billion (about US$127 billion) by 2028 and is backing an effort to develop a foundation model with 10 trillion parameters, several times the size of leading Chinese systems today.",
-     "published": "2026-12-29T06:55:00+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261229vl217_files/2_b.jpg",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "상하이는 2028년까지 AI 산업 규모를 8500억 위안 이상으로 키우고, 학습으로 조정하는 내부 값인 매개변수가 10조 개인 기반 모델 개발을 지원한다. 모델 규모는 현재 중국 주요 시스템의 수 배지만 칩 부족이 걸림돌이다.",
-     "ko_points": [
-      "2028년",
-      "8500억 위안 이상",
-      "매개변수 10조 개"
-     ],
-     "ko_big": {
-      "value": "10조 개",
-      "label": "모델 매개변수 수"
-     }
     },
     {
      "id": "643977967cebe80d",
@@ -2383,6 +2428,104 @@
    "title": "국내 뉴스",
    "items": [
     {
+     "id": "10e30496563f404b",
+     "title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시설공사만 1조",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNGtieVpQS00waFRoUFl0REZaQjJZc1ZMT1VWSWlhc2lScVJqWGw2R2NMM0JheHJBdGF5N2gzYmRIbF81TTBRdkhSdERoVEZDUlBMekFqLVRuLWVsSjNxVERPYmxtS0JvRjJkWg?oc=5",
+     "summary": "",
+     "published": "2026-12-30T02:48:38+00:00",
+     "source": "생생비즈플러스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "3e7b6fcfde2d27a3",
+     "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYXF3X0phZ3o3QW0wdldyNHVRR244X1ZkblY0UW03Um4tVGI1NDZuMGx0QWFLWjQyclVzNFltMDlZSGFDWTU2SFBrYWpPUnpoeDZGS2txenFTd1XSAWBBVV95cUxQZmhiZk1oZEpfTVJCSEF2RTlTblM0M2o0SXhMYUs4M3QtU0lIYm5WUUIzVHNyUHFidFVuRDNucjN1RExyM29ZS2FmQkRuRjVlNUFqRWtVRndiVzB4MDJ5NTU?oc=5",
+     "summary": "",
+     "published": "2026-12-30T02:32:06+00:00",
+     "source": "연합뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "e75020945c84cbd9",
+     "title": "美 반도체 규제법 시행 D-2…다시 고개드는 D램값 우려",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdGlHaUphdGpfb0ZMaU80aVUtb2pCUU14SW4xZXR4NjNUZGhONm0zNXlwN3NSSkFMeVB5bEFlU1VBWXdzTGxYQlVLZXZwUGU1czRZUEJRU1pndG5yeFJfb0tjd3VUZ1oxcjBmVA?oc=5",
+     "summary": "",
+     "published": "2026-12-30T02:23:42+00:00",
+     "source": "중소기업신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "6f338b10c06a91b9",
+     "title": "화순군, 반도체 소재·부품·장비 기업 유치 전략 수립 학술연구용역 발주, 용인특례시 반도체 클러스터 현장 시찰",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdGJzNFVtVF9hM1dWSmhUdDJVVGdXdzlJRzZkWTVJUm5uYkk4dzM3OEJUaHJNbjNYS0NNUmlOTWxrV0E1bG12UXBsc3o4VEZLNlVLOVM0bDVUclB6T1FHU1lKMno5S2lFLWJPbHFB?oc=5",
+     "summary": "",
+     "published": "2026-12-30T02:11:32+00:00",
+     "source": "폴리뉴스 Polinews",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "7d57499b8cbea4d6",
+     "title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wTmp4ZGpQR1NjcjFSRVBidEpMZDJuQTE1UlFadHZldU9VZUJkOGdnMzJjckN5STJLbTFKajRCVFF2UmI3Um9VTDFJcHFBdmtCQzROX2RrZ0Z4NmFYbkp1NFpRbkdMa0FQYXdQUA?oc=5",
+     "summary": "",
+     "published": "2026-12-30T02:11:13+00:00",
+     "source": "스마트비즈",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "68aa4349fb70205f",
+     "title": "삼성전자·LG디스플레이, AI 저전력 반도체 경쟁의 숨은 수혜주 되나",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGbXZuamtlUnR6ZWY2aHZRYzNDdXRRQWJ0aW9ZajZOTkswOU5nalExWUY2V1JIN29OLVVfODNkaVZyZV9tNDRlelhPa0tHSEdYTXZMM25lbVRCUmxFdDJzR1BRVTVRclVYRVZNYl93TjVwUXc?oc=5",
+     "summary": "",
+     "published": "2026-12-30T01:57:56+00:00",
+     "source": "핀포인트뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
      "id": "2dab5be793a832a4",
      "title": "동부건설, SK하이닉스 용인 반도체 시설 공사 수주",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sMG9tQ0dtMzI2by1seDFfVDFKNEJPQ1lGbmFkOVJXZnBoa3p4UndlRkQ2cVd5NGJhVkt5eU0tSHlXZ1hIZEh4SkJTNlJBZkdPTkJQVGF0d1RuM1RFUGJXcmlmaEtDTnhLQVhr?oc=5",
@@ -2531,6 +2674,22 @@
      }
     },
     {
+     "id": "422d77bdccac4c78",
+     "title": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 산업시설 1조 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QXJqUG5STlRKZk15dkxDVy1ETXVHeE5OdXgxNUo5cVByWUhxVG5MSXJTaFRtcXp4QnVCbWNxTC03aGlDdEx1RXV4OHFtV3Npa0dZLUhJX09NWGZLSkhHTXhXMA?oc=5",
+     "summary": "",
+     "published": "2026-12-30T01:30:02+00:00",
+     "source": "쿠키뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
      "id": "0a968bfdac590980",
      "title": "SK하이닉스 용인 공사 따낸 동부건설…반도체 수주 1조원 돌파",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUVVhfQ1lRaHVEZXBBYmo1QldzUmxQd2dObFlVdGF6dkVUYmdocVNKSWNrdllESVR0TENzZjU1MzZJWHg4bDdSbUF3SkpWUlV6Vy1lSndoTzR0Q2RIRlFQczNSZVFZMVJuaHZOZ3RCcy0?oc=5",
@@ -2609,12 +2768,12 @@
      }
     },
     {
-     "id": "f7ff5763a0cef2cd",
+     "id": "ef7d854320985c08",
      "title": "동부건설, SK하이닉스 용인반도체 클러스터 3천231억 공사 수주",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GQ3RkV290RWJCTGRQcExMZ0NtVWs3WUlwYVkybVBWSm5TTUp0YlRDQ2QwQ1pwRXdhZ2duYlhLd2FDbHZYVVlENDQwNzhBeUhCcF91MmhjX0gwUXotMXFIS1JEZEtITmZMV2NBZlduRVNwdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFEwNDVwVU90V1NRaVlXZVFLcVNhZTZiVjJKZEc3a2QzRU9GN21pbFpIRjJRR3VSc3dJSTVCQnJLQjN1WEZZZ2dlUEllUk5pZGdnZmJhcjJOdVV3OGhrZEJEM3NZQ2lUVXBCekF2UHk?oc=5",
      "summary": "",
-     "published": "2026-12-30T01:04:58+00:00",
-     "source": "KB Think",
+     "published": "2026-12-30T01:05:03+00:00",
+     "source": "연합인포맥스",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2622,17 +2781,7 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "동부건설이 SK하이닉스 용인 반도체 클러스터에서 3231억원 규모의 공사를 수주했다.",
-     "ko_points": [
-      "동부건설",
-      "SK하이닉스",
-      "3231억원 수주"
-     ],
-     "ko_big": {
-      "value": "3231억원",
-      "label": "공사 수주액"
-     }
+     "new": true
     },
     {
      "id": "3131bea79885258d",
@@ -2655,6 +2804,22 @@
       "엘티씨 인수",
       "SK하이닉스 협력사"
      ]
+    },
+    {
+     "id": "4b5f66bedf0f12fd",
+     "title": "동부건설, SK하이닉스 용인 반도체 클러스터 공사 수주…3213억원 규모",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OUkM0MHVockhhSE5iekpSci0xb1Nqd2NnZTd4di12ZXJKRFRfUGozd0tzUnNocndwUmdHcU5wV3hpZmZmRm80MU11R2dJZkRmVW41SXZ3dFNSZzI2cldpRUllVWdoZ2M20gFsQVVfeXFMT3ZHMlpxM0ZiQjJUZXI3bkZLamVlVW55QXdpWnRTZ2FDQ2VCYVRlOURTVXZEZjBpNEJOQ1VGSmlkeVlpbk5GSDhQd0N0QlBmN2Qzb0NJZ1duN1EtY3lScFdQTjBHWm9TQ3pNTzZ6?oc=5",
+     "summary": "",
+     "published": "2026-12-30T01:00:35+00:00",
+     "source": "직썰",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
     },
     {
      "id": "ed842251cc5a98a1",
@@ -2707,6 +2872,22 @@
       "value": "3213억원",
       "label": "단독 공사 수주액"
      }
+    },
+    {
+     "id": "e5b0b86f81735064",
+     "title": "동부건설, ‘SK하이닉스 용인’서 3213억 일감 확보",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ib3FkNjgyM0ZheU5tNGFBVG5VaUhGcHMxcFppc2RFQlJLczBBLURObEhzcE9DOEN5SldHMjVzZl9KSFRfOG5Wb00yNG84VFNxVi0xeU9ETzhBbldkNHNJNjYxWUxnZ0xBX3piWg?oc=5",
+     "summary": "",
+     "published": "2026-12-30T00:30:18+00:00",
+     "source": "뉴시안",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
     },
     {
      "id": "6183422be104664b",
@@ -2901,210 +3082,6 @@
       "조상연 사장",
       "삼성전자",
       "시스템 반도체"
-     ]
-    },
-    {
-     "id": "12da9cbe9ed2f60e",
-     "title": "AI 열풍에 역대급이었던 코스피, 랠리 후 결국 과열 경고등",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GODhlZjE2cUc2NXN4U3dodkFHemRvZzlMQVRLdDdzdjlyRDg2OUg2eFRQU04taEZERGhQUTNEZG5Ua2JiQWNLUlMxQUdOUXlWalRURDQzZG1idl9wbGc?oc=5",
-     "summary": "",
-     "published": "2026-12-29T23:56:22+00:00",
-     "source": "더구루",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "AI 열풍으로 역대급 랠리를 보인 코스피에 과열 경고가 제기됐다.",
-     "ko_points": [
-      "AI 열풍",
-      "코스피 랠리",
-      "과열 경고"
-     ]
-    },
-    {
-     "id": "60b0f367c33f2a45",
-     "title": "삼성·SK하이닉스 중국 허가 만료 임박..주성엔지니어링·원익IPS 등 발주 위축 우려",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3RHJZWDQ0OEgwaGtqNGNJdnhVYVBEY2NuNlphSUU2RjlEb1FtT0M4Uml6NzA4eW5zMjk0bmVWNTJUMjVFcEZxOXBGR2ZFcmU2cHc?oc=5",
-     "summary": "",
-     "published": "2026-12-29T23:40:43+00:00",
-     "source": "한국정경신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "삼성·SK하이닉스의 중국 허가 만료가 임박하면서 주성엔지니어링·원익IPS 등의 발주 위축 우려가 나왔다.",
-     "ko_points": [
-      "중국 허가 만료 임박",
-      "주성엔지니어링",
-      "원익IPS"
-     ]
-    },
-    {
-     "id": "c1c091ec53e350b1",
-     "title": "Data Protection Watchdog to Extend Liability to Cloud and Software Providers",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16801",
-     "summary": "South Korea plans to amend its data protection law to allow regulators to issue corrective recommendations to cloud computing, software (SW) and information system providers that process personal data on behalf of businesses. The move follows a series of cyberattacks on service providers that result",
-     "published": "2026-12-29T23:21:12+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16801_17173_1344.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "한국은 기업을 대신해 개인정보를 처리하는 클라우드·소프트웨어·정보시스템 제공업체에도 시정 권고를 할 수 있도록 법 개정을 추진한다. 서비스 제공업체를 겨냥한 사이버공격이 잇따른 데 따른 조치다.",
-     "ko_points": [
-      "개인정보보호법 개정",
-      "클라우드·SW 제공업체",
-      "시정 권고 대상 확대"
-     ]
-    },
-    {
-     "id": "1db4d666c4f06d19",
-     "title": "SOOP, Google Play to Co-Invest in StarCraft Team League",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16796",
-     "summary": "SOOP and Google Play will jointly invest in and operate the AfreecaTV StarCraft Team League (ASTL), a team-based StarCraft competition, beginning in January 2027. The partnership, which builds on Google Play\\'s sponsorship of the existing StarCraft individual league, will also expand to StarCraft II",
-     "published": "2026-12-29T23:21:12+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16796_17169_011.jpeg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "SOOP과 구글플레이가 2027년 1월부터 스타크래프트 팀 리그 ASTL에 공동 투자하고 운영한다. 기존 개인 리그 후원에서 팀 리그 공동 운영으로 협력을 넓히며, 스타크래프트 II로도 확대한다.",
-     "ko_points": [
-      "SOOP·구글플레이",
-      "ASTL 공동 투자·운영",
-      "스타크래프트 II 확대"
-     ],
-     "ko_big": {
-      "value": "2027년1월",
-      "label": "공동 운영 시작"
-     }
-    },
-    {
-     "id": "271a723d6aff0443",
-     "title": "PIPC: AI Service Providers Remain Liable for Data Leaks Even With User Approval",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16795",
-     "summary": "Personal information protection obligations remain with service providers even when an AI assistant leaks users\\' personal data while carrying out tasks approved by users. The same applies when an AI system behaves in ways the service provider did not anticipate.The Personal Information Protection Co",
-     "published": "2026-12-29T23:21:12+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16795_17168_5519.png",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "개인정보보호위원회는 AI 비서가 사용자에게 승인받은 작업 중 개인정보를 유출해도 서비스 제공업체의 보호 의무가 유지된다고 설명했다. 업체가 예상하지 못한 AI 동작으로 유출이 발생해도 같은 원칙이 적용된다.",
-     "ko_points": [
-      "개인정보보호위원회",
-      "AI 개인정보 유출",
-      "사용자 승인에도 의무 유지"
-     ]
-    },
-    {
-     "id": "d4ab1ecac9bbf805",
-     "title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16794",
-     "summary": "Cryptocurrency exchange Coinbase is suspected of losing more than $86 million worth of digital assets in a cyberattack.Coinbase said a \\\"small amount\\\" of funds had been withdrawn, without specifying the amount. The company said customer assets and business operations were unaffected and that it had p",
-     "published": "2026-12-29T23:21:12+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16794_17167_5143.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "코인베이스가 사이버공격으로 8600만달러 넘는 디지털 자산을 탈취당했다는 의혹이 제기됐다. 회사는 금액을 밝히지 않은 채 소액의 자금 인출을 인정했으며, 고객 자산과 사업 운영에는 영향이 없다고 밝혔다.",
-     "ko_points": [
-      "코인베이스",
-      "8600만달러 초과 의혹",
-      "회사 측 소액 인출 인정"
-     ],
-     "ko_big": {
-      "value": "8600만달러",
-      "label": "탈취 의심액 초과 기준"
-     }
-    },
-    {
-     "id": "3ea9414b5b797da2",
-     "title": "AUTOCRYPT to Unveil Automotive PQC Migration Roadmap",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16842",
-     "summary": "AUTOCRYPT said on Dec. 29 that it will unveil its post-quantum cryptography (PQC) migration roadmap at CES 2027, the world’s largest IT and consumer electronics exhibition, scheduled for Jan. 6-9 in Las Vegas.Vehicles typically remain in service for 10 to 15 years or longer. Cryptographic technologi",
-     "published": "2026-12-29T23:20:49+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16842_17211_87.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "아우토크립트는 CES 2027에서 차량용 암호를 양자컴퓨터에 대비한 암호로 바꾸는 전환 로드맵을 공개할 예정이다. 행사는 1월 6~9일 라스베이거스에서 열린다.",
-     "ko_points": [
-      "아우토크립트",
-      "차량용 PQC 전환",
-      "CES 2027"
-     ],
-     "ko_big": {
-      "value": "1월6~9일",
-      "label": "CES 2027 일정"
-     }
-    },
-    {
-     "id": "8ed4317de778671d",
-     "title": "GITSN’s Share Offering Draws 200 Billion Won in Subscriptions",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16841",
-     "summary": "GITSN’s small-scale public share offering recorded a subscription ratio of 66.70 to 1, with total subscriptions exceeding 66 times the initial fundraising target.GITSN said on Dec. 29 that it received 661 subscription applications through SK Securities on Dec. 28. Investors subscribed for 77,256,908",
-     "published": "2026-12-29T23:20:49+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16841_17210_525.png",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "GITSN의 소액공모 청약 경쟁률이 66.70대 1을 기록했고, 청약 규모는 초기 자금 조달 목표의 66배를 넘었다. 12월 28일 SK증권을 통해 접수된 청약 신청은 661건이다.",
-     "ko_points": [
-      "GITSN 소액공모",
-      "경쟁률 66.70대 1",
-      "청약 신청 661건"
-     ],
-     "ko_big": {
-      "value": "66.70대1",
-      "label": "청약 경쟁률"
-     }
-    },
-    {
-     "id": "01371493fe793324",
-     "title": "SOOSAN INT Adds PQC to Encrypted Communications",
-     "link": "https://www.thelec.net/news/articleView.html?idxno=16838",
-     "summary": "SOOSAN INT said on Dec. 29 that it has integrated international standards-based hybrid quantum-resistant key exchange technology into its harmful website blocking solution, eWalker SWG, and Secure Sockets Layer (SSL) visibility solution, ePrism SSL VA.The technology combines the conventional cryptog",
-     "published": "2026-12-29T23:20:49+00:00",
-     "source": "THE ELEC",
-     "kind": "news",
-     "image": "https://cdn.thelec.net/news/photo/202612/16838_17207_5624.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": true,
-     "ko_summary": "수산아이앤티는 유해 사이트 차단 솔루션 eWalker SWG와 SSL 가시성 솔루션 ePrism SSL VA에 양자컴퓨터에 대비한 키 교환 기술을 추가했다. 국제 표준에 기반한 하이브리드 방식을 적용했다.",
-     "ko_points": [
-      "수산아이앤티",
-      "하이브리드 키 교환",
-      "양자내성 암호"
      ]
     },
     {
@@ -4639,6 +4616,25 @@
    "title": "AI × 반도체",
    "items": [
     {
+     "id": "bd2231d770e80851",
+     "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+     "link": "https://arxiv.org/abs/2612.46393",
+     "summary": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern how they learn from feedback. Most RSI research focuses on virtual domains where feedback is inexpensive but rarely grounded in physical outcomes. In chip design, editable and exec…",
+     "published": "2026-12-29T11:09:12+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Biao Shi, Zhongxin Huang, Xing Zhang, Ke Sun 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
      "id": "d9e7e11553e4f0be",
      "title": "EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning",
      "link": "https://arxiv.org/abs/2612.42749",
@@ -5149,8 +5145,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 86073,
-      "heat": 4036
+      "views": 86909,
+      "heat": 3867
      },
      "image": "https://i4.ytimg.com/vi/oBLTCmi7ffg/hqdefault.jpg",
      "tags": [

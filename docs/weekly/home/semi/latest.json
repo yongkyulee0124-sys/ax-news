@@ -4,7 +4,7 @@
  "week": "2026-W53",
  "monday": "2026-12-28",
  "range": "2026.12.28 ~ 01.03",
- "count": 216,
+ "count": 221,
  "flow": [
   "낸드 검사장비 수주와 범프 검사장비 첫 출하",
   "반도체 시설 투자와 수출통제 불확실성 병존",
@@ -14,39 +14,30 @@
  "team_label": "계측·검사 팀이 볼 것",
  "highlight": {
   "app": "semi",
-  "kicker": "범프 광학검사",
-  "title": "범프 검사, 첫 출하",
-  "sub": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-  "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-  "num": "103장/시간",
-  "num_label": "웨이퍼 검사 처리량",
-  "for_us": "처리량과 함께 대상별 측정 정밀도와 검사 조건을 확인하자. 자료에는 정밀도와 시간당 103장의 측정 조건이 제시되지 않았다.",
+  "kicker": "계측·검사 뉴스",
+  "title": "디아이, 낸드 검사장비 210억원 공급",
+  "sub": "주요 낸드 생산거점의 검사장비 발주 규모를 보여준다.",
+  "story": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
+  "num": "210억원",
+  "num_label": "낸드 검사장비 공급계약",
+  "for_us": "고적층 낸드 생산거점의 검사장비 수요를 확인할 수 있다. 구체적인 검사 항목과 성능은 자료에 없다.",
   "for_us_label": "계측·검사 관점",
   "href": "feature/semi/2026-W53.html",
-  "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
+  "orig": "https://sateconomy.co.kr/news/view/1065591965923647",
   "sources": [
-   "한스경제",
-   "뉴스핌",
-   "매일경제",
-   "와이드경제",
-   "AI 매터스"
+   "토요경제",
+   "FA저널",
+   "디지털투데이",
+   "데이터투자"
   ],
   "numbers": [
    {
-    "value": "8인치",
-    "label": "지원 웨이퍼"
-   },
-   {
-    "value": "12인치",
-    "label": "지원 웨이퍼"
-   },
-   {
-    "value": "103장/시간",
-    "label": "웨이퍼 검사 처리량"
+    "value": "210억원",
+    "label": "낸드 검사장비 공급계약"
    }
   ],
-  "summary": "영우디에스피가 자체 개발한 ‘베가 S-1000’을 처음 출하했다.",
-  "id": "e5606fb3a705a552",
+  "summary": "주요 낸드 생산거점의 검사장비 발주 규모를 보여준다.",
+  "id": "4823e8a53fe0e96c",
   "react": null
  },
  "top": [
@@ -109,32 +100,16 @@
    "aa": null
   },
   {
-   "id": "2dab5be793a832a4",
-   "title": "동부건설, 용인 반도체 시설 수주",
-   "orig_title": "동부건설, SK하이닉스 용인 반도체 시설 공사 수주",
-   "line": "동부건설이 SK하이닉스 용인 반도체 시설 공사를 수주했다.",
-   "for_us": "업계 흐름 참고. 계측·검사 장비 수요와 연결할 세부 정보는 없다.",
-   "source": "CNB뉴스",
-   "n_sources": 3,
+   "id": "7d57499b8cbea4d6",
+   "title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
+   "orig_title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
+   "line": "동부건설이 SK하이닉스 용인 공사 3213억원을 수주하며 반도체 산업시설 수주액이 1조원을 넘었다.",
+   "for_us": "",
+   "source": "스마트비즈",
+   "n_sources": 7,
    "date": "2026-12-30",
    "tags": [],
-   "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030762",
-   "kind": "news",
-   "cat": null,
-   "query": null,
-   "aa": null
-  },
-  {
-   "id": "64dcd6b72b6fb635",
-   "title": "동부건설, 반도체 수주 1조원 돌파",
-   "orig_title": "동부건설, 올해 반도체 수주 1조 돌파…SK하이닉스 전 사업장 시공 맡는다",
-   "line": "동부건설의 올해 반도체 공사 수주가 1조원을 넘어섰으며, SK하이닉스 전 사업장 시공을 맡는다.",
-   "for_us": "팹·첨단 패키징 시설 투자에 관한 업계 흐름 참고. 계측·검사 장비 발주 규모와 시점은 자료에 없다.",
-   "source": "데이터투자",
-   "n_sources": 2,
-   "date": "2026-12-30",
-   "tags": [],
-   "link": "https://www.datatooza.com/article/2026123010324482485e62b88ae2_80",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=163880",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -479,6 +454,67 @@
   },
   {
    "section": "산업 뉴스",
+   "title": "Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL205/apple-sdc-iphone-materials-lg-display.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung reportedly reshapes software talent evaluation around AI",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261229PD219/software-samsung-talent-development-certification.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "India's northeastern state approves INR16.18 billion SiC wafer plant by newly formed Silwerk",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL201/sic-plant-wafer-2026-production.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "US data center boom boosts DRAM outlook",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261229VL219/data-center-dram-outlook-2026-2027.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "ChipMOS invests NT$227.8 million in Jtron Technology to strengthen equipment tech",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261229PD232/equipment-ic-chipmos-technology-osat.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html"
+  },
+  {
+   "section": "산업 뉴스",
    "title": "Chip security goes beyond PQC as EU CRA tests Taiwan IC design firms",
    "source": "Digitimes",
    "date": "2026-12-30",
@@ -553,6 +589,62 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시설공사만 1조",
+   "source": "생생비즈플러스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNGtieVpQS00waFRoUFl0REZaQjJZc1ZMT1VWSWlhc2lScVJqWGw2R2NMM0JheHJBdGF5N2gzYmRIbF81TTBRdkhSdERoVEZDUlBMekFqLVRuLWVsSjNxVERPYmxtS0JvRjJkWg?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+   "source": "연합뉴스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYXF3X0phZ3o3QW0wdldyNHVRR244X1ZkblY0UW03Um4tVGI1NDZuMGx0QWFLWjQyclVzNFltMDlZSGFDWTU2SFBrYWpPUnpoeDZGS2txenFTd1XSAWBBVV95cUxQZmhiZk1oZEpfTVJCSEF2RTlTblM0M2o0SXhMYUs4M3QtU0lIYm5WUUIzVHNyUHFidFVuRDNucjN1RExyM29ZS2FmQkRuRjVlNUFqRWtVRndiVzB4MDJ5NTU?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "美 반도체 규제법 시행 D-2…다시 고개드는 D램값 우려",
+   "source": "중소기업신문",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdGlHaUphdGpfb0ZMaU80aVUtb2pCUU14SW4xZXR4NjNUZGhONm0zNXlwN3NSSkFMeVB5bEFlU1VBWXdzTGxYQlVLZXZwUGU1czRZUEJRU1pndG5yeFJfb0tjd3VUZ1oxcjBmVA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "화순군, 반도체 소재·부품·장비 기업 유치 전략 수립 학술연구용역 발주, 용인특례시 반도체 클러스터 현장 시찰",
+   "source": "폴리뉴스 Polinews",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdGJzNFVtVF9hM1dWSmhUdDJVVGdXdzlJRzZkWTVJUm5uYkk4dzM3OEJUaHJNbjNYS0NNUmlOTWxrV0E1bG12UXBsc3o4VEZLNlVLOVM0bDVUclB6T1FHU1lKMno5S2lFLWJPbHFB?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성전자·LG디스플레이, AI 저전력 반도체 경쟁의 숨은 수혜주 되나",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGbXZuamtlUnR6ZWY2aHZRYzNDdXRRQWJ0aW9ZajZOTkswOU5nalExWUY2V1JIN29OLVVfODNkaVZyZV9tNDRlelhPa0tHSEdYTXZMM25lbVRCUmxFdDJzR1BRVTVRclVYRVZNYl93TjVwUXc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "동부건설, SK하이닉스 용인 반도체 시설 공사 수주",
+   "source": "CNB뉴스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sMG9tQ0dtMzI2by1seDFfVDFKNEJPQ1lGbmFkOVJXZnBoa3p4UndlRkQ2cVd5NGJhVkt5eU0tSHlXZ1hIZEh4SkJTNlJBZkdPTkJQVGF0d1RuM1RFUGJXcmlmaEtDTnhLQVhr?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "동부건설, SK하이닉스 용인서 3213억원 수주…반도체 산업시설 수주 1조 돌파",
    "source": "헤럴드경제",
    "date": "2026-12-30",
@@ -589,6 +681,24 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "동부건설, 올해 반도체 수주 1조 돌파…SK하이닉스 전 사업장 시공 맡는다",
+   "source": "데이터투자",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzXzJKT0tGNnlMMWtsOGN1ZXFQcXlTWHFDUkNoMXppX2ViYVpMeGlwX01xTndfLTNCZXQxSGZRWDBFUG9XRW9UaWxWYjlFbnhmaHk4bE9vUW53WnlIZTZVb0xKeGt2SkZUeEN3QzduY3VVQmM?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 산업시설 1조 돌파",
+   "source": "쿠키뉴스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QXJqUG5STlRKZk15dkxDVy1ETXVHeE5OdXgxNUo5cVByWUhxVG5MSXJTaFRtcXp4QnVCbWNxTC03aGlDdEx1RXV4OHFtV3Npa0dZLUhJX09NWGZLSkhHTXhXMA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "SK하이닉스 용인 공사 따낸 동부건설…반도체 수주 1조원 돌파",
    "source": "신아일보",
    "date": "2026-12-30",
@@ -617,11 +727,11 @@
   {
    "section": "국내 뉴스",
    "title": "동부건설, SK하이닉스 용인반도체 클러스터 3천231억 공사 수주",
-   "source": "KB Think",
+   "source": "연합인포맥스",
    "date": "2026-12-30",
    "tags": [],
    "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GQ3RkV290RWJCTGRQcExMZ0NtVWs3WUlwYVkybVBWSm5TTUp0YlRDQ2QwQ1pwRXdhZ2duYlhLd2FDbHZYVVlENDQwNzhBeUhCcF91MmhjX0gwUXotMXFIS1JEZEtITmZMV2NBZlduRVNwdw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GMFEwNDVwVU90V1NRaVlXZVFLcVNhZTZiVjJKZEc3a2QzRU9GN21pbFpIRjJRR3VSc3dJSTVCQnJLQjN1WEZZZ2dlUEllUk5pZGdnZmJhcjJOdVV3OGhrZEJEM3NZQ2lUVXBCekF2UHk?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -631,6 +741,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dXFuMWNUaHhzX2dBNFVBSEF6Y1Mxelo5Zmp6MGZSeHYxLVgzWUc2Vy1CREtSbW85UjRCS2dkRmZwdmFySFFrdDVic3Z6WDJ3LXJybWhySE56RjZpVlR5Tk1Za005NklXM1dRZDBkdEJteW8?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "동부건설, SK하이닉스 용인 반도체 클러스터 공사 수주…3213억원 규모",
+   "source": "직썰",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OUkM0MHVockhhSE5iekpSci0xb1Nqd2NnZTd4di12ZXJKRFRfUGozd0tzUnNocndwUmdHcU5wV3hpZmZmRm80MU11R2dJZkRmVW41SXZ3dFNSZzI2cldpRUllVWdoZ2M20gFsQVVfeXFMT3ZHMlpxM0ZiQjJUZXI3bkZLamVlVW55QXdpWnRTZ2FDQ2VCYVRlOURTVXZEZjBpNEJOQ1VGSmlkeVlpbk5GSDhQd0N0QlBmN2Qzb0NJZ1duN1EtY3lScFdQTjBHWm9TQ3pNTzZ6?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -649,6 +768,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YQjhqYjdGNXlHOUpOZG1ISDRabmoxYmVkWDdCZU5TVm4tSUd1SVEwMjRFb2JZYkxSNk80eTM3aDRHT0xYVHlVQktEMFlFQkd6Snc3SGtYelJHV2NYS290eUtYVXhHZUVw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "동부건설, ‘SK하이닉스 용인’서 3213억 일감 확보",
+   "source": "뉴시안",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ib3FkNjgyM0ZheU5tNGFBVG5VaUhGcHMxcFppc2RFQlJLczBBLURObEhzcE9DOEN5SldHMjVzZl9KSFRfOG5Wb00yNG84VFNxVi0xeU9ETzhBbldkNHNJNjYxWUxnZ0xBX3piWg?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -785,15 +913,6 @@
   },
   {
    "section": "산업 뉴스",
-   "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
-   "source": "Digitimes",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html"
-  },
-  {
-   "section": "산업 뉴스",
    "title": "Semiconductor Engineering’s Top Tech Videos",
    "source": "Semiconductor Engineering",
    "date": "2026-12-29",
@@ -802,17 +921,6 @@
    ],
    "mi": false,
    "link": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/"
-  },
-  {
-   "section": "산업 뉴스",
-   "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
-   "source": "Digitimes",
-   "date": "2026-12-29",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html"
   },
   {
    "section": "산업 뉴스",
@@ -943,91 +1051,6 @@
    ],
    "mi": false,
    "link": "https://www.digitimes.com/news/a20261222VL223/huawei-nvidia-chips-2026-chipmakers.html"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "AI 열풍에 역대급이었던 코스피, 랠리 후 결국 과열 경고등",
-   "source": "더구루",
-   "date": "2026-12-29",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GODhlZjE2cUc2NXN4U3dodkFHemRvZzlMQVRLdDdzdjlyRDg2OUg2eFRQU04taEZERGhQUTNEZG5Ua2JiQWNLUlMxQUdOUXlWalRURDQzZG1idl9wbGc?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "삼성·SK하이닉스 중국 허가 만료 임박..주성엔지니어링·원익IPS 등 발주 위축 우려",
-   "source": "한국정경신문",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3RHJZWDQ0OEgwaGtqNGNJdnhVYVBEY2NuNlphSUU2RjlEb1FtT0M4Uml6NzA4eW5zMjk0bmVWNTJUMjVFcEZxOXBGR2ZFcmU2cHc?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "Data Protection Watchdog to Extend Liability to Cloud and Software Providers",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16801"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "SOOP, Google Play to Co-Invest in StarCraft Team League",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16796"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "PIPC: AI Service Providers Remain Liable for Data Leaks Even With User Approval",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [
-    "AI·ML"
-   ],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16795"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "Coinbase Suffers Christmas Day Hack, $80 Million in Crypto Suspected Stolen",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16794"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "AUTOCRYPT to Unveil Automotive PQC Migration Roadmap",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16842"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "GITSN’s Share Offering Draws 200 Billion Won in Subscriptions",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16841"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "SOOSAN INT Adds PQC to Encrypted Communications",
-   "source": "THE ELEC",
-   "date": "2026-12-29",
-   "tags": [],
-   "mi": false,
-   "link": "https://www.thelec.net/news/articleView.html?idxno=16838"
   },
   {
    "section": "국내 뉴스",
@@ -1295,6 +1318,17 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxMHJ4bVo1N3IzTjVNRmY3UmtTVmdFcHdJY2dWbFBXZ1k4TnZzdUJEeUNOODNvV29Wc1l0eFlMeW90czZTanNMajhkanN2VFZyczljTnBheTlqMzd0?oc=5"
+  },
+  {
+   "section": "AI × 반도체",
+   "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+   "source": "arXiv",
+   "date": "2026-12-29",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://arxiv.org/abs/2612.46393"
   },
   {
    "section": "화제 영상",

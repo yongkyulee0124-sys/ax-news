@@ -6,17 +6,12 @@
   "section": "국내 AI 뉴스",
   "sources": [
    "매일일보",
-   "CWN",
-   "아주경제",
    "재경일보",
    "뉴스인사이드",
    "Chosunbiz",
    "미래경제",
    "월요신문",
    "www.dt.co.kr",
-   "천지일보",
-   "이데일리",
-   "파이낸셜포스트",
    "중앙이코노미뉴스"
   ],
   "tags": [
@@ -39,12 +34,13 @@
   "tags": []
  },
  {
-  "title": "동원그룹, AI 에이전트 200여개 도입…연간 업무시간 35만시간 절감",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YckJkSmoxU1dpRWFlTm44R3Jialg4VENLMTc5RVNuZkdmcms5VjVCQXREY0lCLXpFR0dsTjQ5d01jU1BZMUREQU5qUlhKWjBHWEVlQW9hMkZzeGYwRFl5U3o4cTQ?oc=5",
-  "source": "매일일보",
+  "title": "‘일하는 방식의 혁신’ 삼성전자, 첫 업무용 AI 에이전트 도입",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Lek42U0tfV2JPRDVTWFJuaG5yT0diOHFrbXR6SV9BTjdpb21TWVdId19QZ255dlRtcC0tNC1DdmZYNmpRZkM1d3gtV3pHWDQ2My1zdlUxOWY2VUVqU1k5WkFSSkxaelpSaXfSAW5BVV95cUxNSndKT1c4WU9aSHlyNjBqNmk2aWNLeEg5czhNTmtjYmJEUUNuZEtqYzFLSGhxVzIxaTJWTUFlN1hRemtpRUZ4R2J3Z2ppN2RnRUZodk5ZazlUNnl2NEdCMWMxaTQwLXU4Z2RRbmdZUQ?oc=5",
+  "source": "파이낸스뉴스 I 파이낸스뉴스TV",
   "section": "국내 AI 뉴스",
   "sources": [
-   "매일일보"
+   "파이낸스뉴스 I 파이낸스뉴스TV",
+   "뉴스로드"
   ],
   "tags": [
    "에이전트"
@@ -77,8 +73,22 @@
   ]
  },
  {
-  "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
-  "link": "https://arxiv.org/abs/2612.45303",
+  "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+  "link": "https://arxiv.org/abs/2612.45911",
+  "source": "arXiv",
+  "section": "에이전트·업무자동화 논문",
+  "sources": [
+   "arXiv"
+  ],
+  "tags": [
+   "에이전트",
+   "LLM",
+   "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+  "link": "https://arxiv.org/abs/2612.45906",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [
@@ -116,21 +126,6 @@
    "에이전트",
    "LLM",
    "문서·업무자동화"
-  ]
- },
- {
-  "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-  "link": "https://arxiv.org/abs/2612.41332",
-  "source": "arXiv",
-  "section": "에이전트·업무자동화 논문",
-  "sources": [
-   "arXiv"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM",
-   "문서·업무자동화",
-   "멀티모달"
   ]
  },
  {

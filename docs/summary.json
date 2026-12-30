@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T10:54+09:00",
+ "generated_at": "2026-12-30T12:03+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,21 +7,32 @@
    "date": "2026-12-30",
    "url": "ai/",
    "counts": {
-    "total": 148,
-    "new": 106
+    "total": 150,
+    "new": 113
    },
    "digest": "• 삼성전자는 DX 부문에 ‘스피카’를 도입해 업무 자동화를 확대하고, gflow4ai는 AI 에이전트와 구글 Flow 기반 이미지·영상 생성을 연결한다.\n• 모의 환경 학습의 실제 실험 이전과 함께, 계측 자동화에서는 장비 확인·설정·회로 안정화·새 측정의 연속성이 중요하다.\n• 에이전트의 증거 선택 편향과 업무 범위 이탈을 점검해야 하며, 자기개선에 호출 예산을 끝까지 써도 정답이 줄 수 있다.",
    "highlights": [
     {
-     "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
-     "link": "https://arxiv.org/abs/2612.45303",
+     "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+     "link": "https://arxiv.org/abs/2612.45911",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": "Q-PAIR는 문서를 차례로 읽으며 사실 간 관계를 그래프로 쌓고, 빠진 정보에 관한 질문을 스스로 만든다. 예측과 기록된 사실이 잘 맞아도, 예측이 정확해진 것인지 맞는 증거만 골랐는지 구분해야 한다."
+     "ko_summary": null
+    },
+    {
+     "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+     "link": "https://arxiv.org/abs/2612.45906",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
     },
     {
      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
@@ -45,6 +56,16 @@
      "ko_summary": "삼성전자가 첫 사무용 AI 에이전트 ‘스피카’를 도입해 업무 자동화를 확대한다."
     },
     {
+     "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+     "link": "https://arxiv.org/abs/2612.46406",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
      "title": "andrew-babo/gflow4ai",
      "link": "https://github.com/andrew-babo/gflow4ai",
      "source": "GitHub",
@@ -57,44 +78,25 @@
      "ko_summary": "andrew-babo/gflow4ai는 AI 에이전트가 사용자 자신의 구글 Flow 계정으로 이미지와 영상을 만드는 무료 윈도우용 오픈소스 도구다. 클로드·ChatGPT·Cursor와 MCP 또는 REST 방식의 에이전트를 연결한다."
     },
     {
-     "title": "삼성전자, 첫 업무용 AI 에이전트 ‘스피카’ 도입...DX 부문서 활용",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82XzYta2pBZU5IaXlsX0M3dV9IZVpfbm92SDZkaWYwUXJJZi14UDFVRl83MVZRcm8zNUdBbTZ1QXpGajhhMFp4YXpxS0lqaDFBMkQ4cWE4bmRkd195OUhkaDNn?oc=5",
-     "source": "CWN",
+     "title": "HHAKOBIAN/claudus",
+     "link": "https://github.com/HHAKOBIAN/claudus",
+     "source": "GitHub",
      "tags": [
       "에이전트",
-      "문서·업무자동화"
+      "LLM",
+      "오픈모델"
      ],
-     "ko_summary": "삼성전자가 첫 업무용 AI 에이전트 ‘스피카’를 도입해 DX 부문에서 활용한다."
+     "ko_summary": "claudus는 Mac·Windows·Linux용 무료 오픈소스 코드 편집기이자 Claude Code 그래픽 인터페이스다. 작업 단계와 변경 내용을 확인하고 여러 에이전트를 동시에 실행할 수 있다."
     },
     {
-     "title": "삼성전자, 첫 사내 AI 에이전트 '스피카' 도입…업무 자동화 착수",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jcy03YUYyUk1QRjdvODU3OEhiTGlVZHZWTURhZjNISTg1cDdPaWQyekJZdjdfVWoxeXFsZmtRMlBMd1JleDRueDJPTjFZU193SDZkSXNydDVtZw?oc=5",
-     "source": "아주경제",
-     "tags": [
-      "에이전트",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "삼성전자가 첫 사내 AI 에이전트 ‘스피카’를 도입해 업무 자동화에 착수했다."
-    },
-    {
-     "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-     "link": "https://arxiv.org/abs/2612.45343",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "문서·업무자동화"
-     ],
-     "ko_summary": "Constant Share는 정해진 모델 호출 예산을 AI 자기개선과 실제 작업에 어떻게 나눌지 다룬다. GEPA·HyperAgents 등의 수백 회 실행 기록에서는 개선을 끝까지 돌리면 개선하지 않을 때보다 정답이 줄기도 했다. 직전 성과가 정체됐어도 다음 개선 폭은 작지 않았다."
-    },
-    {
-     "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
-     "link": "https://arxiv.org/abs/2612.45306",
-     "source": "arXiv",
+     "title": "kromminga15-prog/Claude-Live-Status",
+     "link": "https://github.com/kromminga15-prog/Claude-Live-Status",
+     "source": "GitHub",
      "tags": [
       "에이전트",
       "LLM"
      ],
-     "ko_summary": "AgentBounds는 도구 사용 자체는 허용돼도 맡긴 업무 범위를 벗어나는 행동을 다룬다. 에이전트가 고른 증거만 검사하면 올바른 규칙도 무단 행동을 통과시킬 수 있다. 감시자가 주어진 증거로 권한 유무를 판단할 수 있는지 살핀다."
+     "ko_summary": null
     }
    ],
    "errors": 1
@@ -105,8 +107,8 @@
    "date": "2026-12-30",
    "url": "semi/",
    "counts": {
-    "total": 107,
-    "new": 51
+    "total": 111,
+    "new": 56
    },
    "digest": "• 민경선 고양시장이 반도체 검사장비 제조기업 SRC를 방문했다.\n• 미래산업은 반도체 검사장비 공급계약 종료일을 2027년 2월 26일로 정정했다.\n• 세계 산업용 마이크로포커스 X선 검사장비 시장은 2026년 9억3300만달러에서 2032년 16억1600만달러로 확대될 전망이다.",
    "highlights": [
