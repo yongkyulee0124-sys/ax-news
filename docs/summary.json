@@ -1,93 +1,100 @@
 {
- "generated_at": "2026-12-29T13:26+09:00",
+ "generated_at": "2026-12-30T10:20+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "url": "ai/",
    "counts": {
-    "total": 135,
-    "new": 91
+    "total": 148,
+    "new": 104
    },
-   "digest": "• 정부는 AI 에이전트를 지원하는 데이터 구축·활용 가이드를 발간했고, 삼성전자는 ‘스피카’ 도입을, 메가존클라우드는 에이전트 통합관리로 공공 AI 전환 시장 공략을 추진한다.\n• LiveOPD는 답변 평가 기준값의 최신성이 학습 안정성을 좌우함을 보였고, CORVA는 검증 점수만으로 확인하기 어려운 데이터 식별 정보·이미지 형상·평가 형식 보존을 다룬다.\n• 법원 문서에는 전직 OpenAI·앤트로픽 연구자들이 설명한 안전 기준 완화 시도가 담겼고, Antigravity는 주간 타이머 조정 없이 Gemini 사용 한도 초기화를 예고했다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
-     "link": "https://arxiv.org/abs/2612.42621",
+     "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+     "link": "https://arxiv.org/abs/2612.45303",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": "AgentMe는 개인별 언어모델 에이전트가 사용자의 수요를 올리고 상대 에이전트를 찾아 협상하는 플랫폼이다. 사용자는 직접 판단해야 할 질문에 답하고 거래를 확정하며, 개인 기록은 각 에이전트에 보관한다."
+     "ko_summary": null
     },
     {
-     "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-     "link": "https://arxiv.org/abs/2612.42984",
+     "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+     "link": "https://huggingface.co/papers/2612.44020",
+     "source": "HF Daily Papers",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "삼성전자, 첫 사무용 AI 에이전트 ‘스피카’ 도입…업무 자동화 확대",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yT18tbEVDR3RwLXlfZ2RPT1RWZ2RJV0dwZHd5WkFZWFZIdWRJOUpOc0FBZXFxM01CSDJ0RGR3ZzE2V0RYYm1WYUFZMHBxdHZQcWJpX0xiV3YtVTF0WmtlLVZibzE?oc=5",
+     "source": "매일일보",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "andrew-babo/gflow4ai",
+     "link": "https://github.com/andrew-babo/gflow4ai",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "멀티모달",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "삼성전자, 첫 업무용 AI 에이전트 ‘스피카’ 도입...DX 부문서 활용",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82XzYta2pBZU5IaXlsX0M3dV9IZVpfbm92SDZkaWYwUXJJZi14UDFVRl83MVZRcm8zNUdBbTZ1QXpGajhhMFp4YXpxS0lqaDFBMkQ4cWE4bmRkd195OUhkaDNn?oc=5",
+     "source": "CWN",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "삼성전자, 첫 사내 AI 에이전트 '스피카' 도입…업무 자동화 착수",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jcy03YUYyUk1QRjdvODU3OEhiTGlVZHZWTURhZjNISTg1cDdPaWQyekJZdjdfVWoxeXFsZmtRMlBMd1JleDRueDJPTjFZU193SDZkSXNydDVtZw?oc=5",
+     "source": "아주경제",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+     "link": "https://arxiv.org/abs/2612.45343",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": "LiveOPD는 학생 모델이 만든 답에 교사가 피드백하는 비동기 학습에서, 과거 답변 때문에 학습이 불안정해지는 문제를 다룬다. 수학 실험 60회와 64k 문맥의 다중 대화 에이전트에서, 저장된 계산값보다 답변 평가 기준값의 최신성이 안정성을 좌우함을 보였다."
+     "ko_summary": null
     },
     {
-     "title": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
-     "link": "https://arxiv.org/abs/2612.42961",
+     "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+     "link": "https://arxiv.org/abs/2612.45306",
      "source": "arXiv",
      "tags": [
       "에이전트",
-      "문서·업무자동화",
-      "멀티모달"
-     ],
-     "ko_summary": "CORVA는 이미지 과제에서 모델 개발 에이전트를 조율하는 프레임워크다. 검증 점수만으로 확인할 수 없는 데이터 식별 정보·이미지 형상·평가 형식의 보존을 다루며, 모델 개선과 결과물 수정 중 다음 작업을 판단하는 문제에 초점을 둔다."
-    },
-    {
-     "title": "정부, AI 데이터 구축·활용 가이드 발간…AI 에이전트까지 지원",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWjRETHl3aVRfQk1xdGhwZGo1eTQwdkxWalJLSGFaSDVnLS1UM2ZPclVVR21hcE9YdDNPVGFiU1J1ajRUTjV4b2tCOVpUengyc0JkMUFYb29GZU5lMWhWN2tKQ09RcTNkMlFMRzlCQXFDbU1BbmNxQkhnNTFDV041dg?oc=5",
-     "source": "이데일리",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": "정부가 AI 에이전트까지 지원하는 AI 데이터 구축·활용 가이드를 발간했다."
-    },
-    {
-     "title": "삼성전자, DX부문에 업무용 AI 에이전트 '스피카' 도입",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wYVlnMEZ0d1RmZjVXMHo3a09TNjhkUW83d3pSeVFES1JsYzN4dHhCLTdvWGRJUUJRRFUxZVVSTmJMcXc5REx4d21PamkzRm5aeFhyOGdQOFJuQlY1SmhGU0g0Z3FzaDBNNTRHdmxUMVRPQQ?oc=5",
-     "source": "중앙이코노미뉴스",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": "삼성전자가 DX부문에 업무용 AI 에이전트 ‘스피카’를 도입한다."
-    },
-    {
-     "title": "메가존클라우드, 클라우드 운영 넘어 ‘AI 에이전트 통합관리’…공공 AX 시장 겨냥",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03MEc1dlRBQnV5V2lRZ3NRLVhmVlByWEFGbFpPU2lFb2RmRjh1bjBjcS1KbWFRbXdQTm1hTHJ5Y1NfZjRQSEpYM3FSR0pNRTRGc1BRTldwSmRONENRTWFQUTZhT0xWeENk?oc=5",
-     "source": "테크월드",
-     "tags": [
-      "에이전트"
-     ],
-     "ko_summary": "메가존클라우드가 클라우드 운영을 넘어 AI 에이전트 통합관리로 공공 AI 전환 시장을 겨냥한다."
-    },
-    {
-     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVhCWjY3VHBlRVBZeTVFYnV2S3NDUmNFZktReXhMZDd4b290ajJKOWRSelJoYmJkYUJSb2xxUlpqWXhVcHAzN191Vk0ySmgyQ0JmTE5seURiS0Vzc1ZsWDVnR2dhcU9rc0FRV21Ob0FKTEx0VzBBVUl1OFBZNjVBajcxWWxhTlJxMEtrSUNVNkhXay1BdkdVdGY0WUQ5RDNhLUctQmFR?oc=5",
-     "source": "Crypto Briefing",
-     "tags": [
-      "문서·업무자동화"
-     ],
-     "ko_summary": "법원 문서에 전직 OpenAI·앤트로픽 연구자들이 안전 기준을 낮추려는 시도를 상세히 설명한 내용이 담겼다."
-    },
-    {
-     "title": "Gemini quota reset announced for Antigravity, minus the weekly timer shuffle",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1pNjV6V0p3Zl91ZFItSXBMUjlpMUpGR2VLUUp1aUhfM1NXVFQyaVNCSHJrTS15eGNRUUo2dWloT0paNEgz?oc=5",
-     "source": "Digg",
-     "tags": [
       "LLM"
      ],
-     "ko_summary": "Antigravity의 Gemini 사용 한도 초기화가 주간 타이머 조정 없이 예고됐다."
+     "ko_summary": null
     }
    ],
    "errors": 0
@@ -95,43 +102,43 @@
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "url": "semi/",
    "counts": {
-    "total": 114,
-    "new": 64
+    "total": 107,
+    "new": 51
    },
-   "digest": "• 디아이 종속사가 SK하이닉스 충칭과 241억원 규모의 반도체 검사장비 공급 계약을 체결했다.\n• 디아이는 삼성전자 시안 법인에 210억원 규모의 낸드 검사장비를 공급한다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "디아이, 종속사 241억 원 반도체 검사장비 공급… SK하이닉스 충칭과 계약",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Q1BLRTlWTHpITWNyVllXZDJmZXotbUxZYVQxbVZDcXZDU2tzVkROUUFaN1Y2QzQ5M3o2bjE0R0cwT2hMd2M1MWJNeHprMnlBd3RCTldrM2dhVTVzSUNYU1c5T1JodmNiNnRzVA?oc=5",
+     "title": "민경선 고양시장, 반도체 검사장비 제조기업 ‘SRC’ 방문",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SWFlKZTltWHhIRy1xQW16RnMwaXJGdTRQejljcW9Sb0w5NHh2RlRvbkdWQkxoQ3JZWDY2S1NpYVF5QkZqMHd2WGxXQkViME41MmwwT3pReEk2LXZRODhOUg?oc=5",
+     "source": "NSP통신",
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "미래산업, 반도체 검사장비 공급계약 종료일 정정…2027년 2월26일",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByaC12SHdNalNwcm45dWwxLUEwUi0zQXdNckgwckpZR2dld3FJRzktTWtBaW5CZU13VkNFOFJ5M2cteGdweWlubFliQk1CMzN1anVLQXFGU3ZNeEZtal9yNWUwSXlYcmFXTEI3eA?oc=5",
      "source": "파이낸스투데이",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "디아이 종속사가 SK하이닉스 충칭과 241억원 규모의 반도체 검사장비 공급 계약을 맺었다."
+     "ko_summary": null
     },
     {
-     "title": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odEhJQjdkQW9qM2FGZGkwOXI0U0JHMjY4LVUxODRNTk1QRGd0N0NJZTlSSnFndm1wdGJuWGNKMkhDT2ZKdHUwSEp0R05Jalg1Z3RIZVF5X0c1cEZXbkhSUdIBb0FVX3lxTE01S3VFV1doNVpta2locGg0ZU9sdXVUSHNpbVN4SUlqb2tQZEVXQ2pTYWEtY2ZiclJaQ1VCT3c5bnAzMEoxcEM2OTJlcm5LMzMyd2xZeDhtV0gtYlRrN3RZdjJTcTR2SDZfN3QzZnBrbw?oc=5",
-     "source": "토요경제",
+     "title": "세계 산업용 마이크로포커스 X선 검사 장비 시장 규모, 2026년 9억 3,300만 달러에서 2032년 16억 1,600만 달러로 확대",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VUExhcVB0ZHlDX2FvVnJKS05MaWRQeDNUR0VWckpiM2tVcUhCRDh3OEVDbW5HTzV3WklMSEMwZzZlVmdKaEpLTkNKMS1VU3Jrak9oNk9Vd1EzdGU4TUVz?oc=5",
+     "source": "note",
      "tags": [
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": "디아이가 삼성전자 시안 법인에 210억원 규모의 낸드 검사장비를 공급한다."
-    },
-    {
-     "title": "디아이, 삼성 중국 반도체 법인에 210억 규모 반도체 검사장비 공급",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14R1RobWpmTXRURjRlN2JjN3NaeUR2aHZYS1h6TlRWb2VuUWt5cjhON0RDYlpRemhoWjBlREVTT3VaVFJCZmpYS0QtMzdodTBwSUxDb3ZsSWY3NTFmZkRJMGRpT1lqZFpCLXBJ?oc=5",
-     "source": "FA저널",
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "ko_summary": "디아이가 삼성 중국 반도체 법인에 210억원 규모의 반도체 검사장비를 공급한다."
+     "ko_summary": null
     }
    ],
    "errors": 0

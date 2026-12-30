@@ -1,5 +1,32 @@
 [
  {
+  "title": "삼성전자, 첫 사무용 AI 에이전트 ‘스피카’ 도입…업무 자동화 확대",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yT18tbEVDR3RwLXlfZ2RPT1RWZ2RJV0dwZHd5WkFZWFZIdWRJOUpOc0FBZXFxM01CSDJ0RGR3ZzE2V0RYYm1WYUFZMHBxdHZQcWJpX0xiV3YtVTF0WmtlLVZibzE?oc=5",
+  "source": "매일일보",
+  "section": "국내 AI 뉴스",
+  "sources": [
+   "매일일보",
+   "CWN",
+   "아주경제",
+   "재경일보",
+   "뉴스인사이드",
+   "Chosunbiz",
+   "미래경제",
+   "월요신문",
+   "www.dt.co.kr",
+   "천지일보",
+   "이데일리",
+   "파이낸셜포스트",
+   "KBS 뉴스",
+   "글로벌이코노믹",
+   "중앙이코노미뉴스"
+  ],
+  "tags": [
+   "에이전트",
+   "문서·업무자동화"
+  ]
+ },
+ {
   "title": "웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화",
   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUWGo3LXdtZEQ4V1BRc21oZXdmSjMyTGtFc28xTkZkRU1vOVhGS19tYjEwNzhQc19TeTJVRlp6dXBDakZUT013VThLYjNtQQ?oc=5",
   "source": "전자신문",
@@ -14,12 +41,12 @@
   "tags": []
  },
  {
-  "title": "삼성전자, DX부문에 업무용 AI 에이전트 '스피카' 도입",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wYVlnMEZ0d1RmZjVXMHo3a09TNjhkUW83d3pSeVFES1JsYzN4dHhCLTdvWGRJUUJRRFUxZVVSTmJMcXc5REx4d21PamkzRm5aeFhyOGdQOFJuQlY1SmhGU0g0Z3FzaDBNNTRHdmxUMVRPQQ?oc=5",
-  "source": "중앙이코노미뉴스",
+  "title": "동원그룹, AI 에이전트 200여개 도입…연간 업무시간 35만시간 절감",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YckJkSmoxU1dpRWFlTm44R3Jialg4VENLMTc5RVNuZkdmcms5VjVCQXREY0lCLXpFR0dsTjQ5d01jU1BZMUREQU5qUlhKWjBHWEVlQW9hMkZzeGYwRFl5U3o4cTQ?oc=5",
+  "source": "매일일보",
   "section": "국내 AI 뉴스",
   "sources": [
-   "중앙이코노미뉴스"
+   "매일일보"
   ],
   "tags": [
    "에이전트"
@@ -38,23 +65,40 @@
   ]
  },
  {
-  "title": "웅진, AWS AI 기술 전문성 인정…기업 AX 사업 확대",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4bWt2ZURETlNwMExuWWZtallJSkdLZTF0aHRXbzJKMjh4c29QQzktT0ppRm9lMUFxU3VxNFhFUG5mdVhxa04yWUJaWDJ6MmRyWTlJakhFbVp4SEctNmNvSjA3QzF4N2FzY2steXc1WXkxV0dH?oc=5",
-  "source": "파이낸셜포스트",
-  "section": "국내 AI 뉴스",
-  "sources": [
-   "파이낸셜포스트",
-   "뉴스핌"
-  ],
-  "tags": []
- },
- {
   "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
   "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
   "source": "GeekNews",
   "section": "커뮤니티 화제",
   "sources": [
    "GeekNews"
+  ],
+  "tags": [
+   "에이전트",
+   "LLM",
+   "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
+  "link": "https://arxiv.org/abs/2612.45303",
+  "source": "arXiv",
+  "section": "에이전트·업무자동화 논문",
+  "sources": [
+   "arXiv"
+  ],
+  "tags": [
+   "에이전트",
+   "LLM",
+   "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+  "link": "https://huggingface.co/papers/2612.44020",
+  "source": "HF Daily Papers",
+  "section": "화제 논문",
+  "sources": [
+   "HF Daily Papers"
   ],
   "tags": [
    "에이전트",
@@ -103,33 +147,6 @@
    "에이전트",
    "LLM",
    "제조·산업"
-  ]
- },
- {
-  "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-  "link": "https://arxiv.org/abs/2612.42984",
-  "source": "arXiv",
-  "section": "에이전트·업무자동화 논문",
-  "sources": [
-   "arXiv"
-  ],
-  "tags": [
-   "에이전트",
-   "문서·업무자동화"
-  ]
- },
- {
-  "title": "margaretthompson1990/claude-code-skills",
-  "link": "https://github.com/margaretthompson1990/claude-code-skills",
-  "source": "GitHub",
-  "section": "AX 도구 깃허브",
-  "sources": [
-   "GitHub"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM",
-   "문서·업무자동화"
   ]
  }
 ]
