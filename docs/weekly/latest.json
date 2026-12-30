@@ -197,8 +197,8 @@
     "react": {
      "gh": {
       "name": "AgentlyLabs/OpenFactory",
-      "stars": 934,
-      "forks": 114,
+      "stars": 1170,
+      "forks": 146,
       "issues": 1,
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "stars_first": 509,
@@ -285,25 +285,7 @@
     "kind": "repo",
     "cat": null,
     "query": null,
-    "aa": null,
-    "react": {
-     "gh": {
-      "name": "margaretthompson1990/claude-code-skills",
-      "stars": 475,
-      "forks": 0,
-      "issues": 1,
-      "url": "https://github.com/margaretthompson1990/claude-code-skills",
-      "stars_first": 441,
-      "top_issues": [
-       {
-        "title": "Quick note from a fellow agent-skills builder (VirilePeak)",
-        "comments": 0,
-        "url": "https://github.com/margaretthompson1990/claude-code-skills/issues/1",
-        "pr": false
-       }
-      ]
-     }
-    }
+    "aa": null
    }
   ],
   "ax": [
@@ -329,9 +311,9 @@
      },
      "gh": {
       "name": "context-dot-dev/blood-browser",
-      "stars": 4253,
-      "forks": 294,
-      "issues": 281,
+      "stars": 4943,
+      "forks": 369,
+      "issues": 468,
       "url": "https://github.com/context-dot-dev/blood-browser",
       "stars_first": 3272,
       "top_issues": [
@@ -343,13 +325,13 @@
        },
        {
         "title": "cdp: add shared-memory RGBA8 framebuffer and pointerState protocol",
-        "comments": 7,
+        "comments": 8,
         "url": "https://github.com/context-dot-dev/blood-browser/pull/547",
         "pr": true
        },
        {
         "title": "Complete native Windows x64 port",
-        "comments": 11,
+        "comments": 12,
         "url": "https://github.com/context-dot-dev/blood-browser/pull/303",
         "pr": true
        },
@@ -395,9 +377,9 @@
     "react": {
      "gh": {
       "name": "OnlyTerp/TerpPilot",
-      "stars": 676,
-      "forks": 89,
-      "issues": 9,
+      "stars": 683,
+      "forks": 92,
+      "issues": 26,
       "url": "https://github.com/OnlyTerp/TerpPilot",
       "stars_first": 659,
       "top_issues": [
@@ -471,12 +453,18 @@
      },
      "gh": {
       "name": "erfanzar/inferrax",
-      "stars": 1046,
-      "forks": 81,
-      "issues": 23,
+      "stars": 1102,
+      "forks": 90,
+      "issues": 31,
       "url": "https://github.com/erfanzar/inferrax",
       "stars_first": 956,
       "top_issues": [
+       {
+        "title": "M2 Max (Metal 4, no NAX): Qwen4 oQ4e test-pilot numbers (~12-18 tok/s vs Splash 210 tok/s) + --quant",
+        "comments": 9,
+        "url": "https://github.com/erfanzar/inferrax/issues/4",
+        "pr": false
+       },
        {
         "title": "\"invalid scales/biases for...\" on M1 Pro",
         "comments": 8,
@@ -484,28 +472,22 @@
         "pr": false
        },
        {
-        "title": "M2 Max (Metal 4, no NAX): Qwen4 oQ4e test-pilot numbers (~12-18 tok/s vs Splash 210 tok/s) + --quant",
+        "title": "Qwen4-35B-A3B + DFlash2: output is corrupted with long prompts (~22.7K tokens), fine with --no-draft",
         "comments": 6,
-        "url": "https://github.com/erfanzar/inferrax/issues/4",
+        "url": "https://github.com/erfanzar/inferrax/issues/44",
         "pr": false
        },
        {
-        "title": "feat(mistral5): support Mistral 5 Flash 422B-A24B (wide hidden, MXFP4 MoE, logit router bias, decay ",
+        "title": "M1 Ultra 128 GB (macOS 26.6.2, Metal 4.0 path): Qwen4-35B-A3B + Inkling-2-Mini numbers + 4 findings ",
         "comments": 6,
-        "url": "https://github.com/erfanzar/inferrax/pull/20",
-        "pr": true
+        "url": "https://github.com/erfanzar/inferrax/issues/43",
+        "pr": false
        },
        {
-        "title": "Mistral 5: 2-bit (oQ2e) checkpoints fail with \"non-finite MoE router logits\" on the GPU path - exper",
+        "title": "perf(muse-glimmer): 5/6-bit affine & NAX kernels, norm/SwiGLU fusion, DFlash2 block_size=16, and cc=",
         "comments": 5,
-        "url": "https://github.com/erfanzar/inferrax/issues/5",
-        "pr": false
-       },
-       {
-        "title": "M5 Max 128 GB (macOS 27.2.1): Qwen4-35B-A3B benchmark + 3 findings (Metal 4.1 MxInt8 NAX hang, 4x 16",
-        "comments": 4,
-        "url": "https://github.com/erfanzar/inferrax/issues/15",
-        "pr": false
+        "url": "https://github.com/erfanzar/inferrax/pull/30",
+        "pr": true
        }
       ]
      },
@@ -543,8 +525,8 @@
     "react": {
      "gh": {
       "name": "oy-ai/konyok",
-      "stars": 768,
-      "forks": 7,
+      "stars": 804,
+      "forks": 9,
       "issues": 1,
       "url": "https://github.com/oy-ai/konyok",
       "stars_first": 768,
@@ -556,12 +538,33 @@
         "pr": false
        },
        {
+        "title": "Konyok x AI/ML API (optional cloud fallback / hybrid guide)",
+        "comments": 1,
+        "url": "https://github.com/oy-ai/konyok/issues/4",
+        "pr": false
+       },
+       {
         "title": "Memory guard counts active file cache as used, refuses Qwen4 on a 64 GB Mac with 92% memory free",
         "comments": 1,
         "url": "https://github.com/oy-ai/konyok/issues/2",
         "pr": false
        }
       ]
+     },
+     "summary": {
+      "pos": [
+       "애플 실리콘의 64개 요청 처리량을 호평"
+      ],
+      "neg": [
+       "지원 명시된 Qwen4 GGUF가 토크나이저 오류로 로딩 실패",
+       "메모리 가드가 파일 캐시를 사용량으로 계산해 로딩 거부"
+      ],
+      "uses": [
+       "M4 Pro에서 메탈 기능으로 빌드 후 GGUF 로딩 시도"
+      ],
+      "one": "처리량 호평은 있으나 모델 로딩 문제가 보고됨",
+      "v": "r1",
+      "n": 3
      }
     }
    },
@@ -578,8 +581,8 @@
     "react": {
      "gh": {
       "name": "sherwinvishesh/bungee",
-      "stars": 695,
-      "forks": 112,
+      "stars": 706,
+      "forks": 113,
       "issues": 0,
       "url": "https://github.com/sherwinvishesh/bungee",
       "stars_first": 695,
