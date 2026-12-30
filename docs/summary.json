@@ -21,7 +21,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "금융 AI 에이전트가 실제 거래 경험에서도 잘못된 교훈을 얻는 현상을 분석했다. 기억 방식 6개·언어 모델 3개·시장 데이터셋 3개를 여러 해에 걸쳐 평가했으며, 보유 자산을 그대로 둘 때보다 수익이 낮아도 이익이 났다는 이유로 성공으로 기억할 수 있었다."
     },
     {
      "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
@@ -32,7 +32,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "HistBound는 장기 실행 AI 에이전트의 과거 승인·보호 데이터 접근·누적 자원 사용을 정책별 범위에 맞춰 관리하는 문제를 다룬다. 이력 범위가 좁으면 기록이 갈라져 무단 행동을 허용할 수 있고, 넓으면 무관한 기록이 섞인다."
     },
     {
      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
@@ -63,7 +63,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "SPOF-Bench는 여러 공급사가 같은 상위 부품에 의존해 함께 장애를 겪는 위험을 평가하는 공개 벤치마크다. 숨겨진 2·3단계 공급망에서 상위 구성 요소의 성능 저하와 공급 관계 변경을 구현하며, 편법을 막는 검사 14개를 둔다."
     },
     {
      "title": "andrew-babo/gflow4ai",
@@ -96,7 +96,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "Claude-Live-Status는 Claude Code의 사용 한도, 작업 중인 에이전트와 작업 단계를 보여주는 실시간 사이드 패널이다. 프로젝트 이미지와 로드맵도 표시하며 영어와 독일어를 지원한다."
     }
    ],
    "errors": 1
