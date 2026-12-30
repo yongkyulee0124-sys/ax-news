@@ -10,7 +10,7 @@
     "total": 148,
     "new": 106
    },
-   "digest": null,
+   "digest": "• 삼성전자는 DX 부문에 ‘스피카’를 도입해 업무 자동화를 확대하고, gflow4ai는 AI 에이전트와 구글 Flow 기반 이미지·영상 생성을 연결한다.\n• 모의 환경 학습의 실제 실험 이전과 함께, 계측 자동화에서는 장비 확인·설정·회로 안정화·새 측정의 연속성이 중요하다.\n• 에이전트의 증거 선택 편향과 업무 범위 이탈을 점검해야 하며, 자기개선에 호출 예산을 끝까지 써도 정답이 줄 수 있다.",
    "highlights": [
     {
      "title": "Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models",
@@ -21,7 +21,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "Q-PAIR는 문서를 차례로 읽으며 사실 간 관계를 그래프로 쌓고, 빠진 정보에 관한 질문을 스스로 만든다. 예측과 기록된 사실이 잘 맞아도, 예측이 정확해진 것인지 맞는 증거만 골랐는지 구분해야 한다."
     },
     {
      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
@@ -32,7 +32,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "모의 환경의 학습을 실제 실험 에이전트로 옮기는 지식 전달과 어댑터 규모 조절을 다룬다. 계측 자동화는 장비 확인, 부하·범위·시간축 설정, 회로 안정화와 새 측정이 이어져야 한다. 잘못된 부하나 오래된 파형은 후속 측정을 무효로 만들 수 있다."
     },
     {
      "title": "삼성전자, 첫 사무용 AI 에이전트 ‘스피카’ 도입…업무 자동화 확대",
@@ -42,7 +42,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "삼성전자가 첫 사무용 AI 에이전트 ‘스피카’를 도입해 업무 자동화를 확대한다."
     },
     {
      "title": "andrew-babo/gflow4ai",
@@ -54,7 +54,7 @@
       "멀티모달",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "andrew-babo/gflow4ai는 AI 에이전트가 사용자 자신의 구글 Flow 계정으로 이미지와 영상을 만드는 무료 윈도우용 오픈소스 도구다. 클로드·ChatGPT·Cursor와 MCP 또는 REST 방식의 에이전트를 연결한다."
     },
     {
      "title": "삼성전자, 첫 업무용 AI 에이전트 ‘스피카’ 도입...DX 부문서 활용",
@@ -64,7 +64,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "삼성전자가 첫 업무용 AI 에이전트 ‘스피카’를 도입해 DX 부문에서 활용한다."
     },
     {
      "title": "삼성전자, 첫 사내 AI 에이전트 '스피카' 도입…업무 자동화 착수",
@@ -74,7 +74,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "삼성전자가 첫 사내 AI 에이전트 ‘스피카’를 도입해 업무 자동화에 착수했다."
     },
     {
      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
@@ -84,7 +84,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "Constant Share는 정해진 모델 호출 예산을 AI 자기개선과 실제 작업에 어떻게 나눌지 다룬다. GEPA·HyperAgents 등의 수백 회 실행 기록에서는 개선을 끝까지 돌리면 개선하지 않을 때보다 정답이 줄기도 했다. 직전 성과가 정체됐어도 다음 개선 폭은 작지 않았다."
     },
     {
      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
@@ -94,7 +94,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "AgentBounds는 도구 사용 자체는 허용돼도 맡긴 업무 범위를 벗어나는 행동을 다룬다. 에이전트가 고른 증거만 검사하면 올바른 규칙도 무단 행동을 통과시킬 수 있다. 감시자가 주어진 증거로 권한 유무를 판단할 수 있는지 살핀다."
     }
    ],
    "errors": 1
@@ -108,7 +108,7 @@
     "total": 107,
     "new": 51
    },
-   "digest": null,
+   "digest": "• 민경선 고양시장이 반도체 검사장비 제조기업 SRC를 방문했다.\n• 미래산업은 반도체 검사장비 공급계약 종료일을 2027년 2월 26일로 정정했다.\n• 세계 산업용 마이크로포커스 X선 검사장비 시장은 2026년 9억3300만달러에서 2032년 16억1600만달러로 확대될 전망이다.",
    "highlights": [
     {
      "title": "민경선 고양시장, 반도체 검사장비 제조기업 ‘SRC’ 방문",
@@ -118,7 +118,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "민경선 고양시장이 반도체 검사장비 제조기업 SRC를 방문했다."
     },
     {
      "title": "미래산업, 반도체 검사장비 공급계약 종료일 정정…2027년 2월26일",
@@ -128,7 +128,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "미래산업이 반도체 검사장비 공급계약 종료일을 2027년 2월 26일로 정정했다."
     },
     {
      "title": "세계 산업용 마이크로포커스 X선 검사 장비 시장 규모, 2026년 9억 3,300만 달러에서 2032년 16억 1,600만 달러로 확대",
@@ -138,7 +138,7 @@
       "결함검사",
       "계측·검사장비"
      ],
-     "ko_summary": null
+     "ko_summary": "세계 산업용 마이크로포커스 X선 검사장비 시장은 2026년 9억3300만달러에서 2032년 16억1600만달러로 확대될 전망이다."
     }
    ],
    "errors": 0
