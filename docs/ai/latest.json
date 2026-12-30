@@ -7,7 +7,7 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2026-12-30",
- "generated_at": "2026-12-30T10:20+09:00",
+ "generated_at": "2026-12-30T10:54+09:00",
  "digest": null,
  "highlights": [
   "440d61b81337c369",
@@ -24,6 +24,36 @@
    "id": "releases",
    "title": "주요 발표",
    "items": [
+    {
+     "id": "27a0c6cfa1ab4aa3",
+     "title": "Jarvis",
+     "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+     "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+     "published": "2026-12-30T01:28:11+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "1b8679876d5a5f3f",
+     "title": "Quoting Amos Wenger",
+     "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+     "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+     "published": "2026-12-30T01:19:23+00:00",
+     "source": "Simon Willison",
+     "kind": "news",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
     {
      "id": "934fdb517735ff55",
      "title": "Anthropic Pulls Secret Tracking Tool from Claude AI Desktop After User Backlash",
@@ -516,56 +546,6 @@
       "대화 열람",
       "모델 학습 제외"
      ]
-    },
-    {
-     "id": "efb89c314b84d4f6",
-     "title": "Nvidia Develops 2 Trillion Parameter AI Model for 2027",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fUnJFUHdiR0Nvc2VyYTVBSk5Kakt2aW55MW1USDUtRUplWlducEhrejNHakJPZ2RiVk9UYXduRVlQMXRvNHR4dnhvaExrdUxwSHNtbV9teGJ4QWlqLW9adkktLWxkTGM?oc=5",
-     "summary": "",
-     "published": "2026-12-28T22:00:00+00:00",
-     "source": "Demokratis.co.id",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-29",
-     "new": false,
-     "ko_summary": "엔비디아가 2027년을 위한 매개변수 2조 개 규모의 AI 모델을 개발한다는 보도다.",
-     "ko_points": [
-      "엔비디아",
-      "매개변수 2조 개",
-      "2027년"
-     ],
-     "ko_big": {
-      "value": "2조 개",
-      "label": "모델 매개변수 수"
-     }
-    },
-    {
-     "id": "bb8fa1caef18dd9f",
-     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVhCWjY3VHBlRVBZeTVFYnV2S3NDUmNFZktReXhMZDd4b290ajJKOWRSelJoYmJkYUJSb2xxUlpqWXhVcHAzN191Vk0ySmgyQ0JmTE5seURiS0Vzc1ZsWDVnR2dhcU9rc0FRV21Ob0FKTEx0VzBBVUl1OFBZNjVBajcxWWxhTlJxMEtrSUNVNkhXay1BdkdVdGY0WUQ5RDNhLUctQmFR?oc=5",
-     "summary": "",
-     "published": "2026-12-28T21:52:52+00:00",
-     "source": "Crypto Briefing",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "문서·업무자동화"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-29",
-     "new": false,
-     "ko_summary": "법원 문서에 전직 OpenAI·앤트로픽 연구자들이 안전 기준을 낮추려는 시도를 상세히 설명한 내용이 담겼다.",
-     "ko_points": [
-      "전직 OpenAI 연구자",
-      "전직 앤트로픽 연구자",
-      "안전 기준·법원 문서"
-     ]
     }
    ]
   },
@@ -621,7 +601,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 17,
+      "upvotes": 18,
       "arxiv": "https://arxiv.org/abs/2612.45136"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45136.png",
@@ -1328,7 +1308,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 3067,
+      "points": 3069,
       "comments": 808,
       "discussion": "https://news.ycombinator.com/item?id=51080837"
      },
@@ -1354,7 +1334,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 2044,
+      "points": 2045,
       "comments": 591,
       "discussion": "https://news.ycombinator.com/item?id=51086611"
      },
@@ -1403,7 +1383,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1127,
+      "points": 1128,
       "comments": 383,
       "discussion": "https://news.ycombinator.com/item?id=51093851"
      },
@@ -1429,7 +1409,7 @@
      "kind": "discussion",
      "extra": {
       "points": 1088,
-      "comments": 758,
+      "comments": 759,
       "discussion": "https://news.ycombinator.com/item?id=51097445"
      },
      "tags": [
@@ -1448,8 +1428,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 896,
-      "comments": 399,
+      "points": 901,
+      "comments": 401,
       "discussion": "https://news.ycombinator.com/item?id=51104148"
      },
      "tags": [
@@ -1493,9 +1473,27 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 692,
-      "comments": 390,
+      "points": 694,
+      "comments": 393,
       "discussion": "https://news.ycombinator.com/item?id=51102198"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "cc5b0d38d21c244e",
+     "title": "Why Anthropic is a bad company",
+     "link": "https://osano.ai/words/anthropic-is-evil",
+     "summary": "",
+     "published": "2026-12-29T18:35:08+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 630,
+      "comments": 280,
+      "discussion": "https://news.ycombinator.com/item?id=51107845"
      },
      "tags": [],
      "focus": 0,
@@ -1511,32 +1509,14 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 625,
-      "comments": 244,
+      "points": 627,
+      "comments": 247,
       "discussion": "https://news.ycombinator.com/item?id=51101985"
      },
      "tags": [
       "LLM"
      ],
      "focus": 1,
-     "first_seen": "2026-12-30",
-     "new": true
-    },
-    {
-     "id": "cc5b0d38d21c244e",
-     "title": "Why Anthropic is a bad company",
-     "link": "https://osano.ai/words/anthropic-is-evil",
-     "summary": "",
-     "published": "2026-12-29T18:35:08+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 620,
-      "comments": 273,
-      "discussion": "https://news.ycombinator.com/item?id=51107845"
-     },
-     "tags": [],
-     "focus": 0,
      "first_seen": "2026-12-30",
      "new": true
     },
@@ -1550,7 +1530,7 @@
      "kind": "discussion",
      "extra": {
       "points": 527,
-      "comments": 115,
+      "comments": 116,
       "discussion": "https://news.ycombinator.com/item?id=51093899"
      },
      "tags": [],
@@ -1572,7 +1552,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 458,
+      "points": 459,
       "comments": 234,
       "discussion": "https://news.ycombinator.com/item?id=51098769"
      },
@@ -1590,7 +1570,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 444,
+      "points": 451,
       "comments": 115,
       "discussion": "https://news.ycombinator.com/item?id=51105330"
      },
@@ -1663,7 +1643,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 4960,
+      "stars": 4979,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
@@ -1689,7 +1669,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 2070,
+      "stars": 2072,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
@@ -1742,7 +1722,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 706,
+      "stars": 708,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/sherwinvishesh/bungee",
@@ -1823,7 +1803,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 498,
+      "stars": 500,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/every-app/openhawk",
@@ -1987,7 +1967,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 285,
+      "stars": 286,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/boraiks/illustrate",
@@ -2007,7 +1987,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 284,
+      "stars": 285,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/afterlight-engineering/open-maker",
@@ -2026,6 +2006,24 @@
    "title": "국내 AI 뉴스",
    "items": [
     {
+     "id": "a0e988d894ca5709",
+     "title": "제논, AI 에이전트 플랫폼 ‘제나’ 연계 ‘퍼스널 에이전트’ 베타 오픈",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OQ3RJaHBZLThWNll6R3RQbE16MS1HZkZ4eE1PWlhtZ0hhTHFvazQwSVYyMnE3SWcwZ1d2UjMySzM5eTFGRkVUZ0FmbXB1NVc4Z3ZGdHl0NThqOUdWbjdvLU9wazhPaVowOFZxRg?oc=5",
+     "summary": "",
+     "published": "2026-12-30T01:26:52+00:00",
+     "source": "데이터넷",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
      "id": "6a7114e7897962f1",
      "title": "제논, 개인용 AI 에이전트 베타 서비스 돌입…내년 2월 정식 출시",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRURGQUh2VmozeXE3RFZ0Qk5pbUhwWEI1WHZaQzNfN1RoTFJlWHA5QnN4WXcxVUVCYkFoLW54eXVLWDVXTk9YWTJzRU8xdFI2YWE4aHNGUVRDemNxZWx3OVo0VlpaSzVwaDJEVkRqRm53Y1ZVQ0VMWjhTSUZqc0lxZ0V30gGWAUFVX3lxTE43Uy1IcDR4U212TV9aNFFyYllxaGZBcVRUMjFLRnZYcXVjUWNTbGhadXItRlpNNHhlTUtscGM3UVQxMjBlVVFDeTNZMXRsLXRGOGxjdXlhd0pnMWZWYWFtZzN1OUE2Y0VMWkREaldvWXNhZ1JlQkFWMEQ0bzVzaDV0OGVVRmRTTUxfYUlhSm5KcWI4bjNxUQ?oc=5",
@@ -2040,6 +2038,22 @@
       "에이전트"
      ],
      "focus": 1,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "e9dcc5b19b6a4ebd",
+     "title": "서울성모병원, 의료 AX 본격화…생성형 AI 활용 가이드라인 도입",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWNWcEZvbGhmTWtBTEVZLW1OMDJzZFk3NWdNeEF4TW15TUc5Q2FqN3NIMlJKT1Q0S25lWDlUVExSbUdVSU9rbDY0TVd2Y21CaVNhODlMWWhDMzNtMjVmTmRIRE5Wa2JrMEFCc2tPSzVqRmlLUlFudGhsYmo0ZjBlREgzVjdzX1Brc3B6T19DaU5Ua2NUbGFEaDRBNlJwNFpyeUE1b2ZIMGpMaVY1YXRjZzZ1Z2t6LXp5MjlEWFpBcVN1MFQ1bHFtb0QyRU9haWhqMDZqRTQ1VFhweGxLek4yY3hSdDlfeVlCWVdPRU9sWnBQYlQ1VTk3SlhHWW1oZGlsVWFfMVpYbHZfbGVQWThVbHhvdm1aUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-30T00:21:00+00:00",
+     "source": "데일리안",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
      "first_seen": "2026-12-30",
      "new": true
     },
@@ -2136,6 +2150,24 @@
      "summary": "",
      "published": "2026-12-29T21:18:08+00:00",
      "source": "MTN 머니투데이방송",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-30",
+     "new": true
+    },
+    {
+     "id": "717a7ec8f14d7cca",
+     "title": "카카오, AI 에이전트 ‘하츠’ 비공개 베타 돌입…내년 상반기 출시",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaHJqWmpoV0h3SmtZbFpKb3NiRDJIMGUxOUhVdjVHclhibHNBeDJ4dzd5RjdVZ1o4eFpzWWMtV09CUzN1WWk1bVM4dzRrT0FjTl8wek9SalVkdEh3X2U2ak90OGw?oc=5",
+     "summary": "",
+     "published": "2026-12-29T20:12:31+00:00",
+     "source": "위런치",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2413,60 +2445,6 @@
      "focus": 1,
      "first_seen": "2026-12-30",
      "new": true
-    },
-    {
-     "id": "28b2a098c6663539",
-     "title": "[2027 AX 좌담회④] AI 에이전트 ‘옥석 가리기’ 본격화…수요기업 실익이 성패 가른다",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1SUZBZXBfMXlGQmh0WnV5QXlkaFpNMnlxNlZ2c3F2aTNCWFpZYWFSaWJmMER6aGlDOVZTSEV5NEdNYkJMZzdlQkotQzhxT3NRNF9NVldveVd2cWhsYUtranpvWko0MUJN?oc=5",
-     "summary": "",
-     "published": "2026-12-29T08:30:00+00:00",
-     "source": "테크월드",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-30",
-     "new": true
-    },
-    {
-     "id": "22bdbbfa09be829c",
-     "title": "삼성전자 첫 업무용 AI에이전트 ‘스피카’ 도입",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yZWpLclUwN2ZFWnE0NVlvd2k3M3ZUTUNlc1hZY0VxeDZsUEVXdW1nS2JVel90clhXV3BFa2UxN29ISkt1dVNRUlVmOEFuUTFHMmVOVjY3UUJrcmV0R0cxakVzLWxoQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-29T08:25:00+00:00",
-     "source": "KBS 뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-30",
-     "new": true
-    },
-    {
-     "id": "d90f37cc2c962a39",
-     "title": "삼성전자, 첫 업무용 AI 에이전트 '스피카' 도입…AX 가속",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeENydXlhOFZKanZIYmlyeERtdHBxZU9CS2E1NG9aZU52ZmZKMlQ3eWFKMkVIUktLMGdCcUZSWDJTTlJHTlZPclJrckkzWDE3bGdBT01KckN5bXNPNGRCU25Fckxod3pvcTE1b1BhRkFZVm9HcHVQUHlIcHhzdG1DZTl6dVk?oc=5",
-     "summary": "",
-     "published": "2026-12-29T08:20:14+00:00",
-     "source": "글로벌이코노믹",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-30",
-     "new": true
     }
    ]
   },
@@ -2483,8 +2461,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 176332,
-      "heat": 19341
+      "views": 182939,
+      "heat": 18899
      },
      "image": "https://i1.ytimg.com/vi/X0w_iz7OM_o/hqdefault.jpg",
      "tags": [
@@ -2503,8 +2481,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 263231,
-      "heat": 2050
+      "views": 263380,
+      "heat": 2043
      },
      "image": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
      "tags": [
@@ -2533,8 +2511,8 @@
      "source": "조코딩 JoCoding",
      "kind": "video",
      "extra": {
-      "views": 61218,
-      "heat": 1769
+      "views": 61498,
+      "heat": 1749
      },
      "image": "https://i1.ytimg.com/vi/LrW5XNejzvI/hqdefault.jpg",
      "tags": [
@@ -2553,8 +2531,8 @@
      "source": "조코딩 JoCoding",
      "kind": "video",
      "extra": {
-      "views": 48746,
-      "heat": 789
+      "views": 48765,
+      "heat": 782
      },
      "image": "https://i3.ytimg.com/vi/jkTDRrznhd8/hqdefault.jpg",
      "tags": [
@@ -2579,8 +2557,8 @@
      "source": "Yannic Kilcher",
      "kind": "video",
      "extra": {
-      "views": 11851,
-      "heat": 284
+      "views": 11965,
+      "heat": 282
      },
      "image": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
      "tags": [],
@@ -2602,8 +2580,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 37937,
-      "heat": 254
+      "views": 37961,
+      "heat": 253
      },
      "image": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
      "tags": [],
@@ -2632,7 +2610,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 3119,
+      "stars": 3130,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/LiteLoaderCC/LiteloaderCC",
@@ -2658,7 +2636,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1270,
+      "stars": 1271,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/adaptyteam/paywall-expert",
@@ -2684,7 +2662,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1183,
+      "stars": 1185,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/AgentlyLabs/OpenFactory",
@@ -2712,7 +2690,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 693,
+      "stars": 695,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/samyin999/busy-clawd",
@@ -2764,7 +2742,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 508,
+      "stars": 509,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/Motionsites-AI/cinematic-scroll",
@@ -2831,7 +2809,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 287,
+      "stars": 288,
       "language": "WebAssembly"
      },
      "image": "https://opengraph.githubassets.com/1/LiteLoaderCC/claude-risk-control-report",
@@ -2891,7 +2869,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 192,
+      "stars": 197,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/lusor-ai/phone-cli",
@@ -2911,7 +2889,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 181,
+      "stars": 184,
       "language": "Shell"
      },
      "image": "https://opengraph.githubassets.com/1/lusor-ai/blood-phone",
@@ -2931,7 +2909,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 176,
+      "stars": 177,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/codesiddhant/3d-animator-lite",
@@ -3012,7 +2990,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 148,
+      "stars": 149,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/CaoGongce02/insight-research-skills",
@@ -3088,9 +3066,9 @@
    "section": "주요 발표",
    "source": "Google DeepMind",
    "type": "rss",
-   "state": "ok",
-   "note": "100건",
-   "kept": 100
+   "state": "error",
+   "note": "not well-formed (invalid token): line 1, column 0",
+   "kept": 0
   },
   {
    "section": "주요 발표",
@@ -3185,8 +3163,8 @@
    "source": "gnews: (생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR ",
    "type": "gnews",
    "state": "ok",
-   "note": "85건",
-   "kept": 85
+   "note": "84건",
+   "kept": 84
   },
   {
    "section": "화제 영상",
@@ -3239,6 +3217,6 @@
  ],
  "counts": {
   "total": 148,
-  "new": 104
+  "new": 106
  }
 }

@@ -7,7 +7,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 360,
+  "count": 362,
   "flow": [
    "기업 AI 활용이 검색·작성에서 업무 실행으로 확대",
    "에이전트 분업과 사람의 판단·통제 구조에 주목",
@@ -48,7 +48,7 @@
     "line": "삼성전자가 DX부문에 업무용 AI 에이전트 ‘스피카’를 도입한다.",
     "for_us": "",
     "source": "매일일보",
-    "n_sources": 15,
+    "n_sources": 13,
     "date": "2026-12-29",
     "tags": [
      "에이전트",
@@ -466,7 +466,7 @@
     "title": "andrew-babo/gflow4ai",
     "what": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso…",
     "use": "",
-    "stars": 2070,
+    "stars": 2072,
     "source": "GitHub",
     "link": "https://github.com/andrew-babo/gflow4ai",
     "react": {
@@ -1133,6 +1133,39 @@
     "link": "https://github.com/liromanov2002/agent-e"
    },
    {
+    "section": "주요 발표",
+    "title": "Jarvis",
+    "source": "Simon Willison",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://simonwillison.net/2026/Dec/30/jarvis/"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Quoting Amos Wenger",
+    "source": "Simon Willison",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "제논, AI 에이전트 플랫폼 ‘제나’ 연계 ‘퍼스널 에이전트’ 베타 오픈",
+    "source": "데이터넷",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OQ3RJaHBZLThWNll6R3RQbE16MS1HZkZ4eE1PWlhtZ0hhTHFvazQwSVYyMnE3SWcwZ1d2UjMySzM5eTFGRkVUZ0FmbXB1NVc4Z3ZGdHl0NThqOUdWbjdvLU9wazhPaVowOFZxRg?oc=5"
+   },
+   {
     "section": "국내 AI 뉴스",
     "title": "제논, 개인용 AI 에이전트 베타 서비스 돌입…내년 2월 정식 출시",
     "source": "Chosunbiz",
@@ -1377,6 +1410,17 @@
    },
    {
     "section": "국내 AI 뉴스",
+    "title": "카카오, AI 에이전트 ‘하츠’ 비공개 베타 돌입…내년 상반기 출시",
+    "source": "위런치",
+    "date": "2026-12-29",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OaHJqWmpoV0h3SmtZbFpKb3NiRDJIMGUxOUhVdjVHclhibHNBeDJ4dzd5RjdVZ1o4eFpzWWMtV09CUzN1WWk1bVM4dzRrT0FjTl8wek9SalVkdEh3X2U2ak90OGw?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
     "title": "삼성전자, 업무용 AI 에이전트 첫 도입... DX부문에 ‘스피카’ 적용",
     "source": "뉴스인사이드",
     "date": "2026-12-29",
@@ -1473,39 +1517,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16aThERWRJMFBDWS1ZUWw4LWpEaXJYRWJTd2tscGNsTkpIZlJZYWhVbVRTY1RXdjBvR1RoYVZWc1EzMnZkbktiNDB2bEZ6YXF6WmVpN2hxTGM2d2t4Mm1idU0zcDZCVmRWcE8yUHJtRjg5UmlP?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "[2027 AX 좌담회④] AI 에이전트 ‘옥석 가리기’ 본격화…수요기업 실익이 성패 가른다",
-    "source": "테크월드",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1SUZBZXBfMXlGQmh0WnV5QXlkaFpNMnlxNlZ2c3F2aTNCWFpZYWFSaWJmMER6aGlDOVZTSEV5NEdNYkJMZzdlQkotQzhxT3NRNF9NVldveVd2cWhsYUtranpvWko0MUJN?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "삼성전자 첫 업무용 AI에이전트 ‘스피카’ 도입",
-    "source": "KBS 뉴스",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yZWpLclUwN2ZFWnE0NVlvd2k3M3ZUTUNlc1hZY0VxeDZsUEVXdW1nS2JVel90clhXV3BFa2UxN29ISkt1dVNRUlVmOEFuUTFHMmVOVjY3UUJrcmV0R0cxakVzLWxoQQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "삼성전자, 첫 업무용 AI 에이전트 '스피카' 도입…AX 가속",
-    "source": "글로벌이코노믹",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeENydXlhOFZKanZIYmlyeERtdHBxZU9CS2E1NG9aZU52ZmZKMlQ3eWFKMkVIUktLMGdCcUZSWDJTTlJHTlZPclJrckkzWDE3bGdBT01KckN5bXNPNGRCU25Fckxod3pvcTE1b1BhRkFZVm9HcHVQUHlIcHhzdG1DZTl6dVk?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -3068,6 +3079,15 @@
    },
    {
     "section": "국내 AI 뉴스",
+    "title": "서울성모병원, 의료 AX 본격화…생성형 AI 활용 가이드라인 도입",
+    "source": "데일리안",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWNWcEZvbGhmTWtBTEVZLW1OMDJzZFk3NWdNeEF4TW15TUc5Q2FqN3NIMlJKT1Q0S25lWDlUVExSbUdVSU9rbDY0TVd2Y21CaVNhODlMWWhDMzNtMjVmTmRIRE5Wa2JrMEFCc2tPSzVqRmlLUlFudGhsYmo0ZjBlREgzVjdzX1Brc3B6T19DaU5Ua2NUbGFEaDRBNlJwNFpyeUE1b2ZIMGpMaVY1YXRjZzZ1Z2t6LXp5MjlEWFpBcVN1MFQ1bHFtb0QyRU9haWhqMDZqRTQ1VFhweGxLek4yY3hSdDlfeVlCWVdPRU9sWnBQYlQ1VTk3SlhHWW1oZGlsVWFfMVpYbHZfbGVQWThVbHhvdm1aUQ?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
     "title": "팀스파르타, 올해 3분기 일본 기업 AI 교육 수주액 약 8.6배↑",
     "source": "지디넷코리아",
     "date": "2026-12-30",
@@ -4274,16 +4294,32 @@
     "aa": null
    },
    {
-    "id": "c39fc41df474b862",
-    "title": "동부건설, SK하이닉스 용인 반도체 클러스터서 3213억원 공사 수주",
-    "orig_title": "동부건설, SK하이닉스 용인 반도체 클러스터서 3213억원 공사 수주",
+    "id": "2dab5be793a832a4",
+    "title": "동부건설, SK하이닉스 용인 반도체 시설 공사 수주",
+    "orig_title": "동부건설, SK하이닉스 용인 반도체 시설 공사 수주",
     "line": "",
     "for_us": "",
-    "source": "이투데이",
+    "source": "CNB뉴스",
     "n_sources": 3,
     "date": "2026-12-30",
     "tags": [],
-    "link": "https://www.etoday.co.kr/news/view/2666788?trc=right_categori_news",
+    "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030762",
+    "kind": "news",
+    "cat": null,
+    "query": null,
+    "aa": null
+   },
+   {
+    "id": "64dcd6b72b6fb635",
+    "title": "동부건설, 올해 반도체 수주 1조 돌파…SK하이닉스 전 사업장 시공 맡는다",
+    "orig_title": "동부건설, 올해 반도체 수주 1조 돌파…SK하이닉스 전 사업장 시공 맡는다",
+    "line": "",
+    "for_us": "",
+    "source": "데이터투자",
+    "n_sources": 2,
+    "date": "2026-12-30",
+    "tags": [],
+    "link": "https://www.datatooza.com/article/2026123010324482485e62b88ae2_80",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -4702,6 +4738,60 @@
    },
    {
     "section": "국내 뉴스",
+    "title": "동부건설, SK하이닉스 용인서 3213억원 수주…반도체 산업시설 수주 1조 돌파",
+    "source": "헤럴드경제",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PTkxNSzM1OXBfcTdKZzlJdU5DYmNCVU9hM2tFMUplVmFKcmhYRlc4ZFZna3dOSGZTLW5WeWRmdFY3UzJCV25QdDd4dk1qM1BSZ0pnT1BR?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "동부건설, 3213억원 규모 SK하이닉스 용인 반도체 클러스터 공사 수주",
+    "source": "오피니언뉴스",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44TzltVjJOTGxjUGVTMktoS25xeDc1ZUZTTWh3MmdpaEZkbVRhYlZvdGoweFlReDI0c25PdHl4TjdwRVBoTy1Tb0JfbUE5eTdUUHEyRWNUU2kwMkI4SHM3cUREQ3hISDdJbjNBcW5KZS1HZw?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "동부건설, SK하이닉스 3213억 공사 수주…반도체 수주 1조 돌파",
+    "source": "더팩트",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LdWtqek9DMDlsdFBfdWthX3RQZmNvYVROSWZRajNJQUpncVNpc1hNRGNkY0xQZE1zRm5aTXNRRkRFc1diTmZiSEN6eXh0QkNPQmQ2SVhKRlBmQdIBVEFVX3lxTE9wZ21VTDBoNFV6M3hhd0w0V2hBRHZ6UkF6OWtZQVNDQXBxOE5raTZtNG4wdDBocEtRVGUwM0ZYQ2FaM0ppNTEzZVN6Ul9lQzVFY0tTTQ?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "美, 대중 반도체 통제법 새해 첫날 자동 발효…복잡해진 한·중·일 '공급망 셈법'",
+    "source": "전자신문",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zREd1d2hUTDNSUHJZaXFYSHBDeENXTW5vZ2ItMGhCM0lodkgwNHdfNDJFcmVGdEFtR0lzUGRUVlpscFN3Vkh6ZllSdTRDZw?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "SK하이닉스 용인 공사 따낸 동부건설…반도체 수주 1조원 돌파",
+    "source": "신아일보",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUVVhfQ1lRaHVEZXBBYmo1QldzUmxQd2dObFlVdGF6dkVUYmdocVNKSWNrdllESVR0TENzZjU1MzZJWHg4bDdSbUF3SkpWUlV6Vy1lSndoTzR0Q2RIRlFQczNSZVFZMVJuaHZOZ3RCcy0?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "동부건설, SK하이닉스 용인 반도체 클러스터서 3213억원 공사 수주",
+    "source": "이투데이",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VTDZzZVNWcWZxdWZ6R1ktc3FiTHBRNDRVV2pfV1NnOVpWdVYxVS1BNU9fdElnd1hzUUxrSVh0SkZIcVJOb2FUbmJhRU1fazZaRFVESA?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
     "title": "동부건설, SK하이닉스 용인 반도체 클러스터서 수주…올해 반도체 공사 1조원 돌파",
     "source": "핀포인트뉴스",
     "date": "2026-12-30",
@@ -4739,7 +4829,7 @@
    {
     "section": "국내 뉴스",
     "title": "동부건설, SK하이닉스 3213억 단독 수주…반도체 수주 1조 돌파",
-    "source": "www.fetv.co.kr",
+    "source": "FETV",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
@@ -5123,75 +5213,6 @@
     "tags": [],
     "mi": false,
     "link": "https://www.thelec.net/news/articleView.html?idxno=16838"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SECERN AI to Install Facial Recognition Gates at Incheon Airport",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16837"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "Snet Group Restructures to Focus on AI and Security",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16833"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "South Korea's Personal Data Breach Reports Surge 3.4-Fold",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16830"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "South Korea to Cut MVNO Spectrum Fees by 90%",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16828"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "South Korea Launches China Cultural Cooperation Task Force",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16827"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "VFive Games to Launch Droiyan M on Jan. 7, 2027",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16826"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "AI Gateways Emerge as New Target for Hackers",
-    "source": "THE ELEC",
-    "date": "2026-12-29",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.thelec.net/news/articleView.html?idxno=16823"
    },
    {
     "section": "국내 뉴스",
