@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:03+09:00",
+ "generated_at": "2026-12-31T10:45+09:00",
  "apps": [
   {
    "id": "ai",
@@ -8,7 +8,7 @@
    "url": "ai/",
    "counts": {
     "total": 152,
-    "new": 95
+    "new": 105
    },
    "digest": null,
    "highlights": [
@@ -86,9 +86,9 @@
      "ko_summary": null
     },
     {
-     "title": "SpaceX accused of training AI model on Anthropic's Claude",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMmQ5aXJCNlpNMWQ0N0hUSXRUcWJhVU5yeFZ0ZUtickRBcEdQSm5ibi1IWmQyWENuSXJ4Ty1KRE56dkFSMmhoYVVoczZMd2Z0Y2lWbERzQTlRVmNQWFBLaE1Wck9QZXFrUnJjWFhSOXlDWlFZRGMwUXBhVmZ0a1JpUGJySXM4dzZtY3d4SXdnXzlrdmc?oc=5",
-     "source": "Yahoo Tech",
+     "title": "Elon Musk Reacts to Claude AI Distillation: \"That Little Bit of Data Is Nothing\"",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EWldlcHl2aC1HWU1tLXB1U3BwMWd0cDJ6Y0xXRXVrRnhiSTZTaF9BOWNHcUNrZHRQdG1fZklEazBWZXBoRjRVN1h0Y0dkZWhRNi1F?oc=5",
+     "source": "36Kr",
      "tags": [
       "LLM"
      ],
@@ -103,12 +103,22 @@
    "date": "2026-12-31",
    "url": "semi/",
    "counts": {
-    "total": 75,
-    "new": 49
+    "total": 94,
+    "new": 51
    },
    "digest": null,
-   "highlights": [],
-   "errors": 1
+   "highlights": [
+    {
+     "title": "【Lumax International FY2026 Q3 Earnings Call】Revenue Up 14.35% Year-on-Year but Profit Stagnates: Delayed Process Control Projects Drag Gross Margin Down to 31.2%, EPS Edges Lower to NT$7.65",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sNlZSTmVVdmJxai1TTldUNDNfd3ZxdWo1QmNVUUxDVWFZa3pOelNtaWF2ckZ2QXVSNEIyb0dJUkRxWUpYWWhydmItaWhpOV8zQ0lZeUhfQ0FDM1RYcU5TWjRR?oc=5",
+     "source": "finance.biggo.com",
+     "tags": [
+      "계측·검사장비"
+     ],
+     "ko_summary": null
+    }
+   ],
+   "errors": 0
   }
  ]
 }

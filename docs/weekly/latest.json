@@ -7,7 +7,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 471,
+  "count": 481,
   "flow": [
    "사무용 에이전트가 반복 업무와 사내 시스템으로 확장",
    "장기 실행의 승인 이력과 경험 평가가 관리 과제로",
@@ -92,6 +92,24 @@
     "kind": "news",
     "cat": "대기업 AX",
     "query": null,
+    "aa": null
+   },
+   {
+    "id": "421ae2d197a97f53",
+    "title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
+    "orig_title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
+    "line": "",
+    "for_us": "",
+    "source": "OfficeChai",
+    "n_sources": 1,
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "link": "https://officechai.com/ai/anthropic-ends-automatic-zero-data-retention-on-claude-opus-5-6-some-enterprise-customers-say-they-cant-use-it/",
+    "kind": "news",
+    "cat": "대기업 AX",
+    "query": "Claude 5.6",
     "aa": null
    },
    {
@@ -213,79 +231,6 @@
     "cat": null,
     "query": null,
     "aa": null
-   },
-   {
-    "id": "9a41e921adf76fce",
-    "title": "여러 AI가 제작·검토 분담",
-    "orig_title": "AgentlyLabs/OpenFactory",
-    "line": "AgentlyLabs의 OpenFactory는 이미 결제한 AI 요금제를 활용하는 AI 작업 공장용 개방형 표준이다. 한 터미널에 Claude Code·Codex·Grok 등을 연결해 한 AI가…",
-    "for_us": "장비 데이터 분석 코드 작성과 검토를 서로 다른 에이전트에 맡겨 보자. 데이터 접근과 운영 적용은 사용자 결정 단계로 두자.",
-    "source": "GitHub",
-    "n_sources": 1,
-    "date": "2026-12-24",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "제조·산업"
-    ],
-    "link": "https://github.com/AgentlyLabs/OpenFactory",
-    "kind": "repo",
-    "cat": null,
-    "query": null,
-    "aa": null,
-    "react": {
-     "gh": {
-      "name": "AgentlyLabs/OpenFactory",
-      "stars": 1343,
-      "forks": 182,
-      "issues": 1,
-      "url": "https://github.com/AgentlyLabs/OpenFactory",
-      "stars_first": 509,
-      "top_issues": [
-       {
-        "title": "The Agently links say Agently, can be counted, and the setup report ends with who makes OpenFactory",
-        "comments": 2,
-        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/23",
-        "pr": true
-       },
-       {
-        "title": "1.19.0: a full chat, every command behind a slash, exact models",
-        "comments": 1,
-        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/28",
-        "pr": true
-       },
-       {
-        "title": "1.17.1: Backspace deletes again",
-        "comments": 1,
-        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/26",
-        "pr": true
-       },
-       {
-        "title": "Know what every agent is doing",
-        "comments": 1,
-        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/25",
-        "pr": true
-       },
-       {
-        "title": "Start by saying what you want, and connect your AI",
-        "comments": 1,
-        "url": "https://github.com/AgentlyLabs/OpenFactory/pull/22",
-        "pr": true
-       }
-      ]
-     },
-     "summary": {
-      "pos": [],
-      "neg": [
-       "1.17.0의 백스페이스 오류를 1.17.1에서 수정",
-       "룸 전용 페이지가 404 오류를 반환함"
-      ],
-      "uses": [],
-      "one": "기능 변경·오류 설명 위주이며 실제 사용 평가는 부족",
-      "v": "r1",
-      "n": 5
-     }
-    }
    }
   ],
   "ax": [
@@ -579,6 +524,19 @@
     ],
     "mi": false,
     "link": "https://arxiv.org/abs/2612.41207"
+   },
+   {
+    "section": "AX 도구 깃허브",
+    "title": "AgentlyLabs/OpenFactory",
+    "source": "GitHub",
+    "date": "2026-12-24",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "제조·산업"
+    ],
+    "mi": false,
+    "link": "https://github.com/AgentlyLabs/OpenFactory"
    },
    {
     "section": "AX 도구 깃허브",
@@ -1395,14 +1353,58 @@
    },
    {
     "section": "주요 발표",
-    "title": "SpaceX accused of training AI model on Anthropic's Claude",
-    "source": "Yahoo Tech",
+    "title": "Elon Musk Reacts to Claude AI Distillation: \"That Little Bit of Data Is Nothing\"",
+    "source": "36Kr",
+    "date": "2026-12-31",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EWldlcHl2aC1HWU1tLXB1U3BwMWd0cDJ6Y0xXRXVrRnhiSTZTaF9BOWNHcUNrZHRQdG1fZklEazBWZXBoRjRVN1h0Y0dkZWhRNi1F?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX Allegedly Trained Grok with Claude for Over a Year",
+    "source": "Brief IA",
     "date": "2026-12-30",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMmQ5aXJCNlpNMWQ0N0hUSXRUcWJhVU5yeFZ0ZUtickRBcEdQSm5ibi1IWmQyWENuSXJ4Ty1KRE56dkFSMmhoYVVoczZMd2Z0Y2lWbERzQTlRVmNQWFBLaE1Wck9QZXFrUnJjWFhSOXlDWlFZRGMwUXBhVmZ0a1JpUGJySXM4dzZtY3d4SXdnXzlrdmc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObG5OUGFoemh4QUxoVkNLRjBVSFBTdEY1SDJyeVNDcGNDQTNBOWJremlzYTF3QWFrWFJ4azJ0c0hVdmwzbjNERldtdlcxQmdOTTNZeXAzbHBzWHN4N0c3ZTJGYnBkeE1BZmsxM1dtdGFfMzBwa3p4SUUzcjI1c3U3Ri0zekJTNzlNZ1JwcnlJdGNlUnE5cmc?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX and Grok trained on Claude, what we know now",
+    "source": "Meteora Web",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1QtM3NIZnQyTENzTl91N2szS3I1T1ZKVEpjTjBqTjB6Ti1oWFplT3ktQjYwOHFUYlhoVl9oVS1PWTNRN1hSUDFFbXpiTlZrcGxRZHJlUEstYm9LaHdVZkYycHJ3bExWdVVuSUZySTFnV0k2NW16eXhvNHBlQ2ZfaE5pOVZvVlpqTF80VGFrUU53ZGtKXzJ4NlItWnBpWjNPNFpXZ0Z2XzlQRzRQMVkzQ3JDZmx3bUlv?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX and Grok Trained on Claude, What We Know",
+    "source": "Meteora Web",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUk5qWmhUSHZzTF9vUXhqSzJvUjNXRU1vZGJWdjA1MlZmQXJ0WFh6alpZanB0Q3QzaGtkTzItY2FXdXJVSzY5YTZyVk1Ja3NieTctV3o4RkxuSERIMHVsSjhkbWQ1NHBldEFMdi1ac0lLaUM1VmdaM1J4LTh0em5paQ?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX Trained Grok on Claude? What We Know",
+    "source": "Meteora Web",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00cV9qWVA1blRLNkRtU3RicG5EZ3Fwd1cybzBWbmZyQjlRX09PWXI4WGtPeGpjYU5UOHlpbzRUd3UxaXN5b2tOUERiTWRQY2xmRDlweVVhWTB6Z1pnRDNWMlJtbHJMTzFMQVBRYUNYeUZ1cEJNbmladC1icGlzQQ?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1414,6 +1416,61 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFvOHRPLVZmNW02WENuNUMxU21lc3JaR0R4MXdOUTc4QkJSR0ZSdmhuWEo0b1NWMUxVazJ5bXBtVUZ0M2pzdUlxTHhXX3RFd3VpTnRVVGJsd0ZuSUVmUVJZdlVfS2JnazZINGg3Y2lVLTRydENIQlhBeTdwbVI2bVl2WkxLT3ZxZXBjS3REMEhTSHJRMUJmTnpSdzJYcmFJ?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
+    "source": "Forbes Middle East",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX used Claude to train Grok until Anthropic cut off access",
+    "source": "news.lavx.hu",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0dUSDFHRWNVaXMwRmp3RVY4cFJwYU9fbGE0MDBuRjVUUlc5UTBwcTJxdUJyS2cycmNaYnVKc1ZlYTNPMVdGSWZPTTViWGJEdl96NXVPWVdoMDBxSWN1Ykkxd2d3WWF5RDJtamx5d3JmSEt2MW85RzEwZlV0bFdhX1FZeldOMnp0elhISTg1OHdZeTNBNFNR?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "'No Claude' License Could Now Exclude Other AI Labs",
+    "source": "The Defiant",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHFMbnJ6dEFWdldxYlYyRHNpT0pzdDZPcFNKTEFMeEJiNU1kZ3QtaDAzMmJ2MjktcllCMklLdl9vdGlCcFRSMzRWSDBZZGY2Uk9KNER6QTNSSnJkQzFKU3dnQTdOOEpkR3FCdWxQczVEZ1Y5U3R0RFI5UklzQnViQ19uamFuU0NVbTRV?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX Reportedly Used Anthropic’s Claude to Train Grok, Prompting Access Restrictions",
+    "source": "SSBCrack",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1YkJEekZaTkNqRnpCS3pzV0U0b3dKWjFHWXpuVE51Nzl2TmZFVkNCUEJld3RkVXE5U29rZUNkaDNBZGRQRDJHRmc0OXI2ZHA1WEJvU3JsMHdrVnVZbWhxaFBGMXBXQ0pGVzdZOE9nUjZrY3BERzZwUmFHcw?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T",
+    "source": "The Times of India",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOaXI5OG96MlpyTzkydUtRSFNlLUlTVE5nVXNJNjM3aFlWZHRLQjBEVm5oT3pvZkxUbWJGWC10d1JHMW5kYUgxNHlsSzE3RHIyMmlNOTZYTnZnMHpjQ2lSaFZkV09MY0JoYmxjM1hKYlFRc1U0OWdCN3A0LXl0QXNLMFlwU3JUSlJBS1FNMHR5aDA5NFVTYnpzeGE3bl9MYUhVZ25nTE5mTWVLbmxRcHhOZUxKSzVOOUZ2YlJTNEpqNXUtN3ZLUzBHTVh3ZDlFcEpVQndJcFZZQ0tPTmp4YlVaaktIYUZGcU82Vzl0Tk1LSjlOTFJObC1yTlZSRC14eWplZDNWRGI3dlhiVWxTa2dfYnpUTG5sSlZkMzJ6Q2M5YWF5WGFnYzhKUWtMZ2hhX25ncW43cmplZnVwZ2N1UXpqdHlJTjfSAcoCQVVfeXFMTWo1LWs3OWpsZlR2LXJzQ0wxUW42bWNfTjlPTnJFT2E0VWx0OS1pQUk1NW01MVBVOGYteUZMdzVPcFpieFRhMHVHQnRob2E4OWc3S3NRS2t3X1U5Wk9LRkd2UEVzZG5DWGR0ZXNLOVdzTnhjSjl2dnhVZ0EtZU9sRzZRMW1HV2o0VFZ0Q3ZPSzBFNGdEUUs1YzUxUnNUSDVVZXdXdUowZU84bXFpbWJlUTBISzNNek4xSXJCZ1ZqTnNBWVJsZHhMdkdIbk53b3VSLU5WVmZIdzFFdUNQMjFyeEtZT0dMaGJGTjZ2TDNYT3FzZXdTQkx5NU5XOThzMzRPU05HdFhpeFBMbURhMGpJM0lab2g0QzM3Zmp2VDNtNk9talZRQWJPcjJsQlRCQmFHY3NQMW5KVXZEdC1zRXhfVnhET1dBZ1k3U0xB?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1439,36 +1496,47 @@
    },
    {
     "section": "주요 발표",
-    "title": "Tesla, Claude and Grok: Anthropic-SpaceX dispute",
-    "source": "KarloBag.eu",
+    "title": "Elon Musk's SpaceX and Tesla lost Claude access after Anthropic caught Grok's distillation secret, report says",
+    "source": "Soap Central",
     "date": "2026-12-30",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3E3dlk1VlpzbDdxbmRRRGFoY0QzYU54Y25wdXh1THZMZWtrSEgyb3ZrMHF2emxfQ19qUE9VandmRjVzVzlsbkhmYXFycWZuMEdGOFR4Ym15Mm9GajhOeUpPNjFmX2pQUHd1dXRqeUJMN3NEVnA1RFpyMEhTaGxKTlZBdzlxYW9PZXZPTUpNTXR6ZHM4Q1MxS1RNMnlVYVlfTjhKLVM3ODZKU3ZOUC1xR3Y4SmVSbm0yeUFWVC1n?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVFphZ2U0TS1LRWV5Zmc1TWVoZURpVHRuVlBvTWtuVG80UV8zQU0xWUpfb2lDZ2Q2U25CTVZGb3ZQbFdxNjh2MGE4NDBNVmI2bDFDUk5CRmVEVUZmTkVJbnhKWF9rOENES1BhTWhZNDJ4TWxnY05XOEk4Qnh5UjJuRUNGUGx6OWVIcnV5STZrQTRhX09rUG5qczZwekFDZmhsZXV2ZW5yLWFlSkpJb2R1UEtVWEpURnkwVm9mNmVsdDh0aXB0MGdPSWdSOGxKblBnV01tSUFGQWQ?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "Claude Platform 101, a guide to the course on the Claude API",
+    "title": "Elon Musk's SpaceX, Tesla Lose Access To Claude Over Alleged Grok Training: Report",
+    "source": "NDTV Profit",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZDdIN1dyUzZEMUd1cml4OFFzTzhxMXFtclVDU2tlN2hjMFNnVHFEZEwzb2NYWWVzLUlCS0VzWl9McGlwVjlwOFNzMFJCdUhwYzEtSHEtbWk3MU1BbGpiSUFVR3BRYlpqVlJXemlmdjFGWnBJNFVkVDExZUJVSFdCOXRfRDdGc1EteUVyaGJBZUk2TUFacExaNkZwYTNfQUZ1TlFEdnpPZjUzN3F5TmQ2RjI4TjVETHVrbWM1cE8xSUZGMXJX?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "SpaceX Used Claude to Train Grok for 1+ Year, NYT Says",
+    "source": "shattered.io",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHJ4QjJraVgxYlNtQVFhT0c2bDVRS0xWXzNFdjQ0TVB2Z2hPcjVXZTB6ME9jTEwwb2phcEo3QWJYSS1PY3loUUIyNW5BazBRSkxiU2t0RzFTanpGX3l6UkpyOEJ5cWZ5dXRVQ21PZzdaZ1ZKemdSenRJYkwzRC0zQlBGeW9SYlNKVHBNYQ?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Model Context Protocol, a guide to Anthropic's MCP course",
     "source": "Pasquale Pillitteri",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWcyaEg2TXFXSUZNajFFVXpGNUpFMFdteFlkejNxOWx6VUM4QktqUElUa0ZkMGMzdGVjbXVxQmF6QXppUkhrS29nTGhlNzBjbk9OdmFpai1fcEExOF9hMndmQ2UyWjI0MzZWbmV5bGg0MzJUbDFXZmp1Si1WUURKTTNpWktyeDV5RHBzQTJaZDk4dw?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
-    "source": "Boston Herald",
     "date": "2026-12-30",
     "tags": [
      "에이전트"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56YTVnZGdnRlZtOW5HYWliM1YtVVFEZzlrNjZLTS1oN0RsTWhfWUVlS3h2bVV0TGotTVdnQXpoSGp3WEV2Mi0xbi1kcjBvUmRKTEl0R3dhckprSnJHUFp5YVdNTGt0SmFHNFE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRklreEY1TWpEUkFEenc3UlY0UVRzc0I5Z3czRG5obkhBR0hfM1dVeDd1VGF2QWROaEZZN3JieWxhZzlLQmgxamJOTWdQc0xRYUc1bkxWT1pNd09mR0xZYmpIWFA5SGVxdTFFdGxTOFdiV0VJTEtibWFjRW1vaEVRVDJ5QXVkTTdmQkM3N1R4Y1ZROXF3OFlNWg?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1483,36 +1551,14 @@
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic stops Claude device checks on Android and iOS",
-    "source": "KarloBag.eu",
+    "title": "Anthropic drops zero-data retention guarantee for select Claude users: Report",
+    "source": "The Indian Express",
     "date": "2026-12-30",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmZYQTctTVNIYXFCOUVNRDRPblF6RWFoTXl3YWZ0VHRLMnR3RllHWElEck1LbkxaaGJsZTJoaTV1dnB5VXFxb0JyTlJNYnhnYnpPd21yT1FfclBNVHlYUXQ3ZWt6UjNpb3NUMXlwMEhjek54dzJHMnFKRV9pUjJ6VWtkWEpEX1pyTU5JNEV5dTdpdWg2TGI3RjBEWmE3dmRMSDkxMDlxUDZYSHgtVktmTUlwckdyU1RGT2tKSA?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Google Discloses Hackers Stole Code for Two Gemini 4 Models in Cloud Test Environment Breach",
-    "source": "VOCO News",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vbzRycmJuM1FpQWRYUGNOOTBCOEprUURwNEdoamg2SmQ4ZXhPVzBYbTNJZnZ4OXFWTnhiT1RlQ3FkTWRjQ01qQzkxZTdybjVRMG9CeXJoMFBiQ3RLTFBycDRCeTFqQ0dHWGNBRENmOUpQNmMyMXpWYm1tOA?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Anthropic halts Claude device fingerprinting test after collecting hardware serial numbers and VPN data",
-    "source": "The 420.in",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJReVV3UndDNUNiWmhRSTdUWEZiZzZsZzAyUW54SjFidjFvck1NZGFRZ1loY3JsdkhxZ0NXQmxZTWJlN3ZjbS0xcnQtc1cwdWRTeGtSMHJMSGVyb1AyM1hXbHc5TExYRmxnTFJZa0RPOGhlMDdqcHpaVEdGZ3FZSE9zcm5xamZaQ1ZGdktOdk82Z2NORWhnUktMUVVjRDQ5Nk5qZjBkSkVDX2w3YWR2LVlXUVdNZHV3ZGpyd2tRTQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVU9RYzJRSWcyOVM5aEVfQV8xY0RqQVY0OFh0TDlxTGZBQ1FkNjhpMHNzb3luTE1nWEdtZW1hbUZYcHRYSG81bGVsZXpvSHpGUjJzVkhUTDZsZnJ5TG85eFpKTGgtakE5S042b3BOcWtySC1vNjVPZWtCYUhFLW9ZNC16SWhsTWZuVFFPeHVrRDdFZ2kyNUZGWXA1Qk1QNGV0UHkyRkRaUkJEbEpGUTlhRFFieHpJYV9kajJKNVFNU2p3dDBja0lsZHJWb9IB0gFBVV95cUxPUWttVm8zYVVaMTdDcW9GWmlBUUVaQ29tQUFEckhRRFpZMloxS0hNbmxOMjlkN193N1FDWVNKajZvdldWVHdwc0xsV21DOU96TXhTTEdfUkxOekRXTzh5cmdOX3ZuX1RsZjJZMUkxRDVKS20xT1hJdmp1OFkzNnhjZE1pdDJkZElfenVqTUNjZzd4dURLM3ZXQlM1OUktYVBTVGJxNU5pTnFnYnNsMC1oMFVjdmxia1hjeUEwVkd2NXNqT2NIanNwT2hramc4VURUUnc?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1626,6 +1672,17 @@
    },
    {
     "section": "국내 AI 뉴스",
+    "title": "\"조직 DNA 바꾼다\"더니... 삼성전자 DX, 사내 AI 에이전트 '스피카' 첫 도입",
+    "source": "한경매거진",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fSFhLR0otOW1qX3JjSER5TWpuaTBDcHdjYnVGWnYwT0tleFF6a2J0VVhIT2xLOERSWWdxV1J1MEpCam92U3Myb2hJMzFYdTJycVQ0Z3daTzFWU2ttQlZmV29GZTJlc1QxQVhBVg?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
     "title": "동원그룹, AI 에이전트 200여개 도입…올해 업무 35만 시간 절감",
     "source": "뉴스락",
     "date": "2026-12-30",
@@ -1667,17 +1724,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hOVVLdXJfWUw5TUUxVEVudThBTVNhWmtGd2NncGVrM2w5ZEFCcDYxOXJyNXA3c1UtTENPQnVaeEdweXBhVGZZYWZmTXdONzZ3S2lkT0M3VzUxT19kTnhJQlc1bGNuWkpBTnE3ZkNsTU0?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "제논, 퍼스널 에이전트 베타 오픈… 매주 100명 테스터 모집",
-    "source": "한스경제",
-    "date": "2026-12-30",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QMWNZVU9rMDRhaDkxcGwyN2FqNWpBcU5YXzhyMUpCcmdCS3ZiWFpIZVI3cHVBb190Nm5Ka0xxWW9DMk0yQWdJZXgyc1Jna2s3cUJwZmh3ZlJzZExPUURsWU16WFB4bTd5eHFv0gFvQVVfeXFMTy1rTzFwTzBZTDJvdU1FNFU1MDVWQ0EzLW9tNGE2bnZjUEIyNk1tUXlqV1RxclZLS3RsR1lhMm80bjE0dWhBQUhLMWV5cFhKV2pWNzdScXhrN1BDS1o3Zms3Ymw0aFJyVUpZeHFtYXRR?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -2112,6 +2158,17 @@
     ],
     "mi": false,
     "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+   },
+   {
+    "section": "커뮤니티 화제",
+    "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+    "source": "Hacker News",
+    "date": "2026-12-29",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
    },
    {
     "section": "커뮤니티 화제",
@@ -3303,6 +3360,17 @@
    },
    {
     "section": "AX 도구 깃허브",
+    "title": "andreaskruszakin/Bonker",
+    "source": "GitHub",
+    "date": "2026-12-25",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://github.com/andreaskruszakin/Bonker"
+   },
+   {
+    "section": "AX 도구 깃허브",
     "title": "Serion89/gamedev",
     "source": "GitHub",
     "date": "2026-12-25",
@@ -3862,12 +3930,39 @@
    },
    {
     "section": "주요 발표",
-    "title": "Elon Musk announces shocking moves with Anthropic as A.I. wars heat up",
-    "source": "Yahoo Tech",
+    "title": "Anthropic confirms hacking attempts, CEO warns AI security needs urgent upgrade",
+    "source": "India Today",
     "date": "2026-12-31",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjJFR0dlUUdTa2NSSHloeGRmMVJRVXlCUEpFNXR4UjBDTHpteGZLQmJkVXBReVhyOUIzX3hxblpCUzBDbm4zUDlVLUNqWkN1WlMyd2NiMWdGc0lfanMtd04wRGU2ejhrVXh6QUpEbWh0RTVNdm9MLWYwbXVpUEhhVlZSMnhFS3oxRzBpalAyU3hMUllDU1E?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVlFnY3lIa1Q4YVBVTnRENlZOYUo3NnBOeDMwX3NYZEVmRkFxdk5OaTdNUFkzaHFLTTJkT2NJNVJFU0VIMk5nXzZNNV9RVE13VWo5Q2loOEZ2N1EyWFAzSVpVeTExNGNuTkNJU3dwNTRwa1p6eGxwRHN5Q1FCSmU1anlpakJuQWxrSWhHcEc4SGhyMmJPUy1nRUo3ek15ZEk1MnloV2lBOFFpbzN0TGVtMUdwb1dwLTFKS3FTbWR1cmtCZi02X1VuS1oyZGI4SnRqd0s5VUlJQW9rZWJGNGZXSndnWlg?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Elon Musk announces shocking moves with Anthropic as A.I. wars heat up",
+    "source": "The Comeback",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzN3TlYxaGFUbVJxTW1aTmQ3UC05QURSZ2ZjMGV4N2l3SnZMTkx3QWRsdTJ0SHRqYWpSemlEZDhHbUljZ2tTbXBHRktNWnpTQUFXVzk0ZUFJaTdwemZDeS1UajY4a2w1dlc1azAxSUY5cndIM2lWWHducFdVQnR1ZlR3aDJFWmF5WHVZMkZOYk84aDdQV0RNSg?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "[송년뉴스⑭] 네트워크 운영 ‘챗봇’ 넘어 ‘자율’로 … ‘에이전틱 AI옵스’ 시대 개막",
+    "source": "데이터넷",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNZGVNbnAybUhVVk1YNXRDaWpnVUVQRW9sQ0Q0M2o5UGRZbmRDWG0wQ2FVNXBfakRqYXVUR18wZGpwaVRNZnI3YkpObnhlU0dSVjRzU2c2NzRhRG0tUFdNbEtqNWpEejdESlhCZw?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "챗GPT로 전기차 충전기 찾고 결제까지…샹폴리옹 랩스 CES 시연 예정",
+    "source": "AI 매터스",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ENUZxVWhvWEpwTmpUUjJaTTlJb3RoQy1YZEYzQ0R1azlWVG5HVndMTWJjMW9yR3RrZ280NzQzZkRMUjRueUQxOTRLODJMOEdLMFFzVA?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -3889,26 +3984,6 @@
    },
    {
     "section": "주요 발표",
-    "title": "Tencent’s Hy4.1 flash goes open-weight—but “12B active” isn’t the whole model",
-    "source": "Digg",
-    "date": "2026-12-30",
-    "tags": [
-     "오픈모델"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5FRXQybS1PNjZJRGhRTGpCTzNMRm8zOXA1NktKREhUWFZkci1yY1ZOelNLRVhEOUdycG9LRW53VHRGZw?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over ‘Tainted Data’",
-    "source": "TradingView",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVzdHM1VQSG8wdGNYVndKOHZhZjZIZVdSdTJnU055c1VHWk5OREhlYkxGNmNlVDAyb01oQWRYY2Y0YV9mdTltRzRsTkxrR2xqTXVmdmJxWHBvZE15RzhJc0p0Z1d0alBKTlhqV0R3djUxenpGdklmcFp1WUZJbEs5WXVTVUxXejVWMTljTDg2QUpQbUk1NExWeEk5RGxqT1FnVEd4Q3M0N2hLcXI2TUtlYmU5bUdvNVlKSnJGSTZyTHBQM0REaEhuVFdVUHRzNUdwbk1JeTAzQQ?oc=5"
-   },
-   {
-    "section": "주요 발표",
     "title": "SpaceX reportedly used Anthropic’s models to train Grok for more than a year",
     "source": "dukagjini.com",
     "date": "2026-12-30",
@@ -3918,57 +3993,48 @@
    },
    {
     "section": "주요 발표",
-    "title": "SpaceX Allegedly Used Anthropic’s AI to Train Grok",
-    "source": "Yahoo Tech",
+    "title": "Anthropic Shares Fall 4.2% in First Nasdaq-100 Session After Steeper Midday Drop",
+    "source": "immigration-analytics.com",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEV2WnE4RGhvdnFWUGRwbEV6OWNmNWlfb0NyRjd6eWtGOFRBZzZVN0Z4d01fQ3Y5THJ1VjEyb2p2dFMwMjRUcVVySmhELXZBbEhBUkFhSXdPakpWQkxOSEkwUmxOaHBnZHAyOWVZWWNKSG9WNWNjeEpYYjhscUJDcm15Mjc0TFVwWHlmWDdHZzlDNnpINnc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0tPdDJ3RXVkaVdULTU2X3BmVU9RRnBaYzVSLXJIRXoxYU1zdXdzZ2t5SG44X1lzSHBtWmlBa0pHeEdkemVhV3prQ203dF9ibl9fRm9YZkdlQXdNendPa3YwNVdYdjNCLVByUHROUUg0Q3RCMkRJWU5hN1dTOGVBTlc1d2lyVnhfaXNfVDBUd1lZQ1hTdFE?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic targeted in failed hacks near Google AI breach, Reuters says",
-    "source": "TipRanks",
+    "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
+    "source": "Engadget",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVZ5cGxQUHd4Y3U3WDdweUM0M3RIYjRrLW5LRUxqbmcwVEhXZy1PWXpfd3VqRFRiY3ZfTDdJN1hlaHJIcVJKZmNDUU1tSU9lZ1M1SnhzR05kZU9jbXlqZG5LdklGZnpEMU91dWtJX1d1Y015ajlDdWRUWG5aNVl6cVg3cHFaeC1zODEwY0Rfa0NtVXNKdXAwbGE5blFtZkZWR1FhdTlpNXQzM09BdlJUNzNmWFVaaG4ta0tZ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
-    "source": "Yahoo Finance",
+    "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+    "source": "The New York Times",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "NYT: SpaceX trained Grok using Anthropic models",
-    "source": "UA.NEWS",
+    "title": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
+    "source": "Invezz",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM2JLNWVqdnhtLVlCc25TX3ZKc185b2VOV2FpMXdlRUI1S1c2WU52S19oTlFtN3NHNWdvaW01cVN4MWxfRXNRa2U4N2dNY0prMjhXUGp1Slg4SWI0aWg4a1lqLS1QOGFsVTZZeVNMZHdVdXVOUzNsRlFsQVBUMFdMV0ZQaFlDR3FkbGtiYzVQRkV1V1hSbDZBNnUzWWN5VU05dmZteTJhR3d1VTNSdFY4b2pZWUdmRHZyNzFGcVNic1BqVF83R3M4QWVZNjY4OWNlaDJGTmdtbVQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1pjdVBXNkFuR0Y4QzVWT3FSU1ZUSk0zdm9Bb2JodzcyT25NM2xVNUZneVhQTWVKeGswb2Z3V0duRXB6UWs1eXVpQzd6YkFjSVVNazBFNzREWC02YWJtaEFYQi1VU2N1Q3NRekZfZWlCTjQzY0d6REc0ZDdNRllidGMtN2JpdklMdHVEbllqcDM1OTdsUWRDWVMtNFl2bkgxcE9ROQ?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic, PBC Class A Common Stock (ANT) stock price, news, quote and history",
-    "source": "Yahoo Finance UK",
+    "title": "Intuit vs. Synopsys: Which Tech Company Has the Better Revenue Trend?",
+    "source": "The Globe and Mail",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OVVM4T2NUcXA1MDZwV2hCX1kzd3c2dGZUVlBBNDZfdGdVZXY2NnFNOXRTYXpEWXBZTm13dldsSFhkeksxelFEN1lnQlJabl9x?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027?",
-    "source": "TradingView",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGFmLXlyS3RMei1fZmtsd3p0WlE2c1hMVEp4R0JtZ0EzUXNzNjhBTGNqbTV4Yi1CRURSaF85dGl2QjF2SHdLUEo2aE9CZmhENGRhSHQ2MXYwSjVxakdTWGdOMWFNbUZwR2ltcm03X2lJV1FDYlh6QVlPa2VNOTV2Sjk5aUs5WkotZDlFWTl5eW9FeDhJcDZsTzM1Si1RMUxWbDJoUFFjejVmZm1HSk1janNFLWk?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0l4a2x2NWU0TDhyRW5GUEpzWU1TTFo3LUE1VGxZdmhUWWtxNGJYNTF2bE40bVlHbk9ITUtuMEt0ZHRmQVotNHY4SllFUmgxX1FtQWQ3b0RFME5kb1FFSFhFZjFYdjB2R3VpLTBxRWxSaTczaFJqUFE2dThtVUtrS0p0YzRJcWpKZGtSY2ZRUmpoT203OXdBbTJIZXJJMmllZHlfZndqZHJZWWJCcnlROXRhOFhCLXRSOF9SQjU3Mk5DaG1IVy1MbFltOXFuS0gzb2tiTjBJT2lkQlJTd05zdmVka1dUWlFa?oc=5"
    },
    {
     "section": "주요 발표",
@@ -3978,15 +4044,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUktXUmFNbnZZVFBuUGFxeFlLd2N6b3RVc0hIV2hLbG94aTMwUTBJMTYwM3Y0SEcyNjZua2N3bFVvZlZRTGxQeTF5UW9odEdFMUVITHdvOEpKQVRQN0ltb0JhMmFUaXJfRDBOcEo4SVZWYmhVQkp3WDdLdUFPT2w3dWVCWXlLYV9ra3ZoV0szbVNKeG1IMUE2YnZqRnh2bUtMNXUxQTdVWUZ0RFFHZVlpS29zc3RzVWhTOE1uZUY3aHp3OVJKbkJZ?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres, Digital News",
-    "source": "AsiaOne.com",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWR6RzZlM0NnS2dVb2VPY3h4WnNMWDAyelpkaEpFaEM3bzNHMUtYZ0REckJJUVlUc1NIbmtYYVVoamx5VVRHaHlNVVN5bWRwc0I3MG9jeEtHNVA3Z0x3MVlnbzBmSl9meU02dnhIa0drVEI0cHlyZUhKcTR6bk9OWXZ1SXF2YUl4ZmRDRGltZC11bVcza1FmVTgtYUFmeDdpMkdWYmM2NU4?oc=5"
    },
    {
     "section": "주요 발표",
@@ -4089,6 +4146,15 @@
    },
    {
     "section": "국내 AI 뉴스",
+    "title": "코그니텀, 조세심판 AI 실증으로 ‘공공AX 우수사례’ 선정",
+    "source": "매일경제",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rVXZJSFVlTDdtV3lnYVhZb0UwcWh6WXVVX1hOWkVkeXZna0pWUVhpWW95MHFfRWRQaDNLaU1JSHRHb3l6Z3c?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
     "title": "팀스파르타, 3분기 일본 AI 교육 수주액 8.6배 증가…내년 대기업 AX 사업 확대",
     "source": "beSUCCESS",
     "date": "2026-12-30",
@@ -4131,15 +4197,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfSE83XzJVTTVrT1VMQS1MRFhfSzlVX2NOUDJPT1p0aURUbW4zUFNDOG5YaU9ETU11NWllVXd3X2c3QlY0SUhrYg?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "[기고] AI 시대의 성장 공식, 기업의 체급은 무엇으로 결정될까?",
-    "source": "디지털 인사이트 DIGITAL iNSIGHT",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPOXJTY0czbFpyeHJ2UF9PbDNSc2NySllacW1iODlyN21mNzduRE5aVWp3OHgtandrR0NNbGRXT0VtUjZwYVFpR0VLOTdWSmg2Rl9nVDZkbjR6RGV6WWpIVGE4QXVXdWlpUE91S0c4d21xRXR1M24tU0xadTEtelZicjM4UjExU2M2Rk9LZl9yNDFJT0x4ZUxFMlQ5eVpLbTF1MmdoZHZSMlZPRUtlYlNDU3FMbExUTk9LMWtVTzMtSmJuVHY2dW1rbkNDclpjbzFLTDhCWF85cC1lSkFBMXViMkRlM1ZueVJtNHdEZlBXYnNpY1ZEZFRWaFZJaDN4UkhyWUZvaGprcTNZU2R0WW5qSmlXeEF3OGtyRGl4cXdOWXMwd3FPNVZ6SUlFczRKY3NGQXY1cDVB?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -5362,7 +5419,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 270,
+  "count": 272,
   "flow": [
    "낸드 검사장비 수주와 범프 검사장비 첫 출하",
    "생산시설 투자 확대 속 수출통제 불확실성",
@@ -5490,19 +5547,19 @@
     "aa": null
    },
    {
-    "id": "3508d281c2670eb0",
-    "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
-    "orig_title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+    "id": "546498cdf3f4d479",
+    "title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
+    "orig_title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
     "line": "",
     "for_us": "",
-    "source": "디일렉",
-    "n_sources": 3,
+    "source": "아주경제",
+    "n_sources": 2,
     "date": "2026-12-31",
     "tags": [
      "EUV·리소",
      "장비사"
     ],
-    "link": "https://www.thelec.kr/news/articleView.html?idxno=67630",
+    "link": "https://www.ajunews.com/view/20261231101350190",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -5608,7 +5665,7 @@
     "kind": "paper"
    }
   ],
-  "mi_count": 44,
+  "mi_count": 45,
   "rest": [
    {
     "section": "계측·검사 뉴스",
@@ -5809,6 +5866,17 @@
    },
    {
     "section": "계측·검사 뉴스",
+    "title": "【Lumax International FY2026 Q3 Earnings Call】Revenue Up 14.35% Year-on-Year but Profit Stagnates: Delayed Process Control Projects Drag Gross Margin Down to 31.2%, EPS Edges Lower to NT$7.65",
+    "source": "finance.biggo.com",
+    "date": "2026-12-29",
+    "tags": [
+     "계측·검사장비"
+    ],
+    "mi": true,
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sNlZSTmVVdmJxai1TTldUNDNfd3ZxdWo1QmNVUUxDVWFZa3pOelNtaWF2ckZ2QXVSNEIyb0dJUkRxWUpYWWhydmItaWhpOV8zQ0lZeUhfQ0FDM1RYcU5TWjRR?oc=5"
+   },
+   {
+    "section": "계측·검사 뉴스",
     "title": "Semiconductor Metrology Equipment Market in Australia: Size, Trends and Forecast to 2035",
     "source": "IndexBox",
     "date": "2026-12-27",
@@ -5840,6 +5908,24 @@
    },
    {
     "section": "국내 뉴스",
+    "title": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
+    "source": "아주경제",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xRFJMdTZxaUR0Vk5MM2Iya2lJVFRfQl9GUU8ydmJqV18wN09iMWdkYS1QSkRPdWtsTV9keEJ1ZktwQVZEZEEwdnZYRk5HUTVCejl4RUlIcDlGQQ?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "[연말결산 / 10대 그룹②] 최태원의 SK, 하이닉스 최대 실적에도 계열사 매각 나섰다",
+    "source": "자본시장뉴스",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSkt0MnZMWHFMYWcyUEpjeG45eDR3M2pmaHlHczk2VURQdVNiU0xwVjVfVjBwVVBQcEh1RjFaR1c3dmNOa3FXTkVUN3VMYjVMYm5KTEJBU3FCamtqenczRl93V2ZwdGNp?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
     "title": "日 공작기계 한국 수주 149.5% 급증…반도체 호황에 장비시장도 들썩",
     "source": "헬로티",
     "date": "2026-12-31",
@@ -5867,6 +5953,18 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRaTBkZHRKcmRxT0swMEY0elhkLW1lQWVTQ2ZLbW11c3NsQk91TkoxRHZDOFNKWUl1ZkRxVTJRSmo5b2h6VElFRWZMdHUxbzJfZnhoUUtOOUhJOEFtLTNKclhMXzhIWElJcTdN?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+    "source": "디일렉",
+    "date": "2026-12-31",
+    "tags": [
+     "EUV·리소",
+     "장비사"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GdF9sbTR3NXRtSGR3Yi1PNUZacE9UbEQtVFROd2NNQTljYU1KdWRyS0dwa1VPNUxfb0pRQlVhaHZCTUVTVzdwa2pWQWdCa3FGZWI5V1Y0dXpTZU9VM3Q0Mnp1SVpFdw?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -6287,6 +6385,28 @@
    },
    {
     "section": "국내 뉴스",
+    "title": "SK하이닉스, 메모리 수요 대비 9.3조원 규모 노광장비 선확보",
+    "source": "컨슈머타임스",
+    "date": "2026-12-30",
+    "tags": [
+     "EUV·리소"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11YS1ULU1rZlpTU29xbmoxZE12eko3eGlGaElrV25KYm1TZm1LN3JVcl8wbEc4ZHVTZ2NtZ1R4ZkIwRXNoaUFIVDIwSGxFNjdMTzJCTkdxNHJsTnFqV1M1Um03S2FGel9qMXc?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "SK하이닉스, ASML 장비 약 69억 달러 구매…애플, 삼성 D램 30% 인상 수용 (12/31)",
+    "source": "네이버 프리미엄콘텐츠",
+    "date": "2026-12-30",
+    "tags": [
+     "장비사"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFRZMXdaMVRWZTlDWEdaN3U4d1hHYVdYV0JBX1FSd2lsc29objdacklzelJ6OGNoVFFZMmMtZkpMd1lFQ1lFNFdVUmVSR1gtYWF0a1RYSUxiVGU4a2VLOUduOEdQUEdpRlVaQWRuQ0dzeGNuUTZvYjJldUd6YzlFb2Y5Nk1vUXM?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
     "title": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에",
     "source": "딜사이트",
     "date": "2026-12-30",
@@ -6380,59 +6500,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kaDRHaXd3c1ljS1RaLVpzdHBVSFZoN3NLUmtybjVrRjkxWnhPNVRpUGZGOFREc01UeThlbGduMzYxdHM5SVd4V0twZkhHNm1oTkpRXzNZRXNwQ2dIVnhrUjV3MVVnMXl5NXc?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, ASML 반도체 장비에 6.9억 달러 투자",
-    "source": "Cryptopolitan",
-    "date": "2026-12-30",
-    "tags": [
-     "장비사"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG9NUXB6eWluSWhRNnVROXZMT3FFZXZWZ2lBczJ0RzBvNzlGMm1nX2gtWmRmRWgyVHVhLTlYTFZCTF9DSk5QVXVYZi1kWTAxNnllNmduM2xPTTBWVXVNanM3M2w3Z0VDZFI2UEhXTmR4U0tQM1pHcjMxblhxY1dUcVFNcFg?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "화순군, 반도체 소부장 유치 전략 착수…용인 SK하이닉스 현장 시찰",
-    "source": "아시아경제",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91NzJrLWNubEZYLXZhVHZ6cy1lMHczNHR4UVB6MEltdGQ0ZDNCMS1lR2lxMlQyZ0JVY25YRGx3Y2FrcGduSzJCT1UtY1JDY0xnUFY2UXU4RXN5U3FGekpkRg?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, 9.3조원 규모 DUV장비 구매",
-    "source": "중소기업신문",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kb2g2ek5LbklQY3dGUHJpNUJONDVkZTBJZURycFlDNlgtMXNieC04cnFmSmQteGpMSmtVeDV1SjU3WTFFdnY2eDIwV0JWUTBzU0FGMFE1ZlRhS3B2SS0yUTJYeGpUZFdVSjlRWk9R?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, ASML과 9.3조원 규모 노광장비 구매 계약",
-    "source": "매일일보",
-    "date": "2026-12-30",
-    "tags": [
-     "EUV·리소",
-     "장비사"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hSG42U3pYVzlQaGlwOEhVQTBySkp2Z1hsaTlSYWlKOEVSYkM4MWZ4UGFsNm84cFllY3hNaktsYVRpdmE0NVc1QlhjVjk3T21qLWpSM1VYUk9wektRb3dGVkRRYkQ?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, 올해 21조 규모 EUV·DUV 장비 발주⋯차세대 D램·HBM 생산",
-    "source": "엠투데이",
-    "date": "2026-12-30",
-    "tags": [
-     "EUV·리소",
-     "HBM·패키징"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MTVBDVHhjSjVpTWd6X0o2TTBqdHhPTVd2TGN4QnpWY3h2azRCMjNBZWRoS25pbzZWMG5BYW9qY2taVDFCNWktbHVRSFNvckN6bGl3MjBVMUp4aUZHM3FuRmFOS2hFV09CYWVyYm01Zw?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -6696,6 +6763,15 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQnBwazFTZ3QzTFFySXhBMzhVamlSN3lENk02UHhzdzFKQ3U2SWVXcU5tRkVIa2w1TW9nREl0NlNWS21ScFBlcmVjV3N5NXNIdjFISlAwZDhCNkpwVlV5d3I5aDRaRTJzWVE?oc=5"
+   },
+   {
+    "section": "화제 영상",
+    "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)",
+    "source": "SemiAnalysis",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.youtube.com/watch?v=WWa8ItzqNO8"
    },
    {
     "section": "계측·검사 뉴스",
