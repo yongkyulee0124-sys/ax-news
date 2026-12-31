@@ -4,7 +4,7 @@
  "week": "2026-W53",
  "monday": "2026-12-28",
  "range": "2026.12.28 ~ 01.03",
- "count": 221,
+ "count": 270,
  "flow": [
   "낸드 검사장비 수주와 범프 검사장비 첫 출하",
   "생산시설 투자 확대 속 수출통제 불확실성",
@@ -14,35 +14,30 @@
  "team_label": "계측·검사 팀이 볼 것",
  "highlight": {
   "app": "semi",
-  "kicker": "범프 광학검사",
-  "title": "범프 형상부터 이물까지",
-  "sub": "영우디에스피가 웨이퍼 범프 검사장비를 처음 출하했다.",
-  "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
-  "num": "103장",
-  "num_label": "시간당 웨이퍼 검사량",
-  "for_us": "범프의 형상·위치 편차·이물질을 함께 확인하는 광학 검사다. 공정별 검사 조건과 시간당 검사량을 함께 검토하자.",
+  "kicker": "계측·검사 뉴스",
+  "title": "디아이, 낸드 검사장비 210억원 수주",
+  "sub": "주요 낸드 생산거점의 검사장비 발주 규모를 보여준다.",
+  "story": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
+  "num": "210억원",
+  "num_label": "낸드 검사장비 공급계약",
+  "for_us": "고적층 낸드 생산거점의 검사장비 수요를 확인할 수 있다. 구체적인 검사 대상과 성능 사양은 제시되지 않았다.",
   "for_us_label": "계측·검사 관점",
   "href": "feature/semi/2026-W53.html",
-  "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
+  "orig": "https://sateconomy.co.kr/news/view/1065591965923647",
   "sources": [
-   "한스경제",
-   "뉴스핌",
-   "매일경제",
-   "와이드경제",
-   "AI 매터스"
+   "토요경제",
+   "FA저널",
+   "디지털투데이",
+   "데이터투자"
   ],
   "numbers": [
    {
-    "value": "103장",
-    "label": "시간당 웨이퍼 검사량"
-   },
-   {
-    "value": "8·12인치",
-    "label": "대응 웨이퍼 규격"
+    "value": "210억원",
+    "label": "낸드 검사장비 공급계약"
    }
   ],
-  "summary": "영우디에스피가 웨이퍼 범프 검사장비를 처음 출하했다.",
-  "id": "e5606fb3a705a552",
+  "summary": "주요 낸드 생산거점의 검사장비 발주 규모를 보여준다.",
+  "id": "4823e8a53fe0e96c",
   "react": null
  },
  "top": [
@@ -105,32 +100,51 @@
    "aa": null
   },
   {
-   "id": "7d57499b8cbea4d6",
-   "title": "동부건설, 반도체 공사 수주 1조원",
-   "orig_title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
+   "id": "25be35906b3c864c",
+   "title": "[비즈+]동부건설, SK하이닉스 용인 Y2 수주…반도체 공사 1조원 돌파",
+   "orig_title": "[비즈+]동부건설, SK하이닉스 용인 Y2 수주…반도체 공사 1조원 돌파",
    "line": "동부건설이 용인 SK하이닉스 공사에서 3213억원을 수주하며 반도체 공사 수주액 1조원을 돌파했다.",
-   "for_us": "생산·첨단 패키징 시설 투자 흐름 참고. 계측·검사 장비 발주 규모나 도입 시점은 제시되지 않았다.",
-   "source": "스마트비즈",
-   "n_sources": 7,
+   "for_us": "",
+   "source": "비즈니스플러스",
+   "n_sources": 5,
    "date": "2026-12-30",
    "tags": [],
-   "link": "https://www.smartbizn.com/news/articleView.html?idxno=163880",
+   "link": "http://www.businessplus.kr/news/articleView.html?idxno=122372",
    "kind": "news",
    "cat": null,
    "query": null,
    "aa": null
   },
   {
-   "id": "dab92962b94ca827",
-   "title": "수출통제 우려에 메모리주 동반 하락",
-   "orig_title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
-   "line": "미국의 대중국 반도체 수출통제 우려로 삼성전자와 SK하이닉스 주가가 함께 하락했다.",
-   "for_us": "업계 흐름 참고. 계측·검사 장비의 구체적인 통제 범위나 수요 영향은 자료에 없다.",
-   "source": "데일리바이트",
-   "n_sources": 2,
-   "date": "2026-12-28",
+   "id": "3e7b6fcfde2d27a3",
+   "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+   "orig_title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+   "line": "동부건설이 SK하이닉스 용인반도체클러스터에서 3213억원 규모의 공사를 수주했다.",
+   "for_us": "",
+   "source": "연합뉴스",
+   "n_sources": 5,
+   "date": "2026-12-30",
    "tags": [],
-   "link": "https://www.mydailybyte.com/littlebit/news/54147e7d-d532-497a-a443-89c177bd6733?iscd=005930",
+   "link": "https://www.yna.co.kr/view/AKR20261230089400003",
+   "kind": "news",
+   "cat": null,
+   "query": null,
+   "aa": null
+  },
+  {
+   "id": "3508d281c2670eb0",
+   "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+   "orig_title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+   "line": "",
+   "for_us": "",
+   "source": "디일렉",
+   "n_sources": 3,
+   "date": "2026-12-31",
+   "tags": [
+    "EUV·리소",
+    "장비사"
+   ],
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=67630",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -236,7 +250,7 @@
    "kind": "paper"
   }
  ],
- "mi_count": 40,
+ "mi_count": 44,
  "rest": [
   {
    "section": "계측·검사 뉴스",
@@ -458,6 +472,276 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JTWQ0Tk02blM1emlTQ19uR1RQQWY5OFpRY1M5Ri1kQ3FGVDZweDd6TXVCS1c1cWJ6Zmh2VS1IMFA0NGp2NnBYem1tbXJuemZqZERFdlln?oc=5"
   },
   {
+   "section": "계측·검사 뉴스",
+   "title": "테일러 홉슨, 140년 정밀 계측 기술로 반도체·항공우주·방산시장 강화",
+   "source": "www.dt.co.kr",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": true,
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MQmJUWnJZUWhuLXBYdHdfVG5uM0lEVVdCZmxoVjZWcFhnVUJaUF92SnhuU0N6UFd4UnJZRVI0UVZCTTFYaVpKSEczYWR6dw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "日 공작기계 한국 수주 149.5% 급증…반도체 호황에 장비시장도 들썩",
+   "source": "헬로티",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tZDQ0alBQSDgyUmFpbnZqSXFwcTRMTXlFVllkVm51QzQzRldXY2VSaTRFZHRuekF1NlRGZ3BSVWNXWWRtd0RoanN6TTZ5aGYzQTAtMXBaQWFtSjhiTzJj?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[Biz 포커스] SK하이닉스, 9.3조대 ASML DUV 장비 확보…올해 노광장비 투자만 21조원",
+   "source": "뉴시안",
+   "date": "2026-12-31",
+   "tags": [
+    "EUV·리소",
+    "장비사"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZVUlic21DQXlPYWY2b3BnRDZiMkZkb2pyNEdsZktrOFFIc2huV0hhT1JYMTZJOVY2X19mTnllTTVOYk9zbUJzYThIT3V6ckZ1TGJ6ZHQ1b19BYmRDVmRZT1ZPMkc5YXcyRVJHVw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "美 라이선스 만료 앞둔 삼성전자, 中 시안 테스트 장비 발주",
+   "source": "한국신용신문",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRaTBkZHRKcmRxT0swMEY0elhkLW1lQWVTQ2ZLbW11c3NsQk91TkoxRHZDOFNKWUl1ZkRxVTJRSmo5b2h6VElFRWZMdHUxbzJfZnhoUUtOOUhJOEFtLTNKclhMXzhIWElJcTdN?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[연말기획/10대 그룹①] 삼성 반도체 106조…가전 적자",
+   "source": "자본시장뉴스",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tSnJndHkxTk5RSHJIZjlNbVRHelowTGtyS2FYWS1fNjdOdk9JOElCZXV2alFxUl9oUTBQVm5KR0JIZnFUNUhFd3MyaEdRRThXSndZVGlhaHpTRFpGcVZRd01VN0JtLUZm?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "하이닉스, ASML 9.3조 계약…올해만 21조",
+   "source": "OBC 뉴스",
+   "date": "2026-12-31",
+   "tags": [
+    "장비사"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XU1l4ODI1ajhQY2d1SlJlV0RRR0stalVBc2VNdG9tcXpzQ3dwNDVHdmZDSWlPNmRTaE9BU3VIUmdJanNxSXZTeGQtUUdUcDdUMUl2TkI0bm5LUmxSaFBEdVlEODhQLUFlRUE?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "반도체 공장 늘어도 국산 장비는 ‘흐림’…끊긴 낙수효과, 새해 산업정책 숙제로",
+   "source": "에너지경제신문",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9raDVLTWtHVFZHRXFHZlRxRzdPVmVzN1Y4Z1lUSVN0Sk1KdlNWdy0zZ2M2N2tteXYwRTFEd2tPX1dic3E3NVo2MGVDd1ljRlFhMkhKTlZSQUtKSlE?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[2026 경제 결산 ⑥] 삼성전자와 SK하이닉스의 시대…반도체가 살린 한국 경제",
+   "source": "https://www.climatepol.com/",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yX2Vlb0ExLWhLRGU0ZzRjVDZHNm5RejhyQzNBNm41eEFqSEJKb24xcERKYWhNM3FycmFmN1VVemlxcEVBZWtVcWVHbFNfOU9TSHNPYlp1WTdPS0lrT0tialZ1TVJXWExkTUNidw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, 9조원대 반도체 설비 투자 단행",
+   "source": "한스경제",
+   "date": "2026-12-31",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MlptLWZOVzZ4MEZLajR6Z0dJbUNJVWlBNUo5dnhwNlcwN1lrdkpiN2hJQlVoaE0yLTRkZXRLN1pZRTh4SENBdFhCU040NUpCZ2h1N2dCUHhtT29kb0hKbVZBOEVFenhiSDJZ0gFvQVVfeXFMT0RrazFMdnJIbUVDSmNDNkVwbWg4YjhLWWZOV1BPcWFpTlVBTnZ3Ujk5d3NUVkJseTRxY09nYUkyWGlIOXkzVnIyMnJ0Tm9ZUEx1YVp2UXlELXh2SUthUmRCbmdULXF3ZEpzeXBHbFNB?oc=5"
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "title": "KLA and Teradyne Are Both Down 55% From Their Highs: Which Is the Better Buy?",
+   "source": "TIKR.com",
+   "date": "2026-12-30",
+   "tags": [
+    "장비사"
+   ],
+   "mi": true,
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYjFpblctaElaNVpGWWlHM3c2dXgtc2t3aHBrTFJPd2I2RUk2emhQYk4zZFdWN29fMVhwTDA0emtra1VIdGlIUFBVc3FaOENiTzFsdGZxU0pCbEtrRE5yMXVmbE1hc2Q1b1BBOXFiWDNrUXdxQUg5N0dNYVVxcVlfMHdUWWR6a2lubzdKQ1RYNWxPSUJMUUNnSnJ1NHFqWVBXd1lz?oc=5"
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "title": "Angkun raises $150M to break KLA's grip on chip inspection",
+   "source": "Dealroom",
+   "date": "2026-12-30",
+   "tags": [
+    "장비사"
+   ],
+   "mi": true,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTRUZDJabndEQjVNZnRLdnVwVEVqc1JTT2hNeXdkNEd4WGVWYV9fMi1RY0dmenN4OWdrZjBIUUN0Wm53UzNRa0pQUXhJaUkwNGgxcHlnRG5UWHZUaUVvWkpqVWZ3aEZGTEp5cTVlaXNFdklOYzRIbWtJSVJMZWJuOHhKZjlpd2ZQd0NFT2gxeWlqNElNZFE?oc=5"
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "title": "Top Rated Granite Measuring Instrument Exporter ZHHIMG: Why Global Aerospace Metrology Labs Trust Jinan Granite",
+   "source": "EIN News",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": true,
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX0RiOGttT3RROW92LWRBUC1TeVRDVUk3dlRLUWpYUHdzZDVCckJ4MTRxUzRRSmxrR1ljNzh6cUQ4d3JveThIZ3NZSzYwOGFLVU1xLU9ocDhQTHlrcjd3dldrQnRETnY5UjB2ejdlLW11eEd3V3RrRXZpa3VxQ1JkT1dlVlhlVDNFajhRVHRQVUxlSkkyNXo2bmREVHE3bjJ3d3NKN3IxRVAzRDlybGoxQ3lqMDhFRm9MVmp2UFhEdmFmTEtjcHpQRW9uUFVMa19PaElNQzRSSGgzdURIaHBlZW44Um9wYzQ?oc=5"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung SDI to buy out Stellantis in US battery venture for US$812 million",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261231PD201/samsung-sdi-stellantis-production-joint-venture-market.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "HBM demand for AI server ASICs to reach 35 times 2024 level by 2028, Counterpoint says",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261231PD202/demand-hbm-capacity-2028-ai-inference.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung rolls out in-house AI agent SPICA to automate office work",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261231PD205/samsung-security-genai-data-information-security.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "ChipMOS secures NT$24 billion syndicated loan to accelerate AI memory packaging, testing expansion",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230PD239/testing-chipmos-loan-packaging-ic-packaging.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "AI fuels a US$109 billion foundry boom, yet TSMC's grip on the industry only tightens",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL209/tsmc-manufacturing-revenue-commercial-industrial.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Huawei to double AI chip shipments in 2027, but China may not have the memory",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL212/huawei-2027-ai-chip-business-chips.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Samsung's chip boom fuels bonus dispute",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL217/samsung-2027-labor-chairman-operating-profit.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Could Today’s Semiconductor Shortages Become Tomorrow’s Overcapacity?",
+   "source": "SemiWiki",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiwiki.com/semiconductor-manufacturers/377794-could-todays-semiconductor-shortages-become-tomorrows-overcapacity/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Column: Why Taiwan's new PFAS rules could put chipmaking trade secrets at risk",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261229PD207/taiwan-materials-data.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Can a Supercomputer in a Package Be Secure by Design?",
+   "source": "SemiWiki",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiwiki.com/3dic/377920-can-a-supercomputer-in-a-package-be-secure-by-design/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Retrospective and a Farewell. Innovation in Verification",
+   "source": "SemiWiki",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiwiki.com/eda/cadence/377917-retrospective-and-a-farewell-innovation-in-verification/"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "SK Hynix moves ahead with second Yongin fab",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "HBM·패키징",
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230RS400/tsmc-high-end-packaging-capacity-2027.html?chid=2"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "Google could match Nvidia's AI chip output in 2027",
+   "source": "Digitimes",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html"
+  },
+  {
+   "section": "산업 뉴스",
+   "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+   "source": "Semiconductor Engineering",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/"
+  },
+  {
    "section": "산업 뉴스",
    "title": "Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone",
    "source": "Digitimes",
@@ -594,21 +878,212 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "SK하이닉스, 9조 원대 반도체 노광장비 추가 확보",
+   "source": "서울경제TV",
+   "date": "2026-12-30",
+   "tags": [
+    "EUV·리소"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4WUpuQjV0d1Ribk9lM0dkTDdjQzZBZjJ2Q2JnZXZhZWZLUVJWNHY1UGlXUlYzZFc3Qi1kcl9iRWtESk4tMVZmU0dIbXZuc3FBeW9fMnJGNEtCZGtRTmZSMnZPYjE?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "코스피 5,200선 아래로…새해 반도체 갈등 변수가 된 장비 허가",
+   "source": "재경일보",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDSmRYbDhkZFNOeVFxb0FIWnhNY0VrbGdvenJWSE9TQ1VTZzhJd016RmlQRnY4S2FwclAzWTM5OHZkd1lzSlpRRGV0WQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "하이닉스, 9조3천억대 ASML DUV 구매 계약",
+   "source": "코리아리포트",
+   "date": "2026-12-30",
+   "tags": [
+    "장비사"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CM0FFdlNvSnFvMHhmTjlkTG4wdnc0RWFHYWZPZXM3aUlZZzlrUkN0M1lqWEtuY3VXN0NVYkVRTlRHc3pTRG5vQVoya0hxOUZxVWpyT2Jsb0ZDS1BFSWVQUWdpQ24xaDhVZnpGY3hNcng?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, ASML과 9조원대 DUV 장비 계약…메모리 증설 속도",
+   "source": "녹색경제신문",
+   "date": "2026-12-30",
+   "tags": [
+    "장비사"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSWhoTkVNVmJQZHpZNkxRMHdCdmJSWWVWOF9JZDh2OFRFcUhzYlhyQngwaUYtZW10Qnkxd0hnalI5NEkwYWRvSG8tQmt1enlNSnk3MDhlZC01aXlCYmQzcWJPUm1JQzdf?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "김종욱 오산시의장, 삼성전자 반도체 방류수 환경대책 촉구",
+   "source": "뉴시스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZ1FaSHNsZ1FkLWZtN0hGeWNleTc4TEh6akxGb0E1Y0VKczFENndSZ0VJV1BwRndyN0NSZTJRYi13Y3RLWVRzczlUV2x2SzZrRURmZDl6RFhXWDdGazJuQtIBeEFVX3lxTE5lYndCY2FraktqMWlMSTJXaHFVbmZ2c2tNcFlac2RkbnpwbnpEUE9JbXZDQzNyWnR1VFdmT2VDbEdNZldKX1R1djBOdnlsdzExclRzREppY0NhR2doNVdpQVNpeUR4VkRVZFladVNzVk1FTy0yM1FEWA?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에",
+   "source": "딜사이트",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZ1RQRUs3cjMzZFJKS0VwX1kzUGZkT1lSbW1GT3JTbFh4bHZia2xydExEUkVGQWtNNUloYnJldlphNVNOLVhzSnVNY1F3Vnc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "AI가 바꾼 K반도체…HBM 주도권·역대급 실적에 수출 견인",
+   "source": "PRESS9",
+   "date": "2026-12-30",
+   "tags": [
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWlJZZkIxSEFTZFg1RGg4bnVMd3RybHFuMk94TldEVjJENGU2a3o0dkhvRUJBTEVEOV9EZWxIV3h0QTM3bjUzYk9PS0ZQRnBieUY4VU82QURSUDZFNWFmZlpDTEtvdw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[오늘의 이슈] 올해 마지막 날 연간 물가 확정…반도체 中공장 장비 허가 만료",
+   "source": "센트럴경제",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wQm92NndyWGhwMlB6bUEyemhQZ2hzZ3RJaE51RWREY0w0d3hHaTd2cTlvUEhrRWRqemxZMUZLLUY0WnBsZ2lWU09Pc2ZwRlZNaXB4UUljUS1GaTk5NWN3M2Z1bFJZd9IBakFVX3lxTE9KNGhvbTZGYVA1YzVQa01fSTlRODZoV1lZWjRZa1JNWm81cnpTX1dSLU9jMzVPbnh4eUFTR3JtTnhndmJIbzEyQXFDcVBPUGktT0NELWRvZUMzbGlKeklCRDFVUFVYSEhjWmc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
+   "source": "주간동아",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1POUoyUUJndlV3U3NkTzdiaWR6VF82aDRPUnNXZjJXR3JXWXY5YzM3LTFDa1Vwa2Fpbm52R01yOG00cVQ1ekRnaW42U2ViNTctM1NuNTlSc3RaZW9NbmJaVnZlMC0?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[2027 해외 유망주] 화펑시험관제기술① AI 반도체 자립 물결에 '테스트 장비' 날개",
+   "source": "뉴스핌",
+   "date": "2026-12-30",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yclNYNFhIWnRaQUFzUUg3VE41WFFOQlYwUzhGR1cyemNrTG9vV3hZUEVudl93SXphVzdxdkxRWFhXU2pjRWhweXhxRmVCbEZuLWdSeTAxQXN6MmRW?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성전자, 3년 만에 GaN 파운드리 철수…DB하이텍 매각 검토",
+   "source": "한국신용신문",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLNEt0SERZVHBhcUphZG4yZWpUaXo0LUl0ckFiQldCMWhFZHo3eHAtWFY4azNLb0lLdGd5cTVLYnpta3JyNHVaUU1YQjVWbWdobWNwdWtiR2l6NTJzMnhlSlZqaHRrMVdzWHh3?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SOXL 6개월 수익률 -84%…SK하이닉스·삼성전자도 '긴장'",
+   "source": "핀포인트뉴스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FYWpUbC1LeUpfS3VmTS01RDRzZ2ltTHZOZXpJU3hodDAtREJQM3Q3aVJTTGZ4SWhQZVoxdXJKY1hjbTNYMGJZb1dsQmdVcGZtYkFRelZsMUsyRHdISXJoY0w3WlVWZ254NW9Nb1ZjZTRrcmc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "“내년 D램 팹만 5곳 추가 가동된다는데” … D램 가격 흔들리지 않을 이유는",
+   "source": "매일경제",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KN0FPUmlkdUZRd0pOSVdydnBMemFzQ3JhV2JlNmRUQ1VKNm9NOElxYXJKdjNJM2JwOHl2YzBncEpzWXpaMVQwemhyTGd2SUdrMnF3UlRB?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "[경제 PICK] 엔비디아 턱밑까지 따라온 구글…삼성전자·SK하이닉스에 새로운 HBM 특수 오나",
+   "source": "데일리25",
+   "date": "2026-12-30",
+   "tags": [
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzLUFzdTQwNWNienN2M0lZTUU5RlEwNmFTRnltMFpseHRuUWs1dUZzelFsVmRQSjJOY1ZfSG1mSVJZZkw4dm1mY1Zsdmt2emdxczZqbTF4Z1labkp2bTRFcHp0endmaGVfcWcySHVn?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "'삼성·세메스' 3900억 기술 유출…퇴직자·협력사 보안 사각지대",
+   "source": "OBC 뉴스",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kaDRHaXd3c1ljS1RaLVpzdHBVSFZoN3NLUmtybjVrRjkxWnhPNVRpUGZGOFREc01UeThlbGduMzYxdHM5SVd4V0twZkhHNm1oTkpRXzNZRXNwQ2dIVnhrUjV3MVVnMXl5NXc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, ASML 반도체 장비에 6.9억 달러 투자",
+   "source": "Cryptopolitan",
+   "date": "2026-12-30",
+   "tags": [
+    "장비사"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG9NUXB6eWluSWhRNnVROXZMT3FFZXZWZ2lBczJ0RzBvNzlGMm1nX2gtWmRmRWgyVHVhLTlYTFZCTF9DSk5QVXVYZi1kWTAxNnllNmduM2xPTTBWVXVNanM3M2w3Z0VDZFI2UEhXTmR4U0tQM1pHcjMxblhxY1dUcVFNcFg?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "화순군, 반도체 소부장 유치 전략 착수…용인 SK하이닉스 현장 시찰",
+   "source": "아시아경제",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91NzJrLWNubEZYLXZhVHZ6cy1lMHczNHR4UVB6MEltdGQ0ZDNCMS1lR2lxMlQyZ0JVY25YRGx3Y2FrcGduSzJCT1UtY1JDY0xnUFY2UXU4RXN5U3FGekpkRg?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, 9.3조원 규모 DUV장비 구매",
+   "source": "중소기업신문",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kb2g2ek5LbklQY3dGUHJpNUJONDVkZTBJZURycFlDNlgtMXNieC04cnFmSmQteGpMSmtVeDV1SjU3WTFFdnY2eDIwV0JWUTBzU0FGMFE1ZlRhS3B2SS0yUTJYeGpUZFdVSjlRWk9R?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, ASML과 9.3조원 규모 노광장비 구매 계약",
+   "source": "매일일보",
+   "date": "2026-12-30",
+   "tags": [
+    "EUV·리소",
+    "장비사"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hSG42U3pYVzlQaGlwOEhVQTBySkp2Z1hsaTlSYWlKOEVSYkM4MWZ4UGFsNm84cFllY3hNaktsYVRpdmE0NVc1QlhjVjk3T21qLWpSM1VYUk9wektRb3dGVkRRYkQ?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "SK하이닉스, 올해 21조 규모 EUV·DUV 장비 발주⋯차세대 D램·HBM 생산",
+   "source": "엠투데이",
+   "date": "2026-12-30",
+   "tags": [
+    "EUV·리소",
+    "HBM·패키징"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MTVBDVHhjSjVpTWd6X0o2TTBqdHhPTVd2TGN4QnpWY3h2azRCMjNBZWRoS25pbzZWMG5BYW9qY2taVDFCNWktbHVRSFNvckN6bGl3MjBVMUp4aUZHM3FuRmFOS2hFV09CYWVyYm01Zw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시설공사만 1조",
    "source": "생생비즈플러스",
    "date": "2026-12-30",
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNGtieVpQS00waFRoUFl0REZaQjJZc1ZMT1VWSWlhc2lScVJqWGw2R2NMM0JheHJBdGF5N2gzYmRIbF81TTBRdkhSdERoVEZDUlBMekFqLVRuLWVsSjNxVERPYmxtS0JvRjJkWg?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
-   "source": "연합뉴스",
-   "date": "2026-12-30",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYXF3X0phZ3o3QW0wdldyNHVRR244X1ZkblY0UW03Um4tVGI1NDZuMGx0QWFLWjQyclVzNFltMDlZSGFDWTU2SFBrYWpPUnpoeDZGS2txenFTd1XSAWBBVV95cUxQZmhiZk1oZEpfTVJCSEF2RTlTblM0M2o0SXhMYUs4M3QtU0lIYm5WUUIzVHNyUHFidFVuRDNucjN1RExyM29ZS2FmQkRuRjVlNUFqRWtVRndiVzB4MDJ5NTU?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -627,6 +1102,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdGJzNFVtVF9hM1dWSmhUdDJVVGdXdzlJRzZkWTVJUm5uYkk4dzM3OEJUaHJNbjNYS0NNUmlOTWxrV0E1bG12UXBsc3o4VEZLNlVLOVM0bDVUclB6T1FHU1lKMno5S2lFLWJPbHFB?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
+   "source": "스마트비즈",
+   "date": "2026-12-30",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wTmp4ZGpQR1NjcjFSRVBidEpMZDJuQTE1UlFadHZldU9VZUJkOGdnMzJjckN5STJLbTFKajRCVFF2UmI3Um9VTDFJcHFBdmtCQzROX2RrZ0Z4NmFYbkp1NFpRbkdMa0FQYXdQUA?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -1676,6 +2160,15 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JRXFCa3U0T25MWUpYRjRibExVT2Vnbmx6cTc4cTdQQXJPSXlyc3czRXZBVGRSZ2x2NThRMk02eEFQSUl4ZnNYZmdTY01lVkdpNTVYYWJkLVVyOUJlaDZzejRySW1RVTVY?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
+   "source": "데일리바이트",
+   "date": "2026-12-28",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEoyNHA1ZlE3UUFrLWUyZjFacEswNTRMQnE3X3RuTGozZHJjSGJGWjZnUGtYY3FzZ1RsbDVwM1dQNHNFa3NaalJ3dUJsQmZqX0VXTXBtb2JHeDZ1dVBfVkRuWG5rME5xSGozSk0tUnBuTjZ6QlhhS3ROaTFfRkJZb3RJd1l0ck43T2Nib1NxTVBMU3BOYkE?oc=5"
   },
   {
    "section": "국내 뉴스",

@@ -6,6 +6,7 @@
   "section": "국내 AI 뉴스",
   "sources": [
    "매일일보",
+   "스페셜타임스",
    "재경일보",
    "뉴스인사이드",
    "Chosunbiz",
@@ -17,6 +18,21 @@
   "tags": [
    "에이전트",
    "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRlBKSS1WUHpSZi0wRklBb2VUTlRKN2NheU14dm5kcGFyel9EOVVtc0p2U2xYaWZLbUZRZkFpOUEySmFZeHpzQ2R3M1J6b3hEYkljcU9Zd0F1N0JNT0t3b1JDZUdtSVh3TDc4?oc=5",
+  "source": "서울타임즈뉴스",
+  "section": "국내 AI 뉴스",
+  "sources": [
+   "서울타임즈뉴스",
+   "뉴스락",
+   "매일일보",
+   "Korea IT Times"
+  ],
+  "tags": [
+   "에이전트"
   ]
  },
  {
@@ -32,19 +48,6 @@
    "연합뉴스"
   ],
   "tags": []
- },
- {
-  "title": "‘일하는 방식의 혁신’ 삼성전자, 첫 업무용 AI 에이전트 도입",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Lek42U0tfV2JPRDVTWFJuaG5yT0diOHFrbXR6SV9BTjdpb21TWVdId19QZ255dlRtcC0tNC1DdmZYNmpRZkM1d3gtV3pHWDQ2My1zdlUxOWY2VUVqU1k5WkFSSkxaelpSaXfSAW5BVV95cUxNSndKT1c4WU9aSHlyNjBqNmk2aWNLeEg5czhNTmtjYmJEUUNuZEtqYzFLSGhxVzIxaTJWTUFlN1hRemtpRUZ4R2J3Z2ppN2RnRUZodk5ZazlUNnl2NEdCMWMxaTQwLXU4Z2RRbmdZUQ?oc=5",
-  "source": "파이낸스뉴스 I 파이낸스뉴스TV",
-  "section": "국내 AI 뉴스",
-  "sources": [
-   "파이낸스뉴스 I 파이낸스뉴스TV",
-   "뉴스로드"
-  ],
-  "tags": [
-   "에이전트"
-  ]
  },
  {
   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
@@ -73,8 +76,8 @@
   ]
  },
  {
-  "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
-  "link": "https://arxiv.org/abs/2612.45911",
+  "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+  "link": "https://arxiv.org/abs/2612.46785",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [
@@ -87,8 +90,22 @@
   ]
  },
  {
-  "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
-  "link": "https://arxiv.org/abs/2612.45906",
+  "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+  "link": "https://arxiv.org/abs/2612.46670",
+  "source": "arXiv",
+  "section": "에이전트·업무자동화 논문",
+  "sources": [
+   "arXiv"
+  ],
+  "tags": [
+   "에이전트",
+   "LLM",
+   "문서·업무자동화"
+  ]
+ },
+ {
+  "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+  "link": "https://arxiv.org/abs/2612.45911",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [
@@ -107,20 +124,6 @@
   "section": "화제 논문",
   "sources": [
    "HF Daily Papers"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM",
-   "문서·업무자동화"
-  ]
- },
- {
-  "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
-  "link": "https://arxiv.org/abs/2612.42621",
-  "source": "arXiv",
-  "section": "에이전트·업무자동화 논문",
-  "sources": [
-   "arXiv"
   ],
   "tags": [
    "에이전트",
