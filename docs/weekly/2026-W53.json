@@ -9,44 +9,51 @@
   "range": "2026.12.28 ~ 01.03",
   "count": 481,
   "flow": [
-   "사무용 에이전트가 반복 업무와 사내 시스템으로 확장",
-   "장기 실행의 승인 이력과 경험 평가가 관리 과제로",
-   "실장비 자동화는 학습 강도와 반복 호출 제어에 주목"
+   "사내 에이전트 도입과 직무별 성과 평가 확대",
+   "모델 선택에 데이터 보관·사용 정책도 중요",
+   "에이전트의 상태 재사용·평가·실험 제어 연구"
   ],
-  "for_team": "계측 에이전트의 반복 호출·정체를 기록하고, 기존 절차 대비 성과와 승인 이력을 함께 점검해 보자.",
+  "for_team": "계측 에이전트의 어댑터 강도별 반복 호출과 측정 완료 여부를 모의 과제로 비교해 보자.",
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
-   "kicker": "커뮤니티 화제",
-   "title": "구글 AI 활용 팁 70가지",
-   "sub": "반복 요청과 출처 확인에 바로 참고할 예시가 있다.",
-   "story": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
-   "num": "최대 3,000개 셀",
-   "num_label": "시트의 웹 조사 채우기",
-   "for_us": "계측 보고서 프롬프트에 결과 형식·사용할 수치·누락값 처리 방식을 지정하고, 사내 위키 검색 결과에 출처를 붙여 보자.",
+   "kicker": "에이전트 성과관리",
+   "title": "AI직원도 성과를 평가한다",
+   "sub": "동원그룹은 에이전트에 사번을 주고 직무별 성과를 관리한다.",
+   "story": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
+   "num": "35만 시간",
+   "num_label": "동원그룹 집계 업무시간 절감",
+   "for_us": "계측 보고서 작성·사내 위키 검색 에이전트에도 성과 기록을 붙여 보자. 절감 시간과 결과 수정량을 함께 보면 자동화 효과를 점검할 수 있다.",
    "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W53.html",
-   "orig": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+   "orig": "https://www.seoultimes.news/news/article.html?no=2000104168",
    "sources": [
-    "GeekNews"
+    "서울타임즈뉴스",
+    "뉴스락",
+    "매일일보",
+    "Korea IT Times"
    ],
    "numbers": [
     {
-     "value": "최대 3,000개 셀",
-     "label": "시트의 웹 조사 채우기"
+     "value": "35만 시간",
+     "label": "동원그룹 집계 업무시간 절감"
+    },
+    {
+     "value": "연간 최대 1000만원",
+     "label": "개발 임직원 인센티브"
     }
    ],
-   "summary": "반복 요청과 출처 확인에 바로 참고할 예시가 있다.",
-   "id": "5d518c3ff0ceea44",
+   "summary": "동원그룹은 에이전트에 사번을 주고 직무별 성과를 관리한다.",
+   "id": "9a7faea1449c4fa2",
    "react": null
   },
   "top": [
    {
     "id": "311c3c466dc9c8ea",
-    "title": "삼성, 사무용 에이전트 도입",
+    "title": "삼성, 사무용 에이전트 첫 도입",
     "orig_title": "삼성전자, 첫 사무용 AI 에이전트 ‘스피카’ 도입…업무 자동화 확대",
     "line": "삼성전자가 첫 사무용 AI 에이전트 ‘스피카’를 도입해 업무 자동화를 확대한다.",
-    "for_us": "장비 보고서용 파일 수집과 사내 웹 조회를 묶는 에이전트를 검토해 볼 만하다. 내부 시스템 접근 범위를 먼저 정하자.",
+    "for_us": "계측 보고서용 파일 정리와 사내 위키 자료 수집을 묶어 자동화 후보로 검토해 보자.",
     "source": "매일일보",
     "n_sources": 9,
     "date": "2026-12-29",
@@ -62,10 +69,10 @@
    },
    {
     "id": "9a7faea1449c4fa2",
-    "title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
+    "title": "동원, AI로 35만시간 절감",
     "orig_title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
-    "line": "동원그룹이 AI 에이전트 200여 개를 도입해 연간 업무시간 35만 시간을 줄였다.",
-    "for_us": "",
+    "line": "동원그룹이 AI 에이전트 200여 개를 도입해 업무시간 35만 시간을 절감했다.",
+    "for_us": "보고서 작성·위키 검색 에이전트별로 절감 시간과 결과 수정량을 함께 기록해 보자.",
     "source": "서울타임즈뉴스",
     "n_sources": 4,
     "date": "2026-12-30",
@@ -76,14 +83,16 @@
     "kind": "news",
     "cat": "대기업 AX",
     "query": null,
-    "aa": null
+    "aa": null,
+    "video": true,
+    "video_rank": 0
    },
    {
     "id": "11df1a810cebaa49",
-    "title": "웅진, AWS AI 인증 획득",
+    "title": "웅진, 생성형·에이전트 AI 인증",
     "orig_title": "웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화",
     "line": "웅진이 AWS AI 컴피턴시 인증을 획득하고 기업의 AI 전환 컨설팅을 강화한다.",
-    "for_us": "사내 LLM 도입 점검표에 모델 선정뿐 아니라 업무 시스템 연계, 데이터 보호, 통제·배포 항목을 넣어 보자.",
+    "for_us": "사내 LLM 도입 검토 항목에 장비 데이터 연계, 보안, 에이전트 통제·배포를 함께 넣어 보자.",
     "source": "전자신문",
     "n_sources": 5,
     "date": "2026-12-28",
@@ -96,10 +105,10 @@
    },
    {
     "id": "421ae2d197a97f53",
-    "title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
+    "title": "오퍼스 5.6, 기본 30일 보관",
     "orig_title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
-    "line": "",
-    "for_us": "",
+    "line": "Anthropic이 Claude Opus 5.6의 자동 데이터 무보관 적용을 종료했고, 일부 기업 고객은 이 모델을 사용할 수 없다고 밝혔다.",
+    "for_us": "외부 모델 교체 전 계측 데이터·레시피 입력의 보관 조건과 무보관 적용 자격을 확인하자.",
     "source": "OfficeChai",
     "n_sources": 1,
     "date": "2026-12-30",
@@ -114,10 +123,10 @@
    },
    {
     "id": "9a0fe89eb43c01c6",
-    "title": "제미나이, 암호 악용 방지 강화",
+    "title": "구글, 제미나이 암호 위험 제한",
     "orig_title": "Google rolls out Gemini safeguards to curb cryptography risks",
     "line": "구글이 암호 기술 관련 위험을 줄이기 위해 제미나이에 안전장치를 도입한다.",
-    "for_us": "사내 LLM의 보안 업무 이용 지침에 암호 악용 금지와 방어 목적의 코드 전환·라이브러리 활용 범위를 명시해 보자.",
+    "for_us": "사내 코딩 보조의 암호 라이브러리 적용 등 방어 작업은 제공사의 허용 범위를 확인해 활용하자.",
     "source": "Yahoo! Finance Canada",
     "n_sources": 1,
     "date": "2026-12-27",
@@ -135,7 +144,7 @@
     "title": "구글 AI 활용 팁 70가지",
     "orig_title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
     "line": "구글의 2026년 AI 활용 팁·프롬프트 70가지를 문서·코딩 등 9개 주제로 정리했다. 크롬은 반복 프롬프트를 저장해 여러 탭에 적용하고, 시트는 웹 조사로 최대 3,000개 셀을 채우며 셀별…",
-    "for_us": "계측 보고서 프롬프트에 결과 형식·사용할 수치·누락값 처리 방식을 지정하고, 사내 위키 검색 결과에 출처를 붙여 보자.",
+    "for_us": "계측 보고서 프롬프트에 담당 직무·출력 형식·수치 근거를 명시하고, 반복 요청을 템플릿으로 저장해 보자.",
     "source": "GeekNews",
     "n_sources": 1,
     "date": "2026-12-28",
@@ -148,16 +157,14 @@
     "kind": "discussion",
     "cat": "대기업 AX",
     "query": null,
-    "aa": null,
-    "video": true,
-    "video_rank": 0
+    "aa": null
    },
    {
     "id": "4adb861387348b44",
-    "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+    "title": "다중 에이전트, 공통 상태 재사용",
     "orig_title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
-    "line": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev)…",
-    "for_us": "",
+    "line": "REDKNOT-MLA는 DeepSeek-V4.1-Flash 기반 다중 에이전트가 서로 다른 지시문 뒤의 공통 자료 처리 상태를 재사용하는 방법이다. 기존의 앞부분 완전 일치 캐시가 놓치는 공유분은…",
+    "for_us": "같은 장비 매뉴얼을 읽는 검색·분석·보고서 에이전트에서 공통 입력과 중복 처리량을 먼저 파악해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-29",
@@ -174,10 +181,10 @@
    },
    {
     "id": "4fc03d7fcf4d2178",
-    "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+    "title": "웹 에이전트, 요소 변화로 평가",
     "orig_title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
-    "line": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes…",
-    "for_us": "",
+    "line": "웹 에이전트의 행동 결과를 웹페이지 요소의 변경·삭제 예측으로 바꾸는 그래프 신경망을 제안한다. 변경될 내용을 순서대로 생성하는 기존 방식 대신, 어떤 요소가 바뀌는지에 초점을 맞춰 행동을 평가한…",
+    "for_us": "사내 웹 보고서 입력 자동화에서 버튼 클릭 뒤 바뀌어야 할 요소를 검증 기준으로 정리해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-29",
@@ -194,10 +201,10 @@
    },
    {
     "id": "8571d2898d63965c",
-    "title": "수익이 나도 잘못 배우는 AI",
+    "title": "수익 낸 에이전트도 교훈은 오류",
     "orig_title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
     "line": "금융 AI 에이전트가 실제 거래 경험에서도 잘못된 교훈을 얻는 현상을 분석했다. 기억 방식 6개·언어 모델 3개·시장 데이터셋 3개를 여러 해에 걸쳐 평가했으며, 보유 자산을 그대로 둘 때보다 수…",
-    "for_us": "레시피 셋업 보조의 성공 기록에 기존 절차 대비 시간·측정 품질을 함께 남기자. 작업 완료만으로 성공을 판정하지 말자.",
+    "for_us": "레시피 셋업 보조의 성공 기록에 기존 레시피 대비 결과도 함께 남겨 평가해 보자.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-29",
@@ -214,10 +221,10 @@
    },
    {
     "id": "94c07af0048dc6c6",
-    "title": "실장비 AI, 학습 강도 낮춰 개선",
+    "title": "어댑터 70%로 계측 정체 감소",
     "orig_title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
     "line": "모의 환경의 학습을 실제 실험 에이전트로 옮기는 지식 전달과 어댑터 규모 조절을 다룬다. 계측 자동화는 장비 확인, 부하·범위·시간축 설정, 회로 안정화와 새 측정이 이어져야 한다. 잘못된 부하나…",
-    "for_us": "계측 에이전트 평가에 반복 호출·정체 횟수를 넣자. 어댑터 적용 강도를 바꿔 장비 설정과 새 측정 완료 여부를 비교해 볼 만하다.",
+    "for_us": "계측 에이전트의 어댑터 강도별 반복 호출을 비교해 보자. 부하·범위·시간축과 새 파형 확인도 절차에 넣자.",
     "source": "HF Daily Papers",
     "n_sources": 1,
     "date": "2026-12-26",
@@ -235,25 +242,12 @@
   ],
   "ax": [
    {
-    "id": "a6a97f1f59238b07",
-    "kind": "discussion",
-    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "what": "pipden은 앱 종료나 맥 재부팅 뒤 창·작업공간·탭·폴더와 Claude Code 대화를 복원하는 맥 터미널이다. 탭마다 작업·질문·대기 상태를 표시하며, 완…",
-    "use": "",
-    "stars": null,
-    "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "video": true,
-    "video_rank": 2
-   },
-   {
     "id": "189bc9058bc01510",
     "kind": "repo",
     "orig_title": "context-dot-dev/blood-browser",
     "title": "context-dot-dev/blood-browser",
-    "what": "context-dot-dev의 blood-browser는 Blood로 처음부터 작성한 화면 없이 작동하는 브라우저다. HTML·마크다운·스크린샷과 Playwri…",
-    "use": "",
+    "what": "웹 수집·자동화를 위한 독립형 헤드리스 브라우저",
+    "use": "사내 위키 수집과 웹 업무 자동화 에이전트 연동 시험",
     "stars": 3360,
     "source": "GitHub",
     "link": "https://github.com/context-dot-dev/blood-browser",
@@ -321,139 +315,276 @@
     }
    },
    {
-    "id": "4da4fd2913b3c02e",
-    "kind": "discussion",
-    "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "what": "SaaStr 창업자 제이슨 렘킨은 구매를 검토하는 AI 에이전트에게 연간 계약 서명 권한이 없어 2027년부터 월 요금제를 기본으로 삼자고 제안했다. SaaSt…",
-    "use": "",
-    "stars": null,
-    "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "video": true,
-    "video_rank": 2
-   },
-   {
-    "id": "41252e9f4d6dc11b",
+    "id": "828576190b6a7475",
     "kind": "repo",
-    "orig_title": "LiteLoaderCC/LiteloaderCC",
-    "title": "LiteLoaderCC/LiteloaderCC",
-    "what": "LiteLoaderCC는 Claude Code 데스크톱용 경량 플러그인 프레임워크다. 탐지 회피 플러그인을 기본 포함한다.",
-    "use": "",
-    "stars": 2607,
+    "orig_title": "erfanzar/inferrax",
+    "title": "erfanzar/inferrax",
+    "what": "애플 실리콘용 Rust·Metal 기반 LLM 추론·서빙 엔진",
+    "use": "맥에서 사내 위키 검색·보고서 작성용 로컬 LLM 서버 시험",
+    "stars": 966,
     "source": "GitHub",
-    "link": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "link": "https://github.com/erfanzar/inferrax",
+    "video": true,
+    "video_rank": 2,
     "react": {
      "hn": {
-      "id": "51081082",
-      "points": 41,
-      "comments": 10,
-      "url": "https://news.ycombinator.com/item?id=51081082",
-      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch"
+      "id": "51022963",
+      "points": 338,
+      "comments": 109,
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
      },
      "gh": {
-      "name": "LiteLoaderCC/LiteloaderCC",
-      "stars": 3371,
-      "forks": 326,
-      "issues": 8,
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars_first": 2557,
+      "name": "erfanzar/inferrax",
+      "stars": 1138,
+      "forks": 96,
+      "issues": 33,
+      "url": "https://github.com/erfanzar/inferrax",
+      "stars_first": 956,
       "top_issues": [
        {
-        "title": "虚拟币的事情就不要推了吧",
-        "comments": 4,
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/19",
+        "title": "M2 Max (Metal 4, no NAX): Qwen4 oQ4e test-pilot numbers (~12-18 tok/s vs Splash 210 tok/s) + --quant",
+        "comments": 9,
+        "url": "https://github.com/erfanzar/inferrax/issues/4",
         "pr": false
        },
        {
-        "title": "Если кто-то будет пробовать из России, оставляйте обратную связь здесь",
-        "comments": 4,
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/13",
+        "title": "\"invalid scales/biases for...\" on M1 Pro",
+        "comments": 8,
+        "url": "https://github.com/erfanzar/inferrax/issues/3",
         "pr": false
        },
        {
-        "title": "妈的，之前都被封3个号了，fuck claude！ 支持该插件，希望能防封哈",
-        "comments": 4,
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/8",
+        "title": "Qwen4-35B-A3B + DFlash2: output is corrupted with long prompts (~22.7K tokens), fine with --no-draft",
+        "comments": 6,
+        "url": "https://github.com/erfanzar/inferrax/issues/44",
         "pr": false
        },
        {
-        "title": "macOS 上 v1.2.0 安装器在窗口出现前被拦截，应用包签名校验失败（附修复补丁）",
-        "comments": 3,
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/3",
+        "title": "M1 Ultra 128 GB (macOS 26.6.2, Metal 4.0 path): Qwen4-35B-A3B + Inkling-2-Mini numbers + 4 findings ",
+        "comments": 6,
+        "url": "https://github.com/erfanzar/inferrax/issues/43",
         "pr": false
        },
        {
-        "title": "社区为 Lite Loader 发行了代币，约 2,000 美元手续费待您领取（非 Bug 反馈）",
-        "comments": 2,
-        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/17",
-        "pr": false
+        "title": "perf(muse-glimmer): 5/6-bit affine & NAX kernels, norm/SwiGLU fusion, DFlash2 block_size=16, and cc=",
+        "comments": 5,
+        "url": "https://github.com/erfanzar/inferrax/pull/30",
+        "pr": true
        }
       ]
+     },
+     "summary": {
+      "pos": [
+       "파이썬 없는 러스트·메탈 서버 구현을 호평",
+       "소비자용 맥에서 대형 모델 구동 가능성에 기대"
+      ],
+      "neg": [
+       "짧은 입력 위주 벤치마크가 비현실적이라는 지적",
+       "양자화 품질을 검증할 수치 공개 요구",
+       "모델 파일 인식·양자화 오류와 실행 중단 보고"
+      ],
+      "uses": [
+       "M2 맥스에서 초당 약 12~18토큰을 측정",
+       "M5 맥스에서 장문·동시 요청 벤치마크 수행",
+       "M5 맥스에서 모델을 구동했으나 초당 0.2토큰"
+      ],
+      "one": "구현에는 호평, 실측 성능·호환성에는 우려",
+      "v": "r1",
+      "n": 15
      }
     }
    },
    {
-    "id": "1372cda4ccbf1c22",
-    "kind": "discussion",
-    "orig_title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
-    "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
-    "what": "LogoPure는 AI 로고 PNG를 브라우저에서 SVG·투명 PNG·PDF 등 최대 20개 파일로 변환한다. 가입 없이 무료로 미리보고 원본과 확대 비교할 수…",
-    "use": "",
-    "stars": null,
-    "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-   },
-   {
-    "id": "acb625890448be48",
+    "id": "69160d3f9654b4b9",
     "kind": "repo",
-    "orig_title": "andrew-babo/gflow4ai",
-    "title": "andrew-babo/gflow4ai",
-    "what": "andrew-babo/gflow4ai는 AI 에이전트가 사용자 자신의 구글 Flow 계정으로 이미지와 영상을 만드는 무료 윈도우용 오픈소스 도구다. 클로드·Ch…",
-    "use": "",
-    "stars": 2086,
+    "orig_title": "oy-ai/konyok",
+    "title": "oy-ai/konyok",
+    "what": "동시 요청 처리를 지원하는 맥용 로컬 LLM 엔진",
+    "use": "문서 자동화용 맥 서버 시험에 활용하되 동시 요청별 정확도 검증",
+    "stars": 765,
     "source": "GitHub",
-    "link": "https://github.com/andrew-babo/gflow4ai",
+    "link": "https://github.com/oy-ai/konyok",
+    "video": true,
+    "video_rank": 2,
     "react": {
      "gh": {
-      "name": "andrew-babo/gflow4ai",
-      "stars": 2126,
-      "forks": 59,
+      "name": "oy-ai/konyok",
+      "stars": 813,
+      "forks": 11,
       "issues": 1,
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "stars_first": 2069,
+      "url": "https://github.com/oy-ai/konyok",
+      "stars_first": 768,
       "top_issues": [
        {
-        "title": "Bump lucide-react from 0.575.0 to 1.96.0 in /desktop",
-        "comments": 2,
-        "url": "https://github.com/andrew-babo/gflow4ai/pull/16",
+        "title": "Published Qwen4-35B-A3B GGUFs fail to load: tokenizer.ggml.pre \"qwen4\" unsupported",
+        "comments": 6,
+        "url": "https://github.com/oy-ai/konyok/issues/1",
+        "pr": false
+       },
+       {
+        "title": "Konyok x AI/ML API (optional cloud fallback / hybrid guide)",
+        "comments": 1,
+        "url": "https://github.com/oy-ai/konyok/issues/4",
+        "pr": false
+       },
+       {
+        "title": "Memory guard counts active file cache as used, refuses Qwen4 on a 64 GB Mac with 92% memory free",
+        "comments": 1,
+        "url": "https://github.com/oy-ai/konyok/issues/2",
+        "pr": false
+       }
+      ]
+     },
+     "summary": {
+      "pos": [
+       "애플 실리콘의 64개 요청 처리량을 호평"
+      ],
+      "neg": [
+       "지원 명시된 Qwen4 GGUF가 토크나이저 오류로 로딩 실패",
+       "메모리 가드가 파일 캐시를 사용량으로 계산해 로딩 거부"
+      ],
+      "uses": [
+       "M4 Pro에서 메탈 기능으로 빌드 후 GGUF 로딩 시도"
+      ],
+      "one": "처리량 호평은 있으나 모델 로딩 문제가 보고됨",
+      "v": "r1",
+      "n": 3
+     }
+    }
+   },
+   {
+    "id": "a6a97f1f59238b07",
+    "kind": "discussion",
+    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "what": "맥의 탭과 Claude Code 대화를 복원하는 터미널",
+    "use": "맥에서 문서·분석 자동화를 개발하는 Claude Code 세션 관리",
+    "stars": null,
+    "source": "GeekNews",
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   },
+   {
+    "id": "98f3de55bf67e308",
+    "kind": "repo",
+    "orig_title": "pingdotgg/t3os",
+    "title": "pingdotgg/t3os",
+    "what": "에이전트 실행을 위한 초기 알파 단계 운영체제",
+    "use": "유휴 PC에서 사내 업무 자동화 에이전트 실행 환경 시험",
+    "stars": 1633,
+    "source": "GitHub",
+    "link": "https://github.com/pingdotgg/t3os",
+    "react": {
+     "gh": {
+      "name": "pingdotgg/t3os",
+      "stars": 1925,
+      "forks": 153,
+      "issues": 50,
+      "url": "https://github.com/pingdotgg/t3os",
+      "stars_first": 1623,
+      "top_issues": [
+       {
+        "title": "fix(desktop): a stuck tailscale no longer holds up agent screens",
+        "comments": 6,
+        "url": "https://github.com/pingdotgg/t3os/pull/295",
         "pr": true
        },
        {
-        "title": "Bump @vitejs/plugin-react from 5.2.0 to 6.4.0 in /desktop",
-        "comments": 2,
-        "url": "https://github.com/andrew-babo/gflow4ai/pull/14",
+        "title": "fix(doctor): reports hide project, chat, login and Wi-Fi names in every form",
+        "comments": 1,
+        "url": "https://github.com/pingdotgg/t3os/pull/396",
         "pr": true
        },
        {
-        "title": "Bump @types/react from 19.3.0 to 19.3.4 in /desktop",
-        "comments": 2,
-        "url": "https://github.com/andrew-babo/gflow4ai/pull/11",
+        "title": "fix(stick): Rust projects build faster, with the Rust project's own compiler",
+        "comments": 6,
+        "url": "https://github.com/pingdotgg/t3os/pull/115",
         "pr": true
        },
        {
-        "title": "Bump @radix-ui/react-separator from 1.1.15 to 1.2.5",
-        "comments": 2,
-        "url": "https://github.com/andrew-babo/gflow4ai/pull/8",
+        "title": "fix(doctor): mask PEM private keys in shared reports",
+        "comments": 1,
+        "url": "https://github.com/pingdotgg/t3os/pull/235",
         "pr": true
        },
        {
-        "title": "Bump sonner from 2.0.7 to 2.0.8",
-        "comments": 2,
-        "url": "https://github.com/andrew-babo/gflow4ai/pull/6",
+        "title": "fix(stick): the host of a VM can turn it off with the virtual power button",
+        "comments": 1,
+        "url": "https://github.com/pingdotgg/t3os/pull/395",
         "pr": true
        }
       ]
+     },
+     "summary": {
+      "pos": [
+       "공식 러스트 컴파일러의 더 빠른 빌드 확인"
+      ],
+      "neg": [
+       "에이전트 화면 생성·종료가 지연됨",
+       "공유 보고서에 이름·개인키가 남을 수 있음",
+       "가상머신이 전원 버튼을 무시해 강제 종료됨"
+      ],
+      "uses": [
+       "우분투 컨테이너에서 립그렙 빌드 시간 비교"
+      ],
+      "one": "성능·정보 노출·종료 문제의 수정 논의가 중심",
+      "v": "r1",
+      "n": 5
+     }
+    }
+   },
+   {
+    "id": "ba5e2d5ec5afac12",
+    "kind": "repo",
+    "orig_title": "adaptyteam/paywall-expert",
+    "title": "adaptyteam/paywall-expert",
+    "what": "계산 스크립트로 구독 앱의 결제 화면·가격 판단을 돕는 스킬",
+    "use": "데이터 분석 에이전트의 계산 스크립트·근거 기반 판단 설계 참고",
+    "stars": 1239,
+    "source": "GitHub",
+    "link": "https://github.com/adaptyteam/paywall-expert",
+    "react": {
+     "gh": {
+      "name": "adaptyteam/paywall-expert",
+      "stars": 1281,
+      "forks": 77,
+      "issues": 3,
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars_first": 1271,
+      "top_issues": [
+       {
+        "title": "docs: add the missing preposition to the fiscal-year note in numbers.md",
+        "comments": 0,
+        "url": "https://github.com/adaptyteam/paywall-expert/pull/3",
+        "pr": true
+       },
+       {
+        "title": "docs: replace the comma splice in the numbers.md source note with a semicolon",
+        "comments": 0,
+        "url": "https://github.com/adaptyteam/paywall-expert/pull/2",
+        "pr": true
+       },
+       {
+        "title": "Nice — paywall-expert",
+        "comments": 0,
+        "url": "https://github.com/adaptyteam/paywall-expert/issues/1",
+        "pr": false
+       }
+      ]
+     },
+     "summary": {
+      "pos": [
+       "수익 계산을 곁들인 가격·페이월 판단을 호평",
+       "직관에 의존하는 가격 조언보다 낫다고 평가"
+      ],
+      "neg": [
+       "문서의 회계연도 설명에 전치사 누락 지적",
+       "문서 출처 주석의 쉼표 연결 오류 지적"
+      ],
+      "uses": [],
+      "one": "수익 계산 기반 판단을 호평하고 문서 오류를 지적",
+      "v": "r1",
+      "n": 3
      }
     }
    }
@@ -821,6 +952,20 @@
     ],
     "mi": false,
     "link": "https://arxiv.org/abs/2612.45896"
+   },
+   {
+    "section": "새 오픈소스",
+    "title": "andrew-babo/gflow4ai",
+    "source": "GitHub",
+    "date": "2026-12-29",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "멀티모달",
+     "오픈모델"
+    ],
+    "mi": false,
+    "link": "https://github.com/andrew-babo/gflow4ai"
    },
    {
     "section": "화제 논문",
@@ -2701,6 +2846,17 @@
     "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    },
    {
+    "section": "커뮤니티 화제",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "source": "GeekNews",
+    "date": "2026-12-28",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   },
+   {
     "section": "새 오픈소스",
     "title": "colombo-77/Trapman",
     "source": "GitHub",
@@ -3560,17 +3716,6 @@
     "link": "https://github.com/aimrdy/dotta-experiments"
    },
    {
-    "section": "AX 도구 깃허브",
-    "title": "adaptyteam/paywall-expert",
-    "source": "GitHub",
-    "date": "2026-12-24",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://github.com/adaptyteam/paywall-expert"
-   },
-   {
     "section": "새 오픈소스",
     "title": "afterlight-engineering/open-maker",
     "source": "GitHub",
@@ -3661,15 +3806,15 @@
     "link": "https://github.com/CaoGongce02/insight-research-skills"
    },
    {
-    "section": "새 오픈소스",
-    "title": "erfanzar/inferrax",
+    "section": "AX 도구 깃허브",
+    "title": "LiteLoaderCC/LiteloaderCC",
     "source": "GitHub",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://github.com/erfanzar/inferrax"
+    "link": "https://github.com/LiteLoaderCC/LiteloaderCC"
    },
    {
     "section": "새 오픈소스",
@@ -3692,17 +3837,6 @@
     ],
     "mi": false,
     "link": "https://github.com/cscsearching/ai-api-price-calculator"
-   },
-   {
-    "section": "새 오픈소스",
-    "title": "oy-ai/konyok",
-    "source": "GitHub",
-    "date": "2026-12-22",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://github.com/oy-ai/konyok"
    },
    {
     "section": "새 오픈소스",
@@ -3882,17 +4016,6 @@
     ],
     "mi": false,
     "link": "https://github.com/ravilab619/braintrust-data"
-   },
-   {
-    "section": "새 오픈소스",
-    "title": "pingdotgg/t3os",
-    "source": "GitHub",
-    "date": "2026-12-21",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://github.com/pingdotgg/t3os"
    },
    {
     "section": "화제 영상",
@@ -4435,6 +4558,15 @@
     "tags": [],
     "mi": false,
     "link": "https://emeraldbook.org/news/dec-2526-2/"
+   },
+   {
+    "section": "커뮤니티 화제",
+    "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+    "source": "GeekNews",
+    "date": "2026-12-29",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    },
    {
     "section": "국내 AI 뉴스",
@@ -5421,47 +5553,53 @@
   "range": "2026.12.28 ~ 01.03",
   "count": 272,
   "flow": [
-   "낸드 검사장비 수주와 범프 검사장비 첫 출하",
-   "생산시설 투자 확대 속 수출통제 불확실성",
-   "검사 속도·정밀도와 이동대 진동 제어 주목"
+   "낸드 검사장비 공급과 범프 검사장비 첫 출하",
+   "메모리 노광장비 확보와 생산 기반시설 확충",
+   "검사 속도·정밀도를 위한 이동대 공동설계"
   ],
-  "for_team": "미세 범프의 높이·직경·위치 편차 검사와 고속 이동대의 진동 제어에 주목",
+  "for_team": "범프 높이·직경·위치 편차 검사와 고속 이동대의 진동 제어에 주목",
   "team_label": "계측·검사 팀이 볼 것",
   "highlight": {
    "app": "semi",
-   "kicker": "계측·검사 뉴스",
-   "title": "디아이, 낸드 검사장비 210억원 수주",
-   "sub": "주요 낸드 생산거점의 검사장비 발주 규모를 보여준다.",
-   "story": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
-   "num": "210억원",
-   "num_label": "낸드 검사장비 공급계약",
-   "for_us": "고적층 낸드 생산거점의 검사장비 수요를 확인할 수 있다. 구체적인 검사 대상과 성능 사양은 제시되지 않았다.",
+   "kicker": "노광 투자 확대",
+   "title": "노광 투자, 계측 처리량은?",
+   "sub": "SK하이닉스가 ASML 심자외선 노광장비 추가 취득을 결정했다.",
+   "story": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
+   "num": "21조2632억원",
+   "num_label": "올해 노광장비 도입 결정액",
+   "for_us": "노광 설비 확대에 맞춰 임계치수·오버레이 계측과 결함 검사 처리량을 점검하자. 관련 계측·검사 장비 발주액은 제시되지 않았다.",
    "for_us_label": "계측·검사 관점",
    "href": "feature/semi/2026-W53.html",
-   "orig": "https://sateconomy.co.kr/news/view/1065591965923647",
+   "orig": "https://www.ajunews.com/view/20261231101350190",
    "sources": [
-    "토요경제",
-    "FA저널",
-    "디지털투데이",
-    "데이터투자"
+    "아주경제",
+    "뉴시안"
    ],
    "numbers": [
     {
-     "value": "210억원",
-     "label": "낸드 검사장비 공급계약"
+     "value": "9조3135억원",
+     "label": "심자외선 장비"
+    },
+    {
+     "value": "11조9497억원",
+     "label": "극자외선 장비"
+    },
+    {
+     "value": "21조2632억원",
+     "label": "올해 노광장비 도입 결정액"
     }
    ],
-   "summary": "주요 낸드 생산거점의 검사장비 발주 규모를 보여준다.",
-   "id": "4823e8a53fe0e96c",
+   "summary": "SK하이닉스가 ASML 심자외선 노광장비 추가 취득을 결정했다.",
+   "id": "546498cdf3f4d479",
    "react": null
   },
   "top": [
    {
     "id": "4823e8a53fe0e96c",
-    "title": "디아이, 낸드 검사장비 210억원 수주",
+    "title": "디아이, 낸드 검사장비 210억원",
     "orig_title": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
     "line": "디아이가 삼성전자 시안 법인에 210억원 규모의 낸드 검사장비를 공급한다.",
-    "for_us": "고적층 낸드 생산거점의 검사장비 수요를 확인할 수 있다. 구체적인 검사 대상과 성능 사양은 제시되지 않았다.",
+    "for_us": "낸드 검사장비 수요를 보여준다. 검사 항목과 방식은 자료에 없어 광학·전자빔 계측 수요로 확대 해석하기 어렵다.",
     "source": "토요경제",
     "n_sources": 4,
     "date": "2026-12-28",
@@ -5477,10 +5615,10 @@
    },
    {
     "id": "e5606fb3a705a552",
-    "title": "영우디에스피, 범프 검사장비 첫 출하",
+    "title": "범프 검사장비, 시간당 103장",
     "orig_title": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
     "line": "영우디에스피가 반도체 웨이퍼 검사장비를 처음 출하하며 신사업을 확장했다.",
-    "for_us": "미세 범프의 높이·직경·위치 편차를 함께 검사하는 광학 기술에 주목할 만하다. 공정별 검사 조건도 검토 대상이다.",
+    "for_us": "범프 높이·직경·위치 편차와 이물질이 검사 대상이다. 공정별 검사 레시피와 처리량을 검토할 사례다.",
     "source": "한스경제",
     "n_sources": 5,
     "date": "2026-12-23",
@@ -5500,7 +5638,7 @@
     "title": "고양시장, 검사부품 기업 방문",
     "orig_title": "민경선 고양시장, 반도체 검사장비 제조기업 ‘SRC’ 방문",
     "line": "민경선 고양시장이 반도체 검사장비 제조기업 SRC를 방문했다.",
-    "for_us": "검사부품 공급업계의 인력 확보 동향으로 참고할 소식이다. 새로운 측정 과제나 장비 수요 정보는 없다.",
+    "for_us": "검사부품 공급망의 인력 동향으로 참고할 소식이다. 새로운 측정 과제나 장비 성능 정보는 없다.",
     "source": "NSP통신",
     "n_sources": 1,
     "date": "2026-12-29",
@@ -5516,10 +5654,10 @@
    },
    {
     "id": "25be35906b3c864c",
-    "title": "[비즈+]동부건설, SK하이닉스 용인 Y2 수주…반도체 공사 1조원 돌파",
+    "title": "동부건설, 반도체 수주 1조원",
     "orig_title": "[비즈+]동부건설, SK하이닉스 용인 Y2 수주…반도체 공사 1조원 돌파",
-    "line": "동부건설이 용인 SK하이닉스 공사에서 3213억원을 수주하며 반도체 공사 수주액 1조원을 돌파했다.",
-    "for_us": "",
+    "line": "동부건설이 SK하이닉스 용인 Y2 공사를 수주하며 반도체 공사 수주액 1조원을 넘겼다.",
+    "for_us": "생산 기반시설 확충에 관한 업계 흐름 참고다. 계측·검사 장비 발주 규모는 자료에 없다.",
     "source": "비즈니스플러스",
     "n_sources": 5,
     "date": "2026-12-30",
@@ -5532,10 +5670,10 @@
    },
    {
     "id": "3e7b6fcfde2d27a3",
-    "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+    "title": "용인 2기 팹 기반시설 수주",
     "orig_title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
     "line": "동부건설이 SK하이닉스 용인반도체클러스터에서 3213억원 규모의 공사를 수주했다.",
-    "for_us": "",
+    "for_us": "4번과 같은 용인 공사 수주를 다룬 보도다. 업계 흐름 참고이며 별도 계측·검사 장비 발주 정보는 없다.",
     "source": "연합뉴스",
     "n_sources": 5,
     "date": "2026-12-30",
@@ -5548,10 +5686,10 @@
    },
    {
     "id": "546498cdf3f4d479",
-    "title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
+    "title": "하이닉스, 심자외선 9.3조원",
     "orig_title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
-    "line": "",
-    "for_us": "",
+    "line": "SK하이닉스가 DUV 노광장비에 9.3조원을 추가 투자해 올해 노광장비 투자액이 21조원에 이른다.",
+    "for_us": "노광 설비 확대에 맞춰 임계치수·오버레이 계측과 결함 검사 처리량을 점검할 사안이다. 관련 장비 발주액은 제시되지 않았다.",
     "source": "아주경제",
     "n_sources": 2,
     "date": "2026-12-31",
@@ -5567,10 +5705,10 @@
    },
    {
     "id": "b94e4788669bfcab",
-    "title": "검사 이동대, 기구·제어 함께 설계",
+    "title": "검사 이동대, 기구·제어 공동설계",
     "orig_title": "Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems",
     "line": "노광·웨이퍼 검사 장비의 이동대를 빠르고 정밀하게 움직이도록 기구와 제어를 함께 설계하는 방법을 제안했다. 계산을 돕는 근사 모델을 활용해, 경량화할수록 진동 때문에 제어가 어려워지는 문제를 다룬…",
-    "for_us": "고속 검사 이동대의 경량화와 진동 제어를 함께 검토할 근거다. 정밀도·속도 개선 수치는 제시되지 않았다.",
+    "for_us": "고속 검사 이동대의 경량화와 진동 제어를 함께 검토할 설계 접근이다. 정밀도·속도의 정량 개선치는 자료에 없다.",
     "source": "arXiv",
     "n_sources": 1,
     "date": "2026-12-09",
