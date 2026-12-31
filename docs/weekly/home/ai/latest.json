@@ -237,8 +237,8 @@
    "react": {
     "gh": {
      "name": "AgentlyLabs/OpenFactory",
-     "stars": 1170,
-     "forks": 146,
+     "stars": 1343,
+     "forks": 182,
      "issues": 1,
      "url": "https://github.com/AgentlyLabs/OpenFactory",
      "stars_first": 509,
@@ -312,12 +312,18 @@
     },
     "gh": {
      "name": "context-dot-dev/blood-browser",
-     "stars": 4943,
-     "forks": 369,
-     "issues": 468,
+     "stars": 5523,
+     "forks": 433,
+     "issues": 437,
      "url": "https://github.com/context-dot-dev/blood-browser",
      "stars_first": 3272,
      "top_issues": [
+      {
+       "title": "Complete native Windows x64 port",
+       "comments": 18,
+       "url": "https://github.com/context-dot-dev/blood-browser/pull/303",
+       "pr": true
+      },
       {
        "title": "test: harden JS tooling fixture handling",
        "comments": 1,
@@ -326,26 +332,20 @@
       },
       {
        "title": "cdp: add shared-memory RGBA8 framebuffer and pointerState protocol",
-       "comments": 8,
+       "comments": 10,
        "url": "https://github.com/context-dot-dev/blood-browser/pull/547",
        "pr": true
       },
       {
-       "title": "Complete native Windows x64 port",
-       "comments": 12,
-       "url": "https://github.com/context-dot-dev/blood-browser/pull/303",
+       "title": "Enforce iframe sandbox restrictions on forms, modals and navigation",
+       "comments": 11,
+       "url": "https://github.com/context-dot-dev/blood-browser/pull/265",
        "pr": true
       },
       {
        "title": "Fix popover light dismissal for pointer clicks",
        "comments": 6,
        "url": "https://github.com/context-dot-dev/blood-browser/pull/224",
-       "pr": true
-      },
-      {
-       "title": "Honor dialog closedby for Escape and modal backdrop clicks",
-       "comments": 3,
-       "url": "https://github.com/context-dot-dev/blood-browser/pull/333",
        "pr": true
       }
      ]
@@ -385,9 +385,9 @@
     },
     "gh": {
      "name": "erfanzar/inferrax",
-     "stars": 1102,
-     "forks": 90,
-     "issues": 31,
+     "stars": 1138,
+     "forks": 96,
+     "issues": 33,
      "url": "https://github.com/erfanzar/inferrax",
      "stars_first": 956,
      "top_issues": [
@@ -459,8 +459,8 @@
    "react": {
     "gh": {
      "name": "oy-ai/konyok",
-     "stars": 804,
-     "forks": 9,
+     "stars": 813,
+     "forks": 11,
      "issues": 1,
      "url": "https://github.com/oy-ai/konyok",
      "stars_first": 768,
@@ -515,12 +515,19 @@
    "react": {
     "gh": {
      "name": "sherwinvishesh/bungee",
-     "stars": 706,
+     "stars": 855,
      "forks": 113,
-     "issues": 0,
+     "issues": 1,
      "url": "https://github.com/sherwinvishesh/bungee",
      "stars_first": 695,
-     "top_issues": []
+     "top_issues": [
+      {
+       "title": "Bungee x AI/ML API (optional provider preset or OpenAI-compatible guide)",
+       "comments": 0,
+       "url": "https://github.com/sherwinvishesh/bungee/issues/1",
+       "pr": false
+      }
+     ]
     }
    }
   },
@@ -548,7 +555,7 @@
    "react": {
     "gh": {
      "name": "adaptyteam/paywall-expert",
-     "stars": 1271,
+     "stars": 1281,
      "forks": 77,
      "issues": 3,
      "url": "https://github.com/adaptyteam/paywall-expert",
