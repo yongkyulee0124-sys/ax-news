@@ -7,7 +7,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 481,
+  "count": 478,
   "flow": [
    "사내 에이전트 도입과 직무별 성과 평가 확대",
    "모델 선택에 데이터 보관·사용 정책도 중요",
@@ -17,34 +17,27 @@
   "team_label": "우리 팀이 해 볼 것",
   "highlight": {
    "app": "ai",
-   "kicker": "에이전트 성과관리",
-   "title": "AI직원도 성과를 평가한다",
-   "sub": "동원그룹은 에이전트에 사번을 주고 직무별 성과를 관리한다.",
-   "story": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
-   "num": "35만 시간",
-   "num_label": "동원그룹 집계 업무시간 절감",
-   "for_us": "계측 보고서 작성·사내 위키 검색 에이전트에도 성과 기록을 붙여 보자. 절감 시간과 결과 수정량을 함께 보면 자동화 효과를 점검할 수 있다.",
+   "kicker": "커뮤니티 화제",
+   "title": "구글 AI 활용 팁 70가지",
+   "sub": "반복 요청의 재사용과 조사 결과의 출처 확인에 참고할 만하다.",
+   "story": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
+   "num": "최대 3,000개 셀",
+   "num_label": "시트의 웹 조사 채우기",
+   "for_us": "계측 보고서 프롬프트에 담당 직무·출력 형식·수치 근거를 명시하고, 반복 요청을 템플릿으로 저장해 보자.",
    "for_us_label": "우리 팀에게",
    "href": "feature/ai/2026-W53.html",
-   "orig": "https://www.seoultimes.news/news/article.html?no=2000104168",
+   "orig": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
    "sources": [
-    "서울타임즈뉴스",
-    "뉴스락",
-    "매일일보",
-    "Korea IT Times"
+    "GeekNews"
    ],
    "numbers": [
     {
-     "value": "35만 시간",
-     "label": "동원그룹 집계 업무시간 절감"
-    },
-    {
-     "value": "연간 최대 1000만원",
-     "label": "개발 임직원 인센티브"
+     "value": "최대 3,000개 셀",
+     "label": "시트의 웹 조사 채우기"
     }
    ],
-   "summary": "동원그룹은 에이전트에 사번을 주고 직무별 성과를 관리한다.",
-   "id": "9a7faea1449c4fa2",
+   "summary": "반복 요청의 재사용과 조사 결과의 출처 확인에 참고할 만하다.",
+   "id": "5d518c3ff0ceea44",
    "react": null
   },
   "top": [
@@ -68,26 +61,6 @@
     "aa": null
    },
    {
-    "id": "9a7faea1449c4fa2",
-    "title": "동원, AI로 35만시간 절감",
-    "orig_title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
-    "line": "동원그룹이 AI 에이전트 200여 개를 도입해 업무시간 35만 시간을 절감했다.",
-    "for_us": "보고서 작성·위키 검색 에이전트별로 절감 시간과 결과 수정량을 함께 기록해 보자.",
-    "source": "서울타임즈뉴스",
-    "n_sources": 4,
-    "date": "2026-12-30",
-    "tags": [
-     "에이전트"
-    ],
-    "link": "https://www.seoultimes.news/news/article.html?no=2000104168",
-    "kind": "news",
-    "cat": "대기업 AX",
-    "query": null,
-    "aa": null,
-    "video": true,
-    "video_rank": 0
-   },
-   {
     "id": "11df1a810cebaa49",
     "title": "웅진, 생성형·에이전트 AI 인증",
     "orig_title": "웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화",
@@ -104,21 +77,21 @@
     "aa": null
    },
    {
-    "id": "421ae2d197a97f53",
-    "title": "오퍼스 5.6, 기본 30일 보관",
-    "orig_title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
-    "line": "Anthropic이 Claude Opus 5.6의 자동 데이터 무보관 적용을 종료했고, 일부 기업 고객은 이 모델을 사용할 수 없다고 밝혔다.",
-    "for_us": "외부 모델 교체 전 계측 데이터·레시피 입력의 보관 조건과 무보관 적용 자격을 확인하자.",
-    "source": "OfficeChai",
-    "n_sources": 1,
+    "id": "9a7faea1449c4fa2",
+    "title": "동원, AI로 35만시간 절감",
+    "orig_title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
+    "line": "동원그룹이 AI 에이전트 200여 개를 도입해 업무시간 35만 시간을 절감했다.",
+    "for_us": "보고서 작성·위키 검색 에이전트별로 절감 시간과 결과 수정량을 함께 기록해 보자.",
+    "source": "서울타임즈뉴스",
+    "n_sources": 3,
     "date": "2026-12-30",
     "tags": [
-     "LLM"
+     "에이전트"
     ],
-    "link": "https://officechai.com/ai/anthropic-ends-automatic-zero-data-retention-on-claude-opus-5-6-some-enterprise-customers-say-they-cant-use-it/",
+    "link": "https://www.seoultimes.news/news/article.html?no=2000104168",
     "kind": "news",
     "cat": "대기업 AX",
-    "query": "Claude 5.6",
+    "query": null,
     "aa": null
    },
    {
@@ -140,6 +113,24 @@
     "aa": null
    },
    {
+    "id": "6629210e4806e6d0",
+    "title": "Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks",
+    "orig_title": "Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks",
+    "line": "",
+    "for_us": "",
+    "source": "BigGo Finance",
+    "n_sources": 1,
+    "date": "2026-12-31",
+    "tags": [],
+    "link": "https://finance.biggo.com/news/6d222d19-fc48-4f83-8a98-200a76d93aa0",
+    "kind": "news",
+    "cat": "새 모델",
+    "query": "Grok 5",
+    "aa": null,
+    "video": true,
+    "video_rank": 1
+   },
+   {
     "id": "5d518c3ff0ceea44",
     "title": "구글 AI 활용 팁 70가지",
     "orig_title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
@@ -157,43 +148,45 @@
     "kind": "discussion",
     "cat": "대기업 AX",
     "query": null,
-    "aa": null
+    "aa": null,
+    "video": true,
+    "video_rank": 0
    },
    {
-    "id": "4adb861387348b44",
-    "title": "다중 에이전트, 공통 상태 재사용",
-    "orig_title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
-    "line": "REDKNOT-MLA는 DeepSeek-V4.1-Flash 기반 다중 에이전트가 서로 다른 지시문 뒤의 공통 자료 처리 상태를 재사용하는 방법이다. 기존의 앞부분 완전 일치 캐시가 놓치는 공유분은…",
-    "for_us": "같은 장비 매뉴얼을 읽는 검색·분석·보고서 에이전트에서 공통 입력과 중복 처리량을 먼저 파악해 보자.",
+    "id": "5d2b9188173b1889",
+    "title": "Automating Planning Research with AI Agents",
+    "orig_title": "Automating Planning Research with AI Agents",
+    "line": "Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LL…",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "tags": [
      "에이전트",
      "LLM",
      "문서·업무자동화"
     ],
-    "link": "https://arxiv.org/abs/2612.46785",
+    "link": "https://arxiv.org/abs/2612.48240",
     "kind": "paper",
     "cat": null,
     "query": null,
     "aa": null
    },
    {
-    "id": "4fc03d7fcf4d2178",
-    "title": "웹 에이전트, 요소 변화로 평가",
-    "orig_title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
-    "line": "웹 에이전트의 행동 결과를 웹페이지 요소의 변경·삭제 예측으로 바꾸는 그래프 신경망을 제안한다. 변경될 내용을 순서대로 생성하는 기존 방식 대신, 어떤 요소가 바뀌는지에 초점을 맞춰 행동을 평가한…",
-    "for_us": "사내 웹 보고서 입력 자동화에서 버튼 클릭 뒤 바뀌어야 할 요소를 검증 기준으로 정리해 보자.",
+    "id": "25c02408310ccf39",
+    "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+    "orig_title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+    "line": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein s…",
+    "for_us": "",
     "source": "arXiv",
     "n_sources": 1,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "tags": [
      "에이전트",
      "LLM",
      "문서·업무자동화"
     ],
-    "link": "https://arxiv.org/abs/2612.46670",
+    "link": "https://arxiv.org/abs/2612.48044",
     "kind": "paper",
     "cat": null,
     "query": null,
@@ -242,12 +235,25 @@
   ],
   "ax": [
    {
+    "id": "a6a97f1f59238b07",
+    "kind": "discussion",
+    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
+    "what": "pipden은 앱 종료나 맥 재부팅 뒤 창·작업공간·탭·폴더와 Claude Code 대화를 복원하는 맥 터미널이다. 탭마다 작업·질문·대기 상태를 표시하며, 완…",
+    "use": "",
+    "stars": null,
+    "source": "GeekNews",
+    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "video": true,
+    "video_rank": 2
+   },
+   {
     "id": "189bc9058bc01510",
     "kind": "repo",
     "orig_title": "context-dot-dev/blood-browser",
     "title": "context-dot-dev/blood-browser",
-    "what": "웹 수집·자동화를 위한 독립형 헤드리스 브라우저",
-    "use": "사내 위키 수집과 웹 업무 자동화 에이전트 연동 시험",
+    "what": "context-dot-dev의 blood-browser는 Blood로 처음부터 작성한 화면 없이 작동하는 브라우저다. HTML·마크다운·스크린샷과 Playwri…",
+    "use": "",
     "stars": 3360,
     "source": "GitHub",
     "link": "https://github.com/context-dot-dev/blood-browser",
@@ -315,276 +321,108 @@
     }
    },
    {
-    "id": "828576190b6a7475",
-    "kind": "repo",
-    "orig_title": "erfanzar/inferrax",
-    "title": "erfanzar/inferrax",
-    "what": "애플 실리콘용 Rust·Metal 기반 LLM 추론·서빙 엔진",
-    "use": "맥에서 사내 위키 검색·보고서 작성용 로컬 LLM 서버 시험",
-    "stars": 966,
-    "source": "GitHub",
-    "link": "https://github.com/erfanzar/inferrax",
-    "video": true,
-    "video_rank": 2,
-    "react": {
-     "hn": {
-      "id": "51022963",
-      "points": 338,
-      "comments": 109,
-      "url": "https://news.ycombinator.com/item?id=51022963",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
-     },
-     "gh": {
-      "name": "erfanzar/inferrax",
-      "stars": 1138,
-      "forks": 96,
-      "issues": 33,
-      "url": "https://github.com/erfanzar/inferrax",
-      "stars_first": 956,
-      "top_issues": [
-       {
-        "title": "M2 Max (Metal 4, no NAX): Qwen4 oQ4e test-pilot numbers (~12-18 tok/s vs Splash 210 tok/s) + --quant",
-        "comments": 9,
-        "url": "https://github.com/erfanzar/inferrax/issues/4",
-        "pr": false
-       },
-       {
-        "title": "\"invalid scales/biases for...\" on M1 Pro",
-        "comments": 8,
-        "url": "https://github.com/erfanzar/inferrax/issues/3",
-        "pr": false
-       },
-       {
-        "title": "Qwen4-35B-A3B + DFlash2: output is corrupted with long prompts (~22.7K tokens), fine with --no-draft",
-        "comments": 6,
-        "url": "https://github.com/erfanzar/inferrax/issues/44",
-        "pr": false
-       },
-       {
-        "title": "M1 Ultra 128 GB (macOS 26.6.2, Metal 4.0 path): Qwen4-35B-A3B + Inkling-2-Mini numbers + 4 findings ",
-        "comments": 6,
-        "url": "https://github.com/erfanzar/inferrax/issues/43",
-        "pr": false
-       },
-       {
-        "title": "perf(muse-glimmer): 5/6-bit affine & NAX kernels, norm/SwiGLU fusion, DFlash2 block_size=16, and cc=",
-        "comments": 5,
-        "url": "https://github.com/erfanzar/inferrax/pull/30",
-        "pr": true
-       }
-      ]
-     },
-     "summary": {
-      "pos": [
-       "파이썬 없는 러스트·메탈 서버 구현을 호평",
-       "소비자용 맥에서 대형 모델 구동 가능성에 기대"
-      ],
-      "neg": [
-       "짧은 입력 위주 벤치마크가 비현실적이라는 지적",
-       "양자화 품질을 검증할 수치 공개 요구",
-       "모델 파일 인식·양자화 오류와 실행 중단 보고"
-      ],
-      "uses": [
-       "M2 맥스에서 초당 약 12~18토큰을 측정",
-       "M5 맥스에서 장문·동시 요청 벤치마크 수행",
-       "M5 맥스에서 모델을 구동했으나 초당 0.2토큰"
-      ],
-      "one": "구현에는 호평, 실측 성능·호환성에는 우려",
-      "v": "r1",
-      "n": 15
-     }
-    }
-   },
-   {
-    "id": "69160d3f9654b4b9",
-    "kind": "repo",
-    "orig_title": "oy-ai/konyok",
-    "title": "oy-ai/konyok",
-    "what": "동시 요청 처리를 지원하는 맥용 로컬 LLM 엔진",
-    "use": "문서 자동화용 맥 서버 시험에 활용하되 동시 요청별 정확도 검증",
-    "stars": 765,
-    "source": "GitHub",
-    "link": "https://github.com/oy-ai/konyok",
-    "video": true,
-    "video_rank": 2,
-    "react": {
-     "gh": {
-      "name": "oy-ai/konyok",
-      "stars": 813,
-      "forks": 11,
-      "issues": 1,
-      "url": "https://github.com/oy-ai/konyok",
-      "stars_first": 768,
-      "top_issues": [
-       {
-        "title": "Published Qwen4-35B-A3B GGUFs fail to load: tokenizer.ggml.pre \"qwen4\" unsupported",
-        "comments": 6,
-        "url": "https://github.com/oy-ai/konyok/issues/1",
-        "pr": false
-       },
-       {
-        "title": "Konyok x AI/ML API (optional cloud fallback / hybrid guide)",
-        "comments": 1,
-        "url": "https://github.com/oy-ai/konyok/issues/4",
-        "pr": false
-       },
-       {
-        "title": "Memory guard counts active file cache as used, refuses Qwen4 on a 64 GB Mac with 92% memory free",
-        "comments": 1,
-        "url": "https://github.com/oy-ai/konyok/issues/2",
-        "pr": false
-       }
-      ]
-     },
-     "summary": {
-      "pos": [
-       "애플 실리콘의 64개 요청 처리량을 호평"
-      ],
-      "neg": [
-       "지원 명시된 Qwen4 GGUF가 토크나이저 오류로 로딩 실패",
-       "메모리 가드가 파일 캐시를 사용량으로 계산해 로딩 거부"
-      ],
-      "uses": [
-       "M4 Pro에서 메탈 기능으로 빌드 후 GGUF 로딩 시도"
-      ],
-      "one": "처리량 호평은 있으나 모델 로딩 문제가 보고됨",
-      "v": "r1",
-      "n": 3
-     }
-    }
-   },
-   {
-    "id": "a6a97f1f59238b07",
+    "id": "4da4fd2913b3c02e",
     "kind": "discussion",
-    "orig_title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "title": "Show GN: pipden - 재부팅해도 탭과 Claude Code 대화가 돌아오는 맥 터미널",
-    "what": "맥의 탭과 Claude Code 대화를 복원하는 터미널",
-    "use": "맥에서 문서·분석 자동화를 개발하는 Claude Code 세션 관리",
+    "orig_title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
+    "what": "SaaStr 창업자 제이슨 렘킨은 구매를 검토하는 AI 에이전트에게 연간 계약 서명 권한이 없어 2027년부터 월 요금제를 기본으로 삼자고 제안했다. SaaSt…",
+    "use": "",
     "stars": null,
     "source": "GeekNews",
-    "link": "https://news.hada.io/topic?id=39836&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "video": true,
+    "video_rank": 2
    },
    {
-    "id": "98f3de55bf67e308",
+    "id": "41252e9f4d6dc11b",
     "kind": "repo",
-    "orig_title": "pingdotgg/t3os",
-    "title": "pingdotgg/t3os",
-    "what": "에이전트 실행을 위한 초기 알파 단계 운영체제",
-    "use": "유휴 PC에서 사내 업무 자동화 에이전트 실행 환경 시험",
-    "stars": 1633,
+    "orig_title": "LiteLoaderCC/LiteloaderCC",
+    "title": "LiteLoaderCC/LiteloaderCC",
+    "what": "LiteLoaderCC는 Claude Code 데스크톱용 경량 플러그인 프레임워크다. 탐지 회피 플러그인을 기본 포함한다.",
+    "use": "",
+    "stars": 2607,
     "source": "GitHub",
-    "link": "https://github.com/pingdotgg/t3os",
+    "link": "https://github.com/LiteLoaderCC/LiteloaderCC",
     "react": {
+     "hn": {
+      "id": "51081082",
+      "points": 41,
+      "comments": 10,
+      "url": "https://news.ycombinator.com/item?id=51081082",
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch"
+     },
      "gh": {
-      "name": "pingdotgg/t3os",
-      "stars": 1925,
-      "forks": 153,
-      "issues": 50,
-      "url": "https://github.com/pingdotgg/t3os",
-      "stars_first": 1623,
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "stars": 3371,
+      "forks": 326,
+      "issues": 8,
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "stars_first": 2557,
       "top_issues": [
        {
-        "title": "fix(desktop): a stuck tailscale no longer holds up agent screens",
-        "comments": 6,
-        "url": "https://github.com/pingdotgg/t3os/pull/295",
-        "pr": true
+        "title": "虚拟币的事情就不要推了吧",
+        "comments": 4,
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/19",
+        "pr": false
        },
        {
-        "title": "fix(doctor): reports hide project, chat, login and Wi-Fi names in every form",
-        "comments": 1,
-        "url": "https://github.com/pingdotgg/t3os/pull/396",
-        "pr": true
+        "title": "Если кто-то будет пробовать из России, оставляйте обратную связь здесь",
+        "comments": 4,
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/13",
+        "pr": false
        },
        {
-        "title": "fix(stick): Rust projects build faster, with the Rust project's own compiler",
-        "comments": 6,
-        "url": "https://github.com/pingdotgg/t3os/pull/115",
-        "pr": true
+        "title": "妈的，之前都被封3个号了，fuck claude！ 支持该插件，希望能防封哈",
+        "comments": 4,
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/8",
+        "pr": false
        },
        {
-        "title": "fix(doctor): mask PEM private keys in shared reports",
-        "comments": 1,
-        "url": "https://github.com/pingdotgg/t3os/pull/235",
-        "pr": true
+        "title": "macOS 上 v1.2.0 安装器在窗口出现前被拦截，应用包签名校验失败（附修复补丁）",
+        "comments": 3,
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/3",
+        "pr": false
        },
        {
-        "title": "fix(stick): the host of a VM can turn it off with the virtual power button",
-        "comments": 1,
-        "url": "https://github.com/pingdotgg/t3os/pull/395",
-        "pr": true
+        "title": "社区为 Lite Loader 发行了代币，约 2,000 美元手续费待您领取（非 Bug 反馈）",
+        "comments": 2,
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/issues/17",
+        "pr": false
        }
       ]
-     },
-     "summary": {
-      "pos": [
-       "공식 러스트 컴파일러의 더 빠른 빌드 확인"
-      ],
-      "neg": [
-       "에이전트 화면 생성·종료가 지연됨",
-       "공유 보고서에 이름·개인키가 남을 수 있음",
-       "가상머신이 전원 버튼을 무시해 강제 종료됨"
-      ],
-      "uses": [
-       "우분투 컨테이너에서 립그렙 빌드 시간 비교"
-      ],
-      "one": "성능·정보 노출·종료 문제의 수정 논의가 중심",
-      "v": "r1",
-      "n": 5
      }
     }
    },
    {
-    "id": "ba5e2d5ec5afac12",
+    "id": "1372cda4ccbf1c22",
+    "kind": "discussion",
+    "orig_title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+    "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
+    "what": "LogoPure는 AI 로고 PNG를 브라우저에서 SVG·투명 PNG·PDF 등 최대 20개 파일로 변환한다. 가입 없이 무료로 미리보고 원본과 확대 비교할 수…",
+    "use": "",
+    "stars": null,
+    "source": "GeekNews",
+    "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+   },
+   {
+    "id": "30575462745ddbcd",
     "kind": "repo",
-    "orig_title": "adaptyteam/paywall-expert",
-    "title": "adaptyteam/paywall-expert",
-    "what": "계산 스크립트로 구독 앱의 결제 화면·가격 판단을 돕는 스킬",
-    "use": "데이터 분석 에이전트의 계산 스크립트·근거 기반 판단 설계 참고",
-    "stars": 1239,
+    "orig_title": "DeadInternetStudios/wet-pixels",
+    "title": "DeadInternetStudios/wet-pixels",
+    "what": "wet-pixels는 픽셀 아트용 AI 에이전트 스킬과 Python 도구 모음이다. 여러 게임 엔진을 대상으로 하며, Godot에서는 실시간 3D 조명과 날씨…",
+    "use": "",
+    "stars": 2253,
     "source": "GitHub",
-    "link": "https://github.com/adaptyteam/paywall-expert",
+    "link": "https://github.com/DeadInternetStudios/wet-pixels",
     "react": {
      "gh": {
-      "name": "adaptyteam/paywall-expert",
-      "stars": 1281,
-      "forks": 77,
-      "issues": 3,
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "stars_first": 1271,
-      "top_issues": [
-       {
-        "title": "docs: add the missing preposition to the fiscal-year note in numbers.md",
-        "comments": 0,
-        "url": "https://github.com/adaptyteam/paywall-expert/pull/3",
-        "pr": true
-       },
-       {
-        "title": "docs: replace the comma splice in the numbers.md source note with a semicolon",
-        "comments": 0,
-        "url": "https://github.com/adaptyteam/paywall-expert/pull/2",
-        "pr": true
-       },
-       {
-        "title": "Nice — paywall-expert",
-        "comments": 0,
-        "url": "https://github.com/adaptyteam/paywall-expert/issues/1",
-        "pr": false
-       }
-      ]
-     },
-     "summary": {
-      "pos": [
-       "수익 계산을 곁들인 가격·페이월 판단을 호평",
-       "직관에 의존하는 가격 조언보다 낫다고 평가"
-      ],
-      "neg": [
-       "문서의 회계연도 설명에 전치사 누락 지적",
-       "문서 출처 주석의 쉼표 연결 오류 지적"
-      ],
-      "uses": [],
-      "one": "수익 계산 기반 판단을 호평하고 문서 오류를 지적",
-      "v": "r1",
-      "n": 3
+      "name": "DeadInternetStudios/wet-pixels",
+      "stars": 2256,
+      "forks": 195,
+      "issues": 0,
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars_first": 2256,
+      "top_issues": []
      }
     }
    }
@@ -696,6 +534,140 @@
     "link": "https://github.com/Cli-red/autogen"
    },
    {
+    "section": "에이전트·업무자동화 논문",
+    "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48312"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48290"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48287"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48281"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48259"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "TraCo: Trajectory Compilation for Recognizing Emerging Information Needs in LLM Agents",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48189"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48131"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48125"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48111"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "When Does a Tool-Using Agent Probe Again? A Falsifiable Black-Box Test of Circuit-Breaker Behavior in a Single-Configuration Pilot",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48064"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Vibe Trading: Natural-Language Strategy Generation with Deterministic Execution Guardrails",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48039"
+   },
+   {
     "section": "화제 영상",
     "title": "“복잡한 설정은 이제 끝” 윈도우 PC에 AI 직원 들이는 가장 쉬운 방법 | ASUS ProArt GR1X Mini PC",
     "source": "조코딩 JoCoding",
@@ -706,104 +678,6 @@
     ],
     "mi": false,
     "link": "https://www.youtube.com/watch?v=dBtB1zdUtys"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.47121"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.47105"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46899"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "LLM",
-     "문서·업무자동화"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46862"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "The Firefly Effect: Emergent Temporal Synchronization of Multi-Agent LLMs",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46851"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46803"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46789"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "A Deep Dive into Privileged Critics for Agentic RL",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46772"
    },
    {
     "section": "에이전트·업무자동화 논문",
@@ -1003,6 +877,19 @@
     ],
     "mi": false,
     "link": "https://huggingface.co/papers/2612.46990"
+   },
+   {
+    "section": "화제 논문",
+    "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+    "source": "HF Daily Papers",
+    "date": "2026-12-28",
+    "tags": [
+     "에이전트",
+     "문서·업무자동화",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://huggingface.co/papers/2612.47029"
    },
    {
     "section": "새 오픈소스",
@@ -1498,58 +1385,47 @@
    },
    {
     "section": "주요 발표",
-    "title": "Elon Musk Reacts to Claude AI Distillation: \"That Little Bit of Data Is Nothing\"",
-    "source": "36Kr",
+    "title": "ngxson says Claude has “certified” llama.cpp as “frontier LLM” work",
+    "source": "Digg",
     "date": "2026-12-31",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1EWldlcHl2aC1HWU1tLXB1U3BwMWd0cDJ6Y0xXRXVrRnhiSTZTaF9BOWNHcUNrZHRQdG1fZklEazBWZXBoRjRVN1h0Y0dkZWhRNi1F?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BUUtTTGF5LUctUG5BRWthcm9iOWhud25GeW5xVlZVY2l0MjVDejRIc2JYMVRMNnFuOFotVkNJMVcwZw?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "삼성전자, 사내 AI 에이전트 '스피카' 도입…반복 업무 AI에 맡긴다",
+    "source": "솔루션뉴스",
+    "date": "2026-12-31",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNWtVclZfWjR0NVVkT0FOTHJBU0JuVU9sN242ZFE4S21zYjVCdVdVMWw0Um12cm5PMTJYSHk3RkdybmUtVnNXRzB0bU1WcmptVWRpYkY4elk0cmp1SDBuZTIwMzJoeE9zRmpF?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+    "source": "전자신문",
+    "date": "2026-12-31",
+    "tags": [
+     "제조·산업"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84S0UtMHVra243bWdSdDlzZjJONnBRc0ppSUlRVlg2bHlfSDF0dzlYQjhLaHdPNDl1WXJhZUtOX3Y5LU9seVB4cGVFczkyQQ?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "SpaceX Allegedly Trained Grok with Claude for Over a Year",
-    "source": "Brief IA",
+    "title": "SpaceX accused of training AI model on Anthropic's Claude",
+    "source": "Yahoo Tech",
     "date": "2026-12-30",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObG5OUGFoemh4QUxoVkNLRjBVSFBTdEY1SDJyeVNDcGNDQTNBOWJremlzYTF3QWFrWFJ4azJ0c0hVdmwzbjNERldtdlcxQmdOTTNZeXAzbHBzWHN4N0c3ZTJGYnBkeE1BZmsxM1dtdGFfMzBwa3p4SUUzcjI1c3U3Ri0zekJTNzlNZ1JwcnlJdGNlUnE5cmc?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX and Grok trained on Claude, what we know now",
-    "source": "Meteora Web",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1QtM3NIZnQyTENzTl91N2szS3I1T1ZKVEpjTjBqTjB6Ti1oWFplT3ktQjYwOHFUYlhoVl9oVS1PWTNRN1hSUDFFbXpiTlZrcGxRZHJlUEstYm9LaHdVZkYycHJ3bExWdVVuSUZySTFnV0k2NW16eXhvNHBlQ2ZfaE5pOVZvVlpqTF80VGFrUU53ZGtKXzJ4NlItWnBpWjNPNFpXZ0Z2XzlQRzRQMVkzQ3JDZmx3bUlv?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX and Grok Trained on Claude, What We Know",
-    "source": "Meteora Web",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUk5qWmhUSHZzTF9vUXhqSzJvUjNXRU1vZGJWdjA1MlZmQXJ0WFh6alpZanB0Q3QzaGtkTzItY2FXdXJVSzY5YTZyVk1Ja3NieTctV3o4RkxuSERIMHVsSjhkbWQ1NHBldEFMdi1ac0lLaUM1VmdaM1J4LTh0em5paQ?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX Trained Grok on Claude? What We Know",
-    "source": "Meteora Web",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00cV9qWVA1blRLNkRtU3RicG5EZ3Fwd1cybzBWbmZyQjlRX09PWXI4WGtPeGpjYU5UOHlpbzRUd3UxaXN5b2tOUERiTWRQY2xmRDlweVVhWTB6Z1pnRDNWMlJtbHJMTzFMQVBRYUNYeUZ1cEJNbmladC1icGlzQQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMmQ5aXJCNlpNMWQ0N0hUSXRUcWJhVU5yeFZ0ZUtickRBcEdQSm5ibi1IWmQyWENuSXJ4Ty1KRE56dkFSMmhoYVVoczZMd2Z0Y2lWbERzQTlRVmNQWFBLaE1Wck9QZXFrUnJjWFhSOXlDWlFZRGMwUXBhVmZ0a1JpUGJySXM4dzZtY3d4SXdnXzlrdmc?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1561,61 +1437,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVFvOHRPLVZmNW02WENuNUMxU21lc3JaR0R4MXdOUTc4QkJSR0ZSdmhuWEo0b1NWMUxVazJ5bXBtVUZ0M2pzdUlxTHhXX3RFd3VpTnRVVGJsd0ZuSUVmUVJZdlVfS2JnazZINGg3Y2lVLTRydENIQlhBeTdwbVI2bVl2WkxLT3ZxZXBjS3REMEhTSHJRMUJmTnpSdzJYcmFJ?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX Allegedly Used Anthropic's Claude To Train Grok Chatbot",
-    "source": "Forbes Middle East",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX used Claude to train Grok until Anthropic cut off access",
-    "source": "news.lavx.hu",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0dUSDFHRWNVaXMwRmp3RVY4cFJwYU9fbGE0MDBuRjVUUlc5UTBwcTJxdUJyS2cycmNaYnVKc1ZlYTNPMVdGSWZPTTViWGJEdl96NXVPWVdoMDBxSWN1Ykkxd2d3WWF5RDJtamx5d3JmSEt2MW85RzEwZlV0bFdhX1FZeldOMnp0elhISTg1OHdZeTNBNFNR?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "'No Claude' License Could Now Exclude Other AI Labs",
-    "source": "The Defiant",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHFMbnJ6dEFWdldxYlYyRHNpT0pzdDZPcFNKTEFMeEJiNU1kZ3QtaDAzMmJ2MjktcllCMklLdl9vdGlCcFRSMzRWSDBZZGY2Uk9KNER6QTNSSnJkQzFKU3dnQTdOOEpkR3FCdWxQczVEZ1Y5U3R0RFI5UklzQnViQ19uamFuU0NVbTRV?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX Reportedly Used Anthropic’s Claude to Train Grok, Prompting Access Restrictions",
-    "source": "SSBCrack",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1YkJEekZaTkNqRnpCS3pzV0U0b3dKWjFHWXpuVE51Nzl2TmZFVkNCUEJld3RkVXE5U29rZUNkaDNBZGRQRDJHRmc0OXI2ZHA1WEJvU3JsMHdrVnVZbWhxaFBGMXBXQ0pGVzdZOE9nUjZrY3BERzZwUmFHcw?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T",
-    "source": "The Times of India",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOaXI5OG96MlpyTzkydUtRSFNlLUlTVE5nVXNJNjM3aFlWZHRLQjBEVm5oT3pvZkxUbWJGWC10d1JHMW5kYUgxNHlsSzE3RHIyMmlNOTZYTnZnMHpjQ2lSaFZkV09MY0JoYmxjM1hKYlFRc1U0OWdCN3A0LXl0QXNLMFlwU3JUSlJBS1FNMHR5aDA5NFVTYnpzeGE3bl9MYUhVZ25nTE5mTWVLbmxRcHhOZUxKSzVOOUZ2YlJTNEpqNXUtN3ZLUzBHTVh3ZDlFcEpVQndJcFZZQ0tPTmp4YlVaaktIYUZGcU82Vzl0Tk1LSjlOTFJObC1yTlZSRC14eWplZDNWRGI3dlhiVWxTa2dfYnpUTG5sSlZkMzJ6Q2M5YWF5WGFnYzhKUWtMZ2hhX25ncW43cmplZnVwZ2N1UXpqdHlJTjfSAcoCQVVfeXFMTWo1LWs3OWpsZlR2LXJzQ0wxUW42bWNfTjlPTnJFT2E0VWx0OS1pQUk1NW01MVBVOGYteUZMdzVPcFpieFRhMHVHQnRob2E4OWc3S3NRS2t3X1U5Wk9LRkd2UEVzZG5DWGR0ZXNLOVdzTnhjSjl2dnhVZ0EtZU9sRzZRMW1HV2o0VFZ0Q3ZPSzBFNGdEUUs1YzUxUnNUSDVVZXdXdUowZU84bXFpbWJlUTBISzNNek4xSXJCZ1ZqTnNBWVJsZHhMdkdIbk53b3VSLU5WVmZIdzFFdUNQMjFyeEtZT0dMaGJGTjZ2TDNYT3FzZXdTQkx5NU5XOThzMzRPU05HdFhpeFBMbURhMGpJM0lab2g0QzM3Zmp2VDNtNk9talZRQWJPcjJsQlRCQmFHY3NQMW5KVXZEdC1zRXhfVnhET1dBZ1k3U0xB?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1641,47 +1462,36 @@
    },
    {
     "section": "주요 발표",
-    "title": "Elon Musk's SpaceX and Tesla lost Claude access after Anthropic caught Grok's distillation secret, report says",
-    "source": "Soap Central",
+    "title": "Tesla, Claude and Grok: Anthropic-SpaceX dispute",
+    "source": "KarloBag.eu",
     "date": "2026-12-30",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVFphZ2U0TS1LRWV5Zmc1TWVoZURpVHRuVlBvTWtuVG80UV8zQU0xWUpfb2lDZ2Q2U25CTVZGb3ZQbFdxNjh2MGE4NDBNVmI2bDFDUk5CRmVEVUZmTkVJbnhKWF9rOENES1BhTWhZNDJ4TWxnY05XOEk4Qnh5UjJuRUNGUGx6OWVIcnV5STZrQTRhX09rUG5qczZwekFDZmhsZXV2ZW5yLWFlSkpJb2R1UEtVWEpURnkwVm9mNmVsdDh0aXB0MGdPSWdSOGxKblBnV01tSUFGQWQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3E3dlk1VlpzbDdxbmRRRGFoY0QzYU54Y25wdXh1THZMZWtrSEgyb3ZrMHF2emxfQ19qUE9VandmRjVzVzlsbkhmYXFycWZuMEdGOFR4Ym15Mm9GajhOeUpPNjFmX2pQUHd1dXRqeUJMN3NEVnA1RFpyMEhTaGxKTlZBdzlxYW9PZXZPTUpNTXR6ZHM4Q1MxS1RNMnlVYVlfTjhKLVM3ODZKU3ZOUC1xR3Y4SmVSbm0yeUFWVC1n?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "Elon Musk's SpaceX, Tesla Lose Access To Claude Over Alleged Grok Training: Report",
-    "source": "NDTV Profit",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZDdIN1dyUzZEMUd1cml4OFFzTzhxMXFtclVDU2tlN2hjMFNnVHFEZEwzb2NYWWVzLUlCS0VzWl9McGlwVjlwOFNzMFJCdUhwYzEtSHEtbWk3MU1BbGpiSUFVR3BRYlpqVlJXemlmdjFGWnBJNFVkVDExZUJVSFdCOXRfRDdGc1EteUVyaGJBZUk2TUFacExaNkZwYTNfQUZ1TlFEdnpPZjUzN3F5TmQ2RjI4TjVETHVrbWM1cE8xSUZGMXJX?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "SpaceX Used Claude to Train Grok for 1+ Year, NYT Says",
-    "source": "shattered.io",
-    "date": "2026-12-30",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHJ4QjJraVgxYlNtQVFhT0c2bDVRS0xWXzNFdjQ0TVB2Z2hPcjVXZTB6ME9jTEwwb2phcEo3QWJYSS1PY3loUUIyNW5BazBRSkxiU2t0RzFTanpGX3l6UkpyOEJ5cWZ5dXRVQ21PZzdaZ1ZKemdSenRJYkwzRC0zQlBGeW9SYlNKVHBNYQ?oc=5"
-   },
-   {
-    "section": "주요 발표",
-    "title": "Model Context Protocol, a guide to Anthropic's MCP course",
+    "title": "Claude Platform 101, a guide to the course on the Claude API",
     "source": "Pasquale Pillitteri",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWcyaEg2TXFXSUZNajFFVXpGNUpFMFdteFlkejNxOWx6VUM4QktqUElUa0ZkMGMzdGVjbXVxQmF6QXppUkhrS29nTGhlNzBjbk9OdmFpai1fcEExOF9hMndmQ2UyWjI0MzZWbmV5bGg0MzJUbDFXZmp1Si1WUURKTTNpWktyeDV5RHBzQTJaZDk4dw?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
+    "source": "Boston Herald",
     "date": "2026-12-30",
     "tags": [
      "에이전트"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRklreEY1TWpEUkFEenc3UlY0UVRzc0I5Z3czRG5obkhBR0hfM1dVeDd1VGF2QWROaEZZN3JieWxhZzlLQmgxamJOTWdQc0xRYUc1bkxWT1pNd09mR0xZYmpIWFA5SGVxdTFFdGxTOFdiV0VJTEtibWFjRW1vaEVRVDJ5QXVkTTdmQkM3N1R4Y1ZROXF3OFlNWg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56YTVnZGdnRlZtOW5HYWliM1YtVVFEZzlrNjZLTS1oN0RsTWhfWUVlS3h2bVV0TGotTVdnQXpoSGp3WEV2Mi0xbi1kcjBvUmRKTEl0R3dhckprSnJHUFp5YVdNTGt0SmFHNFE?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1696,14 +1506,36 @@
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic drops zero-data retention guarantee for select Claude users: Report",
-    "source": "The Indian Express",
+    "title": "Anthropic stops Claude device checks on Android and iOS",
+    "source": "KarloBag.eu",
     "date": "2026-12-30",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVU9RYzJRSWcyOVM5aEVfQV8xY0RqQVY0OFh0TDlxTGZBQ1FkNjhpMHNzb3luTE1nWEdtZW1hbUZYcHRYSG81bGVsZXpvSHpGUjJzVkhUTDZsZnJ5TG85eFpKTGgtakE5S042b3BOcWtySC1vNjVPZWtCYUhFLW9ZNC16SWhsTWZuVFFPeHVrRDdFZ2kyNUZGWXA1Qk1QNGV0UHkyRkRaUkJEbEpGUTlhRFFieHpJYV9kajJKNVFNU2p3dDBja0lsZHJWb9IB0gFBVV95cUxPUWttVm8zYVVaMTdDcW9GWmlBUUVaQ29tQUFEckhRRFpZMloxS0hNbmxOMjlkN193N1FDWVNKajZvdldWVHdwc0xsV21DOU96TXhTTEdfUkxOekRXTzh5cmdOX3ZuX1RsZjJZMUkxRDVKS20xT1hJdmp1OFkzNnhjZE1pdDJkZElfenVqTUNjZzd4dURLM3ZXQlM1OUktYVBTVGJxNU5pTnFnYnNsMC1oMFVjdmxia1hjeUEwVkd2NXNqT2NIanNwT2hramc4VURUUnc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmZYQTctTVNIYXFCOUVNRDRPblF6RWFoTXl3YWZ0VHRLMnR3RllHWElEck1LbkxaaGJsZTJoaTV1dnB5VXFxb0JyTlJNYnhnYnpPd21yT1FfclBNVHlYUXQ3ZWt6UjNpb3NUMXlwMEhjek54dzJHMnFKRV9pUjJ6VWtkWEpEX1pyTU5JNEV5dTdpdWg2TGI3RjBEWmE3dmRMSDkxMDlxUDZYSHgtVktmTUlwckdyU1RGT2tKSA?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Google Discloses Hackers Stole Code for Two Gemini 4 Models in Cloud Test Environment Breach",
+    "source": "VOCO News",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vbzRycmJuM1FpQWRYUGNOOTBCOEprUURwNEdoamg2SmQ4ZXhPVzBYbTNJZnZ4OXFWTnhiT1RlQ3FkTWRjQ01qQzkxZTdybjVRMG9CeXJoMFBiQ3RLTFBycDRCeTFqQ0dHWGNBRENmOUpQNmMyMXpWYm1tOA?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Anthropic halts Claude device fingerprinting test after collecting hardware serial numbers and VPN data",
+    "source": "The 420.in",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJReVV3UndDNUNiWmhRSTdUWEZiZzZsZzAyUW54SjFidjFvck1NZGFRZ1loY3JsdkhxZ0NXQmxZTWJlN3ZjbS0xcnQtc1cwdWRTeGtSMHJMSGVyb1AyM1hXbHc5TExYRmxnTFJZa0RPOGhlMDdqcHpaVEdGZ3FZSE9zcm5xamZaQ1ZGdktOdk82Z2NORWhnUktMUVVjRDQ5Nk5qZjBkSkVDX2w3YWR2LVlXUVdNZHV3ZGpyd2tRTQ?oc=5"
    },
    {
     "section": "주요 발표",
@@ -1726,6 +1558,85 @@
     ],
     "mi": false,
     "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "ChemScientistBench: can AI agents work as computational chemists?",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48285"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48261"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "What Heuristic Learning Leaves Behind",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48218"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Online Fair Division of Mixed Manna with Predictions",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48210"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "LLM",
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48206"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Uncertainty-Aware Risk Control for AI Agents",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48205"
+   },
+   {
+    "section": "에이전트·업무자동화 논문",
+    "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "source": "arXiv",
+    "date": "2026-12-30",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://arxiv.org/abs/2612.48151"
    },
    {
     "section": "커뮤니티 화제",
@@ -1759,17 +1670,6 @@
     ],
     "mi": false,
     "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
-   },
-   {
-    "section": "새 오픈소스",
-    "title": "DeadInternetStudios/wet-pixels",
-    "source": "GitHub",
-    "date": "2026-12-30",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://github.com/DeadInternetStudios/wet-pixels"
    },
    {
     "section": "국내 AI 뉴스",
@@ -1806,14 +1706,14 @@
    },
    {
     "section": "국내 AI 뉴스",
-    "title": "제논, 제나 연계 '퍼스널 에이전트' 베타 오픈 …매주 100명 '24시간 일하는 개인 비서' 먼저 만난다 - 청년개발자신문",
-    "source": "데브타임즈",
+    "title": "제논, 제나 연계 '퍼스널 에이전트' 베타 오픈 …매주 100명 '24시간 일하는 개인 비서' 먼저 만난다",
+    "source": "유스연합",
     "date": "2026-12-30",
     "tags": [
      "에이전트"
     ],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XZHl2aDhVMWlPYWJ3YlliZGpoWFF2S3psUW5LUXpWNUEwVU9OaWMxR0hXSVZoQVdqSGZfV0FBM1hIUWRobWxXc3dZTWR4d3c?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LM1ZCV0h6N0owd0ZFbU4tTXFoR1oyRGFYU3BqZ0JoYVNDdllidEFVbjJPT2l2X1RyYTdyODZXUkxLU1hIVG82VDdsS1otbi1EYUhr?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -1836,39 +1736,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZG1NaWczZ0R1SUUyeHBpci1KYTVEeEJVYloyTEpKcVFZY3FUMWNlSDh5LTdRWGVFVjNsVTJ4LWpJN1JfT1FzLUcxc1REU2ZsQnd4ODlINkNFNVBGS0pFSGNjeGRuMG80VEQyOA?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "개인과 기업의 AI 에이전트가 직접 소통한다…채널코퍼레이션, ‘모모’ 출사표",
-    "source": "인공지능신문",
-    "date": "2026-12-30",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVXdWSWNQMGtPNmZ5X0FLc18zTDNDZFVrcy1vMkFHTnNxQVVOSGNLUmQ2S044QlpqbkptZ2hqdmQzTnJUNFZ6aEFFbmljak1mOXY2T0NieDBJWnZSczM0ZnBZS3llYjg?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "삼성전자, DX부문에 업무용 AI 에이전트 '스피카' 첫 도입",
-    "source": "스페셜타임스",
-    "date": "2026-12-30",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04YVRVQ3dnbm82dkZtM2pBWXNpdTRCbldZUXVldzBta01vZm84VkRGTVdYc0VLUWN5Nk1HVkFZYXozUGJ2S2NZOTVQS3R0VnkyVm84Y2ZvT1MwUEdGMzFHN3B3M3lFYVhwMnRRdUhlRmM4bWs?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "동원그룹, AI 에이전트 200개 현장 투입… 업무시간 35만시간 줄였다",
-    "source": "Korea IT Times",
-    "date": "2026-12-30",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hOVVLdXJfWUw5TUUxVEVudThBTVNhWmtGd2NncGVrM2w5ZEFCcDYxOXJyNXA3c1UtTENPQnVaeEdweXBhVGZZYWZmTXdONzZ3S2lkT0M3VzUxT19kTnhJQlc1bGNuWkpBTnE3ZkNsTU0?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -2123,106 +1990,6 @@
     ],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYlZfLWoyVHpHdThaXzBJU2pGYnNtNl9BYU5VUEwwTmlXaG1iQTVJR014X1FjZGx4TlhVX1c0aDJuY2VROGdJa0JaMDBCWU1GeU9BQ3ZtTXZZODZ1bGhJbEFQNkNJbTgyOVZCa0RLX25zbkhOcDZtVy1sLTBiam1qa0t1OVlCQy1Qa251ZDNJV3pDOWtRZmRlc0Z5UjVjSndvN3pXTnYxZmtFdUM5RmR0UUU4NnhtUHRuZnFsRVk2NEVZYXZEeUF1bEpWcXpBWExiSkUwQ2kwWk50c2dzdWc?oc=5"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "LLM"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.47059"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Self-improving AI successfully performs spine interventions",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46970"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트",
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46964"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Discovering explicit mechanics formulations with agentic AI",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46805"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46760"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Repeated Linear Contract under Joint Learning",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46752"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46738"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46720"
-   },
-   {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46686"
    },
    {
     "section": "에이전트·업무자동화 논문",
@@ -2844,17 +2611,6 @@
     ],
     "mi": false,
     "link": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-   },
-   {
-    "section": "커뮤니티 화제",
-    "title": "AI 에이전트 시대, 이제 연간 계약을 없앨 때다",
-    "source": "GeekNews",
-    "date": "2026-12-28",
-    "tags": [
-     "에이전트"
-    ],
-    "mi": false,
-    "link": "https://news.hada.io/topic?id=39832&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    },
    {
     "section": "새 오픈소스",
@@ -3716,6 +3472,17 @@
     "link": "https://github.com/aimrdy/dotta-experiments"
    },
    {
+    "section": "AX 도구 깃허브",
+    "title": "adaptyteam/paywall-expert",
+    "source": "GitHub",
+    "date": "2026-12-24",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/adaptyteam/paywall-expert"
+   },
+   {
     "section": "새 오픈소스",
     "title": "afterlight-engineering/open-maker",
     "source": "GitHub",
@@ -3806,15 +3573,15 @@
     "link": "https://github.com/CaoGongce02/insight-research-skills"
    },
    {
-    "section": "AX 도구 깃허브",
-    "title": "LiteLoaderCC/LiteloaderCC",
+    "section": "새 오픈소스",
+    "title": "erfanzar/inferrax",
     "source": "GitHub",
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "tags": [
      "LLM"
     ],
     "mi": false,
-    "link": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    "link": "https://github.com/erfanzar/inferrax"
    },
    {
     "section": "새 오픈소스",
@@ -3837,6 +3604,17 @@
     ],
     "mi": false,
     "link": "https://github.com/cscsearching/ai-api-price-calculator"
+   },
+   {
+    "section": "새 오픈소스",
+    "title": "oy-ai/konyok",
+    "source": "GitHub",
+    "date": "2026-12-22",
+    "tags": [
+     "LLM"
+    ],
+    "mi": false,
+    "link": "https://github.com/oy-ai/konyok"
    },
    {
     "section": "새 오픈소스",
@@ -4018,6 +3796,17 @@
     "link": "https://github.com/ravilab619/braintrust-data"
    },
    {
+    "section": "새 오픈소스",
+    "title": "pingdotgg/t3os",
+    "source": "GitHub",
+    "date": "2026-12-21",
+    "tags": [
+     "에이전트"
+    ],
+    "mi": false,
+    "link": "https://github.com/pingdotgg/t3os"
+   },
+   {
     "section": "화제 영상",
     "title": "The future of game development",
     "source": "OpenAI",
@@ -4053,12 +3842,12 @@
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic confirms hacking attempts, CEO warns AI security needs urgent upgrade",
-    "source": "India Today",
+    "title": "The Pentagon wants hacking as a service—and it would pick the targets",
+    "source": "Digg",
     "date": "2026-12-31",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVlFnY3lIa1Q4YVBVTnRENlZOYUo3NnBOeDMwX3NYZEVmRkFxdk5OaTdNUFkzaHFLTTJkT2NJNVJFU0VIMk5nXzZNNV9RVE13VWo5Q2loOEZ2N1EyWFAzSVpVeTExNGNuTkNJU3dwNTRwa1p6eGxwRHN5Q1FCSmU1anlpakJuQWxrSWhHcEc4SGhyMmJPUy1nRUo3ek15ZEk1MnloV2lBOFFpbzN0TGVtMUdwb1dwLTFKS3FTbWR1cmtCZi02X1VuS1oyZGI4SnRqd0s5VUlJQW9rZWJGNGZXSndnWlg?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yUnpUbXl6aUUyVkFuWnkzTGxfZEtJRmw5SW1pLTdRRjV0MVIxYVp2bmxrMDZkV1FJX3BxNk0zYWZXZw?oc=5"
    },
    {
     "section": "주요 발표",
@@ -4071,12 +3860,30 @@
    },
    {
     "section": "국내 AI 뉴스",
+    "title": "비고스, 공공기관 특화 생성형 AI '참AI' 출시…공공 AX 시장 공략",
+    "source": "전자신문",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tblpFZEM4dXlsTk0zVHpmeHZmSGMyU0lLRjNTc1lTcTNZYllBNlFaM25sUnpCVEZBNFNNU2xkZUZMQVJ1TjhGcGJyY2hpUQ?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
     "title": "[송년뉴스⑭] 네트워크 운영 ‘챗봇’ 넘어 ‘자율’로 … ‘에이전틱 AI옵스’ 시대 개막",
     "source": "데이터넷",
     "date": "2026-12-31",
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNZGVNbnAybUhVVk1YNXRDaWpnVUVQRW9sQ0Q0M2o5UGRZbmRDWG0wQ2FVNXBfakRqYXVUR18wZGpwaVRNZnI3YkpObnhlU0dSVjRzU2c2NzRhRG0tUFdNbEtqNWpEejdESlhCZw?oc=5"
+   },
+   {
+    "section": "국내 AI 뉴스",
+    "title": "비고스, 공공기관 맞춤형 참AI 출시∙∙∙행정업무 인공지능 전환 지원",
+    "source": "스타트업투데이",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKbUxaLWZ0dFNGWW4wTU1qb0EyMU9NVXl3enhzZmdFUGktT0ZadDlpeHpmUlVzUFJpQ3poY2dtY2dHT1RFRWoxbHdGeDQ0a3VfMDRnYlNzRlVXenhHNk1tR1ZBTVFEcG9RaTFfOQ?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -4116,48 +3923,57 @@
    },
    {
     "section": "주요 발표",
-    "title": "Anthropic Shares Fall 4.2% in First Nasdaq-100 Session After Steeper Midday Drop",
-    "source": "immigration-analytics.com",
+    "title": "SpaceX Allegedly Used Anthropic’s AI to Train Grok",
+    "source": "Yahoo Tech",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0tPdDJ3RXVkaVdULTU2X3BmVU9RRnBaYzVSLXJIRXoxYU1zdXdzZ2t5SG44X1lzSHBtWmlBa0pHeEdkemVhV3prQ203dF9ibl9fRm9YZkdlQXdNendPa3YwNVdYdjNCLVByUHROUUg0Q3RCMkRJWU5hN1dTOGVBTlc1d2lyVnhfaXNfVDBUd1lZQ1hTdFE?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEV2WnE4RGhvdnFWUGRwbEV6OWNmNWlfb0NyRjd6eWtGOFRBZzZVN0Z4d01fQ3Y5THJ1VjEyb2p2dFMwMjRUcVVySmhELXZBbEhBUkFhSXdPakpWQkxOSEkwUmxOaHBnZHAyOWVZWWNKSG9WNWNjeEpYYjhscUJDcm15Mjc0TFVwWHlmWDdHZzlDNnpINnc?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "SpaceX Reportedly Used Anthropic's AI Models To Train Grok",
-    "source": "Engadget",
+    "title": "Anthropic targeted in failed hacks near Google AI breach, Reuters says",
+    "source": "TipRanks",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVZ5cGxQUHd4Y3U3WDdweUM0M3RIYjRrLW5LRUxqbmcwVEhXZy1PWXpfd3VqRFRiY3ZfTDdJN1hlaHJIcVJKZmNDUU1tSU9lZ1M1SnhzR05kZU9jbXlqZG5LdklGZnpEMU91dWtJX1d1Y015ajlDdWRUWG5aNVl6cVg3cHFaeC1zODEwY0Rfa0NtVXNKdXAwbGE5blFtZkZWR1FhdTlpNXQzM09BdlJUNzNmWFVaaG4ta0tZ?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-    "source": "The New York Times",
+    "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok",
+    "source": "Yahoo Finance",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMks4NmpJbFZZMW5td0VfQVdXNmZONlNHeG1PZm9wV3U5Y05BaE9rcnA1Rm5qcE5YMkFVazZwblAzR2JqRHo1eUwtQy0xTWNVVUhfSjBMaXJfTFZZRVI1QmxwVDcwcVplX0xtWnV6MmhvT2pRUHJsOEgybkFfYkxLZlViNEE1eHo0enJlOEFJXzZZRzZTZHJoTjBHYnpjOGo2UXFmeFVfRXpsV29HbFc2Vm10elYzUktoQ2YwQWJFckhoLTFiaFhnYm1lVktoc0pSMGZxcGw5NW16aWxZdGppek1sVkZGNU5ITDlNNy02TGU3UjdBTXc?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
-    "source": "Invezz",
+    "title": "NYT: SpaceX trained Grok using Anthropic models",
+    "source": "UA.NEWS",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV1pjdVBXNkFuR0Y4QzVWT3FSU1ZUSk0zdm9Bb2JodzcyT25NM2xVNUZneVhQTWVKeGswb2Z3V0duRXB6UWs1eXVpQzd6YkFjSVVNazBFNzREWC02YWJtaEFYQi1VU2N1Q3NRekZfZWlCTjQzY0d6REc0ZDdNRllidGMtN2JpdklMdHVEbllqcDM1OTdsUWRDWVMtNFl2bkgxcE9ROQ?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM2JLNWVqdnhtLVlCc25TX3ZKc185b2VOV2FpMXdlRUI1S1c2WU52S19oTlFtN3NHNWdvaW01cVN4MWxfRXNRa2U4N2dNY0prMjhXUGp1Slg4SWI0aWg4a1lqLS1QOGFsVTZZeVNMZHdVdXVOUzNsRlFsQVBUMFdMV0ZQaFlDR3FkbGtiYzVQRkV1V1hSbDZBNnUzWWN5VU05dmZteTJhR3d1VTNSdFY4b2pZWUdmRHZyNzFGcVNic1BqVF83R3M4QWVZNjY4OWNlaDJGTmdtbVQ?oc=5"
    },
    {
     "section": "주요 발표",
-    "title": "Intuit vs. Synopsys: Which Tech Company Has the Better Revenue Trend?",
-    "source": "The Globe and Mail",
+    "title": "SpaceX and Tesla Lose Access to Anthropic's AI Models",
+    "source": "TradingView",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZ0l4a2x2NWU0TDhyRW5GUEpzWU1TTFo3LUE1VGxZdmhUWWtxNGJYNTF2bE40bVlHbk9ITUtuMEt0ZHRmQVotNHY4SllFUmgxX1FtQWQ3b0RFME5kb1FFSFhFZjFYdjB2R3VpLTBxRWxSaTczaFJqUFE2dThtVUtrS0p0YzRJcWpKZGtSY2ZRUmpoT203OXdBbTJIZXJJMmllZHlfZndqZHJZWWJCcnlROXRhOFhCLXRSOF9SQjU3Mk5DaG1IVy1MbFltOXFuS0gzb2tiTjBJT2lkQlJTd05zdmVka1dUWlFa?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON010YzFScExnM2xzRGx1N0hvYVNqR3R6VUNIeUtSY3UxWnloUEVyWE1qaEZRczBiWnZCX21WMVdRRTB6cWFZZ2VWS3RPMVhLbHFwU3BTaU1ReDU3R0NQSXFQUGNXVDBBcUtwU0hIQ2tWQlU1TzlTYjd1MjNsakhTaWZ3RFBsSjVfcmRYNjlWS0dscWpWLUtIdzJ4UjZkRHVxVXpDRU5KT0xRMUh5RUtrci1hZExDcDQ?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027?",
+    "source": "TradingView",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGFmLXlyS3RMei1fZmtsd3p0WlE2c1hMVEp4R0JtZ0EzUXNzNjhBTGNqbTV4Yi1CRURSaF85dGl2QjF2SHdLUEo2aE9CZmhENGRhSHQ2MXYwSjVxakdTWGdOMWFNbUZwR2ltcm03X2lJV1FDYlh6QVlPa2VNOTV2Sjk5aUs5WkotZDlFWTl5eW9FeDhJcDZsTzM1Si1RMUxWbDJoUFFjejVmZm1HSk1janNFLWk?oc=5"
    },
    {
     "section": "주요 발표",
@@ -4176,6 +3992,15 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVE5pUnFuSFdZVjBIT0x2YUNLc1BTRDZZRTZEY0RaZ0luRUMxeEY2UzVtNFZwZ2pGRGdaWmdoT2s0anJlLTlUZ2ZrVTVBVkNkQkVWZDhOS2ppNGM0RFRnYXdwQ1Jhc3VzV0xBWG84NGpHR2RxVGlSSzZ2enM4Xzh1THRvNmU3eW1aeW9IWFlFcS1kTVFNdFVHRkx5X1ViY0RTSFd4RE1hQUk?oc=5"
+   },
+   {
+    "section": "주요 발표",
+    "title": "Anthropic, PBC Class A Common Stock (ANT) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5"
    },
    {
     "section": "커뮤니티 화제",
@@ -4266,15 +4091,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84ZUFJTXBsUW5BWm5BbUNIa0VBcUhUaXI0Y19MdVNDQ3VxakNrOF9RTF9QMFdwNW9zV19tR3A5WG5ORzlGT25ZcUVZNFB2d2N5ZC01QmhaeVVSNVNoYWJJeTRSQ0NUamtLZmhPRzEtZ2d6cXNtRU9FUkt0NkQ?oc=5"
-   },
-   {
-    "section": "국내 AI 뉴스",
-    "title": "코그니텀, 조세심판 AI 실증으로 ‘공공AX 우수사례’ 선정",
-    "source": "매일경제",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rVXZJSFVlTDdtV3lnYVhZb0UwcWh6WXVVX1hOWkVkeXZna0pWUVhpWW95MHFfRWRQaDNLaU1JSHRHb3l6Z3c?oc=5"
    },
    {
     "section": "국내 AI 뉴스",
@@ -4502,17 +4318,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1FCVktTSE9BRXkyOUVlMGI1VXBrbDJ1S0UwN0JGbk9ZVkp4dHhFVVlYdzVTVE5PS3RvZVBpN0N6dlRudDlITW4xUnJ3UGlONVJDY2djWW9nd0VieHZNQmF0ZURtUjdJa2xaNUlEcVJUT09Rek9sOXpXRXNnZDMzS1JMLUUzZzdVbjdGc2JobUhDdXNzUDJOdzBMRjFYSWxaZU5FY2Q4eGlYczhEVkJ4WmVWeGdJb3NMd3I4dGVnUzZNQ0ZocC11YTVNVQ?oc=5"
    },
    {
-    "section": "에이전트·업무자동화 논문",
-    "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
-    "source": "arXiv",
-    "date": "2026-12-29",
-    "tags": [
-     "멀티모달"
-    ],
-    "mi": false,
-    "link": "https://arxiv.org/abs/2612.46806"
-   },
-   {
     "section": "커뮤니티 화제",
     "title": "Why Anthropic is a bad company",
     "source": "Hacker News",
@@ -4558,15 +4363,6 @@
     "tags": [],
     "mi": false,
     "link": "https://emeraldbook.org/news/dec-2526-2/"
-   },
-   {
-    "section": "커뮤니티 화제",
-    "title": "Show GN: LogoPure - AI로 생성한 로고 PNG를 SVG 및 인쇄·웹용 파일 묶음으로 변환하는 도구",
-    "source": "GeekNews",
-    "date": "2026-12-29",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
    },
    {
     "section": "국내 AI 뉴스",
@@ -4740,6 +4536,17 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oUWpPcnMtMnBVbEZzNnVvdGY3NmhreG5KVlU4OWRseWc3b2x4YTB2QXRvTUNBZWk0dFlQWWFzLTA2NU9wUmUtVDctMmQ3S0RiTmRYaVVoRmIxeFpxc1ZsMGNxTUgtQQ?oc=5"
+   },
+   {
+    "section": "화제 논문",
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "source": "HF Daily Papers",
+    "date": "2026-12-28",
+    "tags": [
+     "멀티모달"
+    ],
+    "mi": false,
+    "link": "https://huggingface.co/papers/2612.47191"
    },
    {
     "section": "화제 논문",
@@ -5551,7 +5358,7 @@
   "week": "2026-W53",
   "monday": "2026-12-28",
   "range": "2026.12.28 ~ 01.03",
-  "count": 272,
+  "count": 276,
   "flow": [
    "낸드 검사장비 공급과 범프 검사장비 첫 출하",
    "메모리 노광장비 확보와 생산 기반시설 확충",
@@ -5561,36 +5368,30 @@
   "team_label": "계측·검사 팀이 볼 것",
   "highlight": {
    "app": "semi",
-   "kicker": "노광 투자 확대",
-   "title": "노광 투자, 계측 처리량은?",
-   "sub": "SK하이닉스가 ASML 심자외선 노광장비 추가 취득을 결정했다.",
-   "story": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
-   "num": "21조2632억원",
-   "num_label": "올해 노광장비 도입 결정액",
-   "for_us": "노광 설비 확대에 맞춰 임계치수·오버레이 계측과 결함 검사 처리량을 점검하자. 관련 계측·검사 장비 발주액은 제시되지 않았다.",
+   "kicker": "계측·검사 뉴스",
+   "title": "디아이, 낸드 검사장비 210억원",
+   "sub": "고적층 낸드 생산 거점의 검사장비 발주 사례다.",
+   "story": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
+   "num": "210억원",
+   "num_label": "검사장비 공급계약",
+   "for_us": "낸드 검사장비 수요를 보여준다. 검사 항목과 방식은 자료에 없어 광학·전자빔 계측 수요로 확대 해석하기 어렵다.",
    "for_us_label": "계측·검사 관점",
    "href": "feature/semi/2026-W53.html",
-   "orig": "https://www.ajunews.com/view/20261231101350190",
+   "orig": "https://sateconomy.co.kr/news/view/1065591965923647",
    "sources": [
-    "아주경제",
-    "뉴시안"
+    "토요경제",
+    "FA저널",
+    "디지털투데이",
+    "데이터투자"
    ],
    "numbers": [
     {
-     "value": "9조3135억원",
-     "label": "심자외선 장비"
-    },
-    {
-     "value": "11조9497억원",
-     "label": "극자외선 장비"
-    },
-    {
-     "value": "21조2632억원",
-     "label": "올해 노광장비 도입 결정액"
+     "value": "210억원",
+     "label": "검사장비 공급계약"
     }
    ],
-   "summary": "SK하이닉스가 ASML 심자외선 노광장비 추가 취득을 결정했다.",
-   "id": "546498cdf3f4d479",
+   "summary": "고적층 낸드 생산 거점의 검사장비 발주 사례다.",
+   "id": "4823e8a53fe0e96c",
    "react": null
   },
   "top": [
@@ -5653,32 +5454,16 @@
     "aa": null
    },
    {
-    "id": "25be35906b3c864c",
-    "title": "동부건설, 반도체 수주 1조원",
-    "orig_title": "[비즈+]동부건설, SK하이닉스 용인 Y2 수주…반도체 공사 1조원 돌파",
-    "line": "동부건설이 SK하이닉스 용인 Y2 공사를 수주하며 반도체 공사 수주액 1조원을 넘겼다.",
-    "for_us": "생산 기반시설 확충에 관한 업계 흐름 참고다. 계측·검사 장비 발주 규모는 자료에 없다.",
-    "source": "비즈니스플러스",
-    "n_sources": 5,
+    "id": "7d57499b8cbea4d6",
+    "title": "동부건설, 반도체 공사 수주 1조원",
+    "orig_title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
+    "line": "동부건설이 용인 SK하이닉스 공사에서 3213억원을 수주하며 반도체 공사 수주액 1조원을 돌파했다.",
+    "for_us": "생산·첨단 패키징 시설 투자 흐름 참고. 계측·검사 장비 발주 규모나 도입 시점은 제시되지 않았다.",
+    "source": "스마트비즈",
+    "n_sources": 7,
     "date": "2026-12-30",
     "tags": [],
-    "link": "http://www.businessplus.kr/news/articleView.html?idxno=122372",
-    "kind": "news",
-    "cat": null,
-    "query": null,
-    "aa": null
-   },
-   {
-    "id": "3e7b6fcfde2d27a3",
-    "title": "용인 2기 팹 기반시설 수주",
-    "orig_title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
-    "line": "동부건설이 SK하이닉스 용인반도체클러스터에서 3213억원 규모의 공사를 수주했다.",
-    "for_us": "4번과 같은 용인 공사 수주를 다룬 보도다. 업계 흐름 참고이며 별도 계측·검사 장비 발주 정보는 없다.",
-    "source": "연합뉴스",
-    "n_sources": 5,
-    "date": "2026-12-30",
-    "tags": [],
-    "link": "https://www.yna.co.kr/view/AKR20261230089400003",
+    "link": "https://www.smartbizn.com/news/articleView.html?idxno=163880",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -5698,6 +5483,22 @@
      "장비사"
     ],
     "link": "https://www.ajunews.com/view/20261231101350190",
+    "kind": "news",
+    "cat": null,
+    "query": null,
+    "aa": null
+   },
+   {
+    "id": "dab92962b94ca827",
+    "title": "수출통제 우려에 메모리주 동반 하락",
+    "orig_title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
+    "line": "미국의 대중국 반도체 수출통제 우려로 삼성전자와 SK하이닉스 주가가 함께 하락했다.",
+    "for_us": "업계 흐름 참고. 계측·검사 장비의 구체적인 통제 범위나 수요 영향은 자료에 없다.",
+    "source": "데일리바이트",
+    "n_sources": 2,
+    "date": "2026-12-28",
+    "tags": [],
+    "link": "https://www.mydailybyte.com/littlebit/news/54147e7d-d532-497a-a443-89c177bd6733?iscd=005930",
     "kind": "news",
     "cat": null,
     "query": null,
@@ -6045,6 +5846,204 @@
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MQmJUWnJZUWhuLXBYdHdfVG5uM0lEVVdCZmxoVjZWcFhnVUJaUF92SnhuU0N6UFd4UnJZRVI0UVZCTTFYaVpKSEczYWR6dw?oc=5"
    },
    {
+    "section": "산업 뉴스",
+    "title": "China's chip, OLED and phone makers gain scale but still trail at the high end",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231PD213/apple-chips-samsung-2026-equipment.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231PD212/expansion-12-inch-capacity-investment-materials.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Inpaq taps AI HBM market with specialized inductors, eyes four growth engines in 2027",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [
+     "HBM·패키징",
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231PD217/inpaq-growth-hbm-component-2027.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "China's AI developers grow more dependent on Huawei chips as other supply routes narrow",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [
+     "AI·ML"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231PD218/huawei-chips-nvidia-deepseek-2026.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "Intel CEO turns to startup model to speed up CPU development as RosaicLabs link emerges",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231VL201/intel-ceo-startup-cpu-amd.html"
+   },
+   {
+    "section": "산업 뉴스",
+    "title": "SK Hynix plans KRW9.31 trillion DUV scanner purchase from ASML for memory production",
+    "source": "Digitimes",
+    "date": "2026-12-31",
+    "tags": [
+     "장비사"
+    ],
+    "mi": false,
+    "link": "https://www.digitimes.com/news/a20261231VL200/sk-hynix-duv-asml-production-equipment.html"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "반도체의 몰락? 흔들리는 삼성전자와 SK하이닉스",
+    "source": "한국공공정책신문",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE90RkVkeE9ZRTg4QWYxYWlBTWcyU0l5MjZQNGw0dDRubFE0V3dRVVpFMnFDSDdEMXBUQUhGM0hJd1o0a00?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "한미반도체 자사주 733억 푼다…1인 평균 1억2870만원",
+    "source": "자본시장뉴스",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxYkgxOUlaMnkwWlVCMDc3Y2N4enR5QThwa0JHV2VHX2dqLWNnYy1vVzRGNTBneGg5Qndxb1BreU1yajZhYmlVQmt4UDNEckZOV2J0cHNJVkxfSTNTVDktZlZrSEJvWG5h?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "Hanwha Aerospace Ships Cheongeom Air-to-Ground Missiles",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16866"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "HL Group Announces Executive Reshuffle Involving 51 Executives",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16876"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "WCP CEO Faces Mounting Financial Burden as Shares Plunge",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16877"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "Hanwha Ocean Resumes Production at Geoje Shipyard After Two-Day Halt",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16878"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "PRENEU Completes Delivery of Military Training Drones",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16880"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "L&F Secures Precursor Supply Base in Indonesia",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16881"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "HD Hyundai Heavy Industries Signs Labor Deal on Industrial Transition",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16882"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "Samsung SDI Ends Stellantis JV, Expands US Energy Storage Production",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16883"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "LIG D&A Wins KF-21 Missile Development Contract",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16885"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "South Korea Takes Delivery of 3,600-Ton Frigate Jeonnam",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16886"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "South Korea Delivers First High-Speed Combat Boat to Marines",
+    "source": "THE ELEC",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://www.thelec.net/news/articleView.html?idxno=16887"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "“대학 졸업장 없어도 연봉 1억2800만원”…삼성이 주목한 뜻밖의 직업",
+    "source": "매일경제",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZVUlyVS1LYVFNVHJ5OVpob1R1Q2FhRm5seEhhZ0xKZ0tidHhhclFhZWtSQkpwcnRnUzdIT3E0ekFxRUU0Tnc?oc=5"
+   },
+   {
     "section": "국내 뉴스",
     "title": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
     "source": "아주경제",
@@ -6061,6 +6060,15 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSkt0MnZMWHFMYWcyUEpjeG45eDR3M2pmaHlHczk2VURQdVNiU0xwVjVfVjBwVVBQcEh1RjFaR1c3dmNOa3FXTkVUN3VMYjVMYm5KTEJBU3FCamtqenczRl93V2ZwdGNp?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "SK하이닉스 반도체 장비 구매가 메모리 투자 경쟁 촉발할까, 외신 \"공급 과잉 가능성\"",
+    "source": "비즈니스포스트",
+    "date": "2026-12-31",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wVExaLWJxRVBBUXJ1QTVRa0JwOTU5VGRkMFA1cXJwOURyS2FVZkJZdFVoMnRpbjZqMktBRldLamZaMC1Rc2Rpc1Y0RDdMLWdSVVFDbkJTcXN1RUtoaEdNZzFfRHlfeWI4ZlBRazEyZ2lQeXM?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -6294,40 +6302,6 @@
    },
    {
     "section": "산업 뉴스",
-    "title": "SK Hynix moves ahead with second Yongin fab",
-    "source": "Digitimes",
-    "date": "2026-12-30",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html"
-   },
-   {
-    "section": "산업 뉴스",
-    "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
-    "source": "Digitimes",
-    "date": "2026-12-30",
-    "tags": [
-     "HBM·패키징",
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.digitimes.com/news/a20261230RS400/tsmc-high-end-packaging-capacity-2027.html?chid=2"
-   },
-   {
-    "section": "산업 뉴스",
-    "title": "Google could match Nvidia's AI chip output in 2027",
-    "source": "Digitimes",
-    "date": "2026-12-30",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html"
-   },
-   {
-    "section": "산업 뉴스",
     "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
     "source": "Semiconductor Engineering",
     "date": "2026-12-30",
@@ -6503,150 +6477,21 @@
    },
    {
     "section": "국내 뉴스",
-    "title": "SK하이닉스, ASML과 9조원대 DUV 장비 계약…메모리 증설 속도",
-    "source": "녹색경제신문",
-    "date": "2026-12-30",
-    "tags": [
-     "장비사"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BSWhoTkVNVmJQZHpZNkxRMHdCdmJSWWVWOF9JZDh2OFRFcUhzYlhyQngwaUYtZW10Qnkxd0hnalI5NEkwYWRvSG8tQmt1enlNSnk3MDhlZC01aXlCYmQzcWJPUm1JQzdf?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "김종욱 오산시의장, 삼성전자 반도체 방류수 환경대책 촉구",
-    "source": "뉴시스",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tZ1FaSHNsZ1FkLWZtN0hGeWNleTc4TEh6akxGb0E1Y0VKczFENndSZ0VJV1BwRndyN0NSZTJRYi13Y3RLWVRzczlUV2x2SzZrRURmZDl6RFhXWDdGazJuQtIBeEFVX3lxTE5lYndCY2FraktqMWlMSTJXaHFVbmZ2c2tNcFlac2RkbnpwbnpEUE9JbXZDQzNyWnR1VFdmT2VDbEdNZldKX1R1djBOdnlsdzExclRzREppY0NhR2doNVdpQVNpeUR4VkRVZFladVNzVk1FTy0yM1FEWA?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, 메모리 수요 대비 9.3조원 규모 노광장비 선확보",
-    "source": "컨슈머타임스",
-    "date": "2026-12-30",
-    "tags": [
-     "EUV·리소"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11YS1ULU1rZlpTU29xbmoxZE12eko3eGlGaElrV25KYm1TZm1LN3JVcl8wbEc4ZHVTZ2NtZ1R4ZkIwRXNoaUFIVDIwSGxFNjdMTzJCTkdxNHJsTnFqV1M1Um03S2FGel9qMXc?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SK하이닉스, ASML 장비 약 69억 달러 구매…애플, 삼성 D램 30% 인상 수용 (12/31)",
-    "source": "네이버 프리미엄콘텐츠",
-    "date": "2026-12-30",
-    "tags": [
-     "장비사"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTFRZMXdaMVRWZTlDWEdaN3U4d1hHYVdYV0JBX1FSd2lsc29objdacklzelJ6OGNoVFFZMmMtZkpMd1lFQ1lFNFdVUmVSR1gtYWF0a1RYSUxiVGU4a2VLOUduOEdQUEdpRlVaQWRuQ0dzeGNuUTZvYjJldUd6YzlFb2Y5Nk1vUXM?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "[2027 정미년 전망] K-반도체 장비, 수출 장벽 더 높아졌지만…정부 지원 어디에",
-    "source": "딜사이트",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tZ1RQRUs3cjMzZFJKS0VwX1kzUGZkT1lSbW1GT3JTbFh4bHZia2xydExEUkVGQWtNNUloYnJldlphNVNOLVhzSnVNY1F3Vnc?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "AI가 바꾼 K반도체…HBM 주도권·역대급 실적에 수출 견인",
-    "source": "PRESS9",
-    "date": "2026-12-30",
-    "tags": [
-     "HBM·패키징"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWlJZZkIxSEFTZFg1RGg4bnVMd3RybHFuMk94TldEVjJENGU2a3o0dkhvRUJBTEVEOV9EZWxIV3h0QTM3bjUzYk9PS0ZQRnBieUY4VU82QURSUDZFNWFmZlpDTEtvdw?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "[오늘의 이슈] 올해 마지막 날 연간 물가 확정…반도체 中공장 장비 허가 만료",
-    "source": "센트럴경제",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wQm92NndyWGhwMlB6bUEyemhQZ2hzZ3RJaE51RWREY0w0d3hHaTd2cTlvUEhrRWRqemxZMUZLLUY0WnBsZ2lWU09Pc2ZwRlZNaXB4UUljUS1GaTk5NWN3M2Z1bFJZd9IBakFVX3lxTE9KNGhvbTZGYVA1YzVQa01fSTlRODZoV1lZWjRZa1JNWm81cnpTX1dSLU9jMzVPbnh4eUFTR3JtTnhndmJIbzEyQXFDcVBPUGktT0NELWRvZUMzbGlKeklCRDFVUFVYSEhjWmc?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
-    "source": "주간동아",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1POUoyUUJndlV3U3NkTzdiaWR6VF82aDRPUnNXZjJXR3JXWXY5YzM3LTFDa1Vwa2Fpbm52R01yOG00cVQ1ekRnaW42U2ViNTctM1NuNTlSc3RaZW9NbmJaVnZlMC0?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "[2027 해외 유망주] 화펑시험관제기술① AI 반도체 자립 물결에 '테스트 장비' 날개",
-    "source": "뉴스핌",
-    "date": "2026-12-30",
-    "tags": [
-     "AI·ML"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yclNYNFhIWnRaQUFzUUg3VE41WFFOQlYwUzhGR1cyemNrTG9vV3hZUEVudl93SXphVzdxdkxRWFhXU2pjRWhweXhxRmVCbEZuLWdSeTAxQXN6MmRW?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "삼성전자, 3년 만에 GaN 파운드리 철수…DB하이텍 매각 검토",
-    "source": "한국신용신문",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLNEt0SERZVHBhcUphZG4yZWpUaXo0LUl0ckFiQldCMWhFZHo3eHAtWFY4azNLb0lLdGd5cTVLYnpta3JyNHVaUU1YQjVWbWdobWNwdWtiR2l6NTJzMnhlSlZqaHRrMVdzWHh3?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "SOXL 6개월 수익률 -84%…SK하이닉스·삼성전자도 '긴장'",
-    "source": "핀포인트뉴스",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FYWpUbC1LeUpfS3VmTS01RDRzZ2ltTHZOZXpJU3hodDAtREJQM3Q3aVJTTGZ4SWhQZVoxdXJKY1hjbTNYMGJZb1dsQmdVcGZtYkFRelZsMUsyRHdISXJoY0w3WlVWZ254NW9Nb1ZjZTRrcmc?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "“내년 D램 팹만 5곳 추가 가동된다는데” … D램 가격 흔들리지 않을 이유는",
-    "source": "매일경제",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KN0FPUmlkdUZRd0pOSVdydnBMemFzQ3JhV2JlNmRUQ1VKNm9NOElxYXJKdjNJM2JwOHl2YzBncEpzWXpaMVQwemhyTGd2SUdrMnF3UlRB?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "[경제 PICK] 엔비디아 턱밑까지 따라온 구글…삼성전자·SK하이닉스에 새로운 HBM 특수 오나",
-    "source": "데일리25",
-    "date": "2026-12-30",
-    "tags": [
-     "HBM·패키징"
-    ],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzLUFzdTQwNWNienN2M0lZTUU5RlEwNmFTRnltMFpseHRuUWs1dUZzelFsVmRQSjJOY1ZfSG1mSVJZZkw4dm1mY1Zsdmt2emdxczZqbTF4Z1labkp2bTRFcHp0endmaGVfcWcySHVn?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "'삼성·세메스' 3900억 기술 유출…퇴직자·협력사 보안 사각지대",
-    "source": "OBC 뉴스",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kaDRHaXd3c1ljS1RaLVpzdHBVSFZoN3NLUmtybjVrRjkxWnhPNVRpUGZGOFREc01UeThlbGduMzYxdHM5SVd4V0twZkhHNm1oTkpRXzNZRXNwQ2dIVnhrUjV3MVVnMXl5NXc?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
     "title": "동부건설, 앰코테크놀로지 이어 SK하이닉스 공사 수주...올해 반도체 시설공사만 1조",
     "source": "생생비즈플러스",
     "date": "2026-12-30",
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNGtieVpQS00waFRoUFl0REZaQjJZc1ZMT1VWSWlhc2lScVJqWGw2R2NMM0JheHJBdGF5N2gzYmRIbF81TTBRdkhSdERoVEZDUlBMekFqLVRuLWVsSjNxVERPYmxtS0JvRjJkWg?oc=5"
+   },
+   {
+    "section": "국내 뉴스",
+    "title": "동부건설, 3천213억 규모 SK하이닉스 용인반도체클러스터 수주",
+    "source": "연합뉴스",
+    "date": "2026-12-30",
+    "tags": [],
+    "mi": false,
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CYXF3X0phZ3o3QW0wdldyNHVRR244X1ZkblY0UW03Um4tVGI1NDZuMGx0QWFLWjQyclVzNFltMDlZSGFDWTU2SFBrYWpPUnpoeDZGS2txenFTd1XSAWBBVV95cUxQZmhiZk1oZEpfTVJCSEF2RTlTblM0M2o0SXhMYUs4M3QtU0lIYm5WUUIzVHNyUHFidFVuRDNucjN1RExyM29ZS2FmQkRuRjVlNUFqRWtVRndiVzB4MDJ5NTU?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -6665,15 +6510,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xdGJzNFVtVF9hM1dWSmhUdDJVVGdXdzlJRzZkWTVJUm5uYkk4dzM3OEJUaHJNbjNYS0NNUmlOTWxrV0E1bG12UXBsc3o4VEZLNlVLOVM0bDVUclB6T1FHU1lKMno5S2lFLWJPbHFB?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "동부건설, 반도체 공사 수주 1조원 돌파···용인 SK하이닉스서 3213억 확보",
-    "source": "스마트비즈",
-    "date": "2026-12-30",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wTmp4ZGpQR1NjcjFSRVBidEpMZDJuQTE1UlFadHZldU9VZUJkOGdnMzJjckN5STJLbTFKajRCVFF2UmI3Um9VTDFJcHFBdmtCQzROX2RrZ0Z4NmFYbkp1NFpRbkdMa0FQYXdQUA?oc=5"
    },
    {
     "section": "국내 뉴스",
@@ -7732,15 +7568,6 @@
     "tags": [],
     "mi": false,
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JRXFCa3U0T25MWUpYRjRibExVT2Vnbmx6cTc4cTdQQXJPSXlyc3czRXZBVGRSZ2x2NThRMk02eEFQSUl4ZnNYZmdTY01lVkdpNTVYYWJkLVVyOUJlaDZzejRySW1RVTVY?oc=5"
-   },
-   {
-    "section": "국내 뉴스",
-    "title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
-    "source": "데일리바이트",
-    "date": "2026-12-28",
-    "tags": [],
-    "mi": false,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEoyNHA1ZlE3UUFrLWUyZjFacEswNTRMQnE3X3RuTGozZHJjSGJGWjZnUGtYY3FzZ1RsbDVwM1dQNHNFa3NaalJ3dUJsQmZqX0VXTXBtb2JHeDZ1dVBfVkRuWG5rME5xSGozSk0tUnBuTjZ6QlhhS3ROaTFfRkJZb3RJd1l0ck43T2Nib1NxTVBMU3BOYkE?oc=5"
    },
    {
     "section": "국내 뉴스",

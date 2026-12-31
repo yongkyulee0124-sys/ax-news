@@ -6,7 +6,7 @@
   "section": "국내 AI 뉴스",
   "sources": [
    "매일일보",
-   "스페셜타임스",
+   "솔루션뉴스",
    "재경일보",
    "뉴스인사이드",
    "Chosunbiz",
@@ -18,21 +18,6 @@
   "tags": [
    "에이전트",
    "문서·업무자동화"
-  ]
- },
- {
-  "title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRlBKSS1WUHpSZi0wRklBb2VUTlRKN2NheU14dm5kcGFyel9EOVVtc0p2U2xYaWZLbUZRZkFpOUEySmFZeHpzQ2R3M1J6b3hEYkljcU9Zd0F1N0JNT0t3b1JDZUdtSVh3TDc4?oc=5",
-  "source": "서울타임즈뉴스",
-  "section": "국내 AI 뉴스",
-  "sources": [
-   "서울타임즈뉴스",
-   "뉴스락",
-   "매일일보",
-   "Korea IT Times"
-  ],
-  "tags": [
-   "에이전트"
   ]
  },
  {
@@ -50,15 +35,17 @@
   "tags": []
  },
  {
-  "title": "Anthropic Ends Automatic Zero Data Retention On Claude Opus 5.6, Some Enterprise Customers Say They Can't Use It",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTDBDSDMyb0MzcGRtZktjZGF1RWUzemlWMFB6S21GMkRjWjA2NTB4LUZMSWNmeHhlcFZzdnp0MVF3QlRYdE1kRHNEMF9VNE45elNHSGZfWjBUVDNCWEk5VllkOHduYjRwNjNBdDB0dkVkNFZzUG1EeTR4M3RBdkg1WFVBaXF5eTY2OWM1bDNNclBGS25Tb0swTkhVMl8xOGJCZkg1YnBIc0dzWW9tQk1TamgzU0JHWmNuM3N0YjJFNEh5YUpfVDljY2lPME9uZzJlM1Y0?oc=5",
-  "source": "OfficeChai",
-  "section": "주요 발표",
+  "title": "동원그룹, AI에이전트 200여개 도입…업무시간 35만시간 절감",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRlBKSS1WUHpSZi0wRklBb2VUTlRKN2NheU14dm5kcGFyel9EOVVtc0p2U2xYaWZLbUZRZkFpOUEySmFZeHpzQ2R3M1J6b3hEYkljcU9Zd0F1N0JNT0t3b1JDZUdtSVh3TDc4?oc=5",
+  "source": "서울타임즈뉴스",
+  "section": "국내 AI 뉴스",
   "sources": [
-   "OfficeChai"
+   "서울타임즈뉴스",
+   "뉴스락",
+   "매일일보"
   ],
   "tags": [
-   "LLM"
+   "에이전트"
   ]
  },
  {
@@ -72,6 +59,16 @@
   "tags": [
    "LLM"
   ]
+ },
+ {
+  "title": "Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtbk4wb2g5Q0xYc1Rta1ZFRDVNM3laV0IxaDNhaTZyWkUxbVRhYWo3WEZlazI3TjV6dF9zN202cmlTaXZsMjlDc0x4WlA4Nlg4aktSWXRxWkd0b2hldURYME1seFlRX3NhRkxvanNIRWNVZ0dGNHc?oc=5",
+  "source": "BigGo Finance",
+  "section": "주요 발표",
+  "sources": [
+   "BigGo Finance"
+  ],
+  "tags": []
  },
  {
   "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
@@ -88,8 +85,8 @@
   ]
  },
  {
-  "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
-  "link": "https://arxiv.org/abs/2612.46785",
+  "title": "Automating Planning Research with AI Agents",
+  "link": "https://arxiv.org/abs/2612.48240",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [
@@ -102,8 +99,8 @@
   ]
  },
  {
-  "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
-  "link": "https://arxiv.org/abs/2612.46670",
+  "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+  "link": "https://arxiv.org/abs/2612.48044",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [
