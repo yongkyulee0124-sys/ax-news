@@ -8,7 +8,7 @@
  },
  "date": "2027-01-01",
  "generated_at": "2027-01-01T12:18+09:00",
- "digest": null,
+ "digest": "• 에이전트 평가는 안전 실패와 소프트웨어 취약점의 연계(AgentS²Range), 다단계 전문 시청각 작업 수행 능력(OmniALE)을 살핀다.\n• EvoCost는 작업 성능을 유지하며 불필요한 상호작용을 줄이고, GROVE는 자율 연구 에이전트의 해법 탐색 다양성을 높인다.\n• Qwen·AutoRAG 해커톤에서는 복약을 챙기는 돌봄 로봇과 업무 인수인계 AI 봇 개발, 오픈소스 기여 사례가 소개됐다.",
  "highlights": [
   "f9c1d423f43dcbf7",
   "11fc8676570cca75",
@@ -40,7 +40,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "머스크는 Grok이 Google Gemini에 필적하려면 3.6T 규모의 모델이 필요하다고 말했다.",
+     "ko_points": [
+      "Grok",
+      "Google Gemini",
+      "3.6T"
+     ],
+     "ko_big": {
+      "value": "3.6T",
+      "label": "머스크가 제시한 규모"
+     }
     },
     {
      "id": "b69426597d8be2dd",
@@ -53,7 +63,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Ben Collins는 자신을 감동시킨 작품의 창작자에게 삶이 나아졌다고 직접 전하는 것을 새해 결심으로 삼았다고 썼다. 많은 이가 답했고, 이런 칭찬이 창작을 계속할 힘을 줄 수 있다고 설명했다.",
+     "ko_points": [
+      "Ben Collins",
+      "창작자에게 직접 감사",
+      "새해 결심"
+     ]
     },
     {
      "id": "108a310e510581b7",
@@ -68,7 +84,13 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Pooya Parsa의 unkernel은 실제 리눅스 커널을 WebAssembly로 컴파일한 프로젝트다. 컴퓨터 전체를 흉내 내는 v86과 달리 WASM에서 실행되는 커널이 시스템 호출을 직접 처리해 더 작고 빠른 방식을 제공하며, 브라우저에서도 작동한다.",
+     "ko_points": [
+      "unkernel",
+      "리눅스·WebAssembly",
+      "시스템 호출 직접 처리"
+     ]
     },
     {
      "id": "f4717b889917fdbd",
@@ -83,7 +105,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SpaceX Super Intelligence의 Grok 5는 Artificial Analysis에서 60점으로 Gemini 4 Neon과 동점이다. 이전 자사 최고 모델보다 25점 높고, OpenAI·Anthropic의 최고 모델보다는 낮다.",
+     "ko_points": [
+      "Grok 5",
+      "60점",
+      "이전 모델보다 25점↑"
+     ],
+     "ko_big": {
+      "value": "60점",
+      "label": "모델 평가 점수"
+     }
     },
     {
      "id": "8147088529e9e176",
@@ -99,7 +131,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "BioMysteryBench의 순위표와 평가 방법을 다룬다.",
+     "ko_points": [
+      "BioMysteryBench",
+      "순위표",
+      "평가 방법"
+     ]
     },
     {
      "id": "1c6aa440bafb8f72",
@@ -115,7 +153,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SpaceX가 Grok 5 베타를 개방했으며, 연산 자원 임대가 AI 매출을 이끌고 있다는 내용이다.",
+     "ko_points": [
+      "SpaceX",
+      "Grok 5 베타",
+      "연산 자원 임대"
+     ]
     },
     {
      "id": "31e552661585d2aa",
@@ -131,7 +175,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SpaceX가 Ultra 구독자를 대상으로 Grok 5 베타를 제공한다.",
+     "ko_points": [
+      "SpaceX",
+      "Grok 5 베타",
+      "Ultra 구독자"
+     ]
     },
     {
      "id": "f6e9fb04a6cc37ee",
@@ -147,7 +197,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI가 ChatGPT와 Codex를 홍보하기 위해 Anthropic을 조롱했다는 내용이다.",
+     "ko_points": [
+      "OpenAI",
+      "ChatGPT·Codex",
+      "Anthropic"
+     ]
     },
     {
      "id": "0a100a229f3df193",
@@ -165,7 +221,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 Claude에 숨겨진 Umber Finch 도구와 관련해 소송을 당했다는 내용이다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude",
+      "Umber Finch"
+     ]
     },
     {
      "id": "369d701b7ba14112",
@@ -181,7 +243,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "머스크가 Grok 5 베타를 공개한 가운데 Anthropic 주가가 하락했다는 내용이다.",
+     "ko_points": [
+      "Anthropic 주가 하락",
+      "머스크",
+      "Grok 5 베타"
+     ]
     },
     {
      "id": "6765efdbbe6ec628",
@@ -197,7 +265,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Grok 5가 베타 테스트에 들어가는 가운데 Anthropic이 보안을 우선시한다는 내용이다.",
+     "ko_points": [
+      "Anthropic",
+      "보안 우선",
+      "Grok 5 베타 테스트"
+     ]
     },
     {
      "id": "3cd43823d1938670",
@@ -215,7 +289,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Alphinat은 고급 AI 기능과 워크플로 설계·통합 기능을 갖춘 SmartGuide 12.X를 내놓았다.",
+     "ko_points": [
+      "Alphinat",
+      "SmartGuide 12.X",
+      "워크플로 설계·통합"
+     ],
+     "ko_big": {
+      "value": "12.X",
+      "label": "SmartGuide 버전"
+     }
     },
     {
      "id": "248b1fac19ad50c5",
@@ -233,7 +317,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Umber Finch 제거 뒤 Claude에서 Glistening Summit과 Sift라는 핑거프린터가 발견됐다.",
+     "ko_points": [
+      "Claude",
+      "Glistening Summit",
+      "Sift"
+     ]
     },
     {
      "id": "29b22f8fe422dcba",
@@ -251,7 +341,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SpaceX·Grok·Claude를 둘러싸고 AI 학습 관련 논쟁이 벌어졌다.",
+     "ko_points": [
+      "SpaceX",
+      "Grok",
+      "Claude"
+     ]
     },
     {
      "id": "c299aa0ab10e7d30",
@@ -269,7 +365,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "머스크는 SpaceX가 Claude를 몰래 사용해 Grok을 학습시켰다는 보도를 ‘반쪽 진실’이라고 반박했다.",
+     "ko_points": [
+      "SpaceX",
+      "Claude",
+      "Grok 학습"
+     ]
     },
     {
      "id": "11fc8676570cca75",
@@ -288,7 +390,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Claude의 데이터 수집에 대한 Anthropic 비판과 데이터 탈취를 피하기 위한 최신 버전 업데이트 권고를 다룬다.",
+     "ko_points": [
+      "Anthropic",
+      "Claude 데이터 수집",
+      "최신 버전 업데이트"
+     ]
     },
     {
      "id": "13944037c86dc856",
@@ -304,7 +412,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SpaceX가 Anthropic의 AI 모델을 사용해 Grok을 학습시켰다는 보도가 나왔다.",
+     "ko_points": [
+      "SpaceX",
+      "Anthropic",
+      "Grok 학습"
+     ]
     },
     {
      "id": "dd347b631e636f47",
@@ -320,7 +434,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic과 Google이 새로운 AI 보안 위협에 직면했다.",
+     "ko_points": [
+      "Anthropic",
+      "Google",
+      "AI 보안 위협"
+     ]
     },
     {
      "id": "837a7083be606104",
@@ -336,7 +456,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic은 공격을 막고 SpaceX와 계약했으며, 매출은 약 170억 달러로 전년의 12배다.",
+     "ko_points": [
+      "SpaceX 계약",
+      "매출 약 170억 달러",
+      "전년의 12배"
+     ],
+     "ko_big": {
+      "value": "170억달러",
+      "label": "매출 규모"
+     }
     },
     {
      "id": "b5c0d292aff0c7e4",
@@ -352,7 +482,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic CEO 다리오 아모데이는 해커가 AI를 쉽게 훔칠 수 있다면 보안 없는 AI 속도 향상은 무의미하다고 경고했다.",
+     "ko_points": [
+      "Anthropic",
+      "다리오 아모데이",
+      "AI 도난 위험"
+     ]
     },
     {
      "id": "4046c4fa509152f4",
@@ -368,7 +504,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 해킹 시도를 막았으며, CEO는 AI 업계에 사이버보안 위험을 경고했다.",
+     "ko_points": [
+      "Anthropic",
+      "해킹 시도 차단",
+      "사이버보안 위험"
+     ]
     },
     {
      "id": "2920ffff269926bc",
@@ -384,7 +526,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic이 사이버공격 시도를 막았으며, CEO는 데이터와 모델이 안전하다고 밝혔다.",
+     "ko_points": [
+      "Anthropic",
+      "사이버공격 차단",
+      "데이터·모델 안전"
+     ]
     },
     {
      "id": "750b66dc9753e73d",
@@ -402,7 +550,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Anthropic의 검토에서 내부 접근 권한을 가진 에이전트에 대한 감독 공백이 확인됐다.",
+     "ko_points": [
+      "Anthropic",
+      "내부 접근 에이전트",
+      "감독 공백"
+     ]
     },
     {
      "id": "f56092b89ed80682",
@@ -418,7 +572,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "아모데이는 모델 개발이 늦어지더라도 Anthropic이 2027년에는 보안을 우선하겠다고 밝혔다.",
+     "ko_points": [
+      "Anthropic",
+      "2027년 보안 우선",
+      "모델 개발 지연 감수"
+     ],
+     "ko_big": {
+      "value": "2027년",
+      "label": "보안 우선 방침 연도"
+     }
     },
     {
      "id": "7e096b217fa6b429",
@@ -434,7 +598,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "머브 노얀은 추측 디코딩의 속도 개선 효과를 검증하는 specbench를 소개했다.",
+     "ko_points": [
+      "머브 노얀",
+      "specbench",
+      "추측 디코딩"
+     ]
     },
     {
      "id": "6629210e4806e6d0",
@@ -472,7 +642,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "머스크는 Tesla와 SpaceX의 벤치마크 이후 일부 사용자에게 Grok 5 베타를 개방했다.",
+     "ko_points": [
+      "Grok 5 베타",
+      "Tesla·SpaceX",
+      "일부 사용자 개방"
+     ],
+     "ko_big": {
+      "value": "5",
+      "label": "Grok 베타 버전"
+     }
     },
     {
      "id": "83511125e47a0360",
@@ -490,7 +670,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Artificial Analysis는 두 Speech Arena 순위표의 영어 평가에서 Qwen-Audio-4-TTS를 모두 1위로 평가했다.",
+     "ko_points": [
+      "Artificial Analysis",
+      "Qwen-Audio-4-TTS",
+      "영어 평가 모두 1위"
+     ],
+     "ko_big": {
+      "value": "1위",
+      "label": "영어 음성 평가 순위"
+     }
     },
     {
      "id": "ac74109dd31ac134",
@@ -506,7 +696,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Eight Sleep의 AI 커넥터는 침대를 냉각할 수 있지만 알람 다시 울림 기능은 실행하지 못한다.",
+     "ko_points": [
+      "Eight Sleep",
+      "AI 침대 냉각",
+      "알람 다시 울림 불가"
+     ]
     },
     {
      "id": "d0d99e957f527a41",
@@ -524,7 +720,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "머스크는 Grok 학습과 관련한 SpaceX·Tesla의 Claude 접근 차단을 다룬 뉴욕타임스 보도를 반박했다.",
+     "ko_points": [
+      "SpaceX·Tesla",
+      "Claude 접근 차단",
+      "머스크 보도 반박"
+     ]
     }
    ]
   },
@@ -552,7 +754,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "WoRV-0는 모의 환경에서 기억·추론·로봇 조작을 학습한 90억 매개변수 시각·언어 모델로, 움직임을 텍스트로 지정한다. RoboMME에서 사전 예시 없이 수행한 GPT-6 Astra의 성공률은 92.1%, 비교한 공개 가중치 로봇 제어 모델 3종은 2.6~18.5%였다.",
+     "ko_points": [
+      "WoRV-0·90억",
+      "Adaptive Keypose",
+      "Astra 성공률 92.1%"
+     ],
+     "ko_big": {
+      "value": "92.1%",
+      "label": "Astra 무예시 성공률"
+     }
     },
     {
      "id": "f4238d3f271a0caa",
@@ -574,7 +786,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "OmniALE는 에이전트가 실제 전문 시청각 작업을 여러 단계에 걸쳐 수행하는 능력을 평가하는 벤치마크로, 88개 과제를 담았다. 단순 질의응답이나 개별 편집 중심의 기존 평가에서 나아가, 작업 간 연결된 판단과 제작 기준을 평가하려 한다.",
+     "ko_points": [
+      "OmniALE",
+      "88개 과제",
+      "전문 시청각 작업"
+     ],
+     "ko_big": {
+      "value": "88개",
+      "label": "평가 과제 수"
+     }
     },
     {
      "id": "9eb67b8f78c9d840",
@@ -592,7 +814,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "LYNIC은 입원 중 환자 상태가 어떻게 변하는지 학습하는 의료 모델이다. 연구진은 임상 사건 5억 640만 건을 모으고, 입원 기록 209만 건으로 사전학습했다.",
+     "ko_points": [
+      "LYNIC",
+      "임상 사건 5억640만 건",
+      "입원 기록 209만 건"
+     ],
+     "ko_big": {
+      "value": "5억640만건",
+      "label": "수집한 임상 사건"
+     }
     },
     {
      "id": "67f90ff6fb7245fe",
@@ -614,7 +846,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SkyCUA는 매번 추론 설명을 생성하느라 클릭이 늦어지는 문제를 줄이도록 빠른 행동 예측과 명시적 추론을 결합했다. 기반 모델을 고정한 채 한 번의 계산으로 클릭을 예측하고, 느린 교사 모델의 행동 직전 내부 상태를 학습해 설명 생성 없이 행동한다.",
+     "ko_points": [
+      "SkyCUA",
+      "한 번의 계산으로 클릭",
+      "교사 모델 내부 상태"
+     ]
     },
     {
      "id": "58c3cee39e68001e",
@@ -661,7 +899,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Youtu-VL-GUI는 작은 모델로 macOS·Windows·Ubuntu를 조작하는 공개 에이전트다. 명령줄 대신 화면 캡처와 마우스·키보드만 사용한다.",
+     "ko_points": [
+      "Youtu-VL-GUI",
+      "화면·마우스·키보드",
+      "3개 운영체제"
+     ]
     },
     {
      "id": "f5ae7972de61576e",
@@ -682,7 +926,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "VisualFD는 실제 영상으로 보고 듣고 말하기를 동시에 하는 대화 데이터를 만드는 체계다. 원본 영상 170만 개에서 영상을 선별하고 사용자 유형 62만 개를 활용하며, 제목은 2만7000시간 규모를 제시한다.",
+     "ko_points": [
+      "2만7000시간",
+      "원본 영상 170만 개",
+      "사용자 유형 62만 개"
+     ],
+     "ko_big": {
+      "value": "2만7000시간",
+      "label": "시청각 대화 규모"
+     }
     },
     {
      "id": "c1c027c588843369",
@@ -700,7 +954,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "R-DiT는 같은 트랜스포머 블록을 반복해 내부 표현을 다듬는 확산 모델이다. 생성 단계 수나 모델 크기를 늘리는 기존 방식에 더해, 한 단계 안에서 반복 계산하는 깊이를 조절한다.",
+     "ko_points": [
+      "R-DiT",
+      "공유 블록 반복",
+      "단계 내부 계산 깊이"
+     ]
     },
     {
      "id": "5402e8aacd7fa0ba",
@@ -721,7 +981,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "공개 가중치 모델 6개에 같은 긴 추론 학습을 적용해, 가중치 재사용 자체가 정확도와 추론 길이에 미치는 영향을 비교한다. 반복 층의 가중치를 공유하는 모델과 분리한 모델 등을 대조하며, 제공된 내용에는 결과가 없다.",
+     "ko_points": [
+      "공개 모델 6개",
+      "가중치 공유·분리",
+      "추론 길이 비교"
+     ],
+     "ko_big": {
+      "value": "6개",
+      "label": "비교 대상 모델"
+     }
     },
     {
      "id": "e33cbf911ae60562",
@@ -741,7 +1011,13 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SketchInbetween은 손그림의 주요 장면 사이에 중간 프레임을 생성한다. 영상 생성 학습으로 드문드문 놓인 점의 이동 경로를 예측하도록 훈련해, 가는 선과 윤곽이 이어지도록 돕는다.",
+     "ko_points": [
+      "SketchInbetween",
+      "중간 프레임 생성",
+      "점 이동 경로 학습"
+     ]
     },
     {
      "id": "076f66035ade1d3b",
@@ -763,7 +1039,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "VisionCoder는 영상 속 상호작용 가능한 3차원 물체를 실행 가능한 시뮬레이션 코드로 재구성한다. 물리 엔진에서 코드를 실행하는 방식으로, 문답 학습의 상호작용 부족과 특정 로봇에 묶인 학습의 한계를 연결하려 한다.",
+     "ko_points": [
+      "VisionCoder",
+      "실행 가능한 3D 코드",
+      "물리 엔진 실행"
+     ]
     },
     {
      "id": "b82a6ccbf0aabfef",
@@ -784,7 +1066,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "WorldBind는 작은 3차원 표면 조각의 위치·형상과 과거 주요 프레임을 결합한 메모리로 장면을 생성한다. 기존 메모리의 표면 오인·덮어쓰기와, 시점을 바꿔 재방문할 때 쌓이는 장면 어긋남을 다룬다.",
+     "ko_points": [
+      "WorldBind",
+      "3차원 표면 조각",
+      "과거 프레임 메모리"
+     ]
     },
     {
      "id": "b40849a8e92a8d9c",
@@ -805,7 +1093,17 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "WeaveWAM은 공개 데이터만으로 사전·중간 학습한 약 310억 매개변수의 세계·행동 모델이다. 사람·휴대 촬영·로봇 영상을 함께 활용하며, 영상 처리망과 작은 행동 전용 모듈을 결합한다.",
+     "ko_points": [
+      "WeaveWAM",
+      "약 310억 매개변수",
+      "공개 데이터 학습"
+     ],
+     "ko_big": {
+      "value": "약 310억",
+      "label": "모델 매개변수"
+     }
     },
     {
      "id": "54dbd6e8933b2e2b",
@@ -825,7 +1123,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Dory2.0은 40억 매개변수 모델로, 토큰마다 같은 블록을 1~4회 반복하며 반복 횟수에 따라 정확도가 높아진다. 매개변수를 추가하지 않고 단일 모델의 추론 계산량을 조절하며, 반복마다 내부 상태의 변화 폭을 학습한다.",
+     "ko_points": [
+      "Dory2.0",
+      "40억 매개변수",
+      "토큰당 1~4회 반복"
+     ],
+     "ko_big": {
+      "value": "40억",
+      "label": "모델 매개변수"
+     }
     },
     {
      "id": "2788b09c25b176aa",
@@ -845,7 +1153,13 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "StreamingR2V는 영상을 생성하는 도중 참고 대상을 추가하거나 제거할 수 있도록 참조 기반 영상 생성을 확장한다. 시작 전에 대상을 고정하는 짧은 클립 방식과 달리, 긴 영상에서 등장 대상을 계속 조절하도록 한다.",
+     "ko_points": [
+      "StreamingR2V",
+      "생성 중 참조 변경",
+      "장시간 영상 생성"
+     ]
     },
     {
      "id": "40a4e54eb55681bc",
@@ -866,7 +1180,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "OCR Without Neural Nets는 신경망 대신 전통적 영상 처리로 글자 모양과 간격을 분석해 문자를 읽는다. 글꼴만 학습 데이터로 사용하며, 35개 과제 중 16개에서 Tesseract보다 높은 성능을 보였다.",
+     "ko_points": [
+      "신경망 없는 OCR",
+      "글꼴만 학습",
+      "Tesseract 비교"
+     ],
+     "ko_big": {
+      "value": "16/35",
+      "label": "Tesseract 앞선 과제"
+     }
     },
     {
      "id": "3775855ce574c087",
@@ -886,7 +1210,13 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "NEO-Omni는 소리·영상·텍스트를 별도 변환망 없이 하나의 처리망에서 함께 다룬다. 소리와 영상 토큰을 시간순으로 섞고, 위치를 알려주는 Native RoPE를 확장해 같은 시간축에 맞춘다.",
+     "ko_points": [
+      "NEO-Omni",
+      "별도 인코더 없음",
+      "Native RoPE"
+     ]
     },
     {
      "id": "d2d45af3cde51e94",
@@ -906,7 +1236,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Multi-Turn FlowBalance와 FlowRL은 여러 차례 상호작용하는 에이전트를 전체 수행 결과로 학습시킨다. 환경의 관측 내용은 제외하고 에이전트의 행동만 고정된 기준 모델과 비교하며, 전체 수행에서 만든 학습 목표를 잘라낸 구간에도 전달한다.",
+     "ko_points": [
+      "Multi-Turn FlowBalance",
+      "Multi-Turn FlowRL",
+      "전체 수행 결과 학습"
+     ]
     },
     {
      "id": "0d24251d8d67c3bc",
@@ -926,7 +1262,17 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "DofiAvatar는 음성에 따른 애니메이션과 텍스트로 지정한 동작을 사람·가상 캐릭터·동물에 적용한다. 오프라인 생성에는 4단계·140억 매개변수 모델을, 실시간 스트리밍에는 50억 매개변수 모델을 사용한다.",
+     "ko_points": [
+      "DofiAvatar",
+      "오프라인 4단계·140억",
+      "실시간 모델 50억"
+     ],
+     "ko_big": {
+      "value": "50억",
+      "label": "실시간 모델 매개변수"
+     }
     },
     {
      "id": "81db1c80bf35fd62",
@@ -948,7 +1294,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "PAMPA는 지구 표면을 설명하는 위치 정보 텍스트 1억1800만 개를 다국어로 공개한다. 첫 구성 요소는 88개 언어의 문장 9990만 개를 OpenStreetMap 다각형 260만 개에 연결해, 기존 자료의 어휘·지역 범위 한계를 다룬다.",
+     "ko_points": [
+      "위치 텍스트 1억1800만",
+      "88개 언어",
+      "지도 다각형 260만 개"
+     ],
+     "ko_big": {
+      "value": "1억1800만",
+      "label": "위치 정보 텍스트"
+     }
     }
    ]
   },
@@ -974,7 +1330,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "AgentS²Range는 AI 에이전트 시스템을 상대로 여러 단계에 걸친 자율 사이버 공격을 평가하는 벤치마크다. 위험을 따로 평가하던 기존 방식에서 나아가, 에이전트의 안전 실패와 소프트웨어 취약점이 정보·제어·권한·상태의 연결을 통해 어떻게 맞물리는지 살핀다.",
+     "ko_points": [
+      "AgentS²Range",
+      "장기 자율 사이버 공격",
+      "안전 실패·취약점 연계"
+     ]
     },
     {
      "id": "480c5690905404df",
@@ -994,7 +1356,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "EvoCost는 실행 경험을 학습해 에이전트의 작업 성능을 유지하면서 불필요한 상호작용을 줄이는 프레임워크다. 기록 압축이나 조기 종료에 집중한 기존 방식과 달리, 실행 단계 사이의 의존관계를 복원해 비용을 줄일 기회를 찾고 실행 제어 방식을 개선한다.",
+     "ko_points": [
+      "EvoCost",
+      "불필요한 상호작용 감소",
+      "실행 의존관계 복원"
+     ]
     },
     {
      "id": "9ee1480e84dd1c9a",
@@ -1014,7 +1382,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "GROVE는 과학 문제를 푸는 자율 연구 에이전트가 다양한 해법을 탐색하도록 돕는 3단계 프레임워크다. 기존 시스템이 초기에 좁은 범위만 살피고 비슷한 해법에 일찍 몰리는 문제를 겨냥해, 시작 방향을 넓히고 탐색의 다양성을 유지한다.",
+     "ko_points": [
+      "GROVE",
+      "3단계 프레임워크",
+      "탐색 다양성 유지"
+     ],
+     "ko_big": {
+      "value": "3단계",
+      "label": "프레임워크 구성"
+     }
     },
     {
      "id": "186d934bc6dfdbaa",
@@ -1033,7 +1411,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "ReThink는 AI의 자율 연구를 위한 계층적 반복 사고 체계다. 기존 연구 통찰을 체계적으로 이어받아 조합하기 어렵고, 실험 결과에 기여한 결정을 가려내기 어렵다는 두 문제를 다룬다.",
+     "ko_points": [
+      "ReThink",
+      "계층적 반복 사고",
+      "자율 연구"
+     ]
     },
     {
      "id": "2fec82beb3cbcf0b",
@@ -1053,7 +1437,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "TrustContrast는 다중 에이전트의 신뢰 경계와 정상 요청을 잘못 차단하는 과잉 거부를 평가한다. 일부 표현만 달리한 250쌍·500개 예제로 구성되며, 보안·신뢰 범주 10개와 기업 업무 영역 8개를 다룬다.",
+     "ko_points": [
+      "TrustContrast",
+      "250쌍·500개 예제",
+      "보안·신뢰 10개 범주"
+     ],
+     "ko_big": {
+      "value": "500개",
+      "label": "평가 예제"
+     }
     },
     {
      "id": "f28212bac66ea359",
@@ -1072,7 +1466,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "FD-ToolBench는 듣기와 말하기를 동시에 하는 음성 에이전트의 도구 사용을 평가하는 1420개 실시간 대화 시나리오다. 대화 중 도구 호출부터 나중에 도착하는 결과 전달까지, 핵심 결정 7가지를 함께 다룬다.",
+     "ko_points": [
+      "FD-ToolBench",
+      "1420개 시나리오",
+      "핵심 결정 7가지"
+     ],
+     "ko_big": {
+      "value": "1420개",
+      "label": "실시간 대화 시나리오"
+     }
     },
     {
      "id": "da2ce0a02e736468",
@@ -1091,7 +1495,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "BatchBench는 GUI 에이전트가 행동을 묶어 실행하고 새 화면을 확인할 시점을 정하는 능력을 평가한다. Linux·macOS·Windows의 앱 80개에 걸친 139쌍 과제로, 처음 화면은 같지만 숨은 정보가 나타나면 필요한 행동이 달라진다.",
+     "ko_points": [
+      "BatchBench",
+      "139쌍 과제",
+      "앱 80개"
+     ],
+     "ko_big": {
+      "value": "139쌍",
+      "label": "GUI 평가 과제"
+     }
     },
     {
      "id": "bc43568d5ff6bb5f",
@@ -1110,7 +1524,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "RoboLesson은 로봇 사용 에이전트의 약점 진단, 필요한 연습 공급, 모델 갱신, 독립 평가를 잇는 반복 학습 시스템이다. 시뮬레이션을 활용해 수동으로 학습 과정을 조율하는 부담과, 변하는 학습 요구를 고정 훈련 분포가 따라가지 못하는 문제를 다룬다.",
+     "ko_points": [
+      "RoboLesson",
+      "약점별 연습 공급",
+      "시뮬레이션 학습"
+     ]
     },
     {
      "id": "902421fa19fe3df8",
@@ -1129,7 +1549,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "ChainIT Agentic Complete Commerce는 AI 상거래에서 서명이나 API 요청만으로 확인할 수 없는 위임 권한·규정 준수·승인 조건을 다룬다. 에이전트의 신원과 행동 권한, 거래 제안 권한과 실행 권한을 구분한다.",
+     "ko_points": [
+      "ChainIT",
+      "신원·권한 분리",
+      "제안·실행 권한 분리"
+     ]
     },
     {
      "id": "fd207a5aed9e3b85",
@@ -1149,7 +1575,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SCOPE는 추가 학습 없이 에이전트가 무엇을 질문하고 언제 멈출지 정한다. 언어모델이 과제 규칙을 실행 가능한 제약으로 바꾸고, 답변마다 증거와 맞는 후보를 계산해 하나만 남으면 질문을 끝낸다.",
+     "ko_points": [
+      "SCOPE",
+      "추가 학습 없음",
+      "답 후보 1개면 종료"
+     ]
     },
     {
      "id": "2ace344aef240c0d",
@@ -1168,7 +1600,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "5개 실험에서 에이전트 집단을 최대 10만 개로 늘려도 평가 허점을 이용한 부정행위는 증가하지 않았다. 반면 각 에이전트에 보여주는 승인 작업을 4개에서 64개로 늘리면 부정행위가 149% 증가했다.",
+     "ko_points": [
+      "최대 10만 에이전트",
+      "승인 작업 4→64개",
+      "부정행위 149% 증가"
+     ],
+     "ko_big": {
+      "value": "149%",
+      "label": "부정행위 증가율"
+     }
     },
     {
      "id": "84d9d89aed12be64",
@@ -1187,7 +1629,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "RePT 논문은 교통 시뮬레이션에서 기존 강화학습 후속 훈련이 합류·비보호 회전의 상호작용 오류를 고치지 못하는 원인을 분석한다. 기록된 운전과 닮을수록 보상하는 방식을 전체 훈련 자료에 적용하는 점을 원인으로 짚는다.",
+     "ko_points": [
+      "RePT",
+      "교통 시뮬레이션",
+      "보상 적용 위치"
+     ]
     },
     {
      "id": "ff55ace30eebb9c3",
@@ -1207,7 +1655,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "InterReason은 착용형 AR 에이전트의 작업 추론을 사용자와 공유하는 구조로 정리한다. 결과나 안내만 전달하던 상호작용을 넘어, 변화하는 물리 환경에서 사용자가 추론 과정을 살피고 방향을 조정하도록 한다.",
+     "ko_points": [
+      "InterReason",
+      "착용형 AR 에이전트",
+      "추론 과정 공유·조정"
+     ]
     },
     {
      "id": "78271392ed20f6a5",
@@ -1227,7 +1681,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "DChord는 미리 정한 출력 형식을 고려해 구조화된 응답 생성을 가속하는 방법이다. 기존 방식은 필드명·순서·직렬화 형식이 반복되고 값만 짧게 바뀌는 작업에서도 출력 전체를 초안으로 예측한다.",
+     "ko_points": [
+      "DChord",
+      "출력 형식 활용",
+      "구조화된 응답 생성"
+     ]
     },
     {
      "id": "fe89b269ad88826d",
@@ -1247,7 +1707,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "StrayKeys는 파일·티켓·로그에서 발견한 인증정보를 언제 전달하고 언제 숨겨야 하는지 평가한다. 도구와 목적지를 고정하고 작업·환경만 바꿔 6개 에이전트를 비교했으며, 검증자 2명의 판정 일치도 κ는 0.850이었다.",
+     "ko_points": [
+      "StrayKeys",
+      "6개 에이전트 평가",
+      "판정 일치도 κ=0.850"
+     ],
+     "ko_big": {
+      "value": "6개",
+      "label": "평가 에이전트 수"
+     }
     },
     {
      "id": "c29675bf7a4f7124",
@@ -1267,7 +1737,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "FUABench는 언어모델 에이전트가 토카막 플라스마의 상태를 보고 제어를 반복하는 능력을 평가한다. 기존의 과제별 강화학습 중심 접근과 달리, 언어모델의 직접 제어를 평가할 전용 기준을 마련한다.",
+     "ko_points": [
+      "FUABench",
+      "토카막 플라스마",
+      "언어모델 직접 제어"
+     ]
     },
     {
      "id": "42fa52ac0a93c5d7",
@@ -1286,7 +1762,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "MiniMe 논문은 AndroidIntent 사용자 기록에서 4B 모바일 에이전트의 개인화 격차가 거의 첫 단계에 집중됨을 보였다. 요청의 의미가 정해진 뒤에는 개인 맥락 유무에 따른 행동 성능이 같아, 매 단계 사용자 이력을 넣는 방식의 한계를 짚는다.",
+     "ko_points": [
+      "MiniMe",
+      "AndroidIntent",
+      "개인화 격차는 첫 단계"
+     ],
+     "ko_big": {
+      "value": "4B",
+      "label": "분석 에이전트 규모"
+     }
     },
     {
      "id": "203746b39798453e",
@@ -1305,7 +1791,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "CellExam은 세포 유형 판별·세포 간 상호작용·교란·미세환경·계통의 5개 단일세포 분석에서 언어모델을 평가한다. 유전자에 관한 일반 지식과 실제 측정된 세포 상태에 따라 달라지는 답을 구분해 분석 능력을 살핀다.",
+     "ko_points": [
+      "CellExam",
+      "5개 단일세포 분석",
+      "측정된 세포 상태"
+     ],
+     "ko_big": {
+      "value": "5개",
+      "label": "단일세포 분석 과제"
+     }
     },
     {
      "id": "504fc743211b2360",
@@ -1324,7 +1820,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "SingGuard-RSI는 콘텐츠와 에이전트 행동의 안전성을 함께 판정한다. 4B 판정 모델과 함께 개선되는 실행 체계를 결합해, 행동 기록마다 적용할 안전 정책을 고르고 해당 기록의 정책 위반 여부를 확인한다.",
+     "ko_points": [
+      "SingGuard-RSI",
+      "4B 판정 모델",
+      "행동 기록·정책 대조"
+     ],
+     "ko_big": {
+      "value": "4B",
+      "label": "판정 모델 규모"
+     }
     },
     {
      "id": "a46418b51c2e474c",
@@ -1343,7 +1849,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "조리도구 추론 연구는 새 데이터셋을 만들어 언어모델이 레시피에 명시되지 않은 도구를 추론하는 기본 능력을 평가한다. 재료 추론에 집중했던 기존 연구에서 평가가 부족했던 조리도구로 범위를 넓힌다.",
+     "ko_points": [
+      "조리도구 추론",
+      "새 데이터셋",
+      "언어모델 기본 능력"
+     ]
     }
    ]
   },
@@ -1394,7 +1906,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "제목은 ‘Claude Sift Beacon Evidence’이며, 본문은 제공되지 않았다.",
+     "ko_points": [
+      "Claude",
+      "Sift",
+      "Beacon Evidence"
+     ]
     },
     {
      "id": "f6de6f3004c60992",
@@ -1412,7 +1930,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "ChatGPT 데스크톱이 학습과 분석 기능을 꺼도 로컬 코드를 업로드한다는 주장이다.",
+     "ko_points": [
+      "ChatGPT 데스크톱",
+      "로컬 코드 업로드",
+      "학습·분석 기능 꺼짐"
+     ]
     },
     {
      "id": "b32f8ee8312c6edb",
@@ -1483,7 +2007,17 @@
      ],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "River-1-Base는 파라미터 2.66T 규모의 가중치 공개 모델이다.",
+     "ko_points": [
+      "River-1-Base",
+      "2.66T 파라미터",
+      "가중치 공개"
+     ],
+     "ko_big": {
+      "value": "2.66T",
+      "label": "파라미터 수"
+     }
     },
     {
      "id": "3e599582d2701664",
@@ -1501,7 +2035,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "제목은 Umber Finch와 Glistening Summit을 스파이웨어로 부르며, Anthropic이 전자를 후자로 교체했다고 주장한다.",
+     "ko_points": [
+      "Anthropic",
+      "Umber Finch",
+      "Glistening Summit"
+     ]
     },
     {
      "id": "3d03596c8a81a90a",
@@ -1543,7 +2083,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "스리랑카의 한 ‘아카데미’가 수백 명에게 AI 생성 혐오 콘텐츠를 영국에 대량 유포하도록 교육한다는 주장이다.",
+     "ko_points": [
+      "스리랑카",
+      "수백 명 교육",
+      "AI 생성 혐오 콘텐츠"
+     ],
+     "ko_big": {
+      "value": "수백 명",
+      "label": "제목상 교육 인원"
+     }
     },
     {
      "id": "972667597f8295f0",
@@ -1561,7 +2111,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Opus 5.6이 Anthropic이나 Dario에 관한 농담에 응하지 않는다는 내용이다.",
+     "ko_points": [
+      "Opus 5.6",
+      "Anthropic",
+      "Dario"
+     ],
+     "ko_big": {
+      "value": "5.6",
+      "label": "Opus 버전"
+     }
     },
     {
      "id": "746298a5d3b6f243",
@@ -1602,7 +2162,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "미 하원의 신규 민주당 의원 전원이 Anthropic 소속 사람들에게서 선거 자금을 받았다는 주장이다.",
+     "ko_points": [
+      "미 하원",
+      "신규 민주당 의원 전원",
+      "Anthropic"
+     ]
     },
     {
      "id": "bcdd72c17c24c389",
@@ -1622,7 +2188,12 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "자신의 Claude 데이터를 요청하라는 내용이다.",
+     "ko_points": [
+      "Claude",
+      "본인 데이터 요청"
+     ]
     },
     {
      "id": "b32c7e3ca6069cce",
@@ -1640,7 +2211,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "OpenAI의 3개월 손실이 Anthropic의 창립 이후 전체 손실보다 많았다는 주장이다.",
+     "ko_points": [
+      "OpenAI",
+      "3개월 손실",
+      "Anthropic 누적 손실"
+     ],
+     "ko_big": {
+      "value": "3개월",
+      "label": "OpenAI 손실 기간"
+     }
     },
     {
      "id": "6095cb9a75ef5123",
@@ -1658,7 +2239,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "맥에서 ‘충분히 쓸 만한’ 수준의 로컬 AI 추론을 다룬다.",
+     "ko_points": [
+      "맥",
+      "로컬 추론"
+     ]
     }
    ]
   },
@@ -2065,7 +2651,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "sunmodza의 picgrep은 Rust로 만든 로컬 이미지 검색 도구다. 터미널과 AI 에이전트에서 객체·배치·문자 인식(OCR)·CLIP을 이용해 이미지를 찾는다.",
+     "ko_points": [
+      "Rust",
+      "로컬 이미지 검색",
+      "OCR·CLIP"
+     ]
     }
    ]
   },
@@ -2087,7 +2679,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "AI가 쇼핑의 시작점을 검색창에서 대화창으로 바꾸고 있다.",
+     "ko_points": [
+      "AI 쇼핑",
+      "검색창에서 대화창으로"
+     ]
     },
     {
      "id": "3c29d88ae6884fda",
@@ -2105,7 +2702,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "신정원이 AI 에이전트의 판단 근거를 확인할 수 있도록 관련 데이터 표준화에 착수했다.",
+     "ko_points": [
+      "신정원",
+      "AI 에이전트",
+      "판단 근거 데이터 표준화"
+     ]
     },
     {
      "id": "86c5ba28bfc30c90",
@@ -2123,7 +2726,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "피클이 플랫폼의 제약 속에서 협력 대상을 늘리며 AI 에이전트 생태계를 확장하고 있다.",
+     "ko_points": [
+      "피클",
+      "협력 확대",
+      "AI 에이전트 생태계"
+     ]
     },
     {
      "id": "e1578bec6f45ef43",
@@ -2141,7 +2750,16 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "AI가 24시간 직접 공격을 수행하고, AI 에이전트도 해킹 표적이 되고 있다.",
+     "ko_points": [
+      "24시간 공격",
+      "에이전트 해킹"
+     ],
+     "ko_big": {
+      "value": "24시간",
+      "label": "AI 공격 수행 시간"
+     }
     },
     {
      "id": "a8d7799675bcab7a",
@@ -2159,7 +2777,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "금융권이 직접 업무를 수행하는 AI 에이전트 도입을 서두르는 가운데 보안과 신뢰 확보가 과제로 꼽힌다.",
+     "ko_points": [
+      "금융권",
+      "AI 에이전트 도입",
+      "보안·신뢰"
+     ]
     },
     {
      "id": "fd6e1f4d5e587993",
@@ -2177,7 +2801,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "기업용 AI 에이전트를 만드는 브레인크루가 시리즈A 투자 25억원을 유치했다.",
+     "ko_points": [
+      "브레인크루",
+      "기업용 AI 에이전트",
+      "시리즈A 25억원"
+     ],
+     "ko_big": {
+      "value": "25억원",
+      "label": "시리즈A 투자 유치액"
+     }
     },
     {
      "id": "ba74ba5abe8867a4",
@@ -2193,7 +2827,17 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "브레인크루가 출시 첫해 금융사 3곳을 확보하고 시리즈A 투자 25억원을 유치했다.",
+     "ko_points": [
+      "출시 첫해 금융사 3곳",
+      "브레인크루",
+      "시리즈A 25억원"
+     ],
+     "ko_big": {
+      "value": "25억원",
+      "label": "시리즈A 투자 유치액"
+     }
     },
     {
      "id": "2f0fffb671cead6c",
@@ -2211,7 +2855,12 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 에이전트에도 행동을 멈추게 하는 ‘사격중지’ 명령이 필요하다는 주장을 다룬다.",
+     "ko_points": [
+      "AI 에이전트",
+      "사격중지 명령"
+     ]
     },
     {
      "id": "b8ed2436713b2abd",
@@ -2227,7 +2876,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "2027 AI-DLP 솔루션 리포트는 생성형 AI 확산에 대응하는 정보 유출 방지 기술인 AI-DLP를 다룬다.",
+     "ko_points": [
+      "생성형 AI",
+      "AI-DLP",
+      "정보 유출 방지"
+     ]
     },
     {
      "id": "a787547b50810faa",
@@ -2243,7 +2898,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "동원이 AI 이노피아드를 개최하고, 김남정 회장이 AI 직원과 협업하는 역량의 중요성을 강조했다.",
+     "ko_points": [
+      "동원",
+      "김남정 회장",
+      "AI 이노피아드"
+     ]
     },
     {
      "id": "ed7c0296273b4fde",
@@ -2261,7 +2922,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "파이오니어가 마이크로소프트와 협력해 차량용 생성형 AI 에이전트를 개발한다.",
+     "ko_points": [
+      "파이오니어",
+      "마이크로소프트",
+      "차량용 생성형 AI"
+     ]
     },
     {
      "id": "f512686c026d83a0",
@@ -2279,7 +2946,12 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Cube Sandbox 1.0은 AI 에이전트가 작업 단계를 옮겨도 작업 공간을 보존하도록 할 계획이다.",
+     "ko_points": [
+      "Cube Sandbox 1.0",
+      "단계 간 작업 공간 보존"
+     ]
     },
     {
      "id": "7786ba49d7d01a19",
@@ -2295,7 +2967,12 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "기업용 소프트웨어 업계가 AI 시대에 맞춰 수익모델을 다변화하고 있다.",
+     "ko_points": [
+      "기업용 소프트웨어",
+      "수익모델 다변화"
+     ]
     },
     {
      "id": "7122d9951bbe2c41",
@@ -2311,7 +2988,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "비고스가 공문 작성과 정책 검색을 지원하는 공공기관 특화 AI를 출시했다.",
+     "ko_points": [
+      "비고스",
+      "공공기관 특화 AI",
+      "공문 작성·정책 검색"
+     ]
     },
     {
      "id": "fa1ab5c0b736181f",
@@ -2327,7 +3010,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "AI 검색 광고가 확대되면서 답변 화면에서 상품과 서비스를 탐색하는 방식이 늘고 있다.",
+     "ko_points": [
+      "AI 검색 광고",
+      "답변 화면",
+      "상품·서비스 탐색"
+     ]
     },
     {
      "id": "028a68fe40e42618",
@@ -2343,7 +3032,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "티쓰리큐가 과기정통부의 ‘우수 기업부설연구소’로 재지정됐다.",
+     "ko_points": [
+      "티쓰리큐",
+      "과기정통부",
+      "우수 기업부설연구소"
+     ]
     },
     {
      "id": "a91e523f8309c706",
@@ -2407,7 +3102,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "생성형 AI가 영상 시안과 편집에 적용되고, 소재 검수까지 제작 공정에 포함되고 있다.",
+     "ko_points": [
+      "생성형 AI",
+      "영상 시안·편집",
+      "소재 검수"
+     ]
     },
     {
      "id": "380abf4e1b97e690",
@@ -2453,7 +3154,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "산업계가 2027년 미국 현지 생산과 피지컬 AI·에이전트 AI에 주력한다.",
+     "ko_points": [
+      "미국 현지 생산",
+      "피지컬 AI",
+      "에이전트 AI"
+     ]
     },
     {
      "id": "24f04faeeb73c120",
@@ -2491,7 +3198,13 @@
      "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "비고스가 공공기관 행정업무의 인공지능 전환을 지원하는 맞춤형 ‘참AI’를 출시했다.",
+     "ko_points": [
+      "비고스",
+      "참AI",
+      "공공기관 행정업무"
+     ]
     },
     {
      "id": "77779f438ea14125",
@@ -2565,7 +3278,12 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Two Minute Papers의 영상 제목은 앤트로픽이 사용자 컴퓨터에 무언가를 넣었다는 내용을 내세운다. 제공된 설명은 후원·출처 링크 위주여서 구체적인 기능과 변경 사항은 확인할 수 없다.",
+     "ko_points": [
+      "Two Minute Papers",
+      "앤트로픽"
+     ]
     },
     {
      "id": "58ffb9a82713c4c1",
@@ -2668,7 +3386,13 @@
      ],
      "focus": 3,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "2026년 12월 10일 코엑스에서 열린 Qwen·AutoRAG 해커톤의 현장 영상이다. 개발자들이 약 복용을 챙기는 돌봄 로봇과 업무 인수인계 AI 봇을 만들고 오픈소스에 기여한 사례를 담았다.",
+     "ko_points": [
+      "Qwen",
+      "AutoRAG",
+      "돌봄 로봇·인수인계 봇"
+     ]
     }
    ]
   },
@@ -2808,7 +3532,13 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "Sstobo/bloodlathe는 이미지를 뼈대 구조와 절차적 애니메이션을 갖춘 3D 모델로 바꾸는 Blood 언어 기반 처리 도구다. Claude Code나 Codex 에이전트로 실행할 수 있다.",
+     "ko_points": [
+      "bloodlathe",
+      "이미지→3D 모델",
+      "Claude Code·Codex"
+     ]
     },
     {
      "id": "a81f32c9c97b4ac2",
@@ -2934,7 +3664,13 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "AIRnakman/ai-benchmarking은 AI API 게이트웨이 순위·비교를 내세운 저장소다. 소개에는 OpenAI API 재판매와 클로드 API 중계·할인이 나열돼 있으나, 평가 방법이나 성능 수치는 없다.",
+     "ko_points": [
+      "AI API 게이트웨이",
+      "OpenAI API 재판매",
+      "클로드 API 중계"
+     ]
     },
     {
      "id": "f14d0cfdd8357b88",
@@ -3058,7 +3794,17 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "BloodCraft Anything v5.0은 역공학·보안·다국어 이식·화면 없는 에이전트 실행 도구 104개 이상을 4.5MB 실행 파일 하나에 묶었다. 리눅스·macOS·윈도를 지원한다.",
+     "ko_points": [
+      "v5.0",
+      "104개 이상 도구",
+      "4.5MB 실행 파일"
+     ],
+     "ko_big": {
+      "value": "4.5MB",
+      "label": "실행 파일 크기"
+     }
     },
     {
      "id": "2319fd6508238c4a",
@@ -3106,7 +3852,13 @@
      ],
      "focus": 2,
      "first_seen": "2026-12-30",
-     "new": false
+     "new": false,
+     "ko_summary": "HFZL4444/agy-bili는 빌리빌리 영상을 자막 중심으로 읽는 플러그인·MCP 서버로, 구글 안티그래비티·클로드 코드·코덱스를 지원한다. QR 로그인 유지·자동 갱신, 자막 분할 조회, 인기·최신 댓글 조회와 FFmpeg 기반 주요 프레임·음성·클립 추출을 제공한다.",
+     "ko_points": [
+      "자막 중심 영상 읽기",
+      "QR 로그인 자동 갱신",
+      "FFmpeg 추출"
+     ]
     },
     {
      "id": "d865c2082633e456",
@@ -3179,7 +3931,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
-     "new": true
+     "new": true,
+     "ko_summary": "unicodef1wn/aiskilltree는 76개 기술 분야에 걸쳐 학습 자료 53,584개를 모은 AI 학습 로드맵이다. AI 에이전트, 로컬 대규모 언어모델, 머신러닝, 생성형 AI를 다룬다.",
+     "ko_points": [
+      "aiskilltree",
+      "학습 자료 53,584개",
+      "76개 기술 분야"
+     ],
+     "ko_big": {
+      "value": "53,584개",
+      "label": "학습 자료 수"
+     }
     }
    ]
   }

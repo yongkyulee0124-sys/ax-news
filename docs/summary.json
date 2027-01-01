@@ -10,7 +10,7 @@
     "total": 150,
     "new": 104
    },
-   "digest": null,
+   "digest": "• 에이전트 평가는 안전 실패와 소프트웨어 취약점의 연계(AgentS²Range), 다단계 전문 시청각 작업 수행 능력(OmniALE)을 살핀다.\n• EvoCost는 작업 성능을 유지하며 불필요한 상호작용을 줄이고, GROVE는 자율 연구 에이전트의 해법 탐색 다양성을 높인다.\n• Qwen·AutoRAG 해커톤에서는 복약을 챙기는 돌봄 로봇과 업무 인수인계 AI 봇 개발, 오픈소스 기여 사례가 소개됐다.",
    "highlights": [
     {
      "title": "Qwen과 AutoRAG로 어디까지 만들 수 있을까? | AutoRAG Build with Qwen Hackathon | 현장 스케치🎥",
@@ -22,7 +22,7 @@
       "문서·업무자동화",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "2026년 12월 10일 코엑스에서 열린 Qwen·AutoRAG 해커톤의 현장 영상이다. 개발자들이 약 복용을 챙기는 돌봄 로봇과 업무 인수인계 AI 봇을 만들고 오픈소스에 기여한 사례를 담았다."
     },
     {
      "title": "Anthropic criticized for data collection with Claude; users encouraged to update to the latest version to avoid data theft",
@@ -32,7 +32,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "Claude의 데이터 수집에 대한 Anthropic 비판과 데이터 탈취를 피하기 위한 최신 버전 업데이트 권고를 다룬다."
     },
     {
      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
@@ -42,7 +42,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "AgentS²Range는 AI 에이전트 시스템을 상대로 여러 단계에 걸친 자율 사이버 공격을 평가하는 벤치마크다. 위험을 따로 평가하던 기존 방식에서 나아가, 에이전트의 안전 실패와 소프트웨어 취약점이 정보·제어·권한·상태의 연결을 통해 어떻게 맞물리는지 살핀다."
     },
     {
      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
@@ -52,7 +52,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "EvoCost는 실행 경험을 학습해 에이전트의 작업 성능을 유지하면서 불필요한 상호작용을 줄이는 프레임워크다. 기록 압축이나 조기 종료에 집중한 기존 방식과 달리, 실행 단계 사이의 의존관계를 복원해 비용을 줄일 기회를 찾고 실행 제어 방식을 개선한다."
     },
     {
      "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
@@ -62,7 +62,7 @@
       "에이전트",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "GROVE는 과학 문제를 푸는 자율 연구 에이전트가 다양한 해법을 탐색하도록 돕는 3단계 프레임워크다. 기존 시스템이 초기에 좁은 범위만 살피고 비슷한 해법에 일찍 몰리는 문제를 겨냥해, 시작 방향을 넓히고 탐색의 다양성을 유지한다."
     },
     {
      "title": "unicodef1wn/aiskilltree",
@@ -72,7 +72,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "unicodef1wn/aiskilltree는 76개 기술 분야에 걸쳐 학습 자료 53,584개를 모은 AI 학습 로드맵이다. AI 에이전트, 로컬 대규모 언어모델, 머신러닝, 생성형 AI를 다룬다."
     },
     {
      "title": "Sstobo/bloodlathe",
@@ -83,7 +83,7 @@
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "Sstobo/bloodlathe는 이미지를 뼈대 구조와 절차적 애니메이션을 갖춘 3D 모델로 바꾸는 Blood 언어 기반 처리 도구다. Claude Code나 Codex 에이전트로 실행할 수 있다."
     },
     {
      "title": "Omni Agents' Last Exam",
@@ -94,7 +94,7 @@
       "문서·업무자동화",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "OmniALE는 에이전트가 실제 전문 시청각 작업을 여러 단계에 걸쳐 수행하는 능력을 평가하는 벤치마크로, 88개 과제를 담았다. 단순 질의응답이나 개별 편집 중심의 기존 평가에서 나아가, 작업 간 연결된 판단과 제작 기준을 평가하려 한다."
     }
    ],
    "errors": 1
