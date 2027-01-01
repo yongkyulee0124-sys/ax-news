@@ -49,6 +49,18 @@
   ]
  },
  {
+  "title": "Grok 5 and River-1-Base",
+  "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+  "source": "Simon Willison",
+  "section": "주요 발표",
+  "sources": [
+   "Simon Willison"
+  ],
+  "tags": [
+   "LLM"
+  ]
+ },
+ {
   "title": "Google Discloses Hackers Stole Code for Two Gemini 4 Models in Cloud Test Environment Breach",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vbzRycmJuM1FpQWRYUGNOOTBCOEprUURwNEdoamg2SmQ4ZXhPVzBYbTNJZnZ4OXFWTnhiT1RlQ3FkTWRjQ01qQzkxZTdybjVRMG9CeXJoMFBiQ3RLTFBycDRCeTFqQ0dHWGNBRENmOUpQNmMyMXpWYm1tOA?oc=5",
   "source": "VOCO News",
@@ -73,16 +85,6 @@
   ]
  },
  {
-  "title": "Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtbk4wb2g5Q0xYc1Rta1ZFRDVNM3laV0IxaDNhaTZyWkUxbVRhYWo3WEZlazI3TjV6dF9zN202cmlTaXZsMjlDc0x4WlA4Nlg4aktSWXRxWkd0b2hldURYME1seFlRX3NhRkxvanNIRWNVZ0dGNHc?oc=5",
-  "source": "BigGo Finance",
-  "section": "주요 발표",
-  "sources": [
-   "BigGo Finance"
-  ],
-  "tags": []
- },
- {
   "title": "구글이 꼽은 2026년 AI 활용 팁과 프롬프트 70가지",
   "link": "https://news.hada.io/topic?id=39829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
   "source": "GeekNews",
@@ -97,8 +99,23 @@
   ]
  },
  {
-  "title": "Automating Planning Research with AI Agents",
-  "link": "https://arxiv.org/abs/2612.48240",
+  "title": "Qwen과 AutoRAG로 어디까지 만들 수 있을까? | AutoRAG Build with Qwen Hackathon | 현장 스케치🎥",
+  "link": "https://www.youtube.com/watch?v=A0tIt5f5K34",
+  "source": "테디노트 TeddyNote",
+  "section": "화제 영상",
+  "sources": [
+   "테디노트 TeddyNote"
+  ],
+  "tags": [
+   "에이전트",
+   "LLM",
+   "문서·업무자동화",
+   "오픈모델"
+  ]
+ },
+ {
+  "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+  "link": "https://arxiv.org/abs/2612.49047",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [
@@ -107,26 +124,12 @@
   "tags": [
    "에이전트",
    "LLM",
-   "문서·업무자동화"
+   "제조·산업"
   ]
  },
  {
-  "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
-  "link": "https://arxiv.org/abs/2612.48044",
-  "source": "arXiv",
-  "section": "에이전트·업무자동화 논문",
-  "sources": [
-   "arXiv"
-  ],
-  "tags": [
-   "에이전트",
-   "LLM",
-   "문서·업무자동화"
-  ]
- },
- {
-  "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
-  "link": "https://arxiv.org/abs/2612.45911",
+  "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+  "link": "https://arxiv.org/abs/2612.48936",
   "source": "arXiv",
   "section": "에이전트·업무자동화 논문",
   "sources": [

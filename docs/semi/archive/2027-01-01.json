@@ -1,0 +1,2276 @@
+{
+ "app": {
+  "id": "semi",
+  "title": "반도체 데일리",
+  "subtitle": "계측·검사 중심의 반도체 산업 뉴스, 논문, 특허",
+  "accent": "#2563eb",
+  "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
+ },
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T10:24+09:00",
+ "digest": null,
+ "highlights": [],
+ "sections": [
+  {
+   "id": "metrology",
+   "title": "계측·검사 뉴스",
+   "items": [
+    {
+     "id": "885392c09342c229",
+     "title": "KLA Corporation Shares Decline Amid Persistent Semiconductor Equipment Weakness",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBod1NET1VuMVRRTGdFbXl5b3dyUGo4NWl6OFp5UXdVYWpNdjVmZGpOM1FQc0xqLTlWYVdNQTRaRWNCNXZkZEdTNEVScXkxeG5NOUR4elNNSlRnNHE0eVlvc2FB?oc=5",
+     "summary": "",
+     "published": "2026-12-31T16:32:00+00:00",
+     "source": "재경일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "3750973f2eb2b6c0",
+     "title": "폼팩터, AI 반도체 검사시장 공략…HBM 생산 확대에 기술 경쟁력 주목",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weXdkVG9hZ3J6a18zRlRSZ2FOWndFeExKR0pMN3EwRWlUS01HWUh2aGs3NXJqaDZGTUF1Rnl2OUxfWEMwdkgxWEZ4bmVheTJiOUR1UWxSY0xRVUprY1pETnhLTUZkelk?oc=5",
+     "summary": "",
+     "published": "2026-12-31T11:56:41+00:00",
+     "source": "제민일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징",
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "ef5f63cd6340dc0e",
+     "title": "Helium Ion Microscopes Market Growth by 2035 as Advanced Semiconductor Inspection Needs Expand",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU0ZtWlRqNjJTMDJqZV9oV1RWYnd4d1NCbGoya05lRnFpdXZiLUJKbDV0Qy1pWDdyZ3VuU3d3OVdDOEFpXzYteGJlZ2VicE1HYU95Z2x2MHJEWWJTNnpjQllTVXViY1JGd2xmbGF1OTI2RXpiSFhidElZMWZ2MUZrU0hBeWhEdzVFUml0UThYNEktX3VoRHd6WXRXLUlpMmtmQjl0aE05bjQzeUthOXEwS0ZfazNMbDk0QWw4OU8wSlIzUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T11:46:18+00:00",
+     "source": "IndexBox",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "44991698f7e3ab9b",
+     "title": "레이저 빔 분할 기반 반도체 계측 및 검사용 고출력 극자외선(EUV) 광원 기술 개념도",
+     "link": "https://news.google.com/rss/articles/CBMipAdBVV95cUxOb2VtYnVaSTFUQ2JnbEZzR0RaUzNDUGJPdFplMVJSNVFtYi1YcF9hYU1zLXhkQUt4WEFLcDM0TlVJT3p0SHJmOXhpM0hWdWswU0lSZWtLYUhEcnctUEtMbEtON2NMY0plSW9iaFdSTGhSVDlGQmUwT0VPTlRVT1gtODdkbWFSdngzNzJ2QTEtR0VnS3NybUF0MGtxcU9DWjJNVXBzRFJwSHNBR1NvcFYyLUVDbm5jaFgwTExsNm9URGFIVFFrLXI2NTF5WDRRQWpPXy1KRkc0ZVBaZjduWFMwWnA2bFdhdmoxNGt4Y2VPa29PRlVuc2lNN0ZlRWF1ZUJiSDhTVXVoTDdQbFFSZEhuS29uVjRXZGlURUc0Q0EtZk02dVVPTk92WU5jNlI5bkRNWjMtRy1JeFBLeFBUVVlpdDFOZmJtVzFoZFdKWU1xN3dEWWxjTEhuNTlqd2lGWG13Tmw3NE5DM3V2SjM5dUhPNkVockMzT29TRmtRMlgwdnJhY29TUXZCd09FVHJHRDVRalRYU0V6Q1pwZGp6ckw3T1FrbWJrOUV1X2lwcExmaXBUWURrRlRyalhTMFUxXzduS3Ywc0JHQTBILVBCWml4c0Z4azdCUjFhNU5KQUJHXzJVdy1lYkVYS3JfVDRkNFZYZjY2bXA4ckFtT3V6UmhTVFRJQzhjRW9XaldJRzh3QkNYMzhOdTViTlB3bFVIbmZuQ1preHlpcWRUcEx4M01NU1BKS1dGN0o5ZUpaY3R6SkRvQ3dZOFRTdEF0bjRlQzJHQzMwYnlpYUFYZFNCR3YxcE1JOTVlWHJmQS1adVJ6NnFsSkV6M0pELXAxTVdLMnd5RHhHQ2YxZTRwZV9hd3RSX2dHWVJNOWtnWlg2NU1rR3UtLW5sMFNaVUlLWmpHZzhldnVEVjFQSHhpSGw5NWpZVjg4NFV6Z0w5ZHZzTUF0eUFSQWJsLVhPLV9KZjBRWVFPMHNkR2RmazlRRTFBeVc4TVdTbWt6QWRWc3NXU1pUUGZBcjdfM0xaWFZWYnFZUUc2MFFvbUEtT1hFeWJYMkFnS0Fwc2dWZTZhQ3ZTWF94YkItZ1BMRWJpa3NIRUJiMm54TC1FN2J2bF9waXVWTzRHTUFyM0JxaXRWY050aEh3QkFiTmhGV1BMejFVRkMzOUh5dXg5U2FBUm9NWTlOdXQtWW4xZzhOS042UEtORGZuNExHakhqT3dKczQ0blMtNlU0WDRxcQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T09:21:40+00:00",
+     "source": "전자신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "EUV·리소"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "bd53ea971f91633c",
+     "title": "테일러 홉슨, 140년 정밀 계측 기술로 반도체·항공우주·방산시장 강화",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MQmJUWnJZUWhuLXBYdHdfVG5uM0lEVVdCZmxoVjZWcFhnVUJaUF92SnhuU0N6UFd4UnJZRVI0UVZCTTFYaVpKSEczYWR6dw?oc=5",
+     "summary": "",
+     "published": "2026-12-31T00:50:00+00:00",
+     "source": "www.dt.co.kr",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "테일러 홉슨이 140년의 정밀 계측 기술을 바탕으로 반도체·항공우주·방산 시장 공략을 강화한다.",
+     "ko_points": [
+      "테일러 홉슨",
+      "정밀 계측 140년",
+      "반도체·항공우주·방산"
+     ],
+     "ko_big": {
+      "value": "140년",
+      "label": "정밀 계측 기술 역사"
+     }
+    },
+    {
+     "id": "2054fcacaf9082cf",
+     "title": "Top Rated Granite Measuring Instrument Exporter ZHHIMG: Why Global Aerospace Metrology Labs Trust Jinan Granite",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaG9QbXZYMmpDNTlxVUYybE1xeTJ6MnM0WnM0bFNOeno4SDFVR0NIZDd1RWRsMDRKYnA0VER0b0wtQ2d4WXJ2NTBjXzNkcXduRVBDSzU4QzdrTnlUMGNSZlBmMVgwTVB5cjIxN25xMDRlT3hFS2hJMEpQSFNSZnd6NGNYbGF4OVBYLTFGdndnRHhVcWx3ZzJWRHlB?oc=5",
+     "summary": "",
+     "published": "2026-12-30T23:28:04+00:00",
+     "source": "openPR.com",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "5d9a668e4e83fd54",
+     "title": "KLA and Teradyne Are Both Down 55% From Their Highs: Which Is the Better Buy?",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkJkc0FpYnAwMkFoZE1SSk1Ea0N1ek1hdnd3SzhCaWFUVzFvMWczQXVYeThOS3FQRXE0aG9jRVV2SGY0UXlWNVU3TERZOExYT3NURzBhclpVQmFIT2xOX3ZVODlETWF5LWlJYVJ5TFdtM2J3STlTNUgtNnF3WWxBN2Uxa0RfbE53Y2RUcWxZRDdKMEViYTdpVHVmeHFpM01yYXc?oc=5",
+     "summary": "",
+     "published": "2026-12-30T15:39:19+00:00",
+     "source": "TIKR.com",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "a26576350baf691e",
+     "title": "Angkun raises $150M to break KLA's grip on chip inspection",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTRUZDJabndEQjVNZnRLdnVwVEVqc1JTT2hNeXdkNEd4WGVWYV9fMi1RY0dmenN4OWdrZjBIUUN0Wm53UzNRa0pQUXhJaUkwNGgxcHlnRG5UWHZUaUVvWkpqVWZ3aEZGTEp5cTVlaXNFdklOYzRIbWtJSVJMZWJuOHhKZjlpd2ZQd0NFT2gxeWlqNElNZFE?oc=5",
+     "summary": "",
+     "published": "2026-12-30T11:45:39+00:00",
+     "source": "Dealroom",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "앙쿤이 KLA의 칩 검사 시장 지배력에 도전하기 위해 1억5000만달러를 조달했다.",
+     "ko_points": [
+      "앙쿤",
+      "1억5000만달러 조달",
+      "KLA 칩 검사"
+     ],
+     "ko_big": {
+      "value": "1억5000만달러",
+      "label": "자금 조달 규모"
+     }
+    },
+    {
+     "id": "692749fa31383f2b",
+     "title": "Chip Stocks Slide as Intel, Teradyne, Camtek and Amkor Lag a Soft Market",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYXFSdl9KbU5GN3VacV9pQzBtd3Z0YmI1ZXd6dGNnbEYyb20wUGoyMDc2Unc4OXJaZTAwbTdtcjEzT2J3NnA5ZEprOWRadFdQOGFjUldDZVB0T0xkaHdPTk1vSEhKUHQzR0dmbU1lTlltbi1meGc?oc=5",
+     "summary": "",
+     "published": "2026-12-29T23:25:00+00:00",
+     "source": "BigGo Finance",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "반도체 주가가 하락한 가운데 인텔·테라다인·캠텍·앰코가 약세장보다도 부진한 흐름을 보였다.",
+     "ko_points": [
+      "반도체주 하락",
+      "인텔·테라다인",
+      "캠텍·앰코"
+     ]
+    },
+    {
+     "id": "8970c934028164ac",
+     "title": "Here's the Short Version of Camtek's Earnings: 3 Takeaways",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2ZZNlVQb05KUWdQbTZBcnNkNnAtbTB5MEFFUWt2ZzlwblJxa01wSElNU25fMXRzcFA3WndtemNOQ1U4V2JTY2ppNTZDV3RsSU0tMnFmUUZBaGh2enRUbFVFRWFtdVNSdzBaRENaWi1vdS0wT2Y2WDBZaVF4dEUwbFY5SUI4RXM?oc=5",
+     "summary": "",
+     "published": "2026-12-29T16:50:00+00:00",
+     "source": "Nasdaq",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "캠텍 실적의 핵심 요점 세 가지를 다룬 기사다.",
+     "ko_points": [
+      "캠텍 실적",
+      "핵심 요점 3개"
+     ],
+     "ko_big": {
+      "value": "3개",
+      "label": "실적 핵심 요점"
+     }
+    },
+    {
+     "id": "97f6a17fb72fe11d",
+     "title": "Multispot HHG Increases EUV Output for Semi Defect Inspection | Research & Technology | Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObC04Y19nVFA2Z3ZaS2VHc1F4Rkl6dElSV3NxOGoycXNtWGg0aE9GVV9ER3RWWEVsOXZWOS0wNURBMTM4cVRUQnF0VmdpYVliWDFUNFFLMENmZUtMSS0xcWpHOHNQcHFXVS1uVjRhbWg4Y2hQNHRQUG5SSlB2SmJZUjd3U0RoNUJqZkJfYWZtUzRtZw?oc=5",
+     "summary": "",
+     "published": "2026-12-29T12:00:00+00:00",
+     "source": "Photonics Spectra",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "EUV·리소"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "여러 지점에서 고차고조파(HHG)를 생성하는 방식으로 반도체 결함 검사용 극자외선(EUV) 출력을 높인다.",
+     "ko_points": [
+      "다중 지점 HHG",
+      "EUV 출력 증가",
+      "반도체 결함 검사"
+     ]
+    },
+    {
+     "id": "947aa89c262e140e",
+     "title": "민경선 고양시장, 반도체 검사장비 제조기업 ‘SRC’ 방문",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SWFlKZTltWHhIRy1xQW16RnMwaXJGdTRQejljcW9Sb0w5NHh2RlRvbkdWQkxoQ3JZWDY2S1NpYVF5QkZqMHd2WGxXQkViME41MmwwT3pReEk2LXZRODhOUg?oc=5",
+     "summary": "",
+     "published": "2026-12-29T08:15:19+00:00",
+     "source": "NSP통신",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "민경선 고양시장이 반도체 검사장비 제조기업 SRC를 방문했다.",
+     "ko_points": [
+      "민경선 고양시장",
+      "SRC",
+      "반도체 검사장비"
+     ]
+    },
+    {
+     "id": "536da2a21e58846e",
+     "title": "【Lumax International FY2026 Q3 Earnings Call】Revenue Up 14.35% Year-on-Year but Profit Stagnates: Delayed Process Control Projects Drag Gross Margin Down to 31.2%, EPS Edges Lower to NT$7.65",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sNlZSTmVVdmJxai1TTldUNDNfd3ZxdWo1QmNVUUxDVWFZa3pOelNtaWF2ckZ2QXVSNEIyb0dJUkRxWUpYWWhydmItaWhpOV8zQ0lZeUhfQ0FDM1RYcU5TWjRR?oc=5",
+     "summary": "",
+     "published": "2026-12-29T07:44:00+00:00",
+     "source": "finance.biggo.com",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "계측·검사장비"
+     ],
+     "focus": 1,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "루맥스 인터내셔널은 2026회계연도 3분기 매출이 전년 동기보다 14.35% 늘었지만 이익은 정체됐고, 공정 제어 프로젝트 지연으로 매출총이익률이 31.2%로 하락하고 주당순이익도 7.65대만달러로 소폭 줄었다.",
+     "ko_points": [
+      "매출 증가율 14.35%",
+      "매출총이익률 31.2%",
+      "주당순이익 7.65대만달러"
+     ],
+     "ko_big": {
+      "value": "14.35%",
+      "label": "전년 동기 매출 증가율"
+     }
+    },
+    {
+     "id": "18a2380a7655698b",
+     "title": "미래산업, 반도체 검사장비 공급계약 종료일 정정…2027년 2월26일",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByaC12SHdNalNwcm45dWwxLUEwUi0zQXdNckgwckpZR2dld3FJRzktTWtBaW5CZU13VkNFOFJ5M2cteGdweWlubFliQk1CMzN1anVLQXFGU3ZNeEZtal9yNWUwSXlYcmFXTEI3eA?oc=5",
+     "summary": "",
+     "published": "2026-12-29T05:39:54+00:00",
+     "source": "파이낸스투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "미래산업이 반도체 검사장비 공급계약 종료일을 2027년 2월 26일로 정정했다.",
+     "ko_points": [
+      "미래산업",
+      "반도체 검사장비",
+      "계약 종료일 정정"
+     ],
+     "ko_big": {
+      "value": "2027.2.26",
+      "label": "정정된 계약 종료일"
+     }
+    },
+    {
+     "id": "57a104a83d5df152",
+     "title": "디아이, 종속사 241억 원 반도체 검사장비 공급… SK하이닉스 충칭과 계약",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Q1BLRTlWTHpITWNyVllXZDJmZXotbUxZYVQxbVZDcXZDU2tzVkROUUFaN1Y2QzQ5M3o2bjE0R0cwT2hMd2M1MWJNeHprMnlBd3RCTldrM2dhVTVzSUNYU1c5T1JodmNiNnRzVA?oc=5",
+     "summary": "",
+     "published": "2026-12-29T02:34:59+00:00",
+     "source": "파이낸스투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-29",
+     "new": false,
+     "ko_summary": "디아이 종속사가 SK하이닉스 충칭과 241억원 규모의 반도체 검사장비 공급 계약을 맺었다.",
+     "ko_points": [
+      "디아이 종속사",
+      "SK하이닉스 충칭",
+      "반도체 검사장비"
+     ],
+     "ko_big": {
+      "value": "241억원",
+      "label": "공급 계약 규모"
+     }
+    },
+    {
+     "id": "b02a114153ad3251",
+     "title": "세계 산업용 마이크로포커스 X선 검사 장비 시장 규모, 2026년 9억 3,300만 달러에서 2032년 16억 1,600만 달러로 확대",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VUExhcVB0ZHlDX2FvVnJKS05MaWRQeDNUR0VWckpiM2tVcUhCRDh3OEVDbW5HTzV3WklMSEMwZzZlVmdKaEpLTkNKMS1VU3Jrak9oNk9Vd1EzdGU4TUVz?oc=5",
+     "summary": "",
+     "published": "2026-12-28T05:56:45+00:00",
+     "source": "note",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "세계 산업용 마이크로포커스 X선 검사장비 시장은 2026년 9억3300만달러에서 2032년 16억1600만달러로 확대될 전망이다.",
+     "ko_points": [
+      "마이크로포커스 X선",
+      "2026년 9억3300만달러",
+      "2032년 16억1600만달러"
+     ],
+     "ko_big": {
+      "value": "16억1600만달러",
+      "label": "2032년 시장 전망"
+     }
+    },
+    {
+     "id": "c3bdf46ff98cb7ca",
+     "title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nSEZqTmcyNWs5UjlRREF3SUVSQ0cxdnkybDVGbk54aF9XY0pRelhLOG53cXo2RGszTkRqeXVaa3pObkxSQjNWTGJJaFdHa2daQW9OVWhRUjI2Ml9aTm45NzhIZ2NoTk1ub0pOTjB2S2hFNDdGbEkwV1pCdw?oc=5",
+     "summary": "",
+     "published": "2026-12-28T01:32:03+00:00",
+     "source": "디지털투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-28",
+     "new": false,
+     "ko_summary": "디아이가 삼성 중국 반도체법인과 210억원 규모의 반도체 검사장비 공급계약을 맺었다.",
+     "ko_points": [
+      "디아이",
+      "삼성 중국 반도체법인",
+      "반도체 검사장비"
+     ],
+     "ko_big": {
+      "value": "210억원",
+      "label": "공급계약 규모"
+     }
+    },
+    {
+     "id": "3c55f03820ac01eb",
+     "title": "디아이, 반도체 검사장비 210억 원 공급계약…삼성 중국 법인과 체결",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MelMwdzNfeVJjbmpvbXBSUnV6ZlR0cnBmbjJCOTR6SVJGLW1BN19IMXMyaUlnbnVrbHpZWnQzc2htbzlsTTFhTWxnc25aMzFldV9rNXU5VDJRZEdiU3Jva3E4eHByNWtWVEJ3NA?oc=5",
+     "summary": "",
+     "published": "2026-12-28T01:18:55+00:00",
+     "source": "파이낸스투데이",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "결함검사",
+      "계측·검사장비"
+     ],
+     "focus": 2,
+     "first_seen": "2026-12-28",
+     "new": false,
+     "ko_summary": "디아이가 삼성 중국 법인과 210억원 규모의 반도체 검사장비 공급계약을 체결했다.",
+     "ko_points": [
+      "디아이",
+      "삼성 중국 법인",
+      "반도체 검사장비"
+     ],
+     "ko_big": {
+      "value": "210억원",
+      "label": "공급계약 규모"
+     }
+    },
+    {
+     "id": "338dad4cc969b2d9",
+     "title": "Ultraviolet-Visible Imaging Spectroscopy Market Growth Builds by 2035 on Demand for Automated Quality Inspection - News and Statistics",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcEV5OTdTR3JLN2p2TUo2VTYwVGgxWUpKZExDbmh1ODEzeXNESEdXSVZsbWhHOHNwN1Q1UmJYV3ctZWdFSjBSLUJnWWZUVlVBT29XdUdWNlkxTjBIZ2RtTkNrSW1rVjc1eFA0TnBZRzNrbWdmZ3lkU3BqNDVzMVpieExXSjRjVXRWaXRwU28xU2lmZHA4SFBiUGs3SXRFUVB3OUc1cW82QkRxNkxRRlY2a21yYWJDeERVdi15X19XbzRXRVRwRE91dmJXSGl0VmVHYXQ5MlJQSjQ3ZDA?oc=5",
+     "summary": "",
+     "published": "2026-12-27T19:51:18+00:00",
+     "source": "IndexBox",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": false,
+     "ko_summary": "자동 품질검사 수요에 힘입어 자외선·가시광 영상 분광 시장이 2035년까지 성장할 것이라는 전망이다.",
+     "ko_points": [
+      "자외선·가시광 분광",
+      "자동 품질검사",
+      "2035년"
+     ],
+     "ko_big": {
+      "value": "2035년",
+      "label": "시장 성장 전망 시점"
+     }
+    },
+    {
+     "id": "6aa709eadcc73038",
+     "title": "Structured Illumination Microscopes Market Growth to 2035 Is Driven by Live-Cell Research and Semiconductor Inspection",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQakh3RFhZdXhodEhtQXhfWk55dW5UZE9mUDVQXzVsVmVUY20wQ1JQTXZDTEVXaXZKZi1YQUJ1SFNsUHBmZVlJcnUwS3lNWTRSUGk4T2lNdUc3UV9hX3MweFM5X2JQYk94VXZtVW5kdXpGaFpnRXhRb1NaeENrd0NZVE05ZzRpVXhXN1FzRV9MOVFrc3R6Zl9GTlpybVgwZ2JNa0Z4aTA3WGt0NjBSdkRUclQ4b25LcTFidk1EQ0xMUVpBVjY5NXlNNVRhWFVhOGdfMVRHN1dKaV9KUkNiOE1RdDBB?oc=5",
+     "summary": "",
+     "published": "2026-12-26T19:36:28+00:00",
+     "source": "IndexBox",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": false,
+     "ko_summary": "살아 있는 세포 연구와 반도체 검사가 구조화 조명 현미경 시장의 2035년까지 성장을 이끌 것으로 전망된다.",
+     "ko_points": [
+      "구조화 조명 현미경",
+      "살아 있는 세포 연구",
+      "반도체 검사"
+     ],
+     "ko_big": {
+      "value": "2035년",
+      "label": "시장 성장 전망 시점"
+     }
+    },
+    {
+     "id": "4b37d4831c6b8ba6",
+     "title": "KLA Corporation Shares Decline Amid Profit-Taking and Market Caution",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xMjd6QmZnaktKT3BsNUtKUW9CNXFGazlQV1kwQUN6RDBJcl9kNnZSd1RCRHRsZUFUcURFbV9BalZpNDcxQkxqZkx1WjMwVE5XQjhEaERyYWRTbzBWVlhraTB3?oc=5",
+     "summary": "",
+     "published": "2026-12-25T16:48:00+00:00",
+     "source": "재경일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": false,
+     "ko_summary": "KLA 주가가 차익 실현과 시장 경계감 속에 하락했다.",
+     "ko_points": [
+      "KLA",
+      "주가 하락",
+      "차익 실현"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "산업 뉴스",
+   "items": [
+    {
+     "id": "e5d0ae12430c1025",
+     "title": "Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/378027-beyond-moores-law-huaweis-three-dimensional-logicfolding-technology/",
+     "summary": "Huawei’s Kirin 9050 Pro, powering the Mate 90 Pro Max, introduces LogicFolding, a three-dimensional semiconductor integration technology designed to overcome conventional planar scaling limitations. Rather than relying exclusively on transistor miniaturization, HiSilicon increases integration density through vertical… Read More The post Beyond Moore’s Law: Huawei’s Three-Dimensional LogicFolding Technology appeared first on SemiWiki .",
+     "published": "2026-12-31T18:00:24+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "55dc0f1abe2d4802",
+     "title": "Interview: Taiwan’s chip research chief says international cooperation should prioritize results over rankings",
+     "link": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html",
+     "summary": "The National Institutes of Applied Research (NIAR) is the largest research-oriented legal entity under the National Science and Technology Council (NSTC), in charge of coordinating academic research efforts across Taiwan, with some comparing its status to that of the Interuniversity Microelectronics Centre in Belgium.",
+     "published": "2026-12-31T17:18:00+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261228pd229_files/2_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "0138079ecffb3013",
+     "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+     "link": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+     "summary": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+     "published": "2026-12-31T17:00:00+00:00",
+     "source": "Tom's Hardware",
+     "kind": "news",
+     "image": "https://cdn.mos.cms.futurecdn.net/pSy7xJedzqveFGvQJgoiTj-1920-80.jpg",
+     "tags": [
+      "EUV·리소",
+      "장비사",
+      "신공정"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "2782b4ef71bdd685",
+     "title": "A Bigger Design Space Is Only as Valuable as Your Ability to Explore It",
+     "link": "https://semiwiki.com/artificial-intelligence/378078-a-bigger-design-space-is-only-as-valuable-as-your-ability-to-explore-it/",
+     "summary": "How Synopsys is bringing physics-based simulation, AI-driven exploration, and intelligent workflows together in TCAD Sentaurus II. Designing a better semiconductor device is no longer just about optimizing its electrical performance. As architectures grow more complex and advanced packaging becomes central, engineers… Read More The post A Bigger Design Space Is Only as Valuable as Your Ability to Explore It appeared first on SemiWiki .",
+     "published": "2026-12-31T14:00:30+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [
+      "HBM·패키징",
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "754db3947b60a566",
+     "title": "Silver smuggling seizures surge 7X in Hong Kong",
+     "link": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
+     "summary": "Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.",
+     "published": "2026-12-31T12:40:00+00:00",
+     "source": "Tom's Hardware",
+     "kind": "news",
+     "image": "https://cdn.mos.cms.futurecdn.net/ZyoDYLTXgUvki46WUsfZAS-1920-80.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "58464360ce649b66",
+     "title": "Thailand seeks US talks as AI chip shipments stall",
+     "link": "https://www.digitimes.com/news/a20261231VL226/shipments-data-center-chips-investment-2026.html",
+     "summary": "Thailand is preparing for talks with Washington after suppliers suspended shipments of advanced artificial intelligence (AI) chips ordered by Thai buyers, putting the country's data center investment plans at risk.",
+     "published": "2026-12-31T08:13:22+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl226_files/2_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "36f10500913bc045",
+     "title": "Chip Industry Two Weeks In Review",
+     "link": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+     "summary": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM4E; silicon photonics gains momentum. The post Chip Industry Two Weeks In Review appeared first on Semiconductor Engineering .",
+     "published": "2026-12-31T08:01:40+00:00",
+     "source": "Semiconductor Engineering",
+     "kind": "news",
+     "image": "https://i0.wp.com/semiengineering.com/wp-content/uploads/2026/12/Screenshot-2026-12-28-at-9.22.58-AM.png?resize=746%2C381&ssl=1",
+     "tags": [
+      "신공정",
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "10c11a217ec11b6e",
+     "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
+     "link": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html",
+     "summary": "Samsung Electronics and SK Hynix are ahead in developing oxide transistors that could underpin a new generation of memory chips, with the first 3D DRAM featuring vertically stacked memory cells expected to emerge around 2029, according to Counterpoint Research.",
+     "published": "2026-12-31T04:12:30+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl219_files/2_b.jpg",
+     "tags": [
+      "신공정"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "5f27ebb2c805f71c",
+     "title": "US chip curbs threaten to disrupt China's fab operations",
+     "link": "https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html",
+     "summary": "Chinese chipmakers could face higher production costs, lower yields, and delays to expansion plans as the US moves to restrict access to spare parts and technical support for equipment already installed in their factories.",
+     "published": "2026-12-31T03:59:42+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl217_files/3_b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "ed4f0131bb2b651f",
+     "title": "What our most-read chip stories of 2026 say about 2027",
+     "link": "https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html",
+     "summary": "For most of 2026, DIGITIMES readers wanted to know who could build enough AI chips. The year's final weeks raised a harder question for 2027: who will be allowed to buy them, and who will pay?",
+     "published": "2026-12-31T03:58:30+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl218_files/2_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "95f72efd8c74c116",
+     "title": "OpenAI won't rule out building its own chip fab",
+     "link": "https://www.digitimes.com/news/a20261231VL214/openai-plant-2026-cost-broadcom.html",
+     "summary": "OpenAI has not ruled out building its own semiconductor fabrication plant as the ChatGPT maker expands its custom artificial intelligence (AI) chip program and seeks greater control over the supply and cost of computing power.",
+     "published": "2026-12-31T03:29:16+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl214_files/2_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "eaaaaea30dd2af1d",
+     "title": "China's chip, OLED and phone makers gain scale but still trail at the high end",
+     "link": "https://www.digitimes.com/news/a20261231PD213/apple-chips-samsung-2026-equipment.html",
+     "summary": "Chinese suppliers of memory chips and OLED panels gained a bigger role in the global electronics supply chain in 2026. Still, low yields, limited access to advanced equipment, and gaps in high-end orders show that added capacity has yet to bring technological parity.",
+     "published": "2026-12-31T02:51:48+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231pd213_files/1_b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "중국 메모리 반도체·OLED 패널 업체들이 2026년 세계 전자 공급망에서 비중을 키웠다. 다만 낮은 수율, 첨단 장비 접근 제한, 고급 제품 수주 격차로 생산능력 확대가 기술 수준의 대등함으로 이어지지는 못했다.",
+     "ko_points": [
+      "중국 메모리·OLED",
+      "낮은 수율",
+      "첨단 장비 접근 제한"
+     ]
+    },
+    {
+     "id": "8c2e50c4b8f1d8ee",
+     "title": "Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply",
+     "link": "https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html",
+     "summary": "TCL Zhonghuan plans to invest about CNY8.2 billion (US$1.23 billion) in a 12-inch silicon wafer base in Hefei, its second major 12-inch project in less than six months, as chipmakers' expansion and AI-related demand tighten wafer supply.",
+     "published": "2026-12-31T02:51:22+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl207_files/1_b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "TCL중환이 허페이에 약 82억위안을 투자해 12인치 실리콘 웨이퍼 생산기지를 추진한다. 6개월도 안 돼 추진하는 두 번째 대형 12인치 사업으로, 반도체 업체 증설과 AI 수요로 웨이퍼 공급이 빠듯해진 데 따른 것이다.",
+     "ko_points": [
+      "TCL중환",
+      "12인치 웨이퍼",
+      "6개월 내 두 번째"
+     ],
+     "ko_big": {
+      "value": "82억위안",
+      "label": "생산기지 투자 계획"
+     }
+    },
+    {
+     "id": "b9f4504288f02953",
+     "title": "Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers",
+     "link": "https://www.digitimes.com/news/a20261231PD212/expansion-12-inch-capacity-investment-materials.html",
+     "summary": "Xi'an ESWIN Material Technology plans two silicon wafer projects in Wuhan and Hefei with a combined investment of CNY15.7 billion (about US$2.35 billion), a build-out that could raise its total capacity above 3 million 12-inch wafers a month and intensify global competition.",
+     "published": "2026-12-31T02:47:13+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231pd212_files/2_b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "시안 ESWIN이 우한과 허페이에 총 157억위안 규모의 실리콘 웨이퍼 사업 두 건을 추진한다. 증설 후 전체 12인치 웨이퍼 생산능력이 월 300만 장을 넘을 수 있어 세계 공급 경쟁이 심해질 수 있다.",
+     "ko_points": [
+      "시안 ESWIN",
+      "우한·허페이",
+      "월 300만 장 초과 가능"
+     ],
+     "ko_big": {
+      "value": "157억위안",
+      "label": "두 사업 합산 투자액"
+     }
+    },
+    {
+     "id": "c0863a65f98b3bb5",
+     "title": "Inpaq taps AI HBM market with specialized inductors, eyes four growth engines in 2027",
+     "link": "https://www.digitimes.com/news/a20261231PD217/inpaq-growth-hbm-component-2027.html",
+     "summary": "Inpaq Technology, a Taiwanese maker of antennas and magnetic components affiliated with Walsin Technology, expects revenue to grow by double digits in 2027. It is counting on four markets: AI servers and high-bandwidth memory (HBM), low Earth orbit (LEO) satellites, automotive electronics and drones.",
+     "published": "2026-12-31T02:15:23+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231pd217_files/1_b.jpg",
+     "tags": [
+      "HBM·패키징",
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "대만 인팩이 특수 인덕터로 AI·HBM 시장을 공략하며 2027년 두 자릿수 매출 성장을 예상한다. 성장축은 AI 서버·HBM, 저궤도 위성, 차량 전장, 드론의 네 시장이다.",
+     "ko_points": [
+      "인팩 특수 인덕터",
+      "AI 서버·HBM",
+      "2027년 두 자릿수 성장"
+     ]
+    },
+    {
+     "id": "44b04f0611859cbc",
+     "title": "China's AI developers grow more dependent on Huawei chips as other supply routes narrow",
+     "link": "https://www.digitimes.com/news/a20261231PD218/huawei-chips-nvidia-deepseek-2026.html",
+     "summary": "Huawei's Ascend chips have shifted from a backup plan to the main choice for many Chinese AI model developers, as two of their usual sources of advanced computing power narrowed at almost the same time in late 2026.",
+     "published": "2026-12-31T02:13:57+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231pd218_files/2_2b.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "화웨이 어센드 칩이 중국의 여러 AI 모델 개발사에서 예비 대안에서 주력 선택지로 바뀌었다. 2026년 말 기존 첨단 연산 자원 공급 경로 두 곳이 거의 동시에 좁아진 영향이다.",
+     "ko_points": [
+      "화웨이 어센드",
+      "중국 AI 개발사",
+      "연산 자원 공급 축소"
+     ]
+    },
+    {
+     "id": "b40e80e28c834a3d",
+     "title": "Intel CEO turns to startup model to speed up CPU development as RosaicLabs link emerges",
+     "link": "https://www.digitimes.com/news/a20261231VL201/intel-ceo-startup-cpu-amd.html",
+     "summary": "Intel CEO Lip-Bu Tan wants an outside team to help the company develop CPUs faster and regain ground lost to AMD, an approach that could lead to acquiring a startup run by one of his longtime co-investors.",
+     "published": "2026-12-31T02:12:51+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl201_files/1_2b.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "인텔 CEO 립부 탄이 CPU 개발 속도를 높이고 AMD에 내준 입지를 되찾기 위해 외부 개발팀 활용을 추진한다. 이 방식은 오랜 공동 투자자가 운영하는 스타트업 인수로 이어질 가능성이 있다.",
+     "ko_points": [
+      "인텔 립부 탄",
+      "CPU 개발 가속",
+      "스타트업 인수 가능성"
+     ]
+    },
+    {
+     "id": "6d40f8a56a8eb1ff",
+     "title": "SK Hynix plans KRW9.31 trillion DUV scanner purchase from ASML for memory production",
+     "link": "https://www.digitimes.com/news/a20261231VL200/sk-hynix-duv-asml-production-equipment.html",
+     "summary": "SK Hynix plans to spend about KRW9.31 trillion (US$6.99 billion) on deep ultraviolet (DUV) scanners from ASML and related equipment to support memory chip production, an outlay equal to 5.3% of its total assets at the end of 2025, with deliveries scheduled to run until the end of 2028.",
+     "published": "2026-12-31T01:56:28+00:00",
+     "source": "Digitimes",
+     "kind": "news",
+     "image": "https://img.digitimes.com/newsshow/20261231vl200_files/1_2b.jpg",
+     "tags": [
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "SK하이닉스가 메모리 생산용 ASML 심자외선(DUV) 노광기와 관련 장비에 약 9조3100억원을 지출할 계획이다. 2025년 말 총자산의 5.3% 규모이며, 납품은 2028년 말까지 이어질 예정이다.",
+     "ko_points": [
+      "SK하이닉스·ASML",
+      "DUV 노광기",
+      "2028년 말까지 납품"
+     ],
+     "ko_big": {
+      "value": "9조3100억원",
+      "label": "장비 구매 계획액"
+     }
+    },
+    {
+     "id": "9d8c2b0535292f5e",
+     "title": "Could Today’s Semiconductor Shortages Become Tomorrow’s Overcapacity?",
+     "link": "https://semiwiki.com/semiconductor-manufacturers/377794-could-todays-semiconductor-shortages-become-tomorrows-overcapacity/",
+     "summary": "Semiconductor CAPEX is a leading indicator for semiconductor analysts like myself. TSMC CAPEX is the number one indicator for the semiconductor ecosystem given TSMC’s number one position in semiconductor manufacturing. The global semiconductor industry is experiencing an extraordinary expansion driven by artificial… Read More The post Could Today’s Semiconductor Shortages Become Tomorrow’s Overcapacity? appeared first on SemiWiki .",
+     "published": "2026-12-30T18:00:23+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "세미위키는 AI가 이끄는 반도체 산업 확장 속에서 현재 공급 부족이 향후 공급 과잉으로 바뀔 가능성을 다룬다. 설비투자를 선행 지표로 보고, 특히 TSMC의 투자를 반도체 생태계의 핵심 지표로 꼽는다.",
+     "ko_points": [
+      "반도체 설비투자",
+      "TSMC",
+      "공급 과잉 가능성"
+     ]
+    },
+    {
+     "id": "c1934f1c74a4667b",
+     "title": "Can a Supercomputer in a Package Be Secure by Design?",
+     "link": "https://semiwiki.com/3dic/377920-can-a-supercomputer-in-a-package-be-secure-by-design/",
+     "summary": "The semiconductor industry is moving beyond transistor scaling toward the integration of complete computational subsystems within advanced packages. Logic, high-bandwidth memory, photonics and advanced power delivery are expanding the possibilities for computing. But as computational capability and integration density… Read More The post Can a Supercomputer in a Package Be Secure by Design? appeared first on SemiWiki .",
+     "published": "2026-12-30T16:00:47+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "세미위키는 하나의 첨단 패키지에 연산 시스템을 통합할 때 설계 단계부터 보안을 확보할 수 있는지 다룬다. 로직·HBM·광통신·첨단 전력 공급의 결합이 트랜지스터 미세화를 넘어 연산 능력을 확장하고 있다.",
+     "ko_points": [
+      "첨단 패키징",
+      "로직·HBM·광통신",
+      "설계 단계 보안"
+     ]
+    },
+    {
+     "id": "a1088ae917bf9675",
+     "title": "Retrospective and a Farewell. Innovation in Verification",
+     "link": "https://semiwiki.com/eda/cadence/377917-retrospective-and-a-farewell-innovation-in-verification/",
+     "summary": "We’re pulling in our retrospective by a month. Paul Cunningham (GM, Verification at Cadence), Raúl Camposano (Silicon Catalyst, entrepreneur, former Synopsys CTO and lecturer at Stanford, EE292A) and I reflect on our six years of reviews. As always, feedback welcome. A Review of Six Years of Innovation Blogs This is my (Bernard’s)… Read More The post Retrospective and a Farewell. Innovation in Verification appeared first on SemiWiki .",
+     "published": "2026-12-30T14:00:39+00:00",
+     "source": "SemiWiki",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "케이던스의 폴 커닝햄, 실리콘 카탈리스트의 라울 캄포사노와 필자 버나드가 6년간의 검증 기술 혁신 리뷰를 돌아본다. 회고 시점을 한 달 앞당겼다.",
+     "ko_points": [
+      "검증 기술 혁신",
+      "6년간의 리뷰",
+      "회고 한 달 앞당김"
+     ],
+     "ko_big": {
+      "value": "6년",
+      "label": "검증 기술 리뷰 기간"
+     }
+    },
+    {
+     "id": "3552df791958cb38",
+     "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+     "link": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+     "summary": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year’s Special Reports Say About Where Chips Are Headed appeared first on Semiconductor Engineering .",
+     "published": "2026-12-30T08:01:20+00:00",
+     "source": "Semiconductor Engineering",
+     "kind": "news",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "올해 특별 보고서를 바탕으로 반도체 기술의 향방을 짚는다. 엔지니어가 2027년에도 마주할 기술 진전, 병목, 미해결 문제를 다룬다.",
+     "ko_points": [
+      "2027년",
+      "기술 진전·병목",
+      "미해결 문제"
+     ],
+     "ko_big": {
+      "value": "2027년",
+      "label": "기술 과제 전망"
+     }
+    }
+   ]
+  },
+  {
+   "id": "korea",
+   "title": "국내 뉴스",
+   "items": [
+    {
+     "id": "b4d7e8ce6dc0dd8a",
+     "title": "이상일 용인특례시장, 신년사.. “용인, 새해에도 새 역사 만든다”",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yMTFqWkFaWVBMckxFdVhaTG5LYW0zaUVSekxfRjRWNTdEdDVLYkw1VnBsd191Ny1MU3ZYN19PeDlNenBHeWtaczZqMjh6amZyRldzUm5xelk3RlQyNE1IUDg3ZWxMcXhlVnNmY21ldkVuQQ?oc=5",
+     "summary": "",
+     "published": "2027-01-01T00:18:38+00:00",
+     "source": "스포츠동아",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "d8d0b733e76cad51",
+     "title": "美 규제 앞둔 中 반도체, 외산 장비 의존 '여전'",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5NUljOE9vV3VZVGxnRE1YY1U0MDhpSHVSbUFLamRjbkREcU5hT0xZNVR4eFRhMzUwNGhqdTVWeEtnbHVZRU83blNnTEJ4aVZxTVhZWmt3T3ozLXNQQVBKT3FuNjVwOVVBMWxQdE5YTVHSAXRBVV95cUxNbWdfdENMcE1mLXo0ZTNaSFoycDRiZVRES1JiZDdIeUdvWnNOeTBJSmJBYnBsZm90bVYyNTF3VWFpZjFlcW05REEybXg0TEMwZ2ZVSFRWYVpUSlk4UFphUTllTEZDbjJrRzdIdmlWWUhCWW5hLQ?oc=5",
+     "summary": "",
+     "published": "2027-01-01T00:16:48+00:00",
+     "source": "IT조선",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "10a62e473c98ad24",
+     "title": "이상일 용인특례시장, 2027년 신년사 발표…“‘용인 르네상스 시즌2’로 글로벌 반도체 중심도시 도약”",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE11UGdabTRyV1hkOVg2bWpYS2VtZjN4QTNEZGphOXhFbi1yUy1Sb2hRdjFzVjU0YVlTS3F5NU4wZGZmYlNNSkIwUWJvcWRrYnljOWdqaVJXRWoweFBrdGRvckJXUQ?oc=5",
+     "summary": "",
+     "published": "2027-01-01T00:00:16+00:00",
+     "source": "뉴스팍",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "741e3789e95411fa",
+     "title": "[특집/2027년 산업별 전망 ① 반도체] AI 대전환에 반도체 산업 성장세 지속 전망…한국 경제 재도약 견인한다",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nWW1xcUZCZ3ZRRklQQThHak9NVGNaZnZrUkNubG9OYUZIRUgyZ0QwdjNvOXQ1MFhFWXhKblBBN1VXRFE3RmNJS2JKYlJ1bTRrdVJWeTY2TE9vbjZKT2ZKZHY2bXFWeXFwckM4WFBB?oc=5",
+     "summary": "",
+     "published": "2027-01-01T00:00:00+00:00",
+     "source": "코리아포스트 한글판",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "bd6cdbbc3e932b95",
+     "title": "中 반도체 업계, 중고 장비 뜯어 부품 조달…외국 장비 의존 여전",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CU0Y3U0hmRmpkeUdYZl8wenh6aGU2QUpza1Z4djZNUWsxSk15ekFNdXR2QV9kVXhNZGN0dm9fVVczdU5VeWFUdHZMY19aYWpScEpjUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T23:44:04+00:00",
+     "source": "AI 매터스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "f6ec4e9860cac1f9",
+     "title": "삼성전자는 하루 1조씩 버는데…내 지갑만 얇아진 이유 [박종관의 정책관통]",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMblVheGt6SllNbDVubTl6VEo0NVc2TnlkNEVFOXprR0JjN3phZXU1aHNYZndPZ0NHdzJwUmhGOHVVWXlYNHpRd3NMV1c0S3ptVm5jSGUxM1hLZw?oc=5",
+     "summary": "",
+     "published": "2026-12-31T23:40:00+00:00",
+     "source": "한국경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "8aa69520f25d4719",
+     "title": "美·中 반도체 전쟁 재점화…삼성·SK, 中 공장 운영 ‘살얼음판’",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tWVVhUDdZOHJISlo2WndWNDFHNFE5VXp3YmFobElDOU8zYzU0TTVYdnpMZnFRUFJjWTBXaXhUNC04aW15NExydGxGN3o3QlM1Skp2Qm5zM3c5cTB2RC1JN3A1bFFmUkpaa0400gFvQVVfeXFMTWFoOHk4WEdENzlKaVNLcnFwOFM4WEdGWFVNajZPYXJtcUk1UXVZSFpxMm9saUFFdFV3S1ZRRVEzN1BDc3VnMnBsRjBoN2V3ZHdhZmZKMmctYUJYenJLNjZBeHJIc0FiRWF2N3lfTEhz?oc=5",
+     "summary": "",
+     "published": "2026-12-31T23:30:00+00:00",
+     "source": "한스경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "4d80b307c9f3e414",
+     "title": "이상일 용인시장, 새해 첫 일성…“반도체용수 공급 시작…정부도 2단계 계획 속도 내야”",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81amdoQ1Uyd1ZMWFhWbU5oYV9od1N0VWg3N0tGOXBNLW5oMlZPVXpYNV9td1RzbjhUaDFjcC1EQllLSkZrLXI5V1JaSG9LWEYwSGVtbU9jMTBuOEVVb0lDZWpQNk5KN2hFSm4xVXRhMkxiWmY3MGdKNk1idjg?oc=5",
+     "summary": "",
+     "published": "2026-12-31T23:20:18+00:00",
+     "source": "비욘드포스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "5cf87ab3ecd6440c",
+     "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81UFRFTWNFc1FuY2NLMmRsY0RnZ1RrZkxaV3BCLUJGXzNjSXIwTFJyaXZQWFZPb0k3RXY2OHE5c3kwa3lJN19sSWZNV2UzS19yeW1ZR19BQTRYLXd6MnhmYzA4SUNSanliZkF6Tm9QTldPREU?oc=5",
+     "summary": "",
+     "published": "2026-12-31T23:04:00+00:00",
+     "source": "동아일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "853c80215a57081a",
+     "title": "K-반도체 ’HBM 내전’, 2027년 글로벌 1위는 누구 By FinancialPost",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tdWN4TkpFT1N1bDZhOXRyRXRoQXE1eDVOWFh0dXRZcGlBajRxeFpKaXZEUHR4aE9JX01rdDYyYnozaTdyNG83VmxYNk9YTW1VdHN2VmNmaXlXbmJKOHVBSjU5T0lCSk9rTFgzWGdxZmM?oc=5",
+     "summary": "",
+     "published": "2026-12-31T22:46:00+00:00",
+     "source": "Investing.com 한국어",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "08467acbdd692fa6",
+     "title": "[2027 전망] AI 슈퍼사이클의 변곡점⋯삼성전자·SK하이닉스의 질주는 계속될까",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1U21tYjl5MGF5X25GM0k1SXgxM29PSFdFX1dYUl9Vay1TYVlrdEVVMXR3X2NfVHlFdTVWSE5tZXdJUkZyWmJqWVJXM1lyVG5LYzZwcmtBS09hOVRacUttVg?oc=5",
+     "summary": "",
+     "published": "2026-12-31T22:35:58+00:00",
+     "source": "포커스온경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "5cb9144b433a318a",
+     "title": "엔비디아 27% 하락·마이크론 138% 급등… AI 반도체 승자 갈렸다",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oYTNIcExDWTI3OUdOQjRka0xsdFlsMnNEOFJrbklrTEVkOGtBUU92bVRLYUhsQ0hlY0J3YWE3dlJodWx6c3Y0dHZaOEQxSFpnRDhaN1ZlQ1o5R1AtakJaNzlSVDRWUE5WOGVhNlNDVnpRSnM?oc=5",
+     "summary": "",
+     "published": "2026-12-31T22:15:28+00:00",
+     "source": "핀포인트뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "f62005db2429a24c",
+     "title": "삼성·SK 800조 투자, 용인보다 86% 넓은 산단…'호남 반도체 신화' 쓴다",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aNTROYVhkRWpqcUxzT1NXcXVXcUZtamMtTl9xYnJvcjdKV3BEa2NqcTdDYjM4UkQ5eGxEVmQ5Wk9oWDBRMW4zQWUtR3dyd05pMHBnSjViNkZOamRDMW1J?oc=5",
+     "summary": "",
+     "published": "2026-12-31T22:03:00+00:00",
+     "source": "뉴스1",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "76464247ce7d40bd",
+     "title": "'삼전닉스 직원들 7억씩 받는다는데'…속 타는 사장님들 [이광식의 칩코노미]",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVXF6Rmw2SmlMYUZNOEkwQ0ljekkxdkd4OWFxbS02OU03dEV0X2g1Q2VGSTE3MldvS29PQUYyRjk4NjJIN183NkhSbzB6MzRsbk9aek9GWHhIUQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T22:00:05+00:00",
+     "source": "한국경제",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "344d8a3e20466a72",
+     "title": "이상일 용인시장 “반도체 육성 등 인구 150만 광역시 도약 기반 마련”",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VSmc1a01FbVNVM080bWFJMnBNUmZyZUU3Vlo0Tm9jenlxYzNEWmdHTl9pN3BpZlEzT0lKd0dMSVpkOGtuYlY0MjdXVXBISHl4Sk04LWZwUUt5ejNWZnZMMNIBeEFVX3lxTE5Mbk9vRmtmeEs1enEzYWkzZ0pLSGdXdXdBamE3M2FNb3RhVDJYbkpERWxCSS1kdEs4ZVEwSEx6azhmYUE1dUU3T3g4dTN2WnRwc0M1bV9zdjZzVUtkdWNKMmtrVk9Wd2k1VVR6SWlWbmFFTkxOek1oag?oc=5",
+     "summary": "",
+     "published": "2026-12-31T22:00:00+00:00",
+     "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "8f7da846ddfc76ce",
+     "title": "[분석] 반도체 세수 급증이 바꾼 지방재정 지도…불교부 지자체 7곳 시대",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUDdpUF9vdGx2YThlM2xiVkUyOURHSG11d1BMekpET3FvUW9DWjRQZE11dXEyaEZjRVBPUFV1ZFdnRkMtZ1I5a1VEcDJ1bS1xbE1GWlpkSUlKbXNGREp2Qm9CZFBkZ2prUVQ0V2VoazQ3bWdI?oc=5",
+     "summary": "",
+     "published": "2026-12-31T21:23:59+00:00",
+     "source": "파이낸셜포스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "bb0d00172ca74639",
+     "title": "메모리 불패론과 두드려야 할 돌다리 (K반도체 이중압박①) [AI칩 인사이드]",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUOTA0bW54eVpDanJHNWViY3FIaHI3S3ptckVaaExDMDJpNXZhYmZHS2dKV0lMNm9sVFdDa3lmSVE5MmZVWFFfUWpUSDVCaWdTWjVYMHBsSlVXYV8zbkdr?oc=5",
+     "summary": "",
+     "published": "2026-12-31T21:00:30+00:00",
+     "source": "MTN 머니투데이방송",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "56254e0cacf92318",
+     "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jQzdmSGl5OUhWWGZvTFBXR3FkTzUtanBHM0t5bmlOeWY3QTdkd04wd1ItanJnMVZZS2Zoc25iT1lzRF9JeFlDRXJHalVUUDF3dlZBd1NYcDFmUkc0Q1MxREp0Tk9ZT0diOFFlZV8ycF9JSlE?oc=5",
+     "summary": "",
+     "published": "2026-12-31T21:00:00+00:00",
+     "source": "비즈니스포스트",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "8ad762d85febd22a",
+     "title": "[2027 미래산업 생존 경쟁上] 절대 강자는 없다…삼성·SK, HBM 왕좌 놓고 진검승부",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oWG5pbGFmZTJBLUloQVZ4bVp0UHhEMU9Qdy1EY0FvMDEwVm5jZ2pud25lT3h3dDVJZnJJN3hJUFBydC0xbEo3UHIzOU1SUnFaZGZrMFZMT2tlaXdaTVJoTWxIVWRubHRn?oc=5",
+     "summary": "",
+     "published": "2026-12-31T21:00:00+00:00",
+     "source": "www.ebn.co.kr",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "HBM·패키징"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "3769b7ffbbf3352a",
+     "title": "[2027년 中 반도체] 수요 폭발에도 길은 막혔다…‘랙 단위’ 승부수와 기술 격차 딜레마",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXlQdVd3YURuOHJRNVVBcGNELVdSM2l4ZV9FNFZCYW9mU2ZoSXJUcjkzQXBoS0NVcEk1SUJYTi1mQ3MtbEtZT2lDNkxTWDZudF85OTBZVklzeWlyb3ZGTnBySU9sRm1kSkpCN3NnTk80UUJ4VzNEbE5pR19PZHduY29n?oc=5",
+     "summary": "",
+     "published": "2026-12-31T20:35:00+00:00",
+     "source": "글로벌이코노믹",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "e882ce79d686f0fa",
+     "title": "새 반도체 공장 줄줄이... '낙수효과' 소부장도 \"새해엔 더 달린다\"",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kZDcwdW5fd0dPNWh5bXJ5QnphUlN3dFN0elA5SmE1b1JJWTlQQXRVOGJiTUxCV3o5dmVGYUQ4a2VnN3o2Zmo2QXB1ajFfX2laN1NELXIxTHdQNTM5N0RvU3FaMEczT0xNMDZUZFhR0gFzQVVfeXFMTVBCX3BXYVNVZzJwUEVNWVBYZjJpbnJRSE5XZ0YwVE9aMzI2NHR6Rm8wVldGaHAtOFEzS25NWXlpNDRqM2h2WVo1UUFMdVpCSE9TczFNMldWMHc1Rm5OTk9nM0NjaFFpcDZ6bGxjRGxYZlJqSQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T19:30:00+00:00",
+     "source": "한국일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "c768820aa1927901",
+     "title": "[2027 신년기획] 이상일 용인시장, 반도체 메가클러스터 완성·150만 미래도시 기반 구축",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SZGJyb0xhXy11MEFNYUkwNkRlWndUT1Q1bVZRNkFBYmhFRHBpazl3SkRqMEt6eDFMdjJsNUJ5R25NbFBXVlBmUHRwYTlQSnFIMzlPRDVIYmtzSzA?oc=5",
+     "summary": "",
+     "published": "2026-12-31T17:16:41+00:00",
+     "source": "에너지경제신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "ea595f32ed48240c",
+     "title": "[초점] SK하이닉스가 확보할 노광장비, 웨이퍼 월 20만장 감당",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQc1pmOEhCRXVxUzMyampkOGV6OHRvc0htbjl1UWlfY3JLTnJyek9uOHlPLWh5R3kwd192bWdPRHc3eDljTDBqRHI0bGF0cGl3MGcySS1KZ1d3amJab1NTaGlOQkxFRmJ3QWxwU29TOEM0QUw4MHhqQlNzSXZqTjY0b09B?oc=5",
+     "summary": "",
+     "published": "2026-12-31T17:00:00+00:00",
+     "source": "글로벌이코노믹",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "EUV·리소"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "951fb73b0e78f5fa",
+     "title": "발목잡힌 中공장 장비 반입, 속 타는 K반도체",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VazlkTV9PcGROZUo0N1ZncnN5Z0dvVjZmZWlwM3J3VDZIMU1nOVUxZE8zdzFKaXRRN2JSNUg2ell3WDFoUl84WTdOZTNuZUFpUW1mR2lGZ21yaWpVSllrS0tFdVlST0tzQUdxTlRSUlNzWWNuV1HSAWZBVV95cUxQeXlxRjlKU0hxM1hnaDZ3LUdqME12eG1yeEpGclA5el9oNmFHS1ZRbXFpX3ZERU5oYkFjWTI0MmN3NlpOUDNEZ1Byd3R0RDZoUjF2U0s3T0UtUlBSR3pHdkh3dGFHbWc?oc=5",
+     "summary": "",
+     "published": "2026-12-31T15:30:00+00:00",
+     "source": "동아일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "5e508218748f1375",
+     "title": "외국 장비 없인 멈추는 중국 반도체…중고 기계까지 뜯는다",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0VpZ3Q1M3hqVk5tSmJkUFkySnJkS2hVaVZRNWJFMGlpY3ZQRkRUVk1JenR3OElCWS1wT1o4VWVpNmM0M1BUX1JkbTM1ZnB1Qk4xcGR6Y045aXVvd3NsQWFHc2JKcmVVWHdhanYxMWl2czNaUXlkODZld3hXXzQzTXZn?oc=5",
+     "summary": "",
+     "published": "2026-12-31T15:19:30+00:00",
+     "source": "글로벌이코노믹",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "589fb47aead55df3",
+     "title": "이상일 용인시장, 세계 반도체 중심도시 넘어 시민 삶의 질 높이는 ‘용인 르네상스 시즌2’ 본격화",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5bGlJbm9GcEhKTHlXbGl2LVp2bURUYmVJMTlrR3J2LTM2UlFTY1VIZGk4Uk5EOEhsS01vVVBTZkV6d1VhZEpwR2hzM205QUJoLVBDTnpsSG9lNXh2ZUVFamVEVEpxVGZD0gFsQVVfeXFMT2R4YXVWZng2SWNFQU1qX2NrdXF6VTRhN293WUVmNXBLVWp4Tk9Jc1ZYS3gzU2JOT3RQVTBReUwyQUp0X01OQWhEckZjU0Nxb3RmRFQyM2oxbFRmcVVvRVBkdE1iMzd6WUZ1Rm9L?oc=5",
+     "summary": "",
+     "published": "2026-12-31T15:10:00+00:00",
+     "source": "필드뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "6b4a74dd9fbc6111",
+     "title": "이상일 용인특례시장, “용인 새해에도 새 역사 만들 것”",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13YmtkeHQ2alhONExNNDRYVlpkbjJ3cnhXNXFxTkpueVhza2Z1V05zN3JRWTVRdWtZZDRaMTZrYzRuS2t1bEwyeU0zbEhPWXFWVzJ2SzcxMXJJZEVEbWlXZHVqbHBmSUpZOTBTQzlfTQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T15:00:04+00:00",
+     "source": "뉴스파이어",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "d7a0e34d4afa937b",
+     "title": "한미반도체 자사주 733억 지급…임직원 570명 보상 이행",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxYkgxOUlaMnkwWlVCMDc3Y2N4enR5QThwa0JHV2VHX2dqLWNnYy1vVzRGNTBneGg5Qndxb1BreU1yajZhYmlVQmt4UDNEckZOV2J0cHNJVkxfSTNTVDktZlZrSEJvWG5h?oc=5",
+     "summary": "",
+     "published": "2026-12-31T14:36:49+00:00",
+     "source": "자본시장뉴스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "한미반도체가 자사주 733억원을 풀며, 1인 평균 규모는 1억2870만원이라는 내용이다.",
+     "ko_points": [
+      "한미반도체",
+      "자사주 733억원",
+      "1인 평균 1억2870만원"
+     ],
+     "ko_big": {
+      "value": "733억원",
+      "label": "자사주 규모"
+     }
+    },
+    {
+     "id": "3031a4245b951734",
+     "title": "[2027 신년특집①] 달라지는 용인…반도체 메가클러스터에서 생활복지까지",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wcGFtSU5xcGJhZFBFZDJXSDJaUWpUS2dEaGJhQ1h1OWlFMDhsdmVKM0pGZU5xMk1nZlY1VzMtQmRTSWZZTEswQ0JYT2JwUHh0M3FpMGR4UjNNN1RoWEtFZVhGZWthTVV1TzRVUg?oc=5",
+     "summary": "",
+     "published": "2026-12-31T14:05:42+00:00",
+     "source": "폴리타임즈",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "77c0913343b8bbc6",
+     "title": "SK하이닉스, ASML 노광장비 대규모 확보 추진…차세대 D램 생산 확대 주목",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqVW80SG5lMHBXSV9Vbm1OSHI5RTQzYktqdkxkd3YxUnpiTXNEN3RENllLV1ZUMmlZaFNNdjZMT3VNcVJOeGlTd3d3c0t3ZEV2eDd2bFFoNmRzbzBTZGYxbEs1UnRVa2M?oc=5",
+     "summary": "",
+     "published": "2026-12-31T13:37:51+00:00",
+     "source": "제민일보",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "EUV·리소",
+      "장비사"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    }
+   ]
+  },
+  {
+   "id": "papers",
+   "title": "논문",
+   "items": [
+    {
+     "id": "8902cc0a044ca5c2",
+     "title": "Atomic-scale alignment with optical Fisher information routers",
+     "link": "https://arxiv.org/abs/2612.39203",
+     "summary": "Modern lithography prints planar structures down to single-digit nanometres, yet assembling them into multilayer architectures demands an interlayer alignment error substantially less than the feature size itself, a bottleneck restricting emerging nanodevices and related technologies over the past decade [1-5]. Here, we demonstrate atomic-scale optical alignment metrology using a bilayer nanomarker, comprising a nanostructured diffractive layer and a silicon nanoscatterer. Interlayer optical interaction governs the source of relative offset information, encoding their alignment into informati…",
+     "published": "2026-12-23T14:30:32+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Lipeng Wan, Zhuang Ye, Benquan Wang, Maximilian Weimar 외",
+      "category": "physics.optics"
+     },
+     "tags": [
+      "EUV·리소"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "연구진은 나노 회절 구조층과 실리콘 나노 산란체로 만든 이중층 표식을 이용해 원자 수준의 광학 정렬 측정을 보였다. 두 층이 빛과 상호작용하는 방식에서 층 사이의 어긋남 정보를 읽는다.",
+     "ko_points": [
+      "원자 수준 정렬 측정",
+      "이중층 나노 표식",
+      "실리콘 나노 산란체"
+     ]
+    },
+    {
+     "id": "bca8ae18f6cb498d",
+     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+     "link": "https://arxiv.org/abs/2612.19555",
+     "summary": "Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions. This paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by inter…",
+     "published": "2026-12-12T02:04:45+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Koushik Ghosh, Avishek Arora, Crispin Velez, Neelima Reddy 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "반도체 제조 불량의 원인을 찾기 위해 여러 AI가 추론과 검증을 나누는 방법을 제안했다. 수율·계측 이상을 앞선 공정의 장비·센서까지 추적할 때 생기는 논리 오류와 긴 데이터 처리 문제를 다룬다.",
+     "ko_points": [
+      "반도체 원인 분석",
+      "다중 AI 추론·검증",
+      "장비·센서 데이터"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai_semi",
+   "title": "AI × 반도체",
+   "items": [
+    {
+     "id": "bd2231d770e80851",
+     "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+     "link": "https://arxiv.org/abs/2612.46393",
+     "summary": "Scaling artificial intelligence requires increasingly capable and energy-efficient chips. Rising hardware complexity, full-flow verification demands, and costly, irreversible tape-outs at advanced nodes strain engineering capacity. These pressures motivate a shift from AI-assisted electronic design automation (EDA) toward recursive self-improvement (RSI), in which design agents can modify the mechanisms that govern how they learn from feedback. Most RSI research focuses on virtual domains where feedback is inexpensive but rarely grounded in physical outcomes. In chip design, editable and exec…",
+     "published": "2026-12-29T11:09:12+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Biao Shi, Zhongxin Huang, Xing Zhang, Ke Sun 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "이 논문은 AI가 칩 설계를 돕는 단계에서, 설계 AI가 피드백을 받아 배우는 방식 자체를 고치는 단계로의 전환을 다룬다. 복잡한 하드웨어, 설계 전 과정 검증, 비용이 크고 되돌릴 수 없는 제조용 설계 확정이 배경이다.",
+     "ko_points": [
+      "AI 보조 칩 설계",
+      "학습 방식 자체 수정",
+      "설계 전 과정 검증"
+     ]
+    },
+    {
+     "id": "d9e7e11553e4f0be",
+     "title": "EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning",
+     "link": "https://arxiv.org/abs/2612.42749",
+     "summary": "Refining logic-to-tier assignments in three-dimensional integrated circuits (3D ICs) requires optimizing physical quality beyond structural cut objectives. Structural proxies are inexpensive but offer limited physical fidelity, whereas detailed evaluation incurs substantial computational cost. The challenge is to identify promising edits and use physical feedback to guide subsequent search. We present EvoPart-Agent, an artifact-grounded agent whose large language model (LLM) makes design-specific decisions by adapting expert strategies to circuit structure and measured feedback. Multi-fidelit…",
+     "published": "2026-12-26T11:52:32+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Haoyu Wang, Zixuan Li, Fan Hu, Xinyue Wu 외",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": false,
+     "ko_summary": "EvoPart-Agent는 3차원 반도체에서 회로를 어느 층에 배치할지 다듬는 에이전트다. 저렴하지만 실제 물리적 품질을 충분히 반영하지 못하는 구조 지표를 보완하도록, 대규모 언어 모델이 회로 구조와 측정 결과에 맞춰 전문가 전략을 적용한다.",
+     "ko_points": [
+      "EvoPart-Agent",
+      "3차원 반도체 층 배치",
+      "회로 구조·측정 결과"
+     ]
+    },
+    {
+     "id": "d35fac5103a05e1c",
+     "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+     "link": "https://arxiv.org/abs/2612.39325",
+     "summary": "AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scale-up links and competing scale-out networks. However, when does such heterogeneity improve performance under an equal-power budget, and how sensitive are conclusions to modeling fidelity? We develop a constraint-aware analytical evaluator that captures vendor-specific connectivity restrictions, inter-partition transfer costs, resource sharing across serving phases, latency targets, and wafer-scale decodi…",
+     "published": "2026-12-23T15:17:34+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Kashyap Manjusha, Murali Emani",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-25",
+     "new": false,
+     "ko_summary": "연구진은 같은 전력 한도에서 서로 다른 가속기를 섞는 효과를 따질 분석 평가기를 개발했다. 제조사별 연결 제약, 구역 간 데이터 이동 비용, 처리 단계별 자원 공유와 지연시간 목표를 반영한다.",
+     "ko_points": [
+      "AI·HPC 시스템",
+      "동일 전력 한도",
+      "이종 가속기 평가"
+     ]
+    },
+    {
+     "id": "5628d13aa8844fae",
+     "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+     "link": "https://arxiv.org/abs/2612.37414",
+     "summary": "RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language models (LLMs) still lack the knowledge required for PSC leakage repair; a repair may itself introduce new leakage. To address these limitations, this paper presents a root-cause-driven agentic repair framework for RTL PSC leakage. First, the framework adopts a root-cause localization method based on leakage propagation graph analysis, which traces secret-related path…",
+     "published": "2026-12-22T16:25:46+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yingjie Xia, Hao Tong, Li Kuang, Jiaji He 외",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-23",
+     "new": false,
+     "ko_summary": "기존 RTL 단계의 전력 부채널 누출(전력 소모로 비밀 정보가 새는 현상) 평가는 취약점만 찾고, 원인 불명·LLM 지식 부족·신규 누출 유발 탓에 자동 수정이 어려웠다. 이 논문은 누출 전파 그래프로 비밀 경로를 추적해 근본 원인을 찾고 에이전트가 자동 수정하는 기법을 제안한다.",
+     "ko_points": [
+      "RTL 전력 부채널 수정",
+      "누출 전파 그래프 분석",
+      "근본 원인 기반 에이전트"
+     ]
+    },
+    {
+     "id": "5551fc3c41dd8e19",
+     "title": "Chip Design by Conversation: A 125 mm^2 NPU Array from RTL to Layout",
+     "link": "https://arxiv.org/abs/2612.36377",
+     "summary": "We report a chip implementation carried out by a person with no chip-design background, working only through chat with an LLM (Anthropic Claude Opus 5.5), using only open-source tools. The model wrote and verified the RTL of a transformer NPU and drove a four-level hierarchical implementation of its GEMM array from RTL to GDSII with Yosys and OpenROAD. The array has 262,144 MACs on a 125 mm^2 ASAP7 die and is built from 128 copies of one tile. The final layout meets setup at 700 MHz in the slow and typical corners and hold in the fast corner, with zero top-level transition, capacitance, fanou…",
+     "published": "2026-12-22T06:25:44+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Shaohua Dong",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-23",
+     "new": false,
+     "ko_summary": "설계 비전공자가 Claude Opus 5.5 대화와 오픈소스(Yosys·OpenROAD)만으로 트랜스포머 NPU를 RTL부터 GDSII 레이아웃까지 구현했다. 타일 128개를 4단계 계층으로 배열해 125mm² ASAP7 다이에 MAC 262,144개를 집적했고, 700MHz 셋업·홀드 타이밍을 충족했다.",
+     "ko_points": [
+      "Claude Opus 5.5 설계",
+      "262,144 MAC·125mm²",
+      "700MHz·오픈소스 툴"
+     ],
+     "ko_big": {
+      "value": "125 mm²",
+      "label": "대화형 설계 NPU 면적"
+     }
+    },
+    {
+     "id": "2d2f9117a51a86db",
+     "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
+     "link": "https://arxiv.org/abs/2612.34742",
+     "summary": "Unauthorized usage or theft of proprietary synthesis tool software is a major security concern for electronic design automation (EDA) companies and export control enforcers. EDA vendors currently depend on a variety of licensing techniques to defend their software, but these techniques do not account for the scenario where the software has already been compromised and employed to illegally fabricate chips. To address this problem, this paper presents RESynth, a machine learning (ML)-based logical reverse engineering (RE) solution that identifies the synthesis tool used to generate a gate-leve…",
+     "published": "2026-12-21T13:15:14+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Kevin Xu, Maxwell Guo, Majd Almudhry, Justin Park 외",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-23",
+     "new": false,
+     "ko_summary": "RESynth는 회로 연결 정보를 거꾸로 분석해 어떤 논리 합성 도구로 만들었는지 식별하는 기계학습 방식이다. 기존 라이선스 보호가 다루지 못한, 도구 유출 후 무단 사용을 추적하는 데 초점을 둔다.",
+     "ko_points": [
+      "RESynth",
+      "기계학습 기반 역분석",
+      "논리 합성 도구 식별"
+     ]
+    },
+    {
+     "id": "e5da802610189112",
+     "title": "A Comparative Review of Strategic Oscillation (SO) and Tabu Search (TS)-Based Methods with Adaptive Large Neighborhood Search (ALNS)",
+     "link": "https://arxiv.org/abs/2612.34414",
+     "summary": "We present a comprehensive comparative review of Strategic Oscillation (SO) and Tabu Search (TS)-based methodologies alongside Adaptive Large Neighborhood Search (ALNS). Although the ALNS literature frequently frames its ``destroy and repair'' cycle as a distinct and novel optimization paradigm, we demonstrate that ALNS is fundamentally a localized variant of a constructive-destructive boundary-crossing strategy introduced by Strategic Oscillation within the Tabu Search framework more than a decade earlier. We first examine the emergence, algorithmic mechanics, and empirical findings of ALNS …",
+     "published": "2026-12-21T09:50:20+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Fred Glover, Rafael Martí, Sergio Pérez-Peló",
+      "category": "math.OC"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-23",
+     "new": false,
+     "ko_summary": "ALNS는 해의 일부를 허물고 다시 만드는 과정을 반복하는 최적화 방법이다. 이 리뷰는 ALNS가 10년 넘게 앞선 SO·TS의 구성·해체 전략을 좁은 범위에 적용한 방식이라고 설명하고, 작동 원리와 실험 결과를 비교한다.",
+     "ko_points": [
+      "ALNS",
+      "전략적 진동(SO)",
+      "타부 탐색(TS)"
+     ],
+     "ko_big": {
+      "value": "10년 초과",
+      "label": "기존 전략 선행 기간"
+     }
+    },
+    {
+     "id": "24cf3c759c6e8057",
+     "title": "Smart-PhSoC: An Open-Source Agentic Framework for Photonic Integrated Circuit Automation",
+     "link": "https://arxiv.org/abs/2612.33833",
+     "summary": "Open-source electromagnetic, circuit, and layout tools for silicon photonics are typically operated independently through disconnected manual scripts. We present Smart-PhSoC, an agentic photonic design automation (PDA) framework built on the Model Context Protocol (MCP) that unifies open-source solvers--femwell/scikit-fem for modal analysis, MPI-parallel PyMeep for 2D/3D FDTD, SAX/JAX for differentiable circuit calibration, and gdsfactory/KLayout for GDSII synthesis and DRC--and automatically selects the appropriate engine for each design subtask. Tool calls are governed by typed JSON-RPC 2.0…",
+     "published": "2026-12-21T01:55:49+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Marcelo E. V. Segatto",
+      "category": "physics.optics"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-23",
+     "new": false,
+     "ko_summary": "Smart-PhSoC는 흩어진 광집적회로 설계 도구를 연결해 설계 전 과정을 자동화하는 오픈소스 AI 프레임워크다. 클라우드의 Gemini 2.5 Pro·Flash와 빛의 전파·전자기 현상을 계산하는 100% 오픈소스 로컬 도구를 결합한다.",
+     "ko_points": [
+      "Smart-PhSoC",
+      "Gemini 2.5 Pro·Flash",
+      "MPI 병렬 PyMeep"
+     ],
+     "ko_big": {
+      "value": "100%",
+      "label": "로컬 스택 오픈소스 비율"
+     }
+    },
+    {
+     "id": "c6feb299471e23c7",
+     "title": "AMHSTrafficLab: An Industrial Benchmark for Routing and Regional Traffic Control in Large-Scale Resource-Competitive Transport Networks",
+     "link": "https://arxiv.org/abs/2612.32236",
+     "summary": "In industrial transport networks, such as automated material handling systems (AMHS) in modern semiconductor manufacturing, large vehicle fleets must serve uneven, continuously arriving demand while sharing limited track space. In this joint-action Markov decision process (MDP), routing decisions interact with vehicle-following rules, right-of-way mechanisms, and regional admission control. These interactions affect the risk of congestion, deadlock, and throughput collapse. However, comparisons across industrial routing studies are difficult to reproduce when simulator implementations and acc…",
+     "published": "2026-12-19T14:52:36+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Wenyu He, Qiusheng Zhao, Tiancheng Cai, Cheng Gu 외",
+      "category": "cs.AI"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": false,
+     "ko_summary": "AMHSTrafficLab은 반도체 공장 자동 이송처럼 여러 차량이 제한된 선로를 공유하는 환경의 경로·구역별 교통 제어를 비교하는 평가 환경이다. 경로 선택, 차량 간격, 통행 우선권, 구역 진입 제한이 얽혀 정체·교착·처리량 급감을 일으키는 문제를 다룬다.",
+     "ko_points": [
+      "AMHSTrafficLab",
+      "자동 물류 이송(AMHS)",
+      "경로·구역별 교통 제어"
+     ]
+    },
+    {
+     "id": "e9a4cd84ddaa3736",
+     "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+     "link": "https://arxiv.org/abs/2612.30548",
+     "summary": "AI-driven chip design is reshaping electronic design automation (EDA). As Moores Law slows and 3D stacking and chiplet architectures gain traction, AI-enabled toolchains are expected to automate more of the design flow, leaving manual input to specialized tasks. Recent advances in large language models (LLMs) have accelerated hardware-design automation, especially hardware description language (HDL) generation. Yet the key challenge extends beyond code generation: designs must also be reliable, synthesizable, and secure. In cryptographic circuits, even small implementation differences can int…",
+     "published": "2026-12-18T11:35:56+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Tishya Sarma Sarkar, Upasana Mandal, Sarani Bhattacharya, Debdeep Mukhopadhyay",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": false,
+     "ko_summary": "SynForge는 AI 에이전트로 상위 수준의 설계를 집적회로로 바꾸는 작업을 돕는 연구다. 하드웨어 코드 생성에 더해 설계의 신뢰성, 실제 회로로 구현 가능한지, 보안성을 함께 다룬다.",
+     "ko_points": [
+      "SynForge",
+      "AI 에이전트",
+      "보안 고려 고수준 합성"
+     ]
+    },
+    {
+     "id": "b0e1baf35944182a",
+     "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+     "link": "https://arxiv.org/abs/2612.29634",
+     "summary": "Atomic layer deposition (ALD) enables conformal thin film growth in advanced semiconductor fabrication, where equipment monitoring and maintenance ensure atomic-scale precision and consistency. In shared cleanrooms, however, monitoring tool health and predicting outcomes are challenging because single tools run diverse recipes, users, materials, and conditions with scarce fault labels. We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring. It distinguishes intentional recipe-induced chamber conditioning…",
+     "published": "2026-12-17T20:28:58+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jainil Dharmil Shah, Shao-Heng Yang, Xinyu Jia, Rishi Parikh 외",
+      "category": "cs.CE"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-22",
+     "new": false,
+     "ko_summary": "ALDTwin은 물리 모델과 데이터 분석을 결합해 원자층 증착(ALD) 장비·공정을 가상으로 재현한다. 대형 언어모델 에이전트가 작업 흐름을 조율하며, 고장 여부를 표시한 데이터가 적고 공정 조건이 다양한 환경에서 장비 상태를 감시한다.",
+     "ko_points": [
+      "ALDTwin",
+      "물리 모델·데이터 결합",
+      "ALD 장비 상태 감시"
+     ]
+    },
+    {
+     "id": "855d0e317ea0dd97",
+     "title": "Compressive Phase-prior Representation for High-fidelity Diffractive Optical Processing",
+     "link": "https://arxiv.org/abs/2612.28179",
+     "summary": "Diffractive optical networks are emerging as versatile wavefront processing tools with applications including computational imaging and machine vision. However, their design by deep-learning-based optimization suffers from slow convergence as the model grows in size because of the massive design space, leading to compromised performances. This paper reports fast, effective optimization of diffractive processors using highly compressive layer representations developed from physics-guided principles, enabling high-fidelity and parameter-efficient designs. Instead of pixel-wise representations, …",
+     "published": "2026-12-17T08:31:40+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Nanxing Chen, Yuxiang Sun, Shuo Wang, Geyang Qu 외",
+      "category": "physics.optics"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-19",
+     "new": false,
+     "ko_summary": "빛의 회절로 정보를 처리하는 광학 장치의 설계를 빠르고 효과적으로 최적화하는 방법을 제시했다. 물리 원리에 따라 설계 정보를 압축해, 설계 변수 수를 줄이면서 처리 정확도를 높인다.",
+     "ko_points": [
+      "회절 광학 처리",
+      "물리 기반 설계 압축",
+      "설계 변수 절감"
+     ]
+    },
+    {
+     "id": "2c106b8329e31d61",
+     "title": "AMISim: A Circuit-to-System Modeling Framework for Precise and Scalable Analog Matrix Inversion Architectures",
+     "link": "https://arxiv.org/abs/2612.22502",
+     "summary": "Matrix inversion (INV) is a key primitive in scientific computing, machine learning, and signal processing. Although recent progress has been made toward high-precision and scalable analog matrix inversion, there remains a lack of comprehensive tools for evaluating architectural performance, especially in the presence of hardware non-idealities. We present AMISim, a circuit-to-system modeling framework for high-precision and scalable analog INV architectures. AMISim integrates circuit-level and system-level models to capture the impact of hardware non-idealities on computational accuracy, as …",
+     "published": "2026-12-14T15:31:44+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Junbin Long, Saitao Zhang, Zhong Sun",
+      "category": "cs.AR"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "행렬의 역을 구하는 아날로그 계산 회로를 분석하는 AMISim을 제안했다. 회로와 시스템 모델을 연결해 실제 하드웨어의 불완전성이 계산 정확도에 미치는 영향을 평가한다.",
+     "ko_points": [
+      "AMISim",
+      "아날로그 역행렬 계산",
+      "회로·시스템 모델"
+     ]
+    },
+    {
+     "id": "22682cd39eb42015",
+     "title": "Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers",
+     "link": "https://arxiv.org/abs/2612.21080",
+     "summary": "Tool-using LLM agents now do open-ended expert work that no trusted verifier can score, and teams using frontier models through an API cannot change the weights; they can change only the agent's package: its prompts, skills, tool grants, approval gates and code. Most self-improving agents keep a package change that scores best on a benchmark or that an LLM judge prefers, so they can keep changes that only look better: a lucky run, or an answer the judge happens to like. We propose Onus, a training-free method that treats every change as guilty until proven better. LLM judges from different ve…",
+     "published": "2026-12-13T19:14:47+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yousef A. Radwan, Ahmad Yehia, Aly O. Abdelkareem, Abdelrahman Mohamed 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "모델을 추가 학습하지 않고 도구 사용 에이전트를 개선하는 Onus를 제안했다. 프롬프트·도구 권한 등의 변경이 우연히 좋아 보이는 문제를 줄이도록, 개선을 입증해야 변경을 채택한다.",
+     "ko_points": [
+      "Onus",
+      "추가 학습 없음",
+      "에이전트 구성 개선"
+     ]
+    },
+    {
+     "id": "10465e20d1551559",
+     "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+     "link": "https://arxiv.org/abs/2612.20526",
+     "summary": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to…",
+     "published": "2026-12-13T08:10:55+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Shang Liu, Wenji Fang, Jing Wang, Ziyan Guo 외",
+      "category": "cs.AR"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-15",
+     "new": false,
+     "ko_summary": "칩 설계 전반의 에이전트 능력을 평가하는 SILICONBENCH를 공개했다. 실제 공개 저장소 30개에서 뽑은 94개 과제로, 에이전트가 직접 테스트를 만들고 설계 도구의 피드백을 활용하게 한다.",
+     "ko_points": [
+      "SILICONBENCH",
+      "94개 과제",
+      "공개 저장소 30개"
+     ],
+     "ko_big": {
+      "value": "94개",
+      "label": "평가 과제 수"
+     }
+    },
+    {
+     "id": "fb210fbdeb50d515",
+     "title": "Fully autonomous tuning of a modular spin qubit tile",
+     "link": "https://arxiv.org/abs/2612.18874",
+     "summary": "Scaling spin-based quantum processors requires statistical insight into qubit performance. Quantifying this performance, which depends intricately on the host material and fabrication processes, necessitates the measurement of large ensembles of quantum devices. Repeated manual measurements, however, are time-consuming and not amenable to fast feedback cycles. Here, we alleviate this bottleneck by introducing a fully autonomous tuning pipeline for existing crossbar chips designed to benchmark semiconductor spin qubits. Using classical computer vision methods, deep learning, and Bayesian optim…",
+     "published": "2026-12-11T17:26:24+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Cornelius Carlsson, Federico Poggiali, Asser Elsayed, Barnaby van Straaten 외",
+      "category": "cond-mat.mes-hall"
+     },
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-14",
+     "new": false,
+     "ko_summary": "반도체 스핀 큐비트의 동작 조건을 완전 자동으로 조정하는 절차를 제안했다. 영상 분석·딥러닝 등을 활용해, 많은 소자를 반복 수동 측정해야 하는 병목을 줄이려는 접근이다.",
+     "ko_points": [
+      "스핀 큐비트",
+      "완전 자동 조정",
+      "영상 분석·딥러닝"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patents",
+   "title": "특허 (EPO, 키 설정 시)",
+   "items": []
+  },
+  {
+   "id": "videos",
+   "title": "화제 영상",
+   "items": [
+    {
+     "id": "829ddbe7220a3e64",
+     "title": "AI판 초전도체 논란인가, AI 메모리 10분의 1로도 가능... 반도체 시장 흔들리나 | LastKV로 KV 캐시 90% 줄인 파격적 연구, AI 기억하는 방식 완전히 바꿨다",
+     "link": "https://www.youtube.com/watch?v=oBLTCmi7ffg",
+     "summary": "AI와 대화가 길어지면 모델 자체의 용량은 크지 않은데도 컴퓨터 메모리가 금세 부족해지는 현상을 자주 겪게 됩니다. 최근 공개된 연구에 따르면 약 6GB 크기의 3B 모델이 128K 분량의 긴 대화를 처리할 때, 앞선 내용을 기억하는 KV 캐시에만 무려 36GiB의 메모리를 사용합니다. 이번 영상에서는 연산 시간을 아끼기 위해 메모리를 사용하는 KV 캐시의 기본 원리를 포스트잇 비유로 쉽게 풀어보고, 지금까지 업계가 GQA, MLA, 양자화, 슬라이딩 윈도우 등으로 이를 줄여온 과정을 짚어봅니다. 이어서 오래된 대화의 경우 마지막 32번째 레이어의 노트 한 장만 남기고 나머지 31층을 과감히 버리는 'LastKV'의 아이디어를 살펴봅니다. 이 구조를 적용하면 KV 캐시 할당량이 36GiB에서 3.75GiB로 약 89.6% 줄어들 뿐만 아니라, 과거의 깊은 연산 결과가 미래의 얕은 레이어로 전달되는 피드백 경로까지 형성됩니다. 별도로 1.7조 토큰 규모로 추가 학습한 8B 모델 벤치마크에서는 코딩과 다중 질의 연관 기억 지표가 상승하고 전반적인 성능도 잘 유지되는 결과를 보였습니다. 하지만 공학에 공짜는 없기에 메모리 용량 감소가 곧바로 토큰 생성 속도의 1…",
+     "published": "2026-12-29T04:35:05+00:00",
+     "source": "안될공학 - IT 테크 신기술",
+     "kind": "video",
+     "extra": {
+      "views": 104655,
+      "heat": 1520
+     },
+     "image": "https://i4.ytimg.com/vi/oBLTCmi7ffg/hqdefault.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-30",
+     "new": false,
+     "ko_summary": "LastKV는 오래된 대화의 기억용 KV 캐시에서 32개 층 중 마지막 층만 남긴다. 3B 모델의 128K 대화에서 캐시 할당량이 36GiB에서 3.75GiB로 약 89.6% 줄었다. 1.7조 토큰으로 추가 학습한 8B 모델은 코딩·연관 기억 지표가 올랐다.",
+     "ko_points": [
+      "LastKV",
+      "36GiB→3.75GiB",
+      "마지막 층만 보관"
+     ],
+     "ko_big": {
+      "value": "89.6%",
+      "label": "KV 캐시 감소율"
+     }
+    },
+    {
+     "id": "1ba86265e5fd673b",
+     "title": "Looking Back at 2026",
+     "link": "https://www.youtube.com/watch?v=so5AeaU7srU",
+     "summary": "Links: - Patreon (Support the channel directly!): https://www.patreon.com/Asianometry - X: https://twitter.com/asianometry - Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/ - LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry - Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
+     "published": "2026-12-27T23:00:31+00:00",
+     "source": "Asianometry",
+     "kind": "video",
+     "extra": {
+      "views": 90508,
+      "heat": 919
+     },
+     "image": "https://i4.ytimg.com/vi/so5AeaU7srU/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-28",
+     "new": false,
+     "ko_summary": "Asianometry가 2026년을 돌아보는 영상이다.",
+     "ko_points": [
+      "Asianometry",
+      "2026년 회고"
+     ],
+     "ko_big": {
+      "value": "2026년",
+      "label": "회고 연도"
+     }
+    },
+    {
+     "id": "3e73819d3de2bef2",
+     "title": "앤트로픽, 떼돈 버는 설계… 과학자 특허 안 뺏고도 평생 돈줄 쥐는 앤트로픽 | 엄청난 돈을 벌 계획을 몰래 심어 놨습니다 | Claude Conjectures",
+     "link": "https://www.youtube.com/watch?v=TXIdYTBGCEc",
+     "summary": "지난 12월 17일 앤트로픽은 수천 개의 클로드 에이전트로 찾은 생물학 가설 270개를 공개하고, 최대 1억 달러 규모의 연구비를 지원하는 클로드 컨젝처스 프로젝트를 발표했습니다. 겉으로 보면 과학계를 위한 통 큰 지원처럼 보이지만, 나흘 뒤 국제 학술지 네이처가 공개 가설 중 8개와 관련해 이미 특허가 출원되어 있고 연구비 약관에도 이해충돌 소지가 있다고 보도하면서 논란이 일었습니다. 이번 영상에서는 공식 발표와 기술논문, 8개 가설 페이지, 연구비 지원 약관을 바탕으로 이 1억 달러의 판이 어떤 사실관계와 수익 구조 위에 짜여 있는지 살펴봅니다. 우선 230만 개의 초기 단서가 270개로 압축되는 과정을 통해 가설 생성 비용은 빠르게 낮아졌지만, 실제 인간 검토와 실험 검증은 여전히 큰 병목으로 남아 있음을 짚습니다. 현금 12만 달러와 클로드 크레딧 10만 달러로 묶인 지원 조건은 앤트로픽의 현금 부담을 줄이면서, 자체 실험실을 짓지 않고도 외부 연구 인프라와 생태계를 활용하게 만드는 구조입니다. 특허 출원 고지가 붙은 8개 가설은 아직 등록이 아닌 출원 및 가출원 단계지만, tRNA와 유전암호, 새로운 유전자 편집 후보 효소 등 향후 로열티와 라이선…",
+     "published": "2026-12-26T10:16:58+00:00",
+     "source": "안될공학 - IT 테크 신기술",
+     "kind": "video",
+     "extra": {
+      "views": 99758,
+      "heat": 738
+     },
+     "image": "https://i1.ytimg.com/vi/TXIdYTBGCEc/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": false,
+     "ko_summary": "앤트로픽은 수천 개 클로드 에이전트로 찾은 생물학 가설 270개를 공개하고 최대 1억달러 연구비 지원을 내걸었다. 네이처는 8개 가설 관련 특허 출원과 지원 약관의 이해충돌 소지를 보도했다. 가설 생성 비용은 낮아졌지만 인간 검토와 실험 검증은 병목으로 남았다.",
+     "ko_points": [
+      "생물학 가설 270개",
+      "최대 1억달러 지원",
+      "8개 가설 특허 출원"
+     ],
+     "ko_big": {
+      "value": "1억달러",
+      "label": "연구비 지원 상한"
+     }
+    },
+    {
+     "id": "af9469557a9ff3ad",
+     "title": "테슬라 현실판 GTA 기능 구현 충격... 피지컬AI 시대 새로운 조종법 등장 | 손가락으로 화면 누르면 자동차 움직여 | 테슬라가 현실을 똑같이 복제한 진짜 이유",
+     "link": "https://www.youtube.com/watch?v=L-RNJ_4cApU",
+     "summary": "최근 테슬라가 FSD 15.2 업데이트를 통해 화면을 터치해 차량의 이동 위치와 주차 방향을 지정하는 Tap to Go 기능을 선보였습니다. 단순한 주차 보조를 넘어 도로변 정차와 차고 탈출 등 저속 구간에서 운전자의 세밀한 의도를 직접 전달하는 기능입니다. 현재는 AI4 차량의 얼리 액세스 차주를 대상으로 배포가 시작되었으며, 제한속도 40km/h 이하 도로에서 시속 25km 미만일 때 운전자 감독 아래 작동합니다. 이번 영상에서는 테슬라가 왜 굳이 자율주행 컴퓨터의 연산 자원을 써가며 생성형 AI 기반의 리얼리티 뷰를 구현했는지 그 구조를 살펴봅니다. 약 30억 파라미터의 주행 판단 모델과 약 10억 파라미터의 조건부 평균 흐름 생성 모델이 범용 비전 인코더의 시각 정보를 공유하는 방식을 짚어보고, AI4 칩의 SRAM과 TRIP 가속기를 활용한 최적화와 지연시간 한계도 함께 정리했습니다. 이어서 화면 위의 단순한 2차원 터치 좌표가 로봇공학에서 말하는 위치와 방향, 즉 목표 자세로 이어지는 개념을 알기 쉽게 풀어봤습니다. 또한 드라이브스루를 시도한 개별 차주 시연 사례와 이번 업데이트에 함께 들어간 Grok 음성 제어를 바탕으로, 화면과 음성이 결합된…",
+     "published": "2026-12-28T04:07:19+00:00",
+     "source": "안될공학 - IT 테크 신기술",
+     "kind": "video",
+     "extra": {
+      "views": 43923,
+      "heat": 470
+     },
+     "image": "https://i1.ytimg.com/vi/L-RNJ_4cApU/hqdefault.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-29",
+     "new": false,
+     "ko_summary": "테슬라 FSD 15.2의 Tap to Go는 화면 터치로 이동 위치와 주차 방향을 지정한다. 주차 보조를 넘어 도로변 정차와 차고 탈출에도 운전자 의도를 전달한다. AI4 얼리 액세스 차주에게 배포 중이며, 제한속도 40km/h 이하 도로에서 차량 속도 25km/h 미만일 때 운전자 감독 아래 작동한다.",
+     "ko_points": [
+      "FSD 15.2",
+      "Tap to Go",
+      "AI4"
+     ],
+     "ko_big": {
+      "value": "25km/h 미만",
+      "label": "작동 시 차량 속도"
+     }
+    },
+    {
+     "id": "9483c356cd17a6a2",
+     "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)",
+     "link": "https://www.youtube.com/watch?v=WWa8ItzqNO8",
+     "summary": "Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been \"very shocking,\" says Joey Brookhart. Now, \"it's just one more double.\" Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase in demand, how cutting off distillation changes the race for the frontier, why 2026 was the year people cared about memory, and why agents need so many more CPUs. The table puts three bets on the record: a video game with AAA graphics, vibe coded in under ten prompts by August 1,…",
+     "published": "2026-12-30T20:15:11+00:00",
+     "source": "SemiAnalysis",
+     "kind": "video",
+     "extra": {
+      "views": 6750,
+      "heat": 231
+     },
+     "image": "https://i4.ytimg.com/vi/WWa8ItzqNO8/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "앤트로픽의 2026년 말 기업가치는 2조 달러를 넘었다. 영상은 AI의 답을 학습해 다른 모델을 만드는 ‘증류’의 차단이 경쟁에 미치는 영향과 메모리의 중요성, AI 에이전트에 더 많은 CPU가 필요한 이유를 짚는다.",
+     "ko_points": [
+      "기업가치 2조 달러 초과",
+      "모델 증류 차단",
+      "메모리·CPU"
+     ],
+     "ko_big": {
+      "value": "2조달러 초과",
+      "label": "앤트로픽 기업가치"
+     }
+    },
+    {
+     "id": "35569762864ce3c2",
+     "title": "This went about as well as expected",
+     "link": "https://www.youtube.com/watch?v=zsYdrr2iXfM",
+     "summary": "Welcome to Segfault and Friends, the tech-comedy hybrid where the jokes are underclocked and the warranty is long gone. Join us as we ply three fan-favorite YouTubers - Jeff from Craft Computing, Wendell from Level1Techs, and Luke from Linus Media Group - with comedic inputs to test their technical funny bones. From the high-stakes pressure of \"Questions Only\" to the \"emotionally irresponsible\" prompts of \"Scenes from a Hat,\" our cast navigates the degeneracy of the tech industry. Watch as they attempt to unbox an 8GB GPU while sitting on each other’s laps, explain PCIe to a child, and reveal…",
+     "published": "2026-12-25T18:19:28+00:00",
+     "source": "TechTechPotato",
+     "kind": "video",
+     "extra": {
+      "views": 14959,
+      "heat": 99
+     },
+     "image": "https://i3.ytimg.com/vi/zsYdrr2iXfM/hqdefault.jpg",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-26",
+     "new": false,
+     "ko_summary": "기술 코미디 프로그램 ‘Segfault and Friends’에 제프·웬델·루크 등 유튜버 3명이 출연한다. 서로의 무릎에 앉아 8GB GPU를 개봉하고, 아이에게 PCIe를 설명하는 상황극을 진행한다.",
+     "ko_points": [
+      "유튜버 3명",
+      "8GB GPU 개봉",
+      "PCIe 설명"
+     ],
+     "ko_big": {
+      "value": "8GB",
+      "label": "GPU 메모리 용량"
+     }
+    },
+    {
+     "id": "0e95aabd66d1274d",
+     "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
+     "link": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
+     "summary": "For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it. Jordan Nanos (@JordanNanos) sits down with Clara Ee, Nick Doyle and Abhilash Jain (@AbhilashJain17) to explain which June note drew a ton of backlash, why the CUDA moat ended for inference, how investors changed their minds on optics every two months, and which model each of them actually opens every day. Then come the 2027 predictions: at least four neocloud acquisitions, CPU units growing on the same order as Nv…",
+     "published": "2026-12-26T12:00:01+00:00",
+     "source": "SemiAnalysis",
+     "kind": "video",
+     "extra": {
+      "views": 11250,
+      "heat": 84
+     },
+     "image": "https://i3.ytimg.com/vi/rfLgMnNM0JY/hqdefault.jpg",
+     "tags": [
+      "AI·ML"
+     ],
+     "focus": 0,
+     "first_seen": "2026-12-27",
+     "new": false,
+     "ko_summary": "SemiAnalysis는 2026년 6월 이후 AI의 병목 논의가 비용을 누가 부담할지로 옮겨갔다고 설명한다. 추론에서 CUDA의 경쟁 우위가 끝났다는 견해와 2027년 네오클라우드 인수 최소 4건 전망을 다룬다.",
+     "ko_points": [
+      "AI 비용 부담",
+      "추론·CUDA",
+      "인수 최소 4건 전망"
+     ],
+     "ko_big": {
+      "value": "4건",
+      "label": "2027년 인수 전망 하한"
+     }
+    }
+   ]
+  }
+ ],
+ "status": [
+  {
+   "section": "계측·검사 뉴스",
+   "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
+   "type": "gnews",
+   "state": "ok",
+   "note": "32건",
+   "kept": 7
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "source": "gnews: KLA OR \"Onto Innovation\" OR \"Nova Ltd\" O",
+   "type": "gnews",
+   "state": "ok",
+   "note": "42건",
+   "kept": 6
+  },
+  {
+   "section": "계측·검사 뉴스",
+   "source": "gnews: 반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)",
+   "type": "gnews",
+   "state": "ok",
+   "note": "31건",
+   "kept": 9
+  },
+  {
+   "section": "산업 뉴스",
+   "source": "Semiconductor Engineering",
+   "type": "rss",
+   "state": "ok",
+   "note": "10건",
+   "kept": 10
+  },
+  {
+   "section": "산업 뉴스",
+   "source": "SemiWiki",
+   "type": "rss",
+   "state": "ok",
+   "note": "5건",
+   "kept": 5
+  },
+  {
+   "section": "산업 뉴스",
+   "source": "Tom's Hardware",
+   "type": "rss",
+   "state": "ok",
+   "note": "50건",
+   "kept": 49
+  },
+  {
+   "section": "산업 뉴스",
+   "source": "Semiconductor Digest",
+   "type": "rss",
+   "state": "ok",
+   "note": "100건",
+   "kept": 98
+  },
+  {
+   "section": "산업 뉴스",
+   "source": "Digitimes",
+   "type": "rss",
+   "state": "ok",
+   "note": "35건",
+   "kept": 13
+  },
+  {
+   "section": "국내 뉴스",
+   "source": "THE ELEC",
+   "type": "rss",
+   "state": "ok",
+   "note": "50건",
+   "kept": 50
+  },
+  {
+   "section": "국내 뉴스",
+   "source": "gnews: 반도체 (삼성전자 OR SK하이닉스 OR 파운드리 OR HBM OR 장비",
+   "type": "gnews",
+   "state": "ok",
+   "note": "100건",
+   "kept": 98
+  },
+  {
+   "section": "논문",
+   "source": "arxiv: (abs:metrology OR abs:\"defect inspection",
+   "type": "arxiv",
+   "state": "ok",
+   "note": "80건",
+   "kept": 36
+  },
+  {
+   "section": "논문",
+   "source": "crossref: semiconductor wafer metrology inspection",
+   "type": "crossref",
+   "state": "ok",
+   "note": "60건",
+   "kept": 0
+  },
+  {
+   "section": "AI × 반도체",
+   "source": "arxiv: (abs:\"large language model\" OR abs:LLM O",
+   "type": "arxiv",
+   "state": "ok",
+   "note": "50건",
+   "kept": 50
+  },
+  {
+   "section": "특허 (EPO, 키 설정 시)",
+   "source": "epo: (ti=metrology or ti=inspection or ti=ove",
+   "type": "epo",
+   "state": "skip",
+   "note": "EPO_OPS_KEY/EPO_OPS_SECRET 없음",
+   "kept": 0
+  },
+  {
+   "section": "특허 (EPO, 키 설정 시)",
+   "source": "epo: (ab=metrology or ab=inspection or ab=ove",
+   "type": "epo",
+   "state": "skip",
+   "note": "EPO_OPS_KEY/EPO_OPS_SECRET 없음",
+   "kept": 0
+  },
+  {
+   "section": "화제 영상",
+   "source": "youtube: ",
+   "type": "youtube",
+   "state": "ok",
+   "note": "7건",
+   "kept": 7
+  }
+ ],
+ "counts": {
+  "total": 98,
+  "new": 46
+ }
+}

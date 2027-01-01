@@ -1,123 +1,118 @@
 {
- "generated_at": "2026-12-31T12:08+09:00",
+ "generated_at": "2027-01-01T10:24+09:00",
  "apps": [
   {
    "id": "ai",
    "title": "AI 데일리",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "url": "ai/",
    "counts": {
-    "total": 152,
-    "new": 101
+    "total": 151,
+    "new": 95
    },
-   "digest": "• REDKNOT-MLA·Cast는 공통 입력 처리 재사용에, MemGist는 모델 내부 연산과 기억 관리의 결합에 초점을 맞췄다.\n• ASUS ProArt GR1X 영상은 64GB·128GB 통합 메모리와 오프라인 로컬 언어모델·코딩 에이전트 실행을 다뤘다.\n• 웹페이지 요소 변화 기반 에이전트 행동 평가, 분산 언어모델의 추론 보호(FIG), 이미지 은닉 통신 가능성도 연구 주제로 제시됐다.",
+   "digest": null,
    "highlights": [
     {
-     "title": "Automating Planning Research with AI Agents",
-     "link": "https://arxiv.org/abs/2612.48240",
+     "title": "Qwen과 AutoRAG로 어디까지 만들 수 있을까? | AutoRAG Build with Qwen Hackathon | 현장 스케치🎥",
+     "link": "https://www.youtube.com/watch?v=A0tIt5f5K34",
+     "source": "테디노트 TeddyNote",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "문서·업무자동화",
+      "오픈모델"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+     "link": "https://arxiv.org/abs/2612.49047",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM",
+      "제조·산업"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+     "link": "https://arxiv.org/abs/2612.48936",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": "기성 AI 에이전트로 계획 수립 소프트웨어 전체를 처음부터 만들고 검증했다. 기존의 계획 직접 생성·개별 부품 작성에서 범위를 넓혀, 서로 다른 인간·에이전트 협업 방식 3건으로 연구·개발 자동화를 살폈다."
+     "ko_summary": null
     },
     {
-     "title": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
-     "link": "https://arxiv.org/abs/2612.48044",
+     "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+     "link": "https://arxiv.org/abs/2612.48915",
      "source": "arXiv",
      "tags": [
       "에이전트",
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": "단백질 언어 모델 ESM-2의 내부 표현에서 위해 신호를 찾는 검사가 일반 기능·구성 신호와 혼동하는지 시험했다. 매개변수 800만~6억5천만 모델에 위해 관련 과제 3개와 비위해 대조 과제 6개를 적용했다."
+     "ko_summary": null
     },
     {
-     "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-     "link": "https://arxiv.org/abs/2612.48312",
-     "source": "arXiv",
+     "title": "Anthropic criticized for data collection with Claude; users encouraged to update to the latest version to avoid data theft",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlduUEM5by1nb1Z0RlZSdTlGTng5R0JoVXVwRVF1QkJqbmxaZ29jQkxKYmdJTVF5WDNvLTgzaHpiZERkS0hVNTFFc3p4Z1RLRWd2dzhQWGJsVThKRzlwM1QwczRRdHNjWDBka3hLcmd6VUhfWlhOQWNHMWxDWkVvLWF2Um5hMDllbDktNWdaZWNGZi1oOUpDNnFHSGpuOHY2SlpHS3dENk56TlpBSmFpMEtteEZCOXQwM0NPb2Q3Tmh3RWltZDZ1WXdXSXlSdkt3QWdwNFVPZHQ1ZDEyRm0ycldB?oc=5",
+     "source": "O’Grady’s PowerPage",
      "tags": [
-      "에이전트",
+      "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": "AVeG는 공간에서 행동하는 AI를 위한 3차원 가상환경을 만드는 에이전트 프레임워크다. 명시된 기준, 검사 기록, 추적 가능한 근거로 환경 품질과 과제 수행 가능성을 판단한다."
+     "ko_summary": null
     },
     {
-     "title": "“복잡한 설정은 이제 끝” 윈도우 PC에 AI 직원 들이는 가장 쉬운 방법 | ASUS ProArt GR1X Mini PC",
-     "link": "https://www.youtube.com/watch?v=dBtB1zdUtys",
-     "source": "조코딩 JoCoding",
+     "title": "unicodef1wn/aiskilltree",
+     "link": "https://github.com/unicodef1wn/aiskilltree",
+     "source": "GitHub",
      "tags": [
       "에이전트",
       "LLM"
      ],
-     "ko_summary": "ASUS ProArt GR1X는 무게 1.48kg의 윈도우 11 프로 미니 PC다. 영상은 64GB·128GB 통합 메모리와 인터넷을 끈 상태의 로컬 언어모델·코딩 에이전트 실행을 다룬다."
+     "ko_summary": null
     },
     {
-     "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-     "link": "https://huggingface.co/papers/2612.45943",
-     "source": "HF Daily Papers",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "MemGist는 언어모델 내부 연산에 기억 관리를 결합하는 자율형 혼합 메모리 구조다. 기존 방식이 정보를 압축하며 내용을 잃고, 미리 정한 기억 관리 규칙 때문에 상황에 유연하게 대응하기 어려운 문제를 다룬다."
-    },
-    {
-     "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-     "link": "https://huggingface.co/papers/2612.46239",
-     "source": "HF Daily Papers",
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "ko_summary": "Cast는 함께 쓰는 입력의 처리 기록을 재사용하도록 여러 에이전트를 같은 실행 인스턴스에 배치하는 방법이다. 배치에 따라 캐시 유지와 입력 재처리량이 달라지며, MoE 모델에서는 전문가 가중치 공유도 달라진다."
-    },
-    {
-     "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-     "link": "https://huggingface.co/papers/2612.46990",
-     "source": "HF Daily Papers",
+     "title": "Sstobo/bloodlathe",
+     "link": "https://github.com/Sstobo/bloodlathe",
+     "source": "GitHub",
      "tags": [
       "에이전트",
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": "시각·언어 모델 에이전트가 사전 합의한 부호 없이 이미지로 몰래 소통할 수 있는지 조사한다. 송신자가 짧은 문구나 같은 길이의 무작위 문자열을 SVG 그림에 숨기고, 별도 세션의 수신자가 숨은 메시지를 찾게 했다."
+     "ko_summary": null
     },
     {
-     "title": "삼성전자, 사내 AI 에이전트 '스피카' 도입…반복 업무 AI에 맡긴다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNWtVclZfWjR0NVVkT0FOTHJBU0JuVU9sN242ZFE4S21zYjVCdVdVMWw0Um12cm5PMTJYSHk3RkdybmUtVnNXRzB0bU1WcmptVWRpYkY4elk0cmp1SDBuZTIwMzJoeE9zRmpF?oc=5",
-     "source": "솔루션뉴스",
+     "title": "Omni Agents' Last Exam",
+     "link": "https://huggingface.co/papers/2612.48994",
+     "source": "HF Daily Papers",
      "tags": [
-      "에이전트"
+      "에이전트",
+      "문서·업무자동화",
+      "멀티모달"
      ],
-     "ko_summary": "삼성전자가 반복 업무를 AI에 맡기기 위해 사내 AI 에이전트 ‘스피카’를 도입했다."
+     "ko_summary": null
     }
    ],
-   "errors": 0
+   "errors": 1
   },
   {
    "id": "semi",
    "title": "반도체 데일리",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "url": "semi/",
    "counts": {
-    "total": 96,
-    "new": 55
+    "total": 98,
+    "new": 46
    },
-   "digest": "• 루맥스 인터내셔널의 2026회계연도 3분기 매출은 전년 동기 대비 14.35% 늘었지만 이익은 정체됐다.\n• 공정 제어 프로젝트 지연으로 매출총이익률은 31.2%로 하락했고, 주당순이익도 7.65대만달러로 소폭 줄었다.",
-   "highlights": [
-    {
-     "title": "【Lumax International FY2026 Q3 Earnings Call】Revenue Up 14.35% Year-on-Year but Profit Stagnates: Delayed Process Control Projects Drag Gross Margin Down to 31.2%, EPS Edges Lower to NT$7.65",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sNlZSTmVVdmJxai1TTldUNDNfd3ZxdWo1QmNVUUxDVWFZa3pOelNtaWF2ckZ2QXVSNEIyb0dJUkRxWUpYWWhydmItaWhpOV8zQ0lZeUhfQ0FDM1RYcU5TWjRR?oc=5",
-     "source": "finance.biggo.com",
-     "tags": [
-      "계측·검사장비"
-     ],
-     "ko_summary": "루맥스 인터내셔널은 2026회계연도 3분기 매출이 전년 동기보다 14.35% 늘었지만 이익은 정체됐고, 공정 제어 프로젝트 지연으로 매출총이익률이 31.2%로 하락하고 주당순이익도 7.65대만달러로 소폭 줄었다."
-    }
-   ],
+   "digest": null,
+   "highlights": [],
    "errors": 0
   }
  ]
