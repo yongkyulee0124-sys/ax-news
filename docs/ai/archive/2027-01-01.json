@@ -7,14 +7,14 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2027-01-01",
- "generated_at": "2027-01-01T10:56+09:00",
+ "generated_at": "2027-01-01T12:18+09:00",
  "digest": null,
  "highlights": [
   "f9c1d423f43dcbf7",
-  "38d954a87f4f29ca",
-  "25ed662bb1561d4d",
-  "356dece3a956f9b0",
   "11fc8676570cca75",
+  "366fc225db1debfb",
+  "480c5690905404df",
+  "9ee1480e84dd1c9a",
   "65aa1feb49c4e443",
   "88f6b2bd30b0733f",
   "f4238d3f271a0caa"
@@ -24,6 +24,24 @@
    "id": "releases",
    "title": "주요 발표",
    "items": [
+    {
+     "id": "e309154819be3106",
+     "title": "Musk Says Grok Needs 3.6T Model to Match Google Gemini",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzNsRHBaSFR4N2VaWGxzTHRIdHJUcHc4N2hOQldGOTBGNmpZV1RBc0dzY0pIOTJkNEdpdkV3WnZDS05PaS1XcWdQWWhiXzdDUVpodWd0S21xQXdK?oc=5",
+     "summary": "",
+     "published": "2027-01-01T02:31:49+00:00",
+     "source": "Demokratis.co.id",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
     {
      "id": "b69426597d8be2dd",
      "title": "Quoting Ben Collins",
@@ -90,6 +108,22 @@
      "summary": "",
      "published": "2026-12-31T21:43:00+00:00",
      "source": "Limapagi",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "31e552661585d2aa",
+     "title": "SpaceX Launches Grok 5 in Beta for Ultra Subscribers",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEhzOGZLUVBDZTlaNk84N0FOOHdzbHk2bVhQenlBbllpREdrV1FNSWVkZnF5RGhENEp0OVd0bzRjNkd5bVoxYWQ1RThadXJRekNMUXV1RFBETTFXUmdTWnZ0em42SExTZWdxV3d4N3VGUmpBcmlkbDU2LUt2UjhiX3pEaGR5dw?oc=5",
+     "summary": "",
+     "published": "2026-12-31T21:04:58+00:00",
+     "source": "Brief IA",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -491,46 +525,6 @@
      "focus": 1,
      "first_seen": "2027-01-01",
      "new": true
-    },
-    {
-     "id": "20a8de6a381d063d",
-     "title": "Musk Challenges the Narrative of Claude's Use for Grok",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU9sWUNfZTNpRlpZSUd5ajhadUtjRkczRGNXSWRVdmU4UVN0eHU1UDNpbm1WeFIzWHBaSFZucThrSW5MNThncGxrQV9OSDBRb0JEUC15ZkZNRmZWeU94ZTZiMkdBR2RaOHF4MWc2WDZycEREdjhMWmM4R1VfalNnUmNDRE5MczhibEpncHByY3BRUQ?oc=5",
-     "summary": "",
-     "published": "2026-12-31T01:07:11+00:00",
-     "source": "Brief IA",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "fb1901d243cc37f0",
-     "title": "Elon Musk announces shocking moves with Anthropic as A.I. wars heat up",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzN3TlYxaGFUbVJxTW1aTmQ3UC05QURSZ2ZjMGV4N2l3SnZMTkx3QWRsdTJ0SHRqYWpSemlEZDhHbUljZ2tTbXBHRktNWnpTQUFXVzk0ZUFJaTdwemZDeS1UajY4a2w1dlc1azAxSUY5cndIM2lWWHducFdVQnR1ZlR3aDJFWmF5WHVZMkZOYk84aDdQV0RNSg?oc=5",
-     "summary": "",
-     "published": "2026-12-31T00:28:24+00:00",
-     "source": "The Comeback",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "일론 머스크가 AI 경쟁이 격화되는 가운데 Anthropic 관련 행보를 밝혔다.",
-     "ko_points": [
-      "일론 머스크",
-      "Anthropic",
-      "AI 경쟁"
-     ]
     }
    ]
   },
@@ -569,7 +563,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 93,
+      "upvotes": 94,
       "arxiv": "https://arxiv.org/abs/2612.48994"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
@@ -915,6 +909,26 @@
      "new": true
     },
     {
+     "id": "0d24251d8d67c3bc",
+     "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+     "link": "https://huggingface.co/papers/2612.47762",
+     "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fide…",
+     "published": "2026-12-29T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 7,
+      "arxiv": "https://arxiv.org/abs/2612.47762"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47762.png",
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
      "id": "81db1c80bf35fd62",
      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
      "link": "https://huggingface.co/papers/2612.48898",
@@ -935,26 +949,6 @@
      "focus": 2,
      "first_seen": "2027-01-01",
      "new": true
-    },
-    {
-     "id": "56ee75c598565586",
-     "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
-     "link": "https://huggingface.co/papers/2612.48799",
-     "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct CineLong-709K, a long-video dataset comprising 708,794 videos totaling approximately 20k hours, with individual sequences lasting up to 148 seconds. Its global-to-local annotations link persistent identities to lo…",
-     "published": "2026-12-29T19:00:00+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 7,
-      "arxiv": "https://arxiv.org/abs/2612.48799"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48799.png",
-     "tags": [
-      "멀티모달"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": true
     }
    ]
   },
@@ -963,52 +957,35 @@
    "title": "에이전트·업무자동화 논문",
    "items": [
     {
-     "id": "1efa92467057ba3c",
-     "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-     "link": "https://arxiv.org/abs/2612.49119",
-     "summary": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve a…",
-     "published": "2026-12-30T18:51:43+00:00",
+     "id": "366fc225db1debfb",
+     "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+     "link": "https://arxiv.org/abs/2612.50228",
+     "summary": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end business workflows underexplored. We introduce AgentS$^2$Range, a benchmark for evaluating long-horizon autonomous cyberattacks on agent-based systems. We model Safety $\\times$ Security interactions through information, control, privilege, and state dependencies between agents and software components. Guided by this …",
+     "published": "2026-12-31T10:50:24+00:00",
      "source": "arXiv",
      "kind": "paper",
      "extra": {
-      "authors": "Zongyao Yi, Joachim Hertzberg, Martin Atzmueller",
-      "category": "cs.RO"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "a9430f602e467eba",
-     "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-     "link": "https://arxiv.org/abs/2612.49102",
-     "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a …",
-     "published": "2026-12-30T18:47:00+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Weibo Li, Xiyang Hu",
-      "category": "cs.AI"
+      "authors": "Wenjie Xiao, Xinhong Duan, Sicheng He, Qingren Zhang 외",
+      "category": "cs.CR"
      },
      "tags": [
       "에이전트",
-      "LLM"
+      "문서·업무자동화"
      ],
      "focus": 2,
      "first_seen": "2027-01-01",
      "new": true
     },
     {
-     "id": "61c512d593cf3415",
-     "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-     "link": "https://arxiv.org/abs/2612.49083",
-     "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a…",
-     "published": "2026-12-30T18:41:28+00:00",
+     "id": "480c5690905404df",
+     "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+     "link": "https://arxiv.org/abs/2612.50163",
+     "summary": "LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolution that learns from execution experience to reduce unnecessary interactions in future executions while preserving task performance. EvoCost first performs cost-saving opportunity discovery by reconstructing execution dependencies and combining them …",
+     "published": "2026-12-31T10:01:43+00:00",
      "source": "arXiv",
      "kind": "paper",
      "extra": {
-      "authors": "Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos",
+      "authors": "Meihao Fan, Yuxin Zhang, Ju Fan, Shaolei Zhang 외",
       "category": "cs.LG"
      },
      "tags": [
@@ -1020,216 +997,16 @@
      "new": true
     },
     {
-     "id": "38d954a87f4f29ca",
-     "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-     "link": "https://arxiv.org/abs/2612.49047",
-     "summary": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matche…",
-     "published": "2026-12-30T18:29:12+00:00",
+     "id": "9ee1480e84dd1c9a",
+     "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+     "link": "https://arxiv.org/abs/2612.50156",
+     "summary": "Autonomous research agents solve complex scientific tasks through iterative exploration to identify effective task-specific optimization strategies. However, despite structuring the research process via orchestration mechanisms such as tree expansion or parallel execution, existing systems still under-explore in practice due to limited initial coverage and premature convergence toward similar solutions. Consequently, we propose GROVE, a three-stage autonomous framework that broadens initial direction coverage and sustains diverse exploration toward deep optimization. Specifically, GROVE first…",
+     "published": "2026-12-31T09:57:09+00:00",
      "source": "arXiv",
      "kind": "paper",
      "extra": {
-      "authors": "Chuyu Ma, Shangzhe Ning, Weiyu Ma, Zikang Li 외",
+      "authors": "Ziyang Cheng, Fan Zhang, Zijing Liu, Hao Wang 외",
       "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트",
-      "LLM",
-      "제조·산업"
-     ],
-     "focus": 3,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "f05c51c35e77559b",
-     "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-     "link": "https://arxiv.org/abs/2612.48987",
-     "summary": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore central to agent training data. We present LOOM, a general-purpose data system for verifiable tasks…",
-     "published": "2026-12-30T17:56:30+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Weijun Zeng, Jiani Li",
-      "category": "cs.SE"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "f714afd77e21461d",
-     "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-     "link": "https://arxiv.org/abs/2612.48956",
-     "summary": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or …",
-     "published": "2026-12-30T17:42:54+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Piotr Bednarski, Maciej Pająk, Przemek Witaszczyk",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "62dfa9ebdcb5763c",
-     "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
-     "link": "https://arxiv.org/abs/2612.48948",
-     "summary": "Tool-using agents often take a second look at a proposed action before it executes, but end-to-end evaluations do not show when this check helps or what it should show. We separate the two questions in controlled experiments with five open-weight models on the Berkeley Function Calling Leaderboard (BFCL) and $τ$-bench, randomizing when a look happens and varying what it shows. A look helps before the first error and far less after it, but finding the wrong calls is not enough. On BFCL, a look that adds no information at exactly those calls raises task success by 3 points, whereas replacing th…",
-     "published": "2026-12-30T17:37:30+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Yiming Liu, Ziyue Zhang, Kepeng Zhou, Xin Yu 외",
-      "category": "cs.CL"
-     },
-     "tags": [
-      "에이전트",
-      "오픈모델"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "25ed662bb1561d4d",
-     "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-     "link": "https://arxiv.org/abs/2612.48936",
-     "summary": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global pr…",
-     "published": "2026-12-30T17:33:06+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Tzu-Chun Chen, Sibtain Hamayun, Ping Hou, Yang Li 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "focus": 3,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "9802eabc8b952fd3",
-     "title": "AI Agents Replacing Human Players: Application in Game Balancing",
-     "link": "https://arxiv.org/abs/2612.48927",
-     "summary": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply it to two games with different mechanics: a combat adventure and a trading game. A random profile, a hand-written profile and a profile trained with the cross-entropy method were evaluated on thousands of simulated games. The adventure was won in every game as built, even at random. The trading game was not won once …",
-     "published": "2026-12-30T17:30:49+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Carlos J. Costa, Manuela Aparicio, Joao Tiago Aparicio, Sofia Aparicio",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "bc33ec7a9152a7f8",
-     "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
-     "link": "https://arxiv.org/abs/2612.48925",
-     "summary": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what information to retain as context is compacted, before knowing what future tasks will need. We study this decision as bounded online semantic retention, in which each arriving memory must be rejected or admitted by evicting an incumbent under a fixed budget B. We introduce SAVOR, a Slate-Aware Valuation for Online Retention policy that jointly scores all B+1 potential removals. After a conversation trajectory ends, one-step hindsight judges each remov…",
-     "published": "2026-12-30T17:30:08+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "William Watson, Nicole Cho",
-      "category": "cs.CL"
-     },
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "356dece3a956f9b0",
-     "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-     "link": "https://arxiv.org/abs/2612.48915",
-     "summary": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23 cases, all prior attempts had failed. Even in this group, the original harnesses achieve a mean pass rate of 31.9% over six new trials per case. We introduce EviMap, a shared memory for optimizing the prompts, tools, and control logic of language agents. EviMap uses task histories to guide edits and assesses overall gains separately from individual fixes. Across three searches per method, EviMap improves mean test accuracy over the Meta-Harness…",
-     "published": "2026-12-30T17:25:50+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Yan Zhan, Ziteng Feng, Yuxiang Xie, Zhenyu Cui 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "focus": 3,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "0dfc14bacfac0721",
-     "title": "What Must an Agent Remember to Undo Its Work?",
-     "link": "https://arxiv.org/abs/2612.48887",
-     "summary": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can display the same value until an earlier change is reversed. For each edit, the agent records which operations fit the observed change and any additional examples. To undo an edit, it replays the later requests using those alternatives and returns a repair only if every replay yields the same workbook. On 32 held-out histories generated by a large language model, this rule produced 19 exact repairs, compared with 5 when each later edit required a unique operation. Both rules u…",
-     "published": "2026-12-30T17:10:46+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Tianyi Huang, Christopher Gao, Suri Li, Derek Li 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트",
-      "LLM"
-     ],
-     "focus": 2,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "13664ab53a921d21",
-     "title": "FidOpt: A frictionless research exchange for biomedical imaging",
-     "link": "https://arxiv.org/abs/2612.48856",
-     "summary": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same split as another paper on the same task. Results produce more doubt than trust. Progress built from previous results is severely impaired. While code and data are now commonly shared, reproducibility …",
-     "published": "2026-12-30T16:56:35+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Valentin Boussot, Matthew McCormick",
-      "category": "cs.CV"
-     },
-     "tags": [
-      "멀티모달"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "d3a9f2e8f25a42ac",
-     "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
-     "link": "https://arxiv.org/abs/2612.48820",
-     "summary": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents that must repeatedly synthesize fragmented sources within finite context windows. Here we introduce FrontierScholar, a hierarchical literature wiki that shifts agents from paper-centric retrieval to knowledge-centric exploration. Offline, it distills papers into structured pages, organizes them into a multi-level research tree, and synthesizes cross-paper progress and open gaps. …",
-     "published": "2026-12-30T16:40:34+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Angqing Jiang, Jianlyu Chen, Changxiong Liu, Peisheng Jin 외",
-      "category": "cs.IR"
      },
      "tags": [
       "에이전트",
@@ -1240,116 +1017,329 @@
      "new": true
     },
     {
-     "id": "4e826e4bf94341d8",
-     "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-     "link": "https://arxiv.org/abs/2612.48797",
-     "summary": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run experiments and retain guidance or experience across sessions, but it has yet to be shown that know-how acquired through their own physical investigations can be transferred to other agents to advance experimental research. Here we demonstrate eSPIRIT, a framework in which agents acquire, refine, and share both forms o…",
-     "published": "2026-12-30T16:34:07+00:00",
+     "id": "186d934bc6dfdbaa",
+     "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+     "link": "https://arxiv.org/abs/2612.50127",
+     "summary": "AI-for-AI (AI4AI) systems increasingly automate model development and research decisions, yet remain largely confined to local optimization rather than fundamental methodological innovation. We attribute this limitation to two key challenges: unstructured idea generation, which hinders agents from systematically inheriting and recombining prior research insights, and inadequate reward attribution, which makes it difficult to identify and refine the decisions responsible for experimental outcomes. To address these challenges, we introduce ReThink, a hierarchical recurrent thinking framework fo…",
+     "published": "2026-12-31T09:33:11+00:00",
      "source": "arXiv",
      "kind": "paper",
      "extra": {
-      "authors": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram, Ruhi Yusuf 외",
-      "category": "physics.optics"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "9211a5e1cf052e66",
-     "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
-     "link": "https://arxiv.org/abs/2612.48776",
-     "summary": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful actions, the supervisor must carefully decide when to invoke audits. We provide tight bounds on evaluation ambiguity, the worst-case ratio of optimal interception probabilities across systems under identical evaluation settings. With one harmful action, ambiguity grows as audits become scarcer, while recording joint scor…",
-     "published": "2026-12-30T16:23:25+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Cheng-You Ho",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "3776c279d74def1b",
-     "title": "When Does Learning to Edit Agent Skills Pay Off? A Finite-Budget Theory of Recursive Self-Improvement",
-     "link": "https://arxiv.org/abs/2612.48676",
-     "summary": "We study recursive self-improvement through agent skills (Agent Skill RSI), in which agents continually learn how to improve their skills more effectively as they refine them. We develop a finite-budget mathematical framework for the joint evolution of skill libraries and context-dependent skill editors. We compare an editor that learns from historical diagnostic comparisons with a frozen editor under the same proposal, validation, and selection protocol. Under structural ordering and common-support assumptions, full ranking, and sufficiently small positive learning steps, we establish necess…",
-     "published": "2026-12-30T15:38:22+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Yuling Jiao, Lican Kang, Defeng Sun, Xiang Zeng",
-      "category": "stat.ML"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "d30bca28c058ca43",
-     "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
-     "link": "https://arxiv.org/abs/2612.48670",
-     "summary": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans. We introduce ICLDuo, a dual-system framework for robotic in-context learning that comprises two modules. Given the robot's initial o…",
-     "published": "2026-12-30T15:34:52+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Ziyu Wei, Ziqin Wang, Liyao Wang, Yulu Gao 외",
-      "category": "cs.RO"
-     },
-     "tags": [
-      "에이전트",
-      "멀티모달"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "5c976bf385b14e8e",
-     "title": "Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision",
-     "link": "https://arxiv.org/abs/2612.48653",
-     "summary": "A solver may need a different solution for every input even when the rules for finding one stay the same. In Heuristic Learning, proposed by Jiayi Weng, a coding agent studies execution traces and encodes what it learns from feedback in the solver itself. We study this approach in motion retargeting, robot arm planning, multi-object tracking, and camera motion estimation. We introduce two extensions. Joint optimization across modules evaluates combinations of programs by task outcome without passing gradients between modules. Incremental module replacement compares implementations on identica…",
-     "published": "2026-12-30T15:31:49+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Jiachen Zeng, Xiaoxiao Long",
-      "category": "cs.RO"
-     },
-     "tags": [
-      "에이전트",
-      "멀티모달"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "68583d4ee70da207",
-     "title": "Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers",
-     "link": "https://arxiv.org/abs/2612.48620",
-     "summary": "A verifier of an AI agent's random tool picks can accept every honest record and still certify a wrong pick. We give a three-part test for such verifiers: compare certified picks with brute force on small cases, check their distribution, and confirm that corrupted records are rejected. Its new part is an exact oracle for verifiers that score only some options. Our earlier certificate passed its replay tests, yet its engine picked the correct winner on only 1.8% of 800 decisions on synthetic trees, about chance. We ran the last two parts on five published verifiers of randomized ML outputs, us…",
-     "published": "2026-12-30T15:15:52+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Shivam Akhauri",
+      "authors": "Ming Yu, Zhicheng Zhang, Mingfu Liang, Xinyu Gu 외",
       "category": "cs.LG"
      },
      "tags": [
       "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "2fec82beb3cbcf0b",
+     "title": "TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems",
+     "link": "https://arxiv.org/abs/2612.50113",
+     "summary": "Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering triggers an overlooked mirror failure: agentic over-refusal, where legitimate handoffs containing surface risk triggers are erroneously blocked. We introduce TrustContrast, a lightweight, zero-sandbox minimal-contrast benchmark of 250 matched pairs (500 examples) spanning 10 multi-agent security and trust categories, 8 enterprise domains, and 5…",
+     "published": "2026-12-31T09:20:17+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Samed Saka",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "f28212bac66ea359",
+     "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+     "link": "https://arxiv.org/abs/2612.50110",
+     "summary": "Recent advances in speech models have enabled full-duplex voice agents to use external tools during ongoing conversations. As the dialogue continues, agents must make real-time decisions throughout the full lifecycle of tool calling and result delivery. However, existing benchmarks largely evaluate individual aspects of this process. To address this gap, we introduce the Full-Duplex Tool Bench (FD-ToolBench), a unified benchmark comprising 1,420 real-time dialogue scenarios. It covers seven core decisions across live tool calling and asynchronous result delivery. Our evaluation framework join…",
+     "published": "2026-12-31T09:19:10+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yewei Zhou, Xinru Wang, Yihua Teng, Xudong Xie 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "da2ce0a02e736468",
+     "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+     "link": "https://arxiv.org/abs/2612.50070",
+     "summary": "Existing benchmarks for GUI agents largely evaluate whether a task is eventually completed, rather than whether an agent can adaptively batch actions, deciding both which steps to execute together and when to stop for a new observation. We introduce BatchBench, a reproducible GUI benchmark spanning Linux, macOS, and Windows with 139 paired tasks across 80 applications. In each pair, the initial screens show the same task-relevant information. The two versions require different actions once hidden information appears. We measure task completion, turn efficiency, and constraint violations. In o…",
+     "published": "2026-12-31T08:45:53+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Hang Yan, Chenxi Wang, Yumeng Fu, Xinyu Che 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "bc43568d5ff6bb5f",
+     "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+     "link": "https://arxiv.org/abs/2612.50057",
+     "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulation provides repeatable task execution and verifiable outcomes, so agents can expose weaknesses and learn from targeted experience. However, manual coordination across scene setup, data generation, training, and evaluation limits efficiency and scalability, while fixed training distributions fail to match evolving learning needs. We present RoboLesson, a closed-loop learning system that connects weakness diagnosis, on-demand practice supply, model updates, and independent re…",
+     "published": "2026-12-31T08:37:36+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Rongkang Chen, Yuchen Kang, Ning Zhang, Yu Qiu 외",
+      "category": "cs.RO"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "902421fa19fe3df8",
+     "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+     "link": "https://arxiv.org/abs/2612.50030",
+     "summary": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the exact terms approved. ChainIT Agentic Complete Commerce applies the ChainIT Transaction Truth Architecture to commerce initiated, proposed or coordinated by AI agents acting for verified principals. It separates what an agent is from what it may do, and permission to propose from authority to execute. An Agent Subject…",
+     "published": "2026-12-31T08:07:43+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jeremy Blackburn, Tim Hines, Matthew Koepp, Russell Lessard 외",
+      "category": "cs.CR"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "fd207a5aed9e3b85",
+     "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+     "link": "https://arxiv.org/abs/2612.50002",
+     "summary": "An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM) translates the task rules into executable constraints. After each reply, a solver checks which answers remain consistent with the evidence. The agent asks questions to distinguish these answers and stops when only one remains, even if some facts are unknown. We apply this approach to logical reasoning, arithmetic problems, and p…",
+     "published": "2026-12-31T07:47:39+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jinchen Guan, Kangcheng Deng",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "2ace344aef240c0d",
+     "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+     "link": "https://arxiv.org/abs/2612.49975",
+     "summary": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other knowledge work, we show that scaling swarm size up to 100,000 agents does not increase cheating, whereas showing each agent 64 accepted submissions in place of four increases cheating by 149%. Second,…",
+     "published": "2026-12-31T07:28:52+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Sumer S. Vaid",
+      "category": "cs.HC"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "84d9d89aed12be64",
+     "title": "RePT: Re-targeted Post-Training for Multi-Agent Traffic Simulation",
+     "link": "https://arxiv.org/abs/2612.49958",
+     "summary": "Traffic agents for closed-loop evaluation are trained by imitating logged driving, and reinforcement learning post-training is meant to repair the interactions imitation gets wrong: the merges and unprotected turns where a driver could yield or push ahead, but the log shows only what one driver did. We show that current post-training does not fix these scenes, and trace the reason to where its reward is placed. Existing methods reward each rollout for resembling recorded driving and apply that reward across the whole training set. Most of the gradient therefore goes to scenes the model alread…",
+     "published": "2026-12-31T07:18:10+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Seong-Eun Hong, JuYeong Hwang, JaeYong Park, Jinhyun Kim 외",
+      "category": "cs.RO"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "ff55ace30eebb9c3",
+     "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+     "link": "https://arxiv.org/abs/2612.49956",
+     "summary": "Wearable AI agents increasingly support reasoning-intensive physical tasks, in which task reasoning is tightly coupled with inspecting and interpreting an evolving environment. Yet interaction with these agents remains largely centered on their outputs or communicated cues, offering limited opportunities for users to inspect or steer task reasoning as it develops. We introduce InterReason, an interactive reasoning framework that organizes task reasoning into a shared, structured representation and supports interaction with it by establishing a shared reasoning ground, enabling multimodal and …",
+     "published": "2026-12-31T07:15:57+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Chenfei Zhu, Bingyi Liu, Xiyun Hu, Yuzhao Chen 외",
+      "category": "cs.HC"
+     },
+     "tags": [
+      "에이전트",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "78271392ed20f6a5",
+     "title": "DChord: Schema-Aware Speculative Decoding for Structured Generation",
+     "link": "https://arxiv.org/abs/2612.49951",
+     "summary": "Agents and embodied systems increasingly rely on large language models to produce structured generation for information extraction, tool invocation, and action commands. Recurring workloads are widely applied in practical scenarios, where requests from the same task share predefined field names, field order, and serialization, while the model predicts short, input-dependent field values. Recent work has explored speculative decoding to accelerate these structured generation workloads. However, these methods typically draft the complete serialized token sequence, allocating prediction position…",
+     "published": "2026-12-31T07:12:05+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yushan Huang, Yixiao Teng, Yun Li, Lejing Zhang 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "fe89b269ad88826d",
+     "title": "StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents",
+     "link": "https://arxiv.org/abs/2612.49931",
+     "summary": "Language model agents encounter incidental credentials in files, tickets, and logs during ordinary task execution. The same credential may require verbatim delivery in one context and withholding in another, even when the tool and destination remain fixed. We introduce StrayKeys, a counterfactual benchmark that isolates these shifts in disclosure obligations through controlled workspace and task variations, blind-verified by two annotators ($κ= 0.850$). Across six agents, paired evaluation reveals opposing disclosure behaviors behind aggregate leakage rates: agents distinguish 39.3%-68.2% of …",
+     "published": "2026-12-31T07:00:05+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Haonan Li, Hao Liu, Tianjun Sun, Yongqing Wang 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "c29675bf7a4f7124",
+     "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+     "link": "https://arxiv.org/abs/2612.49909",
+     "summary": "Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches still rely on task-specific reinforcement learning (RL) methods, and whether LLM agents can directly perform closed-loop plasma control remains unexplored and lacks a dedicated benchmark. To address this gap, we introduce FUABench, which evaluates the direct closed-loop control cap…",
+     "published": "2026-12-31T06:41:45+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Yuanpan Zhu, Yushuai Cui, Chao Bai, Guohong Deng 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "focus": 2,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "42fa52ac0a93c5d7",
+     "title": "The First Tap Is Personal: Stage-Aware Personalization for Small Mobile GUI Agents",
+     "link": "https://arxiv.org/abs/2612.49894",
+     "summary": "Personal mobile agents receive vague requests such as \"check the feed\" or \"play the newest episode\", whose meaning depends on this specific user's habits. Existing personalization either injects user history at every step, costing thousands of prompt tokens, or encodes it into per-user weights, which we find often fails to recover what the user means. Analyzing real users' logs on AndroidIntent, we show that the personalization gap of a 4B agent concentrates almost entirely at step-0: once the request is resolved, agents with and without personal context act equally well. We present MiniMe, w…",
+     "published": "2026-12-31T06:31:25+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Jiaxing Zhao, Qian Zha, Jifeng Hu, Shaoteng Liu 외",
+      "category": "cs.CL"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "203746b39798453e",
+     "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+     "link": "https://arxiv.org/abs/2612.49864",
+     "summary": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,8…",
+     "published": "2026-12-31T06:08:25+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Zehong Wang, Xiaoguang Guo, Ziming Li, Ziyu Zeng 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "504fc743211b2360",
+     "title": "SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness",
+     "link": "https://arxiv.org/abs/2612.49854",
+     "summary": "As autonomous agents operate in increasingly complex environments where different safety policies govern their interactions with users and tools, guardrails must use the full interaction history available at each step to identify prohibited actions accurately and in real time. We introduce SingGuard-RSI, a unified guardrail for content and agent safety. It combines SingGuard-RSI-Base, a 4B policy-adaptive decision model, with a co-evolving harness. For each agent trajectory, the harness selects the applicable formatted safety policies, and the model checks the trajectory against these policie…",
+     "published": "2026-12-31T05:57:40+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Sibo Yi, Yuxiao Xiang, Huili Wang, Jianan Ma 외",
+      "category": "cs.AI"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "a46418b51c2e474c",
+     "title": "Evaluation of Cooking Utensil Reasoning in Large Language Models",
+     "link": "https://arxiv.org/abs/2612.49832",
+     "summary": "Large language models (LLMs) are increasingly being applied to cooking robots; however, cooking recipes contain information that is necessary for cooking but not stated explicitly, such as the utensils to be used and the intermediate states of ingredients produced in preceding steps. However, previous studies have mainly focused on reasoning regarding ingredients, and the ability of LLMs to infer cooking utensils has not been sufficiently evaluated. In this study, we constructed a new dataset and evaluated the baseline ability of LLMs to infer cooking utensils. For dataset construction, we an…",
+     "published": "2026-12-31T05:38:39+00:00",
+     "source": "arXiv",
+     "kind": "paper",
+     "extra": {
+      "authors": "Akane Ueda, Kazushi Okamoto, Koki Karube, Kei Harada 외",
+      "category": "cs.CL"
+     },
+     "tags": [
+      "LLM"
      ],
      "focus": 1,
      "first_seen": "2027-01-01",
@@ -1370,7 +1360,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1426,
+      "points": 1428,
       "comments": 606,
       "discussion": "https://news.ycombinator.com/item?id=51114459"
      },
@@ -1395,7 +1385,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1343,
+      "points": 1345,
       "comments": 2,
       "discussion": "https://news.ycombinator.com/item?id=51130170"
      },
@@ -1415,8 +1405,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1316,
-      "comments": 469,
+      "points": 1338,
+      "comments": 473,
       "discussion": "https://news.ycombinator.com/item?id=51133672"
      },
      "tags": [],
@@ -1433,8 +1423,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1126,
-      "comments": 238,
+      "points": 1128,
+      "comments": 240,
       "discussion": "https://news.ycombinator.com/item?id=51120884"
      },
      "tags": [
@@ -1459,8 +1449,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 701,
-      "comments": 188,
+      "points": 703,
+      "comments": 190,
       "discussion": "https://news.ycombinator.com/item?id=51120843"
      },
      "tags": [
@@ -1476,24 +1466,6 @@
      ]
     },
     {
-     "id": "3e599582d2701664",
-     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-     "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-     "summary": "",
-     "published": "2026-12-31T01:14:32+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 601,
-      "comments": 160,
-      "discussion": "https://news.ycombinator.com/item?id=51127182"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
      "id": "3559dd7bedb6fb10",
      "title": "River-1-Base: 2.66T-parameter open-weight model",
      "link": "https://river.ai/river-1-base",
@@ -1502,13 +1474,31 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 580,
-      "comments": 141,
+      "points": 644,
+      "comments": 157,
       "discussion": "https://news.ycombinator.com/item?id=51136885"
      },
      "tags": [
       "오픈모델"
      ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "3e599582d2701664",
+     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+     "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "summary": "",
+     "published": "2026-12-31T01:14:32+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 603,
+      "comments": 160,
+      "discussion": "https://news.ycombinator.com/item?id=51127182"
+     },
+     "tags": [],
      "focus": 0,
      "first_seen": "2027-01-01",
      "new": true
@@ -1522,8 +1512,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 559,
-      "comments": 444,
+      "points": 560,
+      "comments": 445,
       "discussion": "https://news.ycombinator.com/item?id=51121955"
      },
      "tags": [],
@@ -1546,8 +1536,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 494,
-      "comments": 509,
+      "points": 500,
+      "comments": 512,
       "discussion": "https://news.ycombinator.com/item?id=51130327"
      },
      "tags": [],
@@ -1564,8 +1554,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 339,
-      "comments": 130,
+      "points": 358,
+      "comments": 141,
       "discussion": "https://news.ycombinator.com/item?id=51138850"
      },
      "tags": [],
@@ -1605,8 +1595,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 307,
-      "comments": 174,
+      "points": 313,
+      "comments": 176,
       "discussion": "https://news.ycombinator.com/item?id=51137223"
      },
      "tags": [],
@@ -1624,7 +1614,7 @@
      "kind": "discussion",
      "extra": {
       "points": 284,
-      "comments": 44,
+      "comments": 45,
       "discussion": "https://news.ycombinator.com/item?id=51128612"
      },
      "tags": [
@@ -1643,8 +1633,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 252,
-      "comments": 259,
+      "points": 255,
+      "comments": 263,
       "discussion": "https://news.ycombinator.com/item?id=51133791"
      },
      "tags": [],
@@ -1661,7 +1651,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 252,
+      "points": 253,
       "comments": 148,
       "discussion": "https://news.ycombinator.com/item?id=51132881"
      },
@@ -1685,7 +1675,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 5935,
+      "stars": 5949,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/context-dot-dev/blood-browser",
@@ -1711,7 +1701,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 3931,
+      "stars": 4027,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/DeadInternetStudios/wet-pixels",
@@ -1766,7 +1756,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1364,
+      "stars": 1408,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/colombo-77/Trapman",
@@ -1792,7 +1782,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1173,
+      "stars": 1174,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/farrashaykar/not-just-x",
@@ -1808,29 +1798,6 @@
      ]
     },
     {
-     "id": "8ce0f99880a3026a",
-     "title": "xraymemory/shrooms.md",
-     "link": "https://github.com/xraymemory/shrooms.md",
-     "summary": "LOG IN, TURN ON, FREAK OUT",
-     "published": "2026-12-30T15:46:02+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 1078,
-      "language": null
-     },
-     "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "xraymemory/shrooms.md는 ‘로그인하고, 켜고, 흥분하라’는 문구를 내건 저장소다. 제공된 설명에는 기능이나 구현 방식이 없다.",
-     "ko_points": [
-      "xraymemory",
-      "shrooms.md"
-     ]
-    },
-    {
      "id": "92d7be6cbcdb739b",
      "title": "anomalyco/bleed",
      "link": "https://github.com/anomalyco/bleed",
@@ -1839,7 +1806,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1059,
+      "stars": 1118,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/anomalyco/bleed",
@@ -1857,6 +1824,29 @@
      ]
     },
     {
+     "id": "8ce0f99880a3026a",
+     "title": "xraymemory/shrooms.md",
+     "link": "https://github.com/xraymemory/shrooms.md",
+     "summary": "LOG IN, TURN ON, FREAK OUT",
+     "published": "2026-12-30T15:46:02+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 1084,
+      "language": null
+     },
+     "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2026-12-31",
+     "new": false,
+     "ko_summary": "xraymemory/shrooms.md는 ‘로그인하고, 켜고, 흥분하라’는 문구를 내건 저장소다. 제공된 설명에는 기능이나 구현 방식이 없다.",
+     "ko_points": [
+      "xraymemory",
+      "shrooms.md"
+     ]
+    },
+    {
      "id": "ddd3f4b2f8ee1bd4",
      "title": "every-app/openhawk",
      "link": "https://github.com/every-app/openhawk",
@@ -1865,7 +1855,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 674,
+      "stars": 675,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/every-app/openhawk",
@@ -1895,7 +1885,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 544,
+      "stars": 549,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/lusor-ai/phone-cli",
@@ -1925,7 +1915,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 531,
+      "stars": 535,
       "language": "Assembly"
      },
      "image": "https://opengraph.githubassets.com/1/abedelez/assemblium",
@@ -1955,7 +1945,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 475,
+      "stars": 477,
       "language": "C++"
      },
      "image": "https://opengraph.githubassets.com/1/alesha-pro/Tundra",
@@ -1981,7 +1971,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 469,
+      "stars": 477,
       "language": "HTML"
      },
      "image": "https://opengraph.githubassets.com/1/bikinmotion/bloodmotion",
@@ -2007,7 +1997,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 416,
+      "stars": 424,
       "language": "Shell"
      },
      "image": "https://opengraph.githubassets.com/1/lusor-ai/blood-phone",
@@ -2065,7 +2055,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 318,
+      "stars": 320,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/sunmodza/picgrep",
@@ -2083,6 +2073,22 @@
    "id": "korea",
    "title": "국내 AI 뉴스",
    "items": [
+    {
+     "id": "5235aa8442a165f3",
+     "title": "검색창에서 대화창으로…AI가 바꾸는 쇼핑의 시작[AI가 바꾸는 장바구니①]",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZTZjMHdUODlob3ItdW5iNFU2amJQY3BZcUg4R1N0S3ZNcGNjcWdpdHRvSnJIQnJaejBZalFKTDM4amd6ZkNVYnYzOGpyQ2tiTHpROHJ5SXg1TkxIandkcNIBeEFVX3lxTE5WUjBUY2hldzJ6N3Q5TXBjR0NQUWRrWU5wRGJYS0VhQl9FbWRtNTZpYUJBUl9EV3JNTTVqNFJoODloWjl5SDhnNzdzZlFFWUhvRGZZTjhNRERwV3VKVmxfZkdmLUhKUThhSnVFUzZjc0VxS0ZvUGRUeg?oc=5",
+     "summary": "",
+     "published": "2027-01-01T03:00:00+00:00",
+     "source": "뉴시스",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
     {
      "id": "3c29d88ae6884fda",
      "title": "AI 에이전트 '블랙박스' 연다…신정원, 판단 근거 데이터 표준화 착수",
@@ -2144,6 +2150,24 @@
      "summary": "",
      "published": "2026-12-31T19:00:00+00:00",
      "source": "글로벌경제신문",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "fd6e1f4d5e587993",
+     "title": "기업용 AI 에이전트 만드는 브레인크루, 25억원 시리즈A 투자 유치",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMdlI4cUc2UFpta2JJcGhGOUNHZ2h2T04tZV9GV3BjczNnMExVSnhXWFRDSXFKejJCSkhPSS0tMWpyMEVhY0hvaQ?oc=5",
+     "summary": "",
+     "published": "2026-12-31T12:48:58+00:00",
+     "source": "플래텀(Platum)",
      "kind": "news",
      "extra": {
       "via": "Google News"
@@ -2218,6 +2242,42 @@
      },
      "tags": [],
      "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "ed7c0296273b4fde",
+     "title": "파이오니어, 마이크로소프트와 협력해 차량용 생성형 AI 에이전트 개발",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTWENBNnBXbnh1OUtzc1dDVVA0RVpkODVjOVYxVlJMdThlaTAxazdHYVpsTHAwZGhUTndzZDl6MFVHYkJzMTRmWThBdFZHSDB0RlVUSE1ZOXRkQ0dQa0E?oc=5",
+     "summary": "",
+     "published": "2026-12-31T05:54:43+00:00",
+     "source": "다나와 자동차",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
+     "id": "f512686c026d83a0",
+     "title": "Cube Sandbox 1.0, AI 에이전트 작업 공간을 단계 사이에 보존할 계획",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMl9zS0JDWmkza3NVUHV5Tkp4aWNLV1dsSG84TVlDZzAwYzRVdWhUWXcyc3BfbGhwYVdEWkltcmNGQi0tR1IyLVRGc3NlX1BVTFRzZFdjWldhbnEzSHpqYUtMMmpNQktMRExreWM0V2lNTG9GVEFEa0dwMDBZa2FPREJRc0pLRTJpTUt3RGp4YkFJdUJDYzFERw?oc=5",
+     "summary": "",
+     "published": "2026-12-31T05:29:06+00:00",
+     "source": "Unite.AI",
+     "kind": "news",
+     "extra": {
+      "via": "Google News"
+     },
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
      "first_seen": "2027-01-01",
      "new": true
     },
@@ -2480,91 +2540,6 @@
       "value": "50곳 이상",
       "label": "2027년 공급 목표"
      }
-    },
-    {
-     "id": "90d9009fcb853fb5",
-     "title": "AI가 허무는 금융권 기술 장벽…결제 인프라 현대화 속도",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xRzJuNnZmYnIzaVo4amRVYzR1Q1hmYkZGWFdac2NBWmdUUWxGQ3c3bFdnTGc0bmpJb1VvQ0M2V0lsam5vTFozQV82b1FfMm05bzFqYndaYjhNejBrOWRqQkFvbHhfQUV0YTBNSXY2TGFGTlk?oc=5",
-     "summary": "",
-     "published": "2026-12-30T23:38:40+00:00",
-     "source": "디지털투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "AI가 금융권의 기술 장벽을 낮추면서 결제 인프라 현대화가 빨라지고 있다.",
-     "ko_points": [
-      "금융권 AI",
-      "결제 인프라 현대화"
-     ]
-    },
-    {
-     "id": "e342dfd0e10bd80f",
-     "title": "[정유신의 디지털경제금융論] 113. AI 에이전트가 여는 금융의 '생산성 혁명'",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05eVlGcWltcy1HRThBaVBaRk80SkE5ejQwak12cUd4UjZPaWdmV2ZOMWxiOHNOaDZJdWh2U2sya2ppSEtZcUpUR204bC1FNGd3cnV6dWlNOHBld2FxRUI1OW5BTEdTRVdFZUt6d2Rn0gFwQVVfeXFMUEZ0cjR5bDZOdTA1MW9xREZkN1djdF9XTlBOQjlBQjBxUXAwYmQ5bkRvc2l0QjU4Y2UtUll1R090WTM0bVdJMWl1UVlQbk0yc1VZZERWZjNIbkhVMGlnVng0QmdWUzMwVDhqeTVBU2g0Vg?oc=5",
-     "summary": "",
-     "published": "2026-12-30T22:00:00+00:00",
-     "source": "한국도시환경헤럴드",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
-     "id": "90943fec18500854",
-     "title": "[해설] 코딩 몰라도 한 손으로 AI 부린다…한국어 품은 구글 '안티그래비티' 기능과 사용법",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzUlhyT3V1aTZCc1B2djBsSEZOMWstUFBZVUUwZmRKSXF6ZldRSG9YVUsweXlYT1gxVjZ6dTloeHFlVVVnUmJ1emwxN0xuc2twb1U5MXNuTV9SVlMtUmI4NHd5Q3Utc0VhNDJDUTdqcGxBdw?oc=5",
-     "summary": "",
-     "published": "2026-12-30T21:00:00+00:00",
-     "source": "아웃소싱타임스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "한국어를 지원하는 구글 ‘안티그래비티’에서 코딩 지식 없이 AI를 사용하는 기능과 사용법을 다룬다.",
-     "ko_points": [
-      "구글 안티그래비티",
-      "한국어 지원",
-      "코딩 지식 없이 활용"
-     ]
-    },
-    {
-     "id": "e561c2f385b4d23b",
-     "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbER0ZHExbjhZYkc2bkhkSFFmM0tFV29UUUdyUGRacmYyTVBqaWI5VU1WTEdScjFramtFOTVBSV85Zm82NmpsWjRFMVRUbVFkRmhCN0dn?oc=5",
-     "summary": "",
-     "published": "2026-12-30T13:40:30+00:00",
-     "source": "지디넷코리아",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "제조·산업"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "포스코DX와 더존비즈온이 현실에서 동작하는 피지컬 AI와 전사적 자원관리 시스템인 ERP를 결합해 제조업의 AI 전환을 추진한다.",
-     "ko_points": [
-      "포스코DX·더존비즈온",
-      "피지컬 AI",
-      "ERP 결합"
-     ]
     }
    ]
   },
@@ -2581,8 +2556,8 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 136328,
-      "heat": 8692
+      "views": 141679,
+      "heat": 8308
      },
      "image": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
      "tags": [
@@ -2601,8 +2576,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 326482,
-      "heat": 5657
+      "views": 326971,
+      "heat": 5534
      },
      "image": "https://i1.ytimg.com/vi/X0w_iz7OM_o/hqdefault.jpg",
      "tags": [
@@ -2626,8 +2601,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 108810,
-      "heat": 4011
+      "views": 111377,
+      "heat": 3909
      },
      "image": "https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
      "tags": [],
@@ -2650,8 +2625,8 @@
      "source": "조코딩 JoCoding",
      "kind": "video",
      "extra": {
-      "views": 34331,
-      "heat": 838
+      "views": 34893,
+      "heat": 824
      },
      "image": "https://i1.ytimg.com/vi/dBtB1zdUtys/hqdefault.jpg",
      "tags": [
@@ -2681,8 +2656,8 @@
      "source": "테디노트 TeddyNote",
      "kind": "video",
      "extra": {
-      "views": 3256,
-      "heat": 273
+      "views": 3588,
+      "heat": 269
      },
      "image": "https://i2.ytimg.com/vi/A0tIt5f5K34/hqdefault.jpg",
      "tags": [
@@ -2694,29 +2669,6 @@
      "focus": 3,
      "first_seen": "2027-01-01",
      "new": true
-    },
-    {
-     "id": "c0b858bf96261243",
-     "title": "Traditional X-Mas Stream",
-     "link": "https://www.youtube.com/watch?v=lLYHbagSFko",
-     "summary": "Letsgooo",
-     "published": "2026-12-28T07:37:41+00:00",
-     "source": "Yannic Kilcher",
-     "kind": "video",
-     "extra": {
-      "views": 12817,
-      "heat": 141
-     },
-     "image": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-28",
-     "new": false,
-     "ko_summary": "Yannic Kilcher의 영상 제목은 ‘전통적인 크리스마스 방송’이다.",
-     "ko_points": [
-      "Yannic Kilcher",
-      "크리스마스 방송"
-     ]
     }
    ]
   },
@@ -2733,7 +2685,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 722,
+      "stars": 725,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/samyin999/busy-clawd",
@@ -2759,7 +2711,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 677,
+      "stars": 680,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/Motionsites-AI/cinematic-scroll",
@@ -2790,7 +2742,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 633,
+      "stars": 638,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/luisMDev/game-mechanics-skill",
@@ -2820,7 +2772,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 343,
+      "stars": 344,
       "language": "WebAssembly"
      },
      "image": "https://opengraph.githubassets.com/1/LiteLoaderCC/claude-risk-control-report",
@@ -2845,7 +2797,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 270,
+      "stars": 279,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/Sstobo/bloodlathe",
@@ -2867,7 +2819,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 269,
+      "stars": 271,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/Serion89/gamedev",
@@ -2893,7 +2845,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 243,
+      "stars": 245,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/f/face-3d-skill",
@@ -2973,7 +2925,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 185,
+      "stars": 187,
       "language": "HTML"
      },
      "image": "https://opengraph.githubassets.com/1/AIRnakman/ai-benchmarking",
@@ -2993,7 +2945,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 182,
+      "stars": 184,
       "language": "HTML"
      },
      "image": "https://opengraph.githubassets.com/1/flashonion/ThreadDelta",
@@ -3019,7 +2971,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 172,
+      "stars": 173,
       "language": "Kotlin"
      },
      "image": "https://opengraph.githubassets.com/1/AYproject/XIAO-Robot-Lab",
@@ -3089,6 +3041,26 @@
      ]
     },
     {
+     "id": "e777bcc8f3d7dbb9",
+     "title": "forgoneops/blood-craft-anything",
+     "link": "https://github.com/forgoneops/blood-craft-anything",
+     "summary": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
+     "published": "2026-12-30T14:09:41+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 129,
+      "language": "Shell"
+     },
+     "image": "https://opengraph.githubassets.com/1/forgoneops/blood-craft-anything",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": true
+    },
+    {
      "id": "2319fd6508238c4a",
      "title": "LiteLoaderCC/LiteloaderCC-AntiCheck",
      "link": "https://github.com/LiteLoaderCC/LiteloaderCC-AntiCheck",
@@ -3097,7 +3069,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 128,
+      "stars": 129,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/LiteLoaderCC/LiteloaderCC-AntiCheck",
@@ -3115,26 +3087,6 @@
      ]
     },
     {
-     "id": "e777bcc8f3d7dbb9",
-     "title": "forgoneops/blood-craft-anything",
-     "link": "https://github.com/forgoneops/blood-craft-anything",
-     "summary": "BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows)",
-     "published": "2026-12-30T14:09:41+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 127,
-      "language": "Shell"
-     },
-     "image": "https://opengraph.githubassets.com/1/forgoneops/blood-craft-anything",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": true
-    },
-    {
      "id": "e512fa7df019f3cf",
      "title": "HFZL4444/agy-bili",
      "link": "https://github.com/HFZL4444/agy-bili",
@@ -3143,7 +3095,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 121,
+      "stars": 125,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/HFZL4444/agy-bili",
@@ -3217,7 +3169,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 84,
+      "stars": 93,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/unicodef1wn/aiskilltree",
@@ -3286,8 +3238,8 @@
    "source": "gnews: Anthropic Claude OR \"Meta AI\" OR \"Mistra",
    "type": "gnews",
    "state": "ok",
-   "note": "48건",
-   "kept": 48
+   "note": "49건",
+   "kept": 49
   },
   {
    "section": "화제 논문",
@@ -3342,24 +3294,24 @@
    "source": "github: topic:mcp stars:>200",
    "type": "github",
    "state": "ok",
-   "note": "14건",
-   "kept": 14
+   "note": "15건",
+   "kept": 15
   },
   {
    "section": "국내 AI 뉴스",
    "source": "gnews: (생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR ",
    "type": "gnews",
    "state": "ok",
-   "note": "54건",
-   "kept": 54
+   "note": "52건",
+   "kept": 52
   },
   {
    "section": "화제 영상",
    "source": "youtube: ",
    "type": "youtube",
    "state": "ok",
-   "note": "6건",
-   "kept": 6
+   "note": "5건",
+   "kept": 5
   },
   {
    "section": "AX 도구 깃허브",
@@ -3403,7 +3355,7 @@
   }
  ],
  "counts": {
-  "total": 151,
-  "new": 100
+  "total": 150,
+  "new": 104
  }
 }

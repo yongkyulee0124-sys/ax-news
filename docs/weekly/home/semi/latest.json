@@ -4,7 +4,7 @@
  "week": "2026-W53",
  "monday": "2026-12-28",
  "range": "2026.12.28 ~ 01.03",
- "count": 322,
+ "count": 324,
  "flow": [
   "낸드 검사장비 공급과 범프 검사장비 첫 출하",
   "메모리 노광장비 확보와 생산 기반시설 확충",
@@ -14,30 +14,35 @@
  "team_label": "계측·검사 팀이 볼 것",
  "highlight": {
   "app": "semi",
-  "kicker": "계측·검사 뉴스",
-  "title": "디아이, 낸드 검사장비 210억원",
-  "sub": "고적층 낸드 생산 거점의 검사장비 발주 사례다.",
-  "story": "디아이, 삼성전자 시안 법인에 210억 낸드 검사장비 공급",
-  "num": "210억원",
-  "num_label": "검사장비 공급계약",
-  "for_us": "낸드 검사장비 수요를 보여준다. 검사 항목과 방식은 자료에 없어 광학·전자빔 계측 수요로 확대 해석하기 어렵다.",
+  "kicker": "범프 광학검사",
+  "title": "범프 형상부터 이물까지",
+  "sub": "영우디에스피가 웨이퍼 범프 검사장비를 처음 출하했다.",
+  "story": "영우디에스피, 반도체 웨이퍼 검사장비 첫 출하… 신사업 확장",
+  "num": "103장",
+  "num_label": "시간당 웨이퍼 검사량",
+  "for_us": "범프의 형상·위치 편차·이물질을 함께 확인하는 광학 검사다. 공정별 검사 조건과 시간당 검사량을 함께 검토하자.",
   "for_us_label": "계측·검사 관점",
   "href": "feature/semi/2026-W53.html",
-  "orig": "https://sateconomy.co.kr/news/view/1065591965923647",
+  "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897922",
   "sources": [
-   "토요경제",
-   "FA저널",
-   "디지털투데이",
-   "데이터투자"
+   "한스경제",
+   "뉴스핌",
+   "매일경제",
+   "와이드경제",
+   "AI 매터스"
   ],
   "numbers": [
    {
-    "value": "210억원",
-    "label": "검사장비 공급계약"
+    "value": "103장",
+    "label": "시간당 웨이퍼 검사량"
+   },
+   {
+    "value": "8·12인치",
+    "label": "대응 웨이퍼 규격"
    }
   ],
-  "summary": "고적층 낸드 생산 거점의 검사장비 발주 사례다.",
-  "id": "4823e8a53fe0e96c",
+  "summary": "영우디에스피가 웨이퍼 범프 검사장비를 처음 출하했다.",
+  "id": "e5606fb3a705a552",
   "react": null
  },
  "top": [
@@ -116,35 +121,34 @@
    "aa": null
   },
   {
-   "id": "b4d7e8ce6dc0dd8a",
-   "title": "이상일 용인특례시장, 신년사.. “용인, 새해에도 새 역사 만든다”",
-   "orig_title": "이상일 용인특례시장, 신년사.. “용인, 새해에도 새 역사 만든다”",
-   "line": "",
+   "id": "5d165821bd945a5f",
+   "title": "SK하이닉스 '21조 베팅'... 노광장비 9.3조 추가투입",
+   "orig_title": "SK하이닉스 '21조 베팅'... 노광장비 9.3조 추가투입",
+   "line": "SK하이닉스가 DUV 노광장비에 9.3조원을 추가 투자해 올해 노광장비 투자액이 21조원에 이른다.",
    "for_us": "",
-   "source": "스포츠동아",
+   "source": "한경매거진",
    "n_sources": 2,
    "date": "2027-01-01",
-   "tags": [],
-   "link": "https://sports.donga.com/region/article/all/20270101/135301521/1",
+   "tags": [
+    "EUV·리소"
+   ],
+   "link": "https://magazine.hankyung.com/business/article/202612313783b",
    "kind": "news",
    "cat": null,
    "query": null,
    "aa": null
   },
   {
-   "id": "546498cdf3f4d479",
-   "title": "하이닉스, 심자외선 9.3조원",
-   "orig_title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
-   "line": "SK하이닉스가 DUV 노광장비에 9.3조원을 추가 투자해 올해 노광장비 투자액이 21조원에 이른다.",
-   "for_us": "노광 설비 확대에 맞춰 임계치수·오버레이 계측과 결함 검사 처리량을 점검할 사안이다. 관련 장비 발주액은 제시되지 않았다.",
-   "source": "아주경제",
+   "id": "dab92962b94ca827",
+   "title": "수출통제 우려에 메모리주 동반 하락",
+   "orig_title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
+   "line": "미국의 대중국 반도체 수출통제 우려로 삼성전자와 SK하이닉스 주가가 함께 하락했다.",
+   "for_us": "업계 흐름 참고. 계측·검사 장비의 구체적인 통제 범위나 수요 영향은 자료에 없다.",
+   "source": "데일리바이트",
    "n_sources": 2,
-   "date": "2026-12-31",
-   "tags": [
-    "EUV·리소",
-    "장비사"
-   ],
-   "link": "https://www.ajunews.com/view/20261231101350190",
+   "date": "2026-12-28",
+   "tags": [],
+   "link": "https://www.mydailybyte.com/littlebit/news/54147e7d-d532-497a-a443-89c177bd6733?iscd=005930",
    "kind": "news",
    "cat": null,
    "query": null,
@@ -484,12 +488,50 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "노태문 삼성전자 사장, KEA 신임 회장 취임…“가전·모바일·반도체에 AI 결합”",
+   "source": "중앙이코노미뉴스",
+   "date": "2027-01-01",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGcFZ4TkVzelU0bHRGOW43UlhmbXlnai1HMHVrS0N4S2UyQTl2QWdKVjZ5ZEt0NmxGRkNFMjVGTWo1UV9hb0lZTWVOSVdwaUl6MlFCNGhPeE5kZnVoekxzR1NzMU9ocTFZenVobm50NmRwZw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "이상일 용인특례시장 “세계 최대 반도체 메가클러스터 완성… 용인 르네상스 시즌2 본격 추진”",
+   "source": "경기포커스",
+   "date": "2027-01-01",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PUmZWRDZsaTZ1R0NCcFI5b2NfVzJ6VGFaNjR1SFBwSUFJdEg3UGhwbldmZFRlcEU3bzJCaVc1SnJpam5tZFFQQlNWVHMtSkZCcU85ajlPSmlQc1lESGJRN2N2aDRSRmJYeEFYTg?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+   "source": "전자신문",
+   "date": "2027-01-01",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDOTJtVFNRWjdGRUgxdzNGYmZXLXYtQlg4SmNUYm9FT2JabHF5WnBabjlfTFZ1QW9fZ3NJVTRpWkpsWFVJdEQ2SHRjbEtEZw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "[2027 반도체 전망] HBM에 쏠린 생산능력…AI칩 확산에 D램도 귀해진다",
    "source": "더트래커",
    "date": "2027-01-01",
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Hb1ctM1RSOXpiaU5rZFFuQ0Q1N2dYT1F4Nl9OVGw3N1NFMWJ2eTllOURSMGdLSDdmSHZaRE5xNVRKZlByYXZ0Tk5meWxZUDI0NU10YkNBOVc?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
+   "title": "이상일 용인특례시장, 신년사.. “용인, 새해에도 새 역사 만든다”",
+   "source": "스포츠동아",
+   "date": "2027-01-01",
+   "tags": [],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yMTFqWkFaWVBMckxFdVhaTG5LYW0zaUVSekxfRjRWNTdEdDVLYkw1VnBsd191Ny1MU3ZYN19PeDlNenBHeWtaczZqMjh6amZyRldzUm5xelk3RlQyNE1IUDg3ZWxMcXhlVnNmY21ldkVuQQ?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -799,15 +841,6 @@
   },
   {
    "section": "국내 뉴스",
-   "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
-   "source": "동아일보",
-   "date": "2026-12-31",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81UFRFTWNFc1FuY2NLMmRsY0RnZ1RrZkxaV3BCLUJGXzNjSXIwTFJyaXZQWFZPb0k3RXY2OHE5c3kwa3lJN19sSWZNV2UzS19yeW1ZR19BQTRYLXd6MnhmYzA4SUNSanliZkF6Tm9QTldPREU?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
    "title": "K-반도체 ’HBM 내전’, 2027년 글로벌 1위는 누구 By FinancialPost",
    "source": "Investing.com 한국어",
    "date": "2026-12-31",
@@ -895,7 +928,7 @@
   },
   {
    "section": "국내 뉴스",
-   "title": "삼성전자·SK하이닉스 미국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
+   "title": "삼성전자·SK하이닉스 미국의 중국 수출통제법에 'HBM의 시간' 확보, 중국 '장비 자립' 가속엔 촉각",
    "source": "비즈니스포스트",
    "date": "2026-12-31",
    "tags": [],
@@ -968,24 +1001,6 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0VpZ3Q1M3hqVk5tSmJkUFkySnJkS2hVaVZRNWJFMGlpY3ZQRkRUVk1JenR3OElCWS1wT1o4VWVpNmM0M1BUX1JkbTM1ZnB1Qk4xcGR6Y045aXVvd3NsQWFHc2JKcmVVWHdhanYxMWl2czNaUXlkODZld3hXXzQzTXZn?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "이상일 용인시장, 세계 반도체 중심도시 넘어 시민 삶의 질 높이는 ‘용인 르네상스 시즌2’ 본격화",
-   "source": "필드뉴스",
-   "date": "2026-12-31",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5bGlJbm9GcEhKTHlXbGl2LVp2bURUYmVJMTlrR3J2LTM2UlFTY1VIZGk4Uk5EOEhsS01vVVBTZkV6d1VhZEpwR2hzM205QUJoLVBDTnpsSG9lNXh2ZUVFamVEVEpxVGZD0gFsQVVfeXFMT2R4YXVWZng2SWNFQU1qX2NrdXF6VTRhN293WUVmNXBLVWp4Tk9Jc1ZYS3gzU2JOT3RQVTBReUwyQUp0X01OQWhEckZjU0Nxb3RmRFQyM2oxbFRmcVVvRVBkdE1iMzd6WUZ1Rm9L?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "이상일 용인특례시장, “용인 새해에도 새 역사 만들 것”",
-   "source": "뉴스파이어",
-   "date": "2026-12-31",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13YmtkeHQ2alhONExNNDRYVlpkbjJ3cnhXNXFxTkpueVhza2Z1V05zN3JRWTVRdWtZZDRaMTZrYzRuS2t1bEwyeU0zbEhPWXFWVzJ2SzcxMXJJZEVEbWlXZHVqbHBmSUpZOTBTQzlfTQ?oc=5"
   },
   {
    "section": "국내 뉴스",
@@ -1124,6 +1139,17 @@
   },
   {
    "section": "국내 뉴스",
+   "title": "SK하이닉스, DUV 장비 9.3조 추가 투자…올해 노광장비에만 21조",
+   "source": "아주경제",
+   "date": "2026-12-31",
+   "tags": [
+    "EUV·리소"
+   ],
+   "mi": false,
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83UDM2SWVqVzBkbVh0SEZzYnRuLW9scFNBRExRaXNfNU9ZYTNHaXZkZE5KckF3RXNjT0tNWnpiRm1Oc29BZ19qQmNwRmlqQkhNSFdtTm5XTDlrdw?oc=5"
+  },
+  {
+   "section": "국내 뉴스",
    "title": "[연말결산 / 10대 그룹②] 최태원의 SK, 하이닉스 최대 실적에도 계열사 매각 나섰다",
    "source": "자본시장뉴스",
    "date": "2026-12-31",
@@ -1228,6 +1254,17 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2MlptLWZOVzZ4MEZLajR6Z0dJbUNJVWlBNUo5dnhwNlcwN1lrdkpiN2hJQlVoaE0yLTRkZXRLN1pZRTh4SENBdFhCU040NUpCZ2h1N2dCUHhtT29kb0hKbVZBOEVFenhiSDJZ0gFvQVVfeXFMT0RrazFMdnJIbUVDSmNDNkVwbWg4YjhLWWZOV1BPcWFpTlVBTnZ3Ujk5d3NUVkJseTRxY09nYUkyWGlIOXkzVnIyMnJ0Tm9ZUEx1YVp2UXlELXh2SUthUmRCbmdULXF3ZEpzeXBHbFNB?oc=5"
+  },
+  {
+   "section": "AI × 반도체",
+   "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+   "source": "arXiv",
+   "date": "2026-12-31",
+   "tags": [
+    "AI·ML"
+   ],
+   "mi": false,
+   "link": "https://arxiv.org/abs/2612.49614"
   },
   {
    "section": "계측·검사 뉴스",
@@ -2658,15 +2695,6 @@
    "tags": [],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JRXFCa3U0T25MWUpYRjRibExVT2Vnbmx6cTc4cTdQQXJPSXlyc3czRXZBVGRSZ2x2NThRMk02eEFQSUl4ZnNYZmdTY01lVkdpNTVYYWJkLVVyOUJlaDZzejRySW1RVTVY?oc=5"
-  },
-  {
-   "section": "국내 뉴스",
-   "title": "삼성전자·SK하이닉스, 미국 대중국 반도체 수출통제 우려에 동반 하락",
-   "source": "데일리바이트",
-   "date": "2026-12-28",
-   "tags": [],
-   "mi": false,
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEoyNHA1ZlE3UUFrLWUyZjFacEswNTRMQnE3X3RuTGozZHJjSGJGWjZnUGtYY3FzZ1RsbDVwM1dQNHNFa3NaalJ3dUJsQmZqX0VXTXBtb2JHeDZ1dVBfVkRuWG5rME5xSGozSk0tUnBuTjZ6QlhhS3ROaTFfRkJZb3RJd1l0ck43T2Nib1NxTVBMU3BOYkE?oc=5"
   },
   {
    "section": "국내 뉴스",

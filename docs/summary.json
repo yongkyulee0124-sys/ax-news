@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:56+09:00",
+ "generated_at": "2027-01-01T12:18+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,8 +7,8 @@
    "date": "2027-01-01",
    "url": "ai/",
    "counts": {
-    "total": 151,
-    "new": 100
+    "total": 150,
+    "new": 104
    },
    "digest": null,
    "highlights": [
@@ -25,44 +25,41 @@
      "ko_summary": null
     },
     {
-     "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-     "link": "https://arxiv.org/abs/2612.49047",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "제조·산업"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-     "link": "https://arxiv.org/abs/2612.48936",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-     "link": "https://arxiv.org/abs/2612.48915",
-     "source": "arXiv",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "ko_summary": null
-    },
-    {
      "title": "Anthropic criticized for data collection with Claude; users encouraged to update to the latest version to avoid data theft",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlduUEM5by1nb1Z0RlZSdTlGTng5R0JoVXVwRVF1QkJqbmxaZ29jQkxKYmdJTVF5WDNvLTgzaHpiZERkS0hVNTFFc3p4Z1RLRWd2dzhQWGJsVThKRzlwM1QwczRRdHNjWDBka3hLcmd6VUhfWlhOQWNHMWxDWkVvLWF2Um5hMDllbDktNWdaZWNGZi1oOUpDNnFHSGpuOHY2SlpHS3dENk56TlpBSmFpMEtteEZCOXQwM0NPb2Q3Tmh3RWltZDZ1WXdXSXlSdkt3QWdwNFVPZHQ1ZDEyRm0ycldB?oc=5",
      "source": "O’Grady’s PowerPage",
      "tags": [
       "LLM",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+     "link": "https://arxiv.org/abs/2612.50228",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "문서·업무자동화"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+     "link": "https://arxiv.org/abs/2612.50163",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
+     "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+     "link": "https://arxiv.org/abs/2612.50156",
+     "source": "arXiv",
+     "tags": [
+      "에이전트",
       "문서·업무자동화"
      ],
      "ko_summary": null
@@ -108,8 +105,8 @@
    "date": "2027-01-01",
    "url": "semi/",
    "counts": {
-    "total": 98,
-    "new": 46
+    "total": 96,
+    "new": 48
    },
    "digest": null,
    "highlights": [],
