@@ -50,10 +50,24 @@
   "react": {
    "hn": {
     "id": "51140320",
-    "points": 32,
-    "comments": 0,
+    "points": 119,
+    "comments": 36,
     "url": "https://news.ycombinator.com/item?id=51140320",
     "title": "Grok 5 and River-1-Base"
+   },
+   "summary": {
+    "pos": [],
+    "neg": [
+     "발표를 모아 놓은 알맹이 없는 기사라는 비판",
+     "기술 기업의 은근한 홍보가 아니냐는 의심",
+     "벤치마크만으로 일상 사용성을 판단하기 어렵다는 지적"
+    ],
+    "uses": [
+     "이전 Grok 모델을 시험하다 환각을 경험했다는 사례"
+    ],
+    "one": "기사의 홍보성과 벤치마크의 실용성에 회의적",
+    "v": "r1",
+    "n": 9
    }
   }
  },
@@ -133,10 +147,24 @@
    "react": {
     "hn": {
      "id": "51140320",
-     "points": 32,
-     "comments": 0,
+     "points": 119,
+     "comments": 36,
      "url": "https://news.ycombinator.com/item?id=51140320",
      "title": "Grok 5 and River-1-Base"
+    },
+    "summary": {
+     "pos": [],
+     "neg": [
+      "발표를 모아 놓은 알맹이 없는 기사라는 비판",
+      "기술 기업의 은근한 홍보가 아니냐는 의심",
+      "벤치마크만으로 일상 사용성을 판단하기 어렵다는 지적"
+     ],
+     "uses": [
+      "이전 Grok 모델을 시험하다 환각을 경험했다는 사례"
+     ],
+     "one": "기사의 홍보성과 벤치마크의 실용성에 회의적",
+     "v": "r1",
+     "n": 9
     }
    }
   },
@@ -219,11 +247,19 @@
    "aa": null,
    "react": {
     "hn": {
-     "id": "51051835",
-     "points": 192,
-     "comments": 22,
-     "url": "https://news.ycombinator.com/item?id=51051835",
-     "title": "Leonard Bernstein – What is a Melody? [video]"
+     "id": "51137210",
+     "points": 267,
+     "comments": 429,
+     "url": "https://news.ycombinator.com/item?id=51137210",
+     "title": "Optimus Gen 3 plays soccer [video]"
+    },
+    "summary": {
+     "pos": [],
+     "neg": [],
+     "uses": [],
+     "one": "",
+     "v": "r1",
+     "n": 10
     }
    }
   },
@@ -249,7 +285,7 @@
    "react": {
     "hn": {
      "id": "51140342",
-     "points": 5,
+     "points": 7,
      "comments": 0,
      "url": "https://news.ycombinator.com/item?id=51140342",
      "title": "Automating Planning Research with AI Agents"
@@ -300,9 +336,9 @@
     },
     "gh": {
      "name": "context-dot-dev/blood-browser",
-     "stars": 5931,
-     "forks": 480,
-     "issues": 273,
+     "stars": 6364,
+     "forks": 532,
+     "issues": 387,
      "url": "https://github.com/context-dot-dev/blood-browser",
      "stars_first": 3272,
      "top_issues": [
@@ -310,6 +346,12 @@
        "title": "Complete native Windows x64 port",
        "comments": 18,
        "url": "https://github.com/context-dot-dev/blood-browser/pull/303",
+       "pr": true
+      },
+      {
+       "title": "Keep a popup's window for its first same-origin page",
+       "comments": 18,
+       "url": "https://github.com/context-dot-dev/blood-browser/pull/957",
        "pr": true
       },
       {
@@ -322,12 +364,6 @@
        "title": "test: harden JS tooling fixture handling",
        "comments": 1,
        "url": "https://github.com/context-dot-dev/blood-browser/pull/122",
-       "pr": true
-      },
-      {
-       "title": "Keep a popup's window for its first same-origin page",
-       "comments": 15,
-       "url": "https://github.com/context-dot-dev/blood-browser/pull/957",
        "pr": true
       },
       {
@@ -373,9 +409,9 @@
     },
     "gh": {
      "name": "erfanzar/inferrax",
-     "stars": 1159,
-     "forks": 98,
-     "issues": 36,
+     "stars": 1175,
+     "forks": 100,
+     "issues": 38,
      "url": "https://github.com/erfanzar/inferrax",
      "stars_first": 956,
      "top_issues": [
@@ -447,8 +483,8 @@
    "react": {
     "gh": {
      "name": "oy-ai/konyok",
-     "stars": 817,
-     "forks": 11,
+     "stars": 819,
+     "forks": 12,
      "issues": 1,
      "url": "https://github.com/oy-ai/konyok",
      "stars_first": 768,
@@ -508,48 +544,48 @@
    "react": {
     "hn": {
      "id": "51102137",
-     "points": 201,
-     "comments": 60,
+     "points": 205,
+     "comments": 63,
      "url": "https://news.ycombinator.com/item?id=51102137",
      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
     },
     "gh": {
      "name": "colombo-77/Trapman",
-     "stars": 1347,
-     "forks": 179,
-     "issues": 14,
+     "stars": 2387,
+     "forks": 329,
+     "issues": 43,
      "url": "https://github.com/colombo-77/Trapman",
      "stars_first": 915,
      "top_issues": [
       {
-       "title": "Letters in Turkish",
+       "title": "Fix five review findings outside capture.js, with a test each",
+       "comments": 2,
+       "url": "https://github.com/colombo-77/Trapman/pull/90",
+       "pr": true
+      },
+      {
+       "title": "feat(redis): add passive RESP honeypot listener",
        "comments": 3,
-       "url": "https://github.com/colombo-77/Trapman/pull/33",
+       "url": "https://github.com/colombo-77/Trapman/pull/67",
        "pr": true
       },
       {
-       "title": "Save what was learned as CSV",
+       "title": "Reset ID walking after an ID jump",
        "comments": 2,
-       "url": "https://github.com/colombo-77/Trapman/pull/23",
+       "url": "https://github.com/colombo-77/Trapman/pull/65",
        "pr": true
       },
       {
-       "title": "Another kind of company: shop, an online shop with pick-up points",
+       "title": "Fix review findings: dashboard DoS, redaction, rate-limit, honeypot leaks",
        "comments": 2,
-       "url": "https://github.com/colombo-77/Trapman/pull/22",
+       "url": "https://github.com/colombo-77/Trapman/pull/59",
        "pr": true
       },
       {
-       "title": "Another kind of company: hospital, clinics that take referrals",
+       "title": "What's to stop an agent from detecting this honeypot?",
        "comments": 2,
-       "url": "https://github.com/colombo-77/Trapman/pull/21",
-       "pr": true
-      },
-      {
-       "title": "One bad escape no longer hides an attack",
-       "comments": 2,
-       "url": "https://github.com/colombo-77/Trapman/pull/18",
-       "pr": true
+       "url": "https://github.com/colombo-77/Trapman/issues/57",
+       "pr": false
       }
      ]
     },
@@ -584,8 +620,8 @@
    "react": {
     "gh": {
      "name": "andrew-babo/gflow4ai",
-     "stars": 2158,
-     "forks": 66,
+     "stars": 2173,
+     "forks": 69,
      "issues": 2,
      "url": "https://github.com/andrew-babo/gflow4ai",
      "stars_first": 2069,
@@ -621,6 +657,14 @@
        "pr": true
       }
      ]
+    },
+    "summary": {
+     "pos": [],
+     "neg": [],
+     "uses": [],
+     "one": "",
+     "v": "r1",
+     "n": 5
     }
    }
   }
