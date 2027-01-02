@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:13+09:00",
+ "generated_at": "2027-01-02T11:01+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,8 +7,8 @@
    "date": "2027-01-02",
    "url": "ai/",
    "counts": {
-    "total": 149,
-    "new": 78
+    "total": 102,
+    "new": 42
    },
    "digest": null,
    "highlights": [
@@ -36,6 +36,16 @@
      "ko_summary": null
     },
     {
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "source": "Simon Willison",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
      "title": "mikedesu/berserker",
      "link": "https://github.com/mikedesu/berserker",
      "source": "GitHub",
@@ -53,16 +63,6 @@
       "에이전트",
       "LLM",
       "오픈모델"
-     ],
-     "ko_summary": null
-    },
-    {
-     "title": "Posts report: Anthropic's Claude Duet leaves preview and joins Nasdaq-100 coverage",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhTmhua0tzRGF6OXprQjJoYmZEQUwxSFBtV2lRTkZ3cHJGWE1lQTgtUmFkazRydE5OTnhHY093cTJaYzJn?oc=5",
-     "source": "Digg",
-     "tags": [
-      "LLM",
-      "문서·업무자동화"
      ],
      "ko_summary": null
     },
@@ -100,7 +100,7 @@
      "ko_summary": null
     }
    ],
-   "errors": 1
+   "errors": 3
   },
   {
    "id": "semi",
@@ -108,12 +108,12 @@
    "date": "2027-01-02",
    "url": "semi/",
    "counts": {
-    "total": 92,
-    "new": 39
+    "total": 46,
+    "new": 8
    },
    "digest": null,
    "highlights": [],
-   "errors": 0
+   "errors": 4
   }
  ]
 }

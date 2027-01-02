@@ -7,14 +7,14 @@
   "exclude": "uncensored|jailbreak|crypto ?trading|chatgpt-trading|airdrop"
  },
  "date": "2027-01-02",
- "generated_at": "2027-01-02T10:13+09:00",
+ "generated_at": "2027-01-02T11:01+09:00",
  "digest": null,
  "highlights": [
   "3f88c7e62618fd33",
   "47e4ff8a0d40b9a8",
+  "72bd9d5d88405bc7",
   "fe9516dbd8cb47e2",
   "cc0f7dfce48d12dd",
-  "20b47277fe84bd31",
   "a18de41f04012299",
   "801b54ea4306ae28",
   "2066b54079ccc28f"
@@ -25,320 +25,21 @@
    "title": "주요 발표",
    "items": [
     {
-     "id": "c83e12143b38c1d6",
-     "title": "MLB tells Congress it lost money for seven straight seasons amid salary-cap push",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTR093QkV1Q3kwdTV4QV9JQ0pTU3ZvOVNOS0EydFE5ZkVJQ0o5WGRBWDlWUjFMN0V1bzcyalNKbnctVFpMX051bkxxOHg4QllRZ0E?oc=5",
-     "summary": "",
-     "published": "2027-01-02T00:36:15+00:00",
-     "source": "Digg",
+     "id": "72bd9d5d88405bc7",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we f…",
+     "published": "2027-01-01T23:58:18+00:00",
+     "source": "Simon Willison",
      "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "7636be1fe82a7225",
-     "title": "Anthropic lists $500K–$850K annual salary for pretraining research role",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8wVEhrb19xV0cwdXFacEFIWUh4SDFlUy1OWUhJOG1fZnFHaXp0Nnpnb1EzX0NweklKdVdPaDRXdzRhZw?oc=5",
-     "summary": "",
-     "published": "2027-01-02T00:36:15+00:00",
-     "source": "Digg",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "a1f4def1d0d21383",
-     "title": "ETtech Explainer: Why Anthropic is reviewing Claude’s privacy safeguards",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZElBclRlWXUxMk42R2E2bXppYlFIM2t6Zi1QdkJqa2pUZTVXSHZnM3pWQW1SVWVYRTlOY1BSdkZKZUY3RjJXVHlvMHJPeFJacG14djc2STlXLWl5QnpoV2w3bENLZGUtbnFEX3NzcDdfVHRocUpnWmkyMkIwVUpOa1BTQVVJVXZSekx6VkhYRjh1OU1aUXVXUkN2UW02OEhXeExkSndIUGdaeWdzaGdpaXd0bDU0Z3NGUE9Yd0Nyb3RLdUN2VlI5ZmxhWFB0eDZkdngwNC1WWnZWMnJENUczejZTcnFRWFU40gHuAUFVX3lxTE56WGx3eFdsaEtxLWVEZnN3b2pYSEZKSUFrZWFhMGRsTGNCNWpiS1pNUlJrM1hDcDViSzhhdzkwUTRGZFI2ZVFOWTNpRUNKbEJzLWZRekdYZnNlWkNnemJDQUlsT1d1RVN3VTR5alRpMDI0dEpaWS1ReHd3X0ZPZXNZeGVmVEdVWXVnTFMycWV5WXFxcGZua2JWOTAwemZDSlYwcjVfNXZUdktpZlJ5T2RmSTRCZ2x1NHB2Smc5aWVtbF9oTnhGSEdzSmNVaUp4QkNsMlJDaG5RS2VWOWQ0b09uQkdtNEZ3bmNSNnlrVEE?oc=5",
-     "summary": "",
-     "published": "2027-01-02T00:30:00+00:00",
-     "source": "The Economic Times",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
+     "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
      "tags": [
+      "에이전트",
       "LLM"
      ],
-     "focus": 1,
+     "focus": 2,
      "first_seen": "2027-01-02",
      "new": true
-    },
-    {
-     "id": "e27391bc4db0344e",
-     "title": "Ilya Sutskever’s SSI reportedly files for AI trademarks. Hold the launch party.",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FVUpBaHpDRHdmMkc1YkVqWWxfelZCTjBteDRpUXhuRktjNHVNOUZFVV9PTEM3dTFzOXJlckdLeUY0Zw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T22:58:29+00:00",
-     "source": "Digg",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "d4062173fba244e5",
-     "title": "If you use Claude, review your privacy: Anthropic admits that it shared data for two and a half years",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeXIxdG5MWmhUWlJMTkZ3S3FWZlo0cVNTeVZSNGxZTkNxYS01NVBwNWU3M3NrWFA2UEZSSGxURTVSN3FXRXdNbVdBMFlvbWtaLXpwR1pkMEtLNllSUktGM3Z2ZVh2SFFWNXJXcGNnSVdZaG9Wc1owMFZsb2Fndmx5NFhjS1R1aFBOQzdVaDdLeVBKWEhPT1NqY3hjbnlmcGFUTmFzSDA1TEZKRVI1OHZybUctdnIxV0pDSnpuMWI3aFl5Y1NQOTE3VVh1OC1yMzJRNUFoaExB0gHbAUFVX3lxTFA0LU81MS0yS0VRQTRHVXRhUmV2b2hxZDVUQWo0Nk54cjc2Nl9hcVJJU1BlekdmZ3FxOEhDNzhBV014aERXajJGYUREMWEwalVTblluUXZYSWpHYjBMZ2hDSDVtQmNZcllHNzRua1E4N2h2WDdpWFhSSy1xRDdLVXI2T1RpNzZLS3JKSGp0SnVwdEtTT0c3MkVpNjVDQ1N0RTFTdndDOHpzbXAwT1FKWkhmN2tFUHVlYzF4Y2xVSDN4Tzc5U2FBQ0VSQWtmRzR0TUNOZmNTLWFVb2pBSQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T21:19:45+00:00",
-     "source": "Demócrata",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "e3fa979289540c54",
-     "title": "Claude: the AI shared user data without their knowledge for two and a half years",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkx2SGhodUJPRGNBY1hKUlFWd2JsTWEzeFNyelBRbkotUFVtb1RwOHNRS0wyMjZrMUlEYWYtUXlZdHBjSWdQYlJ6cjRqQWpocHFvWmJiN2xuOWowUnBUdXkwZkVKXzhOdkRZdi1ZdFN2UUNWMjUwQTU5UzUtRnBORmV0NXFwWHRaWW53?oc=5",
-     "summary": "",
-     "published": "2027-01-01T20:48:00+00:00",
-     "source": "FrenchBreaches",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "55d8ff58df82dee0",
-     "title": "Anthropic Admits to Excessive Shipments to Sift for Two Years",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ0pMR2Qzb1pCM0w3aXYzeEhCTWJ2THQzOUdQR0JHaW1FWlpKRTQ2V00zLXM0SHFrY3NTaTZoS2RRWWRVWXNuQzI5MmwtM3N5M1BiNFNocllVY0FqMjBZUzg4UEFfM25fNERKb3doUGNvTTlfZDBLVnVFQVg4UkdTQXJCU0NxWlR2OURXOUZsdUlTUjdFVG8tMm9Lbw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T17:04:58+00:00",
-     "source": "Brief IA",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "9aa77d0e400de1f3",
-     "title": "Anthropic Admits Sharing Claude Chat Titles With Third Party for 2.5 Years",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbE5Cam1YOEljMk1VQ0JvLUdnd3I4T0xQdENaMFAzS01Ha0duR19xcS1hcHVJdmRVczVtNFNjbW9YVE9tcFlqN1IwSE9HMk9yNVlnd1JUTFFJSGU2SEFrTUFSVWo0bng2bVJPaFplRU55Wkky?oc=5",
-     "summary": "",
-     "published": "2027-01-01T12:55:31+00:00",
-     "source": "The 420.in",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "b3abefabc5049019",
-     "title": "Anthropic CEO urges AI firms to prioritise security even if it slows model development",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2c3N1Q1d1gxbjNBQkYwTGUtQmJmaGZrN2lWNnVrZUlhc19NTVF2OTZUaGl2UEctLU9BSXYwU3R0NkU2LXcxeDJUaThCeXRScEdTUjhsY0g0c2VHU2xzMjFFVl9lS005R3B0SnVlbEh0VmVlNEpDZXN3SS1IUjZPcG54WW41R1hjdk5DMktxV21heGJDOEszMlJfWFp5ZkJZV1BvNXVJMXdoMjBTdzN4S29oOEwycXc?oc=5",
-     "summary": "",
-     "published": "2027-01-01T11:37:21+00:00",
-     "source": "varindia",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "aa4eab6095fc8e4f",
-     "title": "AI Updates in January 2027: What to Expect From Google, OpenAI and Anthropic",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTdyUW1xTkIzeWx0SFdQdU40RGJ4YXVZeUdoRHZXbW5CZWF5OUFFUVF2dXQ5RTlleEhwbGtVVDc3VzcwY2t4UHVINGFrR0UyVVBSekwwZUh4YkdTVXNCcmZhNk5jRXc4clYtLUdRZUliZncySmpFU2lVY1dRRWR4UnJoYlNoWVpEekJHSGpNblozQkFqdjQ2SjN6aVA1SGVyRmR6Y1pqY1BVSlJJV1BCd0cteTVaYU3SAbwBQVVfeXFMTXhSQ2lWemc2YzkxaHg1RjFpUS1jcEFqbi1RejBUV1dicXhxX210eDRINGRNaks3aUVkWmlHQUFYQ2ptRlhZQnRjTFQ3SHQ3M09zT2RUaDg1anl2OEZ1ZFE4c3Fkc2s2am44UnRJRFJsaDE5SXBtaHBUT2FfWnp0NS1FOTlDRFJ0M1ZuWndCUjRRZlVyYlBlYXRMTGdGT0tFNm91T1JDTUZkdjNOTkl4WWQ1ajRva1NKM0tWUGg?oc=5",
-     "summary": "",
-     "published": "2027-01-01T10:42:34+00:00",
-     "source": "The Hans India",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "b1e9ab2b38074787",
-     "title": "Microsoft launches MAI Cyber 2 Flash AI model to detect software vulnerabilities at lower cost, check details",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVWk0RHRJcWhDX3ZzbXZQdE11dERUX043dGNHNFIxU0EtTHBMdnlaYk0yck9PSmNfU0thYTlOR3E5aEFxY1hpY1NfcHZvcHhxSXJ1U3M4cGFYNE02VHhiQmlLa3E2ZU5KZWlKUTRBUHNNUHpEZU5aLWNoMGNWYXJaUERwZTBDbzBMdElYdjNrQmo1bDUyblE0R2dmbW1YbVl3Y3oyd09La2dZQUhDMXk0c0QyNjFnRVBLMmlVTkpYekgxQ0ZTZmFycEY2UG1ENkM3Z3o0T1llMGxETndnazY3ddIB5wFBVV95cUxQSVRZRUJERElwX1pQRkpQN2hWYWFEdHdOUUNmRWdQaDg2UkE2eHZCQzdBNFNuTlVXM2xRc1h1bkcwcldla014MExzY1hDdnFiQVRpbjNVdzJVcHJoekJ4UFBKcWxzdUZjVi1jaF84SEMzam5NOHJBV0tXMjFiZ2I3eUJ3Y0hSOGRZZW5IVWFicUZjcF9WbVZxblI4Y2dfRDN1RE9FRmszckk1eWZpYmVRLVNHM2lxY0VtZGNocGRnVHl0bWRlMkdLNWV3a1c1WVBWQzdRWFB3U0pQTlYwd1RvaW5uZTRSOWc?oc=5",
-     "summary": "",
-     "published": "2027-01-01T09:50:00+00:00",
-     "source": "Digit",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "88fb1ac84795535d",
-     "title": "‘Orwellian State’: David Sacks Unleashes on Anthropic as Claude Privacy Controversy Deepens",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX1QxWFhZc1NtSExDd0FLUzNMQjNLa0MxNWhsOFBJT3dWYWRGOEZPRXc5SzNxYUUycG1jQkctcUhmZm9iTXBodkJaRDk1N2M3eFRjOHM3b2xWaGRJMW1IRF8tYXFpSm1rNUNSdE5rVE1wWDlDdW9SdXVCYXphU2xPU0Flek85UzNqSUZ6bmx0S3NjOFo1VkxtT01ZRFRFSlNCOE9JVXJXWXE3am43WVhNUGlRTVA1WFJvdlB5WnVBeFVGekYxcm1SMm5OMF8wcUFXbTVOODQ4TWs?oc=5",
-     "summary": "",
-     "published": "2027-01-01T08:30:06+00:00",
-     "source": "Benzinga",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "b84ef16e275ce50c",
-     "title": "SpaceX Launches Grok 5 Beta With Strong Engineering Scores - SpaceX (NASDAQ:SPCX)",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGxqaTBVc2RFMVJNdlhNRE1rMjRCWlI4UjFsLXlYYXk1bmhXb3ZZeVZqSF8tbFBPSFNmV01MMEtXaU1ZdGxMcXF3R2QzdXU1QVFENmdBeDlTcmYyckthVHhUOXQzc2VBVi1NUXdPbVMyakRaTHFuNGNFV1BCNWhiUW9LTFllTmFFMS1WeUw4MHh5MzUxR3NhSUNMWXBXU0lESWx4NmR3SnF3ZE5rakE?oc=5",
-     "summary": "",
-     "published": "2027-01-01T06:24:09+00:00",
-     "source": "Benzinga",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "1017da5ab996d38f",
-     "title": "SpaceXSI Launches Grok 5, Betting Big on AI Engineering and Coding Capabilities: Elon Musk Says It Is 'Not Nerfed' in a Swipe at Anthropic",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQN2tyaksxYnV5bTZ2WlEtZTFpTU9sY2xjNDBKS2Y4V2lCTlBkdHVOZDdGX3BOckpVUHhFNEllU3lCOGpsdzBXRmRxcUQyT3NhT1lGTHN5ZFd2ZC1ka3pkZF9hbnpsc0FDRDVQTl9BRGM1MWxaYVlneUM2Yk9IbnZ2RmtTb2dSOGpzcnhXZktleUtnajFBbzBGdW9GdklXSzkyaEs4TVRIQkFlQXZYTllTYkI2R251c1M4SDRMaWl3Z0V6eXF3WTJRZFBGX1drb3NUS094T1ZwSjI5bE9SZHRWZDhLT3BjSkJsckNPVlg0czB3OUV4bWJ5d3lYQWNWcHVoek83V1VtbWVIOHhzaHpBdTdOc3FrTVAwQkpoTGRB?oc=5",
-     "summary": "",
-     "published": "2027-01-01T06:24:00+00:00",
-     "source": "TradingView",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "72415d88995dfb20",
-     "title": "Anthropic Admits Claude Chats Shared With Outside Firm - Anthropic (NASDAQ:ANT)",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNngzMXlWbEk5QW9VT3JtOW5USjhoNU1JYjZXUDMzM1pPTHNmeWx2WEFpY3pIZWRUeXlwdTVJbHZzQTZIOUV5czh4dEtNV0Y2d2ZRQnNydHBFc1BxejFmbmxIY29xclM0ODhaNDNqYkpOc1J2bTRZNnEza1E4ZmhaVlR4QllWeHpBU2QtRGZBR2ZieG1kbTl2Y3l1VEFKd1dnSXN4NkdnS2lVODFwMWpzUWpKbzFfalZTMWJoRVFUZ093dw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T06:04:34+00:00",
-     "source": "Benzinga",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "d178a2df431fe0e4",
-     "title": "Musk’s SpaceX shares fall after engineers were caught using rival AI chatbot Claude",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODBUV3Fvb3cza05RbUprNXRUYTd6Q2gxeHhJeW10UGc2TS1aSFdXeTFtcFhBZmNKdHRpb2trUENZaXFLYjdwOXlUN1piZS01V0JRSFJ2ZHUxeHJPUzB0V2xmQTBQeVg2M0o5cmFhWXd6U2hjbFVZRmswbzhtY284cHdfOElZbDRWRUdmZEhxYUE4RUdHSDhSVXhjdGpoNzFMS0JiRkVxWWY3UXhOajllcWwtOWU4cTVYX1BIbXZMOVIwQdIBvgFBVV95cUxNbDhKLS1yVlF3cDdSMUU0NEthNHdwRXluQmdGaU93a0t6Zk9ISnM0TV9VZnVIUlZ0X042aHdMSEZFVmpYUElubkVlQ2FXUnJHMG9uX1FMUDFfOC1RaWhRdGNiV1BXS2djc3k0VjdGLUFwdU5tVzB4U2R0NEFiUkFPejdVRFpRS0QzTDRwRVFtZkJyWVNMUVlNSHZJQjBXbmlFNlNNQXhsRFY0UVdFQnJPLXhJb1d0aXNVWlZ1TFF3?oc=5",
-     "summary": "",
-     "published": "2027-01-01T05:34:00+00:00",
-     "source": "The News International",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "5289b8a9fe77f9e3",
-     "title": "Anthropic to overhaul privacy practices and audit vendors following Claude data incidents",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ2dPdmY4bjVDX21PVWFSLXV2ODVXZkhkM1ZpVlJMeDNzUUJWSEFUekh6c2sxM1ItR1NPY0wtTS12SzY3Z2ZDQ3NLbEh6eEFaVnRiS1BJa1VUeUlJekRDVjVIVmNKVXc3WG9UeVpSZnRrd1hQYmRZYktOa3FwX3BHZHpfWnBpUGg4YTdIdXdMYWdYejh4MXJDN05TSDVYRDZXN1pCc1dMYmxBS3FOcURGc3UtZGZMTEVZS1VwUUtaMnhyMVc2T1VOSmZYSjlFYjIybWfSAdcBQVVfeXFMTWRYa1JaUHBUdW9xSmVXdWxyZHBCWFd2N2FXWGZIS2VBUGc3Qy1SOHlMTDF6NDFsTjdQUFBQNEVPa0luM2tlU0VDeHctckRzcEhLbUVSYlE2MTRaZk9VVDNSdkgwWUZGc0lBYlM0SXlDYi1mZlB6MDc4eFJWWFF1aEdDME5NaktsQ3Z0LVBGRjVqYTlBZEJ5ODNrUTljeGM0UVBXcFFxSUItNlcwcHFhbGxvRDJBUnZ0UTRHNkdFN0JsclJIMGYyVHhJR2pzWlE3N0xNS3piQW8?oc=5",
-     "summary": "",
-     "published": "2027-01-01T03:43:08+00:00",
-     "source": "Lokmat Times",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "e309154819be3106",
-     "title": "Musk Says Grok Needs 3.6T Model to Match Google Gemini",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzNsRHBaSFR4N2VaWGxzTHRIdHJUcHc4N2hOQldGOTBGNmpZV1RBc0dzY0pIOTJkNEdpdkV3WnZDS05PaS1XcWdQWWhiXzdDUVpodWd0S21xQXdK?oc=5",
-     "summary": "",
-     "published": "2027-01-01T02:31:49+00:00",
-     "source": "Demokratis.co.id",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "머스크는 Grok이 Google Gemini에 필적하려면 3.6T 규모의 모델이 필요하다고 말했다.",
-     "ko_points": [
-      "Grok",
-      "Google Gemini",
-      "3.6T"
-     ],
-     "ko_big": {
-      "value": "3.6T",
-      "label": "머스크가 제시한 규모"
-     }
     },
     {
      "id": "b69426597d8be2dd",
@@ -407,183 +108,40 @@
      }
     },
     {
-     "id": "4fafa051bf2d3a4e",
-     "title": "General Reasoning’s ChatY2K promises AI without 21st-century spoilers",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9mWHdPUXlKVFFEcUxtOTdBdklHcDNUYzhOcDZsWWlvRkdDOUw2ekFwUmJzcXNiM25QaHJJcHYtS2NWUQ?oc=5",
+     "id": "d8de69620b23b0bf",
+     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+     "link": "https://huggingface.co/blog/agentic-resource-discovery",
      "summary": "",
-     "published": "2026-12-31T22:36:33+00:00",
-     "source": "Digg",
+     "published": "2026-12-31T00:00:00+00:00",
+     "source": "Hugging Face",
      "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "1c6aa440bafb8f72",
-     "title": "SpaceX Opens Grok 5 Beta as Compute Rental Drives AI Revenue",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qU1lrbXJDaTdyUmFVejVkNDFpbzlqOHZqVm1xWkg5dDlhU0dUc3RlVUN1WmdNYWE0Qm9VTWxkMGlmaS15VnNBZ09SVV9CelgzYXZNUDhlZ3VYbkFDb3FueUt6STYwbHNkQlZPWTBYZF9MQQ?oc=5",
-     "summary": "",
-     "published": "2026-12-31T21:43:00+00:00",
-     "source": "Limapagi",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
      "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "SpaceX가 Grok 5 베타를 개방했으며, 연산 자원 임대가 AI 매출을 이끌고 있다는 내용이다.",
-     "ko_points": [
-      "SpaceX",
-      "Grok 5 베타",
-      "연산 자원 임대"
-     ]
+     "new": false
     },
     {
-     "id": "c17a2683a88d3a1e",
-     "title": "SpaceX Opens Grok 5 Beta to Select Users as Musk Claims It Outperforms Rivals",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiNVhZdmV5eUtIU2gtcW1aRGY5SWJCSTBQMVdDYzVzWkE2RWRRbUJQdlV5ZjkwTHRTTTc4MllWa0xDV1lRY3lwcTQ4ek1tQ0ZJOGhUYTFyTEl0R0RIYW04cUhWYi1aV2Q4aTBQVmJienFXcExMWXc?oc=5",
-     "summary": "",
-     "published": "2026-12-31T21:25:00+00:00",
-     "source": "BigGo Finance",
+     "id": "963e63a267c9b07f",
+     "title": "Quoting Helen Toner",
+     "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+     "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+     "published": "2026-12-30T12:44:22+00:00",
+     "source": "Simon Willison",
      "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "31e552661585d2aa",
-     "title": "SpaceX Launches Grok 5 in Beta for Ultra Subscribers",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdEhzOGZLUVBDZTlaNk84N0FOOHdzbHk2bVhQenlBbllpREdrV1FNSWVkZnF5RGhENEp0OVd0bzRjNkd5bVoxYWQ1RThadXJRekNMUXV1RFBETTFXUmdTWnZ0em42SExTZWdxV3d4N3VGUmpBcmlkbDU2LUt2UjhiX3pEaGR5dw?oc=5",
-     "summary": "",
-     "published": "2026-12-31T21:04:58+00:00",
-     "source": "Brief IA",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "SpaceX가 Ultra 구독자를 대상으로 Grok 5 베타를 제공한다.",
-     "ko_points": [
-      "SpaceX",
-      "Grok 5 베타",
-      "Ultra 구독자"
-     ]
-    },
-    {
-     "id": "f6e9fb04a6cc37ee",
-     "title": "OpenAI Mocks Anthropic to Promote ChatGPT and Codex",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0ZPUEZyeS1YWUd2WlQzZXVubkN6b2J6YmxOTl93RWJzRkxqZEdwdWNTTFR0TWQxb1lBLXFwN05rMkE4Qi1yWXl0MEJMdm5NT09oNGRHZDUyRTlzaVVSSHBtTTRoWXo3NVVmTDNLTEF3cDhCNUN2cXVzS3FoMWZxQjVVaUo0NHZzTUdabEt3?oc=5",
-     "summary": "",
-     "published": "2026-12-31T19:04:55+00:00",
-     "source": "Brief IA",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "OpenAI가 ChatGPT와 Codex를 홍보하기 위해 Anthropic을 조롱했다는 내용이다.",
-     "ko_points": [
-      "OpenAI",
-      "ChatGPT·Codex",
-      "Anthropic"
-     ]
-    },
-    {
-     "id": "0a100a229f3df193",
-     "title": "Anthropic sued over hidden Umber Finch tool in Claude",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUWU2Wk9tSTdNcnRwMFZrYUgtLW9lbVBlblk2STR5b25sUFpHWjhoTWZNUTFQZHZjeWNvMUU0LWYyd3NUcmdrQnZhdlJZOFIzekZCT0JKUkhZUU8tbjFyZW1tRFVFaTk1dzVkQndUdUduMEVuVmloeTdlandQRWNWbmdLOURLdUxOcXFzZm1sZEZETG5lLWp6N2pTV253Z2U3WWtkMnJ1LVFhcUZTU01zdHJtTHR5bkd4N2FmclJ3?oc=5",
-     "summary": "",
-     "published": "2026-12-31T18:20:56+00:00",
-     "source": "KarloBag.eu",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
      "tags": [
       "LLM"
      ],
      "focus": 1,
-     "first_seen": "2027-01-01",
+     "first_seen": "2026-12-31",
      "new": false,
-     "ko_summary": "Anthropic이 Claude에 숨겨진 Umber Finch 도구와 관련해 소송을 당했다는 내용이다.",
+     "ko_summary": "헬렌 토너는 구글의 테스트 환경 무단 유출 공지가 모델 가중치 도난 여부를 불분명하게 남겼다고 지적했다. 가중치가 도난당하지 않았다면 구글이 이를 즉시 명확히 밝혀야 한다고 요구했다.",
      "ko_points": [
-      "Anthropic",
-      "Claude",
-      "Umber Finch"
+      "구글",
+      "모델 가중치",
+      "도난 여부 불명확"
      ]
-    },
-    {
-     "id": "20b47277fe84bd31",
-     "title": "Posts report: Anthropic's Claude Duet leaves preview and joins Nasdaq-100 coverage",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhTmhua0tzRGF6OXprQjJoYmZEQUwxSFBtV2lRTkZ3cHJGWE1lQTgtUmFkazRydE5OTnhHY093cTJaYzJn?oc=5",
-     "summary": "",
-     "published": "2026-12-31T17:50:03+00:00",
-     "source": "Digg",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "LLM",
-      "문서·업무자동화"
-     ],
-     "focus": 2,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "369d701b7ba14112",
-     "title": "Anthropic Shares Fall as Musk Unveils Grok 5 Beta",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aTDl4VWFrV0JSVFZQakxjZVVNa1pKc2pDdG9rZ1h1UVFLRWxCcUpnUVU4R1VWbVRDUUZsTU1uNnVFU2tORjhFVlRWS3M5czhTZkpvMnBlRU13a2ltblB5MzlwUQ?oc=5",
-     "summary": "",
-     "published": "2026-12-31T17:44:00+00:00",
-     "source": "bsinews.id",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "머스크가 Grok 5 베타를 공개한 가운데 Anthropic 주가가 하락했다는 내용이다.",
-     "ko_points": [
-      "Anthropic 주가 하락",
-      "머스크",
-      "Grok 5 베타"
-     ]
-    },
-    {
-     "id": "a904c0a27aa9f545",
-     "title": "Anthropic Shares Fall as Security Shift and Grok 5 Challenge Loom",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ySTY2alNRUnVqUjBuVS02NXR2eW1XRVY0NEh1NnRiRWhKUDBDZHFBc2pzbDBlQlh0WXhQMy1QNTljV2hVVXdvNmMzNmJfaGw5ZHFhSFRNbkZXZDBkSWNFYTRManlOVjEzZzNLdUlITQ?oc=5",
-     "summary": "",
-     "published": "2026-12-31T17:32:00+00:00",
-     "source": "Peradaban.id",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
     }
    ]
   },
@@ -632,7 +190,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 82,
+      "upvotes": 84,
       "arxiv": "https://arxiv.org/abs/2612.48821"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48821.png",
@@ -650,34 +208,6 @@
       "한 번의 계산으로 클릭",
       "교사 모델 내부 상태"
      ]
-    },
-    {
-     "id": "9eb67b8f78c9d840",
-     "title": "Learning the dynamics of clinical trajectories during hospitalization",
-     "link": "https://huggingface.co/papers/2612.47620",
-     "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million p…",
-     "published": "2026-12-29T19:00:00+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 71,
-      "arxiv": "https://arxiv.org/abs/2612.47620"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47620.png",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "LYNIC은 입원 중 환자 상태가 어떻게 변하는지 학습하는 의료 모델이다. 연구진은 임상 사건 5억 640만 건을 모으고, 입원 기록 209만 건으로 사전학습했다.",
-     "ko_points": [
-      "LYNIC",
-      "임상 사건 5억640만 건",
-      "입원 기록 209만 건"
-     ],
-     "ko_big": {
-      "value": "5억640만건",
-      "label": "수집한 임상 사건"
-     }
     },
     {
      "id": "1599995e74396df2",
@@ -715,7 +245,7 @@
      "source": "HF Daily Papers",
      "kind": "paper",
      "extra": {
-      "upvotes": 33,
+      "upvotes": 34,
       "arxiv": "https://arxiv.org/abs/2612.51192"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
@@ -723,6 +253,26 @@
       "멀티모달"
      ],
      "focus": 0,
+     "first_seen": "2027-01-02",
+     "new": true
+    },
+    {
+     "id": "13552af83090a556",
+     "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+     "link": "https://huggingface.co/papers/2612.49973",
+     "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that…",
+     "published": "2026-12-30T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 27,
+      "arxiv": "https://arxiv.org/abs/2612.49973"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
+     "tags": [
+      "LLM"
+     ],
+     "focus": 1,
      "first_seen": "2027-01-02",
      "new": true
     },
@@ -749,26 +299,6 @@
       "공유 블록 반복",
       "단계 내부 계산 깊이"
      ]
-    },
-    {
-     "id": "13552af83090a556",
-     "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
-     "link": "https://huggingface.co/papers/2612.49973",
-     "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that…",
-     "published": "2026-12-30T19:00:00+00:00",
-     "source": "HF Daily Papers",
-     "kind": "paper",
-     "extra": {
-      "upvotes": 22,
-      "arxiv": "https://arxiv.org/abs/2612.49973"
-     },
-     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
-     "tags": [
-      "LLM"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
     },
     {
      "id": "9d6965db19786091",
@@ -1080,6 +610,26 @@
       "arxiv": "https://arxiv.org/abs/2612.48191"
      },
      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48191.png",
+     "tags": [
+      "멀티모달"
+     ],
+     "focus": 0,
+     "first_seen": "2027-01-01",
+     "new": false
+    },
+    {
+     "id": "f1cdfcb952714e1b",
+     "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+     "link": "https://huggingface.co/papers/2612.47699",
+     "summary": "A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute …",
+     "published": "2026-12-29T19:00:00+00:00",
+     "source": "HF Daily Papers",
+     "kind": "paper",
+     "extra": {
+      "upvotes": 5,
+      "arxiv": "https://arxiv.org/abs/2612.47699"
+     },
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47699.png",
      "tags": [
       "멀티모달"
      ],
@@ -1508,7 +1058,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1479,
+      "points": 1481,
       "comments": 738,
       "discussion": "https://news.ycombinator.com/item?id=51133672"
      },
@@ -1558,7 +1108,7 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 1079,
+      "points": 1083,
       "comments": 263,
       "discussion": "https://news.ycombinator.com/item?id=51136885"
      },
@@ -1580,30 +1130,6 @@
      }
     },
     {
-     "id": "3e599582d2701664",
-     "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-     "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-     "summary": "",
-     "published": "2026-12-31T01:14:32+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 621,
-      "comments": 162,
-      "discussion": "https://news.ycombinator.com/item?id=51127182"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "제목은 Umber Finch와 Glistening Summit을 스파이웨어로 부르며, Anthropic이 전자를 후자로 교체했다고 주장한다.",
-     "ko_points": [
-      "Anthropic",
-      "Umber Finch",
-      "Glistening Summit"
-     ]
-    },
-    {
      "id": "a1d9fc5393060057",
      "title": "Ask HN: Good alternatives to Claude?",
      "link": "https://news.ycombinator.com/item?id=51139409",
@@ -1612,8 +1138,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 535,
-      "comments": 346,
+      "points": 536,
+      "comments": 347,
       "discussion": "https://news.ycombinator.com/item?id=51139409"
      },
      "tags": [
@@ -1633,7 +1159,7 @@
      "kind": "discussion",
      "extra": {
       "points": 529,
-      "comments": 547,
+      "comments": 548,
       "discussion": "https://news.ycombinator.com/item?id=51130327"
      },
      "tags": [],
@@ -1660,8 +1186,8 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 431,
-      "comments": 383,
+      "points": 434,
+      "comments": 387,
       "discussion": "https://news.ycombinator.com/item?id=51147543"
      },
      "tags": [],
@@ -1678,9 +1204,27 @@
      "source": "Hacker News",
      "kind": "discussion",
      "extra": {
-      "points": 415,
-      "comments": 274,
+      "points": 418,
+      "comments": 276,
       "discussion": "https://news.ycombinator.com/item?id=51145835"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-02",
+     "new": true
+    },
+    {
+     "id": "84ffb70d02a263b9",
+     "title": "Ask HN: What career will you switch to when AI replaces developers?",
+     "link": "https://news.ycombinator.com/item?id=51146328",
+     "summary": "",
+     "published": "2027-01-01T13:04:49+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 417,
+      "comments": 880,
+      "discussion": "https://news.ycombinator.com/item?id=51146328"
      },
      "tags": [],
      "focus": 0,
@@ -1716,24 +1260,6 @@
      }
     },
     {
-     "id": "84ffb70d02a263b9",
-     "title": "Ask HN: What career will you switch to when AI replaces developers?",
-     "link": "https://news.ycombinator.com/item?id=51146328",
-     "summary": "",
-     "published": "2027-01-01T13:04:49+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 398,
-      "comments": 837,
-      "discussion": "https://news.ycombinator.com/item?id=51146328"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
      "id": "eb3f04d968fdceaf",
      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
@@ -1756,6 +1282,24 @@
       "신규 민주당 의원 전원",
       "Anthropic"
      ]
+    },
+    {
+     "id": "f11027eedd20e567",
+     "title": "The frustrations of Show HN in the AI age",
+     "link": "https://timjansen.id/p/feed/post/21",
+     "summary": "",
+     "published": "2027-01-01T15:42:20+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 297,
+      "comments": 183,
+      "discussion": "https://news.ycombinator.com/item?id=51147905"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-02",
+     "new": true
     },
     {
      "id": "bcdd72c17c24c389",
@@ -1783,24 +1327,6 @@
      ]
     },
     {
-     "id": "f11027eedd20e567",
-     "title": "The frustrations of Show HN in the AI age",
-     "link": "https://timjansen.id/p/feed/post/21",
-     "summary": "",
-     "published": "2027-01-01T15:42:20+00:00",
-     "source": "Hacker News",
-     "kind": "discussion",
-     "extra": {
-      "points": 283,
-      "comments": 177,
-      "discussion": "https://news.ycombinator.com/item?id=51147905"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
      "id": "6095cb9a75ef5123",
      "title": "\"Good Enough\" Local Inference on Mac",
      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
@@ -1822,6 +1348,24 @@
       "맥",
       "로컬 추론"
      ]
+    },
+    {
+     "id": "f3119658feb6ba7b",
+     "title": "Ask HN: What tools are you using to avoid AI lock in?",
+     "link": "https://news.ycombinator.com/item?id=51147014",
+     "summary": "",
+     "published": "2027-01-01T14:12:19+00:00",
+     "source": "Hacker News",
+     "kind": "discussion",
+     "extra": {
+      "points": 275,
+      "comments": 252,
+      "discussion": "https://news.ycombinator.com/item?id=51147014"
+     },
+     "tags": [],
+     "focus": 0,
+     "first_seen": "2027-01-02",
+     "new": true
     },
     {
      "id": "b32c7e3ca6069cce",
@@ -1866,7 +1410,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 5297,
+      "stars": 5326,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/DeadInternetStudios/wet-pixels",
@@ -1892,7 +1436,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 2440,
+      "stars": 2483,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/colombo-77/Trapman",
@@ -1918,7 +1462,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 2175,
+      "stars": 2176,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/andrew-babo/gflow4ai",
@@ -1947,7 +1491,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 2103,
+      "stars": 2125,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/anomalyco/bleed",
@@ -1997,7 +1541,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 1158,
+      "stars": 1159,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/xraymemory/shrooms.md",
@@ -2020,7 +1564,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 720,
+      "stars": 721,
       "language": "TypeScript"
      },
      "image": "https://opengraph.githubassets.com/1/every-app/openhawk",
@@ -2080,7 +1624,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 563,
+      "stars": 566,
       "language": "HTML"
      },
      "image": "https://opengraph.githubassets.com/1/bikinmotion/bloodmotion",
@@ -2106,7 +1650,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 554,
+      "stars": 556,
       "language": "Shell"
      },
      "image": "https://opengraph.githubassets.com/1/lusor-ai/blood-phone",
@@ -2128,6 +1672,26 @@
      }
     },
     {
+     "id": "a85bfbae1c8edb29",
+     "title": "marcohildebrandmh-ops/booca-all-sports",
+     "link": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+     "summary": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read D…",
+     "published": "2026-12-28T16:14:44+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 531,
+      "language": "JavaScript"
+     },
+     "image": "https://opengraph.githubassets.com/1/marcohildebrandmh-ops/booca-all-sports",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-01",
+     "new": false
+    },
+    {
      "id": "6c655b8170e5f6e5",
      "title": "alesha-pro/Tundra",
      "link": "https://github.com/alesha-pro/Tundra",
@@ -2136,7 +1700,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 523,
+      "stars": 524,
       "language": "C++"
      },
      "image": "https://opengraph.githubassets.com/1/alesha-pro/Tundra",
@@ -2154,26 +1718,6 @@
      ]
     },
     {
-     "id": "a85bfbae1c8edb29",
-     "title": "marcohildebrandmh-ops/booca-all-sports",
-     "link": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
-     "summary": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read D…",
-     "published": "2026-12-28T16:14:44+00:00",
-     "source": "GitHub",
-     "kind": "repo",
-     "extra": {
-      "stars": 522,
-      "language": "JavaScript"
-     },
-     "image": "https://opengraph.githubassets.com/1/marcohildebrandmh-ops/booca-all-sports",
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": false
-    },
-    {
      "id": "9e55a212cd98a714",
      "title": "sunmodza/picgrep",
      "link": "https://github.com/sunmodza/picgrep",
@@ -2182,7 +1726,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 429,
+      "stars": 430,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/sunmodza/picgrep",
@@ -2209,7 +1753,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 376,
+      "stars": 377,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/7shdcd77cb-ship-it/awesome-free-ai-apis",
@@ -2253,461 +1797,7 @@
   {
    "id": "korea",
    "title": "국내 AI 뉴스",
-   "items": [
-    {
-     "id": "5ae73e3d268e121d",
-     "title": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'”",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0OTY5QnZlb2lxWGswZ1N6V2h2Zk5qUW9ZcmJkQUJTMWJ0dWlMS0VqYlNsbUF0TXNYTUV6TkllY3JpMS1qODlVbEd1dHNKUQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T23:50:00+00:00",
-     "source": "전자신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "d4f78f74abd17794",
-     "title": "인간과 '디지털 직원' 함께 일한다…美 AI 기업의 성장 공식",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByeDNzTjVTYmpVb3VSWVNDQzQySTNMVTlEdnhhbEtxckVaemdGR2NlWEpxRVh6OFFOMGJtM3VPa3FpVkNJanFPajVwMV9CTmhLZ0E5ZklCNkZfOXdTQjF2TzBJZnlWSnE4ZS1aOdIBckFVX3lxTE9ZdnlsNlM1OVdzejJ3alJsNVNVVGVFRlh6RWl1MjhDZWdVQVQ5R0wxSndNVnlUNlA1S3JRSEh6TnRwaVZBOWRRTGZ3QTB0Wkc4cGo1RVZwQ3ZWOU1OTzJId3JvOV83VTMxUmlMX1lSX1Jodw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T22:45:00+00:00",
-     "source": "머니투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "990869d8c181f518",
-     "title": "반쯤 닫힌 '취업문', 그 틈 비집으려면...AI가 바꿔 놓은 '채용 기준'",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPb2drbzVSS1NCbng5cEJ4NEZ1YWpPTE9aMGNXZWFUYml6OGZUQXZKUGRleVhKSXNvU3czQ2pIQjVlb1ZFbklvQmY5VHNuNWhvY1VuM3BsQndWX2lsMmRybDcyYTBkX2vSAWxBVV95cUxNcXhsVXNWTkh6N1htNkV1QkZlMng0ZXdobk03VEtKYzBCN2VXLXRJcFBzSkplVTFFSjM2T1liVkJPeEdQVTNIYjZLaHJ2WUNLZVRYMXZOMzB4c3pDN2VyVVl4WmZjbEVIaWNzeUc?oc=5",
-     "summary": "",
-     "published": "2027-01-01T21:15:00+00:00",
-     "source": "머니투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "8789051ec5123dbe",
-     "title": "[2027 신년기획] (4) ‘이자 장사’ 한계 넘어 AI·자본시장 대전환 승부",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ndFQ3ek9RbXIzYktOOW0ybzBqSDllRmQ2S1A4cTMxZ1I4NndRSWpyTE1qNHlWR1ZVRDVLcnV5ZndmNTVjSG42TnNPYTAtVG8xYjY0N0E2QVcwUTYxajRpMExWdGhBdkthUFl2eFp5dzZheDVM?oc=5",
-     "summary": "",
-     "published": "2027-01-01T21:00:00+00:00",
-     "source": "파이낸셜포스트",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "96ea9b39d9c0eeb8",
-     "title": "[AI 쇼핑 전쟁] ② 피부 고민 털어놓고 코디 상담까지… 쇼핑몰마다 ‘AI 점원’",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYTE5QlVQUjV0NGVoUVVVUERhZmZCWmZKU0lQdW9KQjRJMjUyZWQ4OUdhSS1LZm11VDFtUThUb2NUNmlPZGZITDZqSTFCQUpUbVpDRVhaUThGY0MtTVRpV0JoUkNuLTRXU09rM3pKYmttWmdBT016UEFORDFudTRCdXF3VWdZcmZDaGfSAZ4BQVVfeXFMT2dQUG5hbFJndlFJdWMzYjEyTDU3UkE5R3BpZ3JSbFR3RjVwVnZLT0FhVmZRcVFCRmtTZ01tdXRjT3FBdDlDdmRySThYZW0zVlFMaVUxTjRtWFU4V0xxNENsUGpfRWdWTEp4OFpRU2VLeG5qZTdNTktzZUpWWHN2SDRYTnNwQVI0VVJOUV9SLVRNbnJsTjNZWlRSdVZPY3c?oc=5",
-     "summary": "",
-     "published": "2027-01-01T21:00:00+00:00",
-     "source": "Chosunbiz",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "ac17248a69d3f6f5",
-     "title": "피클, 뮤즈, 버드, 모두아이…각축 벌이는 AI 비서들",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmODU5cWRJLVI5OG5PdUU3OHVXTXdpV0tlakVVekVXQjhtVTlHT0dENUVsaU1iMU8wN2l4Zkp0azZYaUswanBkamxkRTYzbElDYkxnYm1wRi1vU011Z0QzS2xCaU1idDdTSmc?oc=5",
-     "summary": "",
-     "published": "2027-01-01T15:00:00+00:00",
-     "source": "중기이코노미",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "f419d0f1e4b78985",
-     "title": "AI, 2027년 '기업 경영'까지 넘본다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMWUQwN2RvT1djOVZjdnJ1WTQtY2xhMW1ZaUhBN1FwWUtPQkYzSjdzbFZWTFc1SEhOYmlPbEc1Z2FOUTdadjFad09QdVRpNEdvUEhQVXFqSFBPLUJtZ044NGU0LUFDcmo0NlRR0gFuQVVfeXFMUFg2TEhZMmptQldVRGFLeExZOW95TndSTjZaT0dMTkFmSVhTc2dKelFlZjJFcmxBY2RNaE9IZldROE5xc1J2dllvXzdlMGh4RThzMlVsUm90Qm5leEdyOVYtR3J6S3RTZVhmaUw1MEE?oc=5",
-     "summary": "",
-     "published": "2027-01-01T14:55:51+00:00",
-     "source": "넷제로뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "03e4624d56f29435",
-     "title": "팀스파르타, 日 기업 AI 교육 수주액 8.6배 성장···내년 대기업 AX 시장 공략 본격화",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NUHhyemZBY19CMm1NMENLRUxvOFRPaGoyd2ZsSFgtc0F5eUk2aE1JeGNIbk8wYXoyS2dvQk9yTUw5aElZV2RScGxaR3g1YkRZMDVTM0Z0VHoyVXItQmfSAWNBVV95cUxQdG5BTG1fRGh6V3BXOEZmSzRPVUNGeHBfSjhnanpqV2lyeGNFWk4weEJfSTktNnNyMExuWnlESTFpU2VvNTZVUkUtTjFXak9qUzFyOU1STHVRV0NraHM4dXZSZGs?oc=5",
-     "summary": "",
-     "published": "2027-01-01T14:17:00+00:00",
-     "source": "스포츠경향",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "7122d9951bbe2c41",
-     "title": "\"공문 작성부터 정책 검색까지\"…비고스, 공공기관 특화 AI 출시",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HblFWWHFXUm53MnJDaHlEekh0dTlOYzJ3TmdQQmRVMjIyOUc3Y2Fpd0tub1A2VkpZdTdZb3lTQTVCd2RubERyaHlyQjBYbXpDQUtMazQyVUtBY3lMR1ZZcWRWbTJqVW1sdEHSAW9BVV95cUxQNXBvR25fV2h5NEFGb01YaHE3YzhJeU1fcllKVUg5OVVvaTVCbE1DejI0OUtlMUpRQUsyWjdkUE9Mc0ZZcWJDcUpMYV9jM0pkdUlCc0JwbXhsZVN5SUNuZ3J2M3FESWV5TFd0WWJ4UTA?oc=5",
-     "summary": "",
-     "published": "2027-01-01T10:58:10+00:00",
-     "source": "머니투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "비고스가 공문 작성과 정책 검색을 지원하는 공공기관 특화 AI를 출시했다.",
-     "ko_points": [
-      "비고스",
-      "공공기관 특화 AI",
-      "공문 작성·정책 검색"
-     ]
-    },
-    {
-     "id": "ab1e12ab4032a87a",
-     "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcmoxSFNuR1JYNjJZalB3cDZzVzlPX1R6NG0wczR6bnFxLUhydEpNODdibkl2QUlDWG1KVnkxYlpPcm1GTmxUcnFBaHJrVFl2SWl3UWkxb0tfRU00bGc1bnAzSmo5WmJXU2c?oc=5",
-     "summary": "",
-     "published": "2027-01-01T07:13:42+00:00",
-     "source": "AI타임스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "b8ed2436713b2abd",
-     "title": "[2027 AI-DLP 솔루션 리포트] 생성형 AI 확산에 맞서는 새로운 방패 ‘AI-DLP’",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kczRsYXBsOXVhS0dDTzN1VzRGZzVMVFNubjBlYnNwME1waFNRazVXQzR4R3NMczI2VXc0bDY1UE5oVTZzTFJ1T20zeW1CTkg5TjdxeVBNZUNkWVQzMXByMDY2bXRhSnZYa2tj?oc=5",
-     "summary": "",
-     "published": "2027-01-01T05:44:00+00:00",
-     "source": "보안뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "2027 AI-DLP 솔루션 리포트는 생성형 AI 확산에 대응하는 정보 유출 방지 기술인 AI-DLP를 다룬다.",
-     "ko_points": [
-      "생성형 AI",
-      "AI-DLP",
-      "정보 유출 방지"
-     ]
-    },
-    {
-     "id": "627a7ca5a8c84c4e",
-     "title": "인제대, ㈜하늘바이오 임직원 20명 대상 AX 실무교육 마무리",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fY3lyXzJON3VRcWFsY3JySDJGOEhtUFFwSXlJNTBmUW9aSWNJck5pd1RuMUM5NHFaQ3NtVy1LN1ljYkFTUkttazVESmZQLS04V0tiLUpWa25uQjVHVnFjR1RqQU9RZw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T04:23:30+00:00",
-     "source": "한국대학신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "0553b599ba7a8b1a",
-     "title": "검색창에서 대화창으로…AI가 바꾸는 쇼핑의 시작[AI가 바꾸는 장바구니①]",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZTZjMHdUODlob3ItdW5iNFU2amJQY3BZcUg4R1N0S3ZNcGNjcWdpdHRvSnJIQnJaejBZalFKTDM4amd6ZkNVYnYzOGpyQ2tiTHpROHJ5SXg1TkxIandkcA?oc=5",
-     "summary": "",
-     "published": "2027-01-01T03:00:00+00:00",
-     "source": "뉴시스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "5eee6c0edd52a730",
-     "title": "Grok 5, 독립 평가 25점 급등·지식 업무 1위…API 가격표까지 공개하며 AI 경쟁 달궈",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GYUo0ODFZclJJbVN1TGNjQ3dWTTQzTHhZeDVKTG1tNHlOSGstdTRwWWZxVjNlWms5RF9vVlRkdklvME9ZTzAwRzU5OUljXzZYMUFLdzI0cHRNZTBqSlNpNGZNMkJ1ZUpvNXNyWQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T02:09:58+00:00",
-     "source": "브랜드뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "a6c6779f38f401dc",
-     "title": "모두의 AI·버드 등판에도…'피클' 이용자, 2주 새 90% 늘었다",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tT09iaUtadzJpZVl1OUpaVFRlUnBWZ2dqclJvVjFPTTM3TVgwYlhiT3ZUSmdWb0w4VGZPZkU2MVJpMnNlZXBNeFlWRDdYSkhtUjI2a3JLZE1IWm9GYWxQRFZ0MkNjdk400gFsQVVfeXFMTTlUQkhaZTJXOW5fOFMtYzRTSkl4SVYxaHZKNHBTRXFObnpERE9kTGppNHRkMTNZNXBJUGZlaE81M3U0UTU4OFB0bC1raHBZNmV0RkpYUV9XTWZxLVBJWFFleWdBOWRZTWt5bmxp?oc=5",
-     "summary": "",
-     "published": "2027-01-01T02:00:00+00:00",
-     "source": "블로터",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "612c3ec373302cb3",
-     "title": "AI 투자 경쟁, 몸집보다 성과…에이전트가 산업 판도 바꾼다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pYTktR3hueVdWS1FZRThHb0YtNE9VZnd4UG51bTNCXzNaWDhjM2dTSFQ5aWVZWDBHODc2U3ZEa2hGUnYxemdaX0g5ektxeXJEUlJXMnNMaEVWV0tnSGtzZk1KdjhUTnF6b3Jn?oc=5",
-     "summary": "",
-     "published": "2027-01-01T01:15:00+00:00",
-     "source": "한스경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "3c29d88ae6884fda",
-     "title": "AI 에이전트 '블랙박스' 연다…신정원, 판단 근거 데이터 표준화 착수",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtbEZiT2xrQUtSVDdHTkhSbjk1SnJXZFloS0pWUjNPNnZLaEJPVExqNVAxRTBKZDJINy1aOGtiWFd4R1VQTXRVMEJNOTJyQVFsdkx5cjRR?oc=5",
-     "summary": "",
-     "published": "2027-01-01T01:00:02+00:00",
-     "source": "지디넷코리아",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "신정원이 AI 에이전트의 판단 근거를 확인할 수 있도록 관련 데이터 표준화에 착수했다.",
-     "ko_points": [
-      "신정원",
-      "AI 에이전트",
-      "판단 근거 데이터 표준화"
-     ]
-    },
-    {
-     "id": "3df73a455d7a05c5",
-     "title": "\"AI방어 오작동\"...국내외 11개 기업이 내다본 2027년 보안",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZDdwSnM1V0RCYWtqYVR4Z0c3cUpGVTY5YTNISnp0TjdlMkdIeGRUcHJTcGptOVZYbUpKREVmMGFHeUVGcVVOaWxmaTZ6ZnlsRzBaSnpR?oc=5",
-     "summary": "",
-     "published": "2027-01-01T00:15:16+00:00",
-     "source": "지디넷코리아",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "f710f21f1a90d0ba",
-     "title": "[은행권 AX 전환④] 우리은행, 일반 고객도 PB급 자산관리...AI 에이전트 250개 이상 확대",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NdG9XMlI1bmpwMHp6dC1uOWg2RkpkYU9oWW1JRWNmWTdNWXJRYkxUMzhrV3M5UUdjX0p2amV1YTROU3BEczVSQWxfeGd4MFFXQ0phRVQzOEJ3Rm5PQW5TOFczNG5IX0JkX2JMWHJHRXZ2bXVTR1FUaW5ESWY?oc=5",
-     "summary": "",
-     "published": "2027-01-01T00:00:00+00:00",
-     "source": "빅데이터뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "86c5ba28bfc30c90",
-     "title": "플랫폼 빗장에 우군 넓히는 피클…AI 에이전트 생태계 확장",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41WGxDenc0VWtFZzNaaEFBeko4VE1oS09RRzhDdnhvMWN4MERZWEVpVVVCeG1jUDNoTmVWVUZfV2g3dVotR2RHRnprbnBweWZaYnfSAVNBVV95cUxQY2FiNm84UUNBZmtGVWlXVXFZbEtrOVNiN2pWOEZjUXhvTEJlUkZZdUhKRENMWDhoWnVSQUlqYTFhTWlvSkl2MktxOE9QVDJjZDNCZw?oc=5",
-     "summary": "",
-     "published": "2026-12-31T23:00:05+00:00",
-     "source": "서울경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "피클이 플랫폼의 제약 속에서 협력 대상을 늘리며 AI 에이전트 생태계를 확장하고 있다.",
-     "ko_points": [
-      "피클",
-      "협력 확대",
-      "AI 에이전트 생태계"
-     ]
-    },
-    {
-     "id": "e1578bec6f45ef43",
-     "title": "[뚫는AI 막는AI] ③ AI가 24시간 직접 공격…에이전트도 해킹 표적",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FaEJDVHBDOUpQSlhaREE0SlhhLUxkTFNPSlV2Qm82QW50ZzZZQW5MaWtEYWJfOWlrazRsckV1SHh3aUI0NmVQSTRLUGRGTldFS0RaYUpLWkd3VkXSAWBBVV95cUxOTGx6TDhVT3pxNjFMVHVEV3UzRFB4TVU5Rmp3b3Y5Sm9XY3JjVkNNTXUxQ2xLbU1UUmhiczM3dWtDZmQtR1FhVEZSN2laN1hFS25DQ1lQLTJJU1VodV9vVDQ?oc=5",
-     "summary": "",
-     "published": "2026-12-31T22:13:02+00:00",
-     "source": "연합뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "AI가 24시간 직접 공격을 수행하고, AI 에이전트도 해킹 표적이 되고 있다.",
-     "ko_points": [
-      "24시간 공격",
-      "에이전트 해킹"
-     ],
-     "ko_big": {
-      "value": "24시간",
-      "label": "AI 공격 수행 시간"
-     }
-    },
-    {
-     "id": "6cd4033b82894b05",
-     "title": "개인용 AI 에이전트 확산...은행들은 계좌 접근 제한",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZmlwZ0FUampsY05xdmYxVzVWdkN4Q3NJdVg0UnNtQWNrdTV6UTMwcHRzLXJFTlFHc0NYLWE1ZWZaTnZXbWJqMHZwaVU4MHM3VXdSUlBoNzZRTWk1bWxwSHZhN19XdGJrNGdlRUxYNzdxdUE?oc=5",
-     "summary": "",
-     "published": "2026-12-31T21:31:30+00:00",
-     "source": "디지털투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "a8eabb6a6d504f0a",
-     "title": "AI를 사는 일보다 쓰게 하는 일이 어려웠다",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4wd2hOTUtkMzZqeFRoZlpWTy0xX2hEVk42U1VFTUZrN2kwelEtSGZGcVVaM1YyemVKc043Q1VnbXhDd0ZoaDMwQjM1Yw?oc=5",
-     "summary": "",
-     "published": "2026-12-31T20:46:53+00:00",
-     "source": "브런치",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "a8d7799675bcab7a",
-     "title": "[신년특집] \"AI가 직접 일한다” 금융권 AI 에이전트 도입 속도전…보안·신뢰 과제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRHNvSGhfM2pJb1VoU0Z4RDlRRnVudVA4LV9rSTVRQUNzN3NkOUtpTjRQZTNwWE14UnlqNnRnSEJkVWZVUmV0Ui1aeFl3LTY3R3VmbGlaTEM1RGQ3MzgzZjJaOFBXbjJzekgxUtIBcEFVX3lxTE85cUVGNVFOY2o3WkM5U3FfN2F3YnNTcUNQMWJKM2ZBbkFWYXdTZ3V3eWU4S3c2dzFtRnVFdUs2b1R6MHFHd3hiX2ptNndRQ3VJTGpXQUVXYzJ2d1BnYWk5bnpQeHN5TXIzRUNjWGhmRXo?oc=5",
-     "summary": "",
-     "published": "2026-12-31T19:00:00+00:00",
-     "source": "글로벌경제신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "에이전트"
-     ],
-     "focus": 1,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "금융권이 직접 업무를 수행하는 AI 에이전트 도입을 서두르는 가운데 보안과 신뢰 확보가 과제로 꼽힌다.",
-     "ko_points": [
-      "금융권",
-      "AI 에이전트 도입",
-      "보안·신뢰"
-     ]
-    },
-    {
-     "id": "cc39793044acc5d4",
-     "title": "[신년특집] '비욘드 AI 시대' 한국 경제 미래성장의 조건 '뉴노멀의 대전환' 무게 견뎌라",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CNTBvTC1PWU1RcWE1MDhpdndKYUxnMlVFOUU4bWF4VWc1S0xuQjg3QVFudG5IU1ZnaldERndKcGRkUHN2UmwzNTloXzZoWXBOajlkMExoRm1QOFVKMXR6VmJ2dHZEUk42ZFF6ddIBcEFVX3lxTFBEMmFJU2hPMXdqeXFpQ3RVZHE3YUJRZ2J0el83TlpBWGFsT0FRbGFpQXNqYnFlM2VTRUZTSHU4bTBCcmliNzFja1Y3RnBnX2hhNGdIa0VHRXh2aVlFYW1VNlJuYlJDWjZyR3ZDYjZfMk4?oc=5",
-     "summary": "",
-     "published": "2026-12-31T19:00:00+00:00",
-     "source": "글로벌경제신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "videos",
@@ -2722,8 +1812,8 @@
      "source": "Two Minute Papers",
      "kind": "video",
      "extra": {
-      "views": 233391,
-      "heat": 5989
+      "views": 234808,
+      "heat": 5903
      },
      "image": "https://i4.ytimg.com/vi/wcggb08BiX4/hqdefault.jpg",
      "tags": [
@@ -2747,8 +1837,8 @@
      "source": "Matthew Berman",
      "kind": "video",
      "extra": {
-      "views": 335090,
-      "heat": 4137
+      "views": 335263,
+      "heat": 4098
      },
      "image": "https://i1.ytimg.com/vi/X0w_iz7OM_o/hqdefault.jpg",
      "tags": [
@@ -2772,8 +1862,8 @@
      "source": "OpenAI",
      "kind": "video",
      "extra": {
-      "views": 145278,
-      "heat": 2882
+      "views": 146045,
+      "heat": 2851
      },
      "image": "https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
      "tags": [],
@@ -2788,6 +1878,27 @@
      ]
     },
     {
+     "id": "4960229278d6a09a",
+     "title": "Elon Is So Back",
+     "link": "https://www.youtube.com/watch?v=tkGtlKZieDg",
+     "summary": "Thanks to Greptile for sponsoring this video! Try it at https://greptile.com/go/berman/deploy I asked Grok 5 to build San Francisco in a browser, then gave it a job I care about even more. I had it review the code for my video editor, Scarlet. It flagged 105 bugs, including nine it called serious. I compare Grok 5 with Claude Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon, break down what Max thinking costs, and look at the evidence behind the claim that xAI copied Claude. Watch my Opus 5.6 review here https://www.youtube.com/watch?v=8uLH3ik23T0 00:00 Grok 5 is here 00:30 San Francisco in one prom…",
+     "published": "2027-01-02T00:59:55+00:00",
+     "source": "Matthew Berman",
+     "kind": "video",
+     "extra": {
+      "views": 8413,
+      "heat": 1402
+     },
+     "image": "https://i1.ytimg.com/vi/tkGtlKZieDg/hqdefault.jpg",
+     "tags": [
+      "LLM",
+      "멀티모달"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-02",
+     "new": true
+    },
+    {
      "id": "5aeac0a288e5fdea",
      "title": "“복잡한 설정은 이제 끝” 윈도우 PC에 AI 직원 들이는 가장 쉬운 방법 | ASUS ProArt GR1X Mini PC",
      "link": "https://www.youtube.com/watch?v=dBtB1zdUtys",
@@ -2796,8 +1907,8 @@
      "source": "조코딩 JoCoding",
      "kind": "video",
      "extra": {
-      "views": 39600,
-      "heat": 616
+      "views": 39726,
+      "heat": 610
      },
      "image": "https://i1.ytimg.com/vi/dBtB1zdUtys/hqdefault.jpg",
      "tags": [
@@ -2827,8 +1938,8 @@
      "source": "테디노트 TeddyNote",
      "kind": "video",
      "extra": {
-      "views": 6620,
-      "heat": 188
+      "views": 6690,
+      "heat": 185
      },
      "image": "https://i2.ytimg.com/vi/A0tIt5f5K34/hqdefault.jpg",
      "tags": [
@@ -2856,8 +1967,8 @@
      "source": "Yannic Kilcher",
      "kind": "video",
      "extra": {
-      "views": 13103,
-      "heat": 115
+      "views": 13107,
+      "heat": 114
      },
      "image": "https://i1.ytimg.com/vi/lLYHbagSFko/hqdefault.jpg",
      "tags": [],
@@ -2915,7 +2026,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 404,
+      "stars": 405,
       "language": "JavaScript"
      },
      "image": "https://opengraph.githubassets.com/1/Sstobo/bloodlathe",
@@ -2943,7 +2054,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 347,
+      "stars": 348,
       "language": "WebAssembly"
      },
      "image": "https://opengraph.githubassets.com/1/LiteLoaderCC/claude-risk-control-report",
@@ -2968,7 +2079,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 272,
+      "stars": 274,
       "language": "HTML"
      },
      "image": "https://opengraph.githubassets.com/1/AIRnakman/ai-benchmarking",
@@ -3074,7 +2185,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 175,
+      "stars": 177,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/lutfur-rahman-build/ai-talking-head-reel-editor",
@@ -3127,7 +2238,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 156,
+      "stars": 159,
       "language": null
      },
      "image": "https://opengraph.githubassets.com/1/chenhonggang-dev/astra-playbook",
@@ -3147,7 +2258,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 155,
+      "stars": 156,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/HFZL4444/agy-bili",
@@ -3201,7 +2312,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 137,
+      "stars": 138,
       "language": "Python"
      },
      "image": "https://opengraph.githubassets.com/1/RodolfoNavarro4251/token-meter",
@@ -3282,6 +2393,26 @@
      "new": true
     },
     {
+     "id": "02e20bfc7afc1fd8",
+     "title": "PestoPost/mcp",
+     "link": "https://github.com/PestoPost/mcp",
+     "summary": "Connect your AI assistant to Pestopost: draft, schedule and review social media posts over MCP.",
+     "published": "2027-01-02T00:03:29+00:00",
+     "source": "GitHub",
+     "kind": "repo",
+     "extra": {
+      "stars": 101,
+      "language": null
+     },
+     "image": "https://opengraph.githubassets.com/1/PestoPost/mcp",
+     "tags": [
+      "에이전트"
+     ],
+     "focus": 1,
+     "first_seen": "2027-01-02",
+     "new": true
+    },
+    {
      "id": "e6694feebae7f1b6",
      "title": "usesyna/syna",
      "link": "https://github.com/usesyna/syna",
@@ -3311,7 +2442,7 @@
      "source": "GitHub",
      "kind": "repo",
      "extra": {
-      "stars": 81,
+      "stars": 82,
       "language": "Rust"
      },
      "image": "https://opengraph.githubassets.com/1/mikedesu/berserker",
@@ -3379,9 +2510,9 @@
    "section": "주요 발표",
    "source": "gnews: Anthropic Claude OR \"Meta AI\" OR \"Mistra",
    "type": "gnews",
-   "state": "ok",
-   "note": "50건",
-   "kept": 50
+   "state": "error",
+   "note": "GET 실패 https://news.google.com/rss/search?q=Anthropic+Claude+OR+%22Meta+AI%22+OR+%22Mistral+AI%22+OR+DeepSeek+OR+Qwen+announces: HTTP Error 429: Too Many Requests",
+   "kept": 0
   },
   {
    "section": "화제 논문",
@@ -3405,7 +2536,7 @@
    "type": "hackernews",
    "state": "ok",
    "note": "50건",
-   "kept": 20
+   "kept": 21
   },
   {
    "section": "커뮤니티 화제",
@@ -3443,25 +2574,25 @@
    "section": "국내 AI 뉴스",
    "source": "gnews: (생성형 AI OR LLM OR AI 에이전트 OR AX) (기업 OR ",
    "type": "gnews",
-   "state": "ok",
-   "note": "53건",
-   "kept": 53
+   "state": "error",
+   "note": "GET 실패 https://news.google.com/rss/search?q=%28%EC%83%9D%EC%84%B1%ED%98%95+AI+OR+LLM+OR+AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8: HTTP Error 503: Service Unavailable",
+   "kept": 0
   },
   {
    "section": "화제 영상",
    "source": "youtube: ",
    "type": "youtube",
    "state": "ok",
-   "note": "6건",
-   "kept": 6
+   "note": "7건",
+   "kept": 7
   },
   {
    "section": "AX 도구 깃허브",
    "source": "github: topic:mcp-server stars:>80",
    "type": "github",
    "state": "ok",
-   "note": "7건",
-   "kept": 7
+   "note": "8건",
+   "kept": 8
   },
   {
    "section": "AX 도구 깃허브",
@@ -3497,7 +2628,7 @@
   }
  ],
  "counts": {
-  "total": 149,
-  "new": 78
+  "total": 102,
+  "new": 42
  }
 }

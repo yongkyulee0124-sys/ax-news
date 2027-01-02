@@ -7,437 +7,14 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2027-01-02",
- "generated_at": "2027-01-02T10:13+09:00",
+ "generated_at": "2027-01-02T11:01+09:00",
  "digest": null,
  "highlights": [],
  "sections": [
   {
    "id": "metrology",
    "title": "계측·검사 뉴스",
-   "items": [
-    {
-     "id": "89300fceda886a07",
-     "title": "KLA Corporation Slips Over Two Percent as Chip Equipment Pressures Persist",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xLV90NUZSU1FNbDVwNFp6VTluNlItM1JjQXlPWEtHTmxyYnNlblZKRnhYcU5nbVdsRkxxRElLOC1UcV9ubTgyQWQ3WnB0RWs3Y2VFZ0JIcHJKWHNIN0N6eVF3?oc=5",
-     "summary": "",
-     "published": "2027-01-01T15:39:00+00:00",
-     "source": "재경일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "885392c09342c229",
-     "title": "KLA Corporation Shares Decline Amid Persistent Semiconductor Equipment Weakness",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBod1NET1VuMVRRTGdFbXl5b3dyUGo4NWl6OFp5UXdVYWpNdjVmZGpOM1FQc0xqLTlWYVdNQTRaRWNCNXZkZEdTNEVScXkxeG5NOUR4elNNSlRnNHE0eVlvc2FB?oc=5",
-     "summary": "",
-     "published": "2026-12-31T16:32:00+00:00",
-     "source": "재경일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "반도체 장비 업황 부진이 이어지는 가운데 KLA 주가가 하락했다.",
-     "ko_points": [
-      "KLA",
-      "주가 하락",
-      "반도체 장비 부진"
-     ]
-    },
-    {
-     "id": "3750973f2eb2b6c0",
-     "title": "폼팩터, AI 반도체 검사시장 공략…HBM 생산 확대에 기술 경쟁력 주목",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weXdkVG9hZ3J6a18zRlRSZ2FOWndFeExKR0pMN3EwRWlUS01HWUh2aGs3NXJqaDZGTUF1Rnl2OUxfWEMwdkgxWEZ4bmVheTJiOUR1UWxSY0xRVUprY1pETnhLTUZkelk?oc=5",
-     "summary": "",
-     "published": "2026-12-31T11:56:41+00:00",
-     "source": "제민일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "HBM·패키징",
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "폼팩터가 HBM 생산 확대 속에서 기술 경쟁력을 내세워 AI 반도체 검사시장을 공략한다.",
-     "ko_points": [
-      "폼팩터",
-      "HBM 생산 확대",
-      "AI 반도체 검사"
-     ]
-    },
-    {
-     "id": "44991698f7e3ab9b",
-     "title": "레이저 빔 분할 기반 반도체 계측 및 검사용 고출력 극자외선(EUV) 광원 기술 개념도",
-     "link": "https://news.google.com/rss/articles/CBMipAdBVV95cUxOb2VtYnVaSTFUQ2JnbEZzR0RaUzNDUGJPdFplMVJSNVFtYi1YcF9hYU1zLXhkQUt4WEFLcDM0TlVJT3p0SHJmOXhpM0hWdWswU0lSZWtLYUhEcnctUEtMbEtON2NMY0plSW9iaFdSTGhSVDlGQmUwT0VPTlRVT1gtODdkbWFSdngzNzJ2QTEtR0VnS3NybUF0MGtxcU9DWjJNVXBzRFJwSHNBR1NvcFYyLUVDbm5jaFgwTExsNm9URGFIVFFrLXI2NTF5WDRRQWpPXy1KRkc0ZVBaZjduWFMwWnA2bFdhdmoxNGt4Y2VPa29PRlVuc2lNN0ZlRWF1ZUJiSDhTVXVoTDdQbFFSZEhuS29uVjRXZGlURUc0Q0EtZk02dVVPTk92WU5jNlI5bkRNWjMtRy1JeFBLeFBUVVlpdDFOZmJtVzFoZFdKWU1xN3dEWWxjTEhuNTlqd2lGWG13Tmw3NE5DM3V2SjM5dUhPNkVockMzT29TRmtRMlgwdnJhY29TUXZCd09FVHJHRDVRalRYU0V6Q1pwZGp6ckw3T1FrbWJrOUV1X2lwcExmaXBUWURrRlRyalhTMFUxXzduS3Ywc0JHQTBILVBCWml4c0Z4azdCUjFhNU5KQUJHXzJVdy1lYkVYS3JfVDRkNFZYZjY2bXA4ckFtT3V6UmhTVFRJQzhjRW9XaldJRzh3QkNYMzhOdTViTlB3bFVIbmZuQ1preHlpcWRUcEx4M01NU1BKS1dGN0o5ZUpaY3R6SkRvQ3dZOFRTdEF0bjRlQzJHQzMwYnlpYUFYZFNCR3YxcE1JOTVlWHJmQS1adVJ6NnFsSkV6M0pELXAxTVdLMnd5RHhHQ2YxZTRwZV9hd3RSX2dHWVJNOWtnWlg2NU1rR3UtLW5sMFNaVUlLWmpHZzhldnVEVjFQSHhpSGw5NWpZVjg4NFV6Z0w5ZHZzTUF0eUFSQWJsLVhPLV9KZjBRWVFPMHNkR2RmazlRRTFBeVc4TVdTbWt6QWRWc3NXU1pUUGZBcjdfM0xaWFZWYnFZUUc2MFFvbUEtT1hFeWJYMkFnS0Fwc2dWZTZhQ3ZTWF94YkItZ1BMRWJpa3NIRUJiMm54TC1FN2J2bF9waXVWTzRHTUFyM0JxaXRWY050aEh3QkFiTmhGV1BMejFVRkMzOUh5dXg5U2FBUm9NWTlOdXQtWW4xZzhOS042UEtORGZuNExHakhqT3dKczQ0blMtNlU0WDRxcQ?oc=5",
-     "summary": "",
-     "published": "2026-12-31T09:21:40+00:00",
-     "source": "전자신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "EUV·리소"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "레이저 빔 분할을 기반으로 한 반도체 계측·검사용 고출력 극자외선(EUV) 광원 기술의 개념도다.",
-     "ko_points": [
-      "레이저 빔 분할",
-      "고출력 EUV 광원",
-      "반도체 계측·검사"
-     ]
-    },
-    {
-     "id": "5d9a668e4e83fd54",
-     "title": "KLA and Teradyne Are Both Down 55% From Their Highs: Which Is the Better Buy?",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkJkc0FpYnAwMkFoZE1SSk1Ea0N1ek1hdnd3SzhCaWFUVzFvMWczQXVYeThOS3FQRXE0aG9jRVV2SGY0UXlWNVU3TERZOExYT3NURzBhclpVQmFIT2xOX3ZVODlETWF5LWlJYVJ5TFdtM2J3STlTNUgtNnF3WWxBN2Uxa0RfbE53Y2RUcWxZRDdKMEViYTdpVHVmeHFpM01yYXc?oc=5",
-     "summary": "",
-     "published": "2026-12-30T15:39:19+00:00",
-     "source": "TIKR.com",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-01",
-     "new": false,
-     "ko_summary": "KLA와 테라다인 주가가 각각 고점 대비 55% 하락한 상황에서 두 기업의 투자 매력을 비교한다.",
-     "ko_points": [
-      "KLA",
-      "테라다인",
-      "고점 대비 55% 하락"
-     ],
-     "ko_big": {
-      "value": "55%",
-      "label": "고점 대비 주가 하락"
-     }
-    },
-    {
-     "id": "a26576350baf691e",
-     "title": "Angkun raises $150M to break KLA's grip on chip inspection",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTRUZDJabndEQjVNZnRLdnVwVEVqc1JTT2hNeXdkNEd4WGVWYV9fMi1RY0dmenN4OWdrZjBIUUN0Wm53UzNRa0pQUXhJaUkwNGgxcHlnRG5UWHZUaUVvWkpqVWZ3aEZGTEp5cTVlaXNFdklOYzRIbWtJSVJMZWJuOHhKZjlpd2ZQd0NFT2gxeWlqNElNZFE?oc=5",
-     "summary": "",
-     "published": "2026-12-30T11:45:39+00:00",
-     "source": "Dealroom",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "앙쿤이 KLA의 칩 검사 시장 지배력에 도전하기 위해 1억5000만달러를 조달했다.",
-     "ko_points": [
-      "앙쿤",
-      "1억5000만달러 조달",
-      "KLA 칩 검사"
-     ],
-     "ko_big": {
-      "value": "1억5000만달러",
-      "label": "자금 조달 규모"
-     }
-    },
-    {
-     "id": "692749fa31383f2b",
-     "title": "Chip Stocks Slide as Intel, Teradyne, Camtek and Amkor Lag a Soft Market",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYXFSdl9KbU5GN3VacV9pQzBtd3Z0YmI1ZXd6dGNnbEYyb20wUGoyMDc2Unc4OXJaZTAwbTdtcjEzT2J3NnA5ZEprOWRadFdQOGFjUldDZVB0T0xkaHdPTk1vSEhKUHQzR0dmbU1lTlltbi1meGc?oc=5",
-     "summary": "",
-     "published": "2026-12-29T23:25:00+00:00",
-     "source": "BigGo Finance",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": false,
-     "ko_summary": "반도체 주가가 하락한 가운데 인텔·테라다인·캠텍·앰코가 약세장보다도 부진한 흐름을 보였다.",
-     "ko_points": [
-      "반도체주 하락",
-      "인텔·테라다인",
-      "캠텍·앰코"
-     ]
-    },
-    {
-     "id": "8970c934028164ac",
-     "title": "Here's the Short Version of Camtek's Earnings: 3 Takeaways",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2ZZNlVQb05KUWdQbTZBcnNkNnAtbTB5MEFFUWt2ZzlwblJxa01wSElNU25fMXRzcFA3WndtemNOQ1U4V2JTY2ppNTZDV3RsSU0tMnFmUUZBaGh2enRUbFVFRWFtdVNSdzBaRENaWi1vdS0wT2Y2WDBZaVF4dEUwbFY5SUI4RXM?oc=5",
-     "summary": "",
-     "published": "2026-12-29T16:50:00+00:00",
-     "source": "Nasdaq",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-30",
-     "new": false,
-     "ko_summary": "캠텍 실적의 핵심 요점 세 가지를 다룬 기사다.",
-     "ko_points": [
-      "캠텍 실적",
-      "핵심 요점 3개"
-     ],
-     "ko_big": {
-      "value": "3개",
-      "label": "실적 핵심 요점"
-     }
-    },
-    {
-     "id": "97f6a17fb72fe11d",
-     "title": "Multispot HHG Increases EUV Output for Semi Defect Inspection | Research & Technology | Dec 2026",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObC04Y19nVFA2Z3ZaS2VHc1F4Rkl6dElSV3NxOGoycXNtWGg0aE9GVV9ER3RWWEVsOXZWOS0wNURBMTM4cVRUQnF0VmdpYVliWDFUNFFLMENmZUtMSS0xcWpHOHNQcHFXVS1uVjRhbWg4Y2hQNHRQUG5SSlB2SmJZUjd3U0RoNUJqZkJfYWZtUzRtZw?oc=5",
-     "summary": "",
-     "published": "2026-12-29T12:00:00+00:00",
-     "source": "Photonics Spectra",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "EUV·리소"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-30",
-     "new": false,
-     "ko_summary": "여러 지점에서 고차고조파(HHG)를 생성하는 방식으로 반도체 결함 검사용 극자외선(EUV) 출력을 높인다.",
-     "ko_points": [
-      "다중 지점 HHG",
-      "EUV 출력 증가",
-      "반도체 결함 검사"
-     ]
-    },
-    {
-     "id": "536da2a21e58846e",
-     "title": "【Lumax International FY2026 Q3 Earnings Call】Revenue Up 14.35% Year-on-Year but Profit Stagnates: Delayed Process Control Projects Drag Gross Margin Down to 31.2%, EPS Edges Lower to NT$7.65",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sNlZSTmVVdmJxai1TTldUNDNfd3ZxdWo1QmNVUUxDVWFZa3pOelNtaWF2ckZ2QXVSNEIyb0dJUkRxWUpYWWhydmItaWhpOV8zQ0lZeUhfQ0FDM1RYcU5TWjRR?oc=5",
-     "summary": "",
-     "published": "2026-12-29T07:44:00+00:00",
-     "source": "finance.biggo.com",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "계측·검사장비"
-     ],
-     "focus": 1,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "루맥스 인터내셔널은 2026회계연도 3분기 매출이 전년 동기보다 14.35% 늘었지만 이익은 정체됐고, 공정 제어 프로젝트 지연으로 매출총이익률이 31.2%로 하락하고 주당순이익도 7.65대만달러로 소폭 줄었다.",
-     "ko_points": [
-      "매출 증가율 14.35%",
-      "매출총이익률 31.2%",
-      "주당순이익 7.65대만달러"
-     ],
-     "ko_big": {
-      "value": "14.35%",
-      "label": "전년 동기 매출 증가율"
-     }
-    },
-    {
-     "id": "18a2380a7655698b",
-     "title": "미래산업, 반도체 검사장비 공급계약 종료일 정정…2027년 2월26일",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByaC12SHdNalNwcm45dWwxLUEwUi0zQXdNckgwckpZR2dld3FJRzktTWtBaW5CZU13VkNFOFJ5M2cteGdweWlubFliQk1CMzN1anVLQXFGU3ZNeEZtal9yNWUwSXlYcmFXTEI3eA?oc=5",
-     "summary": "",
-     "published": "2026-12-29T05:39:54+00:00",
-     "source": "파이낸스투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-30",
-     "new": false,
-     "ko_summary": "미래산업이 반도체 검사장비 공급계약 종료일을 2027년 2월 26일로 정정했다.",
-     "ko_points": [
-      "미래산업",
-      "반도체 검사장비",
-      "계약 종료일 정정"
-     ],
-     "ko_big": {
-      "value": "2027.2.26",
-      "label": "정정된 계약 종료일"
-     }
-    },
-    {
-     "id": "57a104a83d5df152",
-     "title": "디아이, 종속사 241억 원 반도체 검사장비 공급… SK하이닉스 충칭과 계약",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53Q1BLRTlWTHpITWNyVllXZDJmZXotbUxZYVQxbVZDcXZDU2tzVkROUUFaN1Y2QzQ5M3o2bjE0R0cwT2hMd2M1MWJNeHprMnlBd3RCTldrM2dhVTVzSUNYU1c5T1JodmNiNnRzVA?oc=5",
-     "summary": "",
-     "published": "2026-12-29T02:34:59+00:00",
-     "source": "파이낸스투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-29",
-     "new": false,
-     "ko_summary": "디아이 종속사가 SK하이닉스 충칭과 241억원 규모의 반도체 검사장비 공급 계약을 맺었다.",
-     "ko_points": [
-      "디아이 종속사",
-      "SK하이닉스 충칭",
-      "반도체 검사장비"
-     ],
-     "ko_big": {
-      "value": "241억원",
-      "label": "공급 계약 규모"
-     }
-    },
-    {
-     "id": "b02a114153ad3251",
-     "title": "세계 산업용 마이크로포커스 X선 검사 장비 시장 규모, 2026년 9억 3,300만 달러에서 2032년 16억 1,600만 달러로 확대",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VUExhcVB0ZHlDX2FvVnJKS05MaWRQeDNUR0VWckpiM2tVcUhCRDh3OEVDbW5HTzV3WklMSEMwZzZlVmdKaEpLTkNKMS1VU3Jrak9oNk9Vd1EzdGU4TUVz?oc=5",
-     "summary": "",
-     "published": "2026-12-28T05:56:45+00:00",
-     "source": "note",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-30",
-     "new": false,
-     "ko_summary": "세계 산업용 마이크로포커스 X선 검사장비 시장은 2026년 9억3300만달러에서 2032년 16억1600만달러로 확대될 전망이다.",
-     "ko_points": [
-      "마이크로포커스 X선",
-      "2026년 9억3300만달러",
-      "2032년 16억1600만달러"
-     ],
-     "ko_big": {
-      "value": "16억1600만달러",
-      "label": "2032년 시장 전망"
-     }
-    },
-    {
-     "id": "c3bdf46ff98cb7ca",
-     "title": "디아이, 삼성 중국 반도체법인과 210억원 규모 반도체 검사장비 공급계약",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nSEZqTmcyNWs5UjlRREF3SUVSQ0cxdnkybDVGbk54aF9XY0pRelhLOG53cXo2RGszTkRqeXVaa3pObkxSQjNWTGJJaFdHa2daQW9OVWhRUjI2Ml9aTm45NzhIZ2NoTk1ub0pOTjB2S2hFNDdGbEkwV1pCdw?oc=5",
-     "summary": "",
-     "published": "2026-12-28T01:32:03+00:00",
-     "source": "디지털투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-28",
-     "new": false,
-     "ko_summary": "디아이가 삼성 중국 반도체법인과 210억원 규모의 반도체 검사장비 공급계약을 맺었다.",
-     "ko_points": [
-      "디아이",
-      "삼성 중국 반도체법인",
-      "반도체 검사장비"
-     ],
-     "ko_big": {
-      "value": "210억원",
-      "label": "공급계약 규모"
-     }
-    },
-    {
-     "id": "3c55f03820ac01eb",
-     "title": "디아이, 반도체 검사장비 210억 원 공급계약…삼성 중국 법인과 체결",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MelMwdzNfeVJjbmpvbXBSUnV6ZlR0cnBmbjJCOTR6SVJGLW1BN19IMXMyaUlnbnVrbHpZWnQzc2htbzlsTTFhTWxnc25aMzFldV9rNXU5VDJRZEdiU3Jva3E4eHByNWtWVEJ3NA?oc=5",
-     "summary": "",
-     "published": "2026-12-28T01:18:55+00:00",
-     "source": "파이낸스투데이",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "결함검사",
-      "계측·검사장비"
-     ],
-     "focus": 2,
-     "first_seen": "2026-12-28",
-     "new": false,
-     "ko_summary": "디아이가 삼성 중국 법인과 210억원 규모의 반도체 검사장비 공급계약을 체결했다.",
-     "ko_points": [
-      "디아이",
-      "삼성 중국 법인",
-      "반도체 검사장비"
-     ],
-     "ko_big": {
-      "value": "210억원",
-      "label": "공급계약 규모"
-     }
-    },
-    {
-     "id": "6aa709eadcc73038",
-     "title": "Structured Illumination Microscopes Market Growth to 2035 Is Driven by Live-Cell Research and Semiconductor Inspection",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQakh3RFhZdXhodEhtQXhfWk55dW5UZE9mUDVQXzVsVmVUY20wQ1JQTXZDTEVXaXZKZi1YQUJ1SFNsUHBmZVlJcnUwS3lNWTRSUGk4T2lNdUc3UV9hX3MweFM5X2JQYk94VXZtVW5kdXpGaFpnRXhRb1NaeENrd0NZVE05ZzRpVXhXN1FzRV9MOVFrc3R6Zl9GTlpybVgwZ2JNa0Z4aTA3WGt0NjBSdkRUclQ4b25LcTFidk1EQ0xMUVpBVjY5NXlNNVRhWFVhOGdfMVRHN1dKaV9KUkNiOE1RdDBB?oc=5",
-     "summary": "",
-     "published": "2026-12-26T19:36:28+00:00",
-     "source": "IndexBox",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": false,
-     "ko_summary": "살아 있는 세포 연구와 반도체 검사가 구조화 조명 현미경 시장의 2035년까지 성장을 이끌 것으로 전망된다.",
-     "ko_points": [
-      "구조화 조명 현미경",
-      "살아 있는 세포 연구",
-      "반도체 검사"
-     ],
-     "ko_big": {
-      "value": "2035년",
-      "label": "시장 성장 전망 시점"
-     }
-    }
-   ]
+   "items": []
   },
   {
    "id": "industry",
@@ -863,499 +440,7 @@
   {
    "id": "korea",
    "title": "국내 뉴스",
-   "items": [
-    {
-     "id": "d51a063eba2730bc",
-     "title": "반도체 장비 수출통제에 中 기업 184억 원 규모 구매계약 무산",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAySUhJaWw1SU9oeDUtZThzSTdZQWJCbzBOYjRDeUMxUnNQaUJwZ1VLclBNYUxoRWltVldEWFBGcDJpb2hBUTlYWkt0ZFhUbUVOZnFrb2JBb9IBU0FVX3lxTE5EZ1VDUUdCS2gxcjY4OHhnUm43WHM1R3ZOQnFsSko2WjhNNXp1emtjdms2ZThOc0J1MXFRT0ZHME5hSDZja29PaG0zYlYyWU5BMFlV?oc=5",
-     "summary": "",
-     "published": "2027-01-02T00:55:13+00:00",
-     "source": "KPI뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "6f6e967b18bb696b",
-     "title": "ASML 장비 대체 비용 59% 폭등…중국 반도체 독립에 제동",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RkdQX1FfaE56VmRpdWxhWjM3T0hoWTlNZUdybmpvTUJaRnNfYktCNlZTRkk4bnBDWk9vNmVOTHhYbVVMODIyTGZ1X0VuRnNWZXNiTDg3X3hPTk1CWXpiUllkOEVDQVk?oc=5",
-     "summary": "",
-     "published": "2027-01-02T00:10:13+00:00",
-     "source": "제민일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "장비사"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "f4b01230002ef54d",
-     "title": "300단 넘는 낸드 시대 열린다…엘티씨 소재 사업에 쏠린 시선",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTSWw4bHVqcm9pcXpHMFF1U29ublN4Q0VOZEdnTmtwVjVmR3BrdnRIWG1iOEhOZGl5WVVvUW9lOEdxQlRrazVBNHBRQVd2MGcySHNRakQ2b0xJcjFCbEE3MjdkaTU2eHdXLWRULWdhVW94NGM?oc=5",
-     "summary": "",
-     "published": "2027-01-02T00:07:38+00:00",
-     "source": "핀포인트뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "2a092465ddfee635",
-     "title": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여겨 봐라",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lR0E4Zjc5aUhhdl9GdE5tZ0lTc0hObnBhdUZUNi1jZ1dVZ3FXd1BITzRidTBtS3lJQVdielJfQWFacEM3TkNsOEZadU5VWXdYZjhEZVN6aXFydWppbDNQak9SUTY4STRzaHlybXZaTmxaU0E?oc=5",
-     "summary": "",
-     "published": "2027-01-01T23:29:37+00:00",
-     "source": "핀포인트뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "2b1899d0baa6e50e",
-     "title": "SK하이닉스, 그룹 심장부로…반도체 중심 위상 재편",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRdmNMRkZrOGk4TDlfSUhKUDdGWkh3MTVXb2k5QXRYa0VMLXhGOU9ZSURxRnpkUktuaml5QlhRTFNJX2NFd2V3ZWxwdGtJVl85dGJIZmQxT3plQQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T23:11:00+00:00",
-     "source": "경북매일",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "13e34155b044a669",
-     "title": "이상일 용인시장, “새해에도 새 역사”…반도체·교통망 확충",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eU9DWmVkazRHb0ZLYmtsVmZFZjZjYlRKX1pndUtQNW9UQVgwcnBHYktSTE5yNWFjdFF5Z1NRMzNqQ2tTMHJGYjVSZ2duUXNMMi16c3l6RHp1enNTX2cwR3FSNkNCMUg3dDBz?oc=5",
-     "summary": "",
-     "published": "2027-01-01T22:37:38+00:00",
-     "source": "팔당유역신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "eac498884caa6407",
-     "title": "[2027 주목할 인물] SK 반도체 전략의 새 중심⋯차선용 SK하이닉스 사장",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uOWpISVNPWUg4cFVnMDIxU3pyS1ZodXZsR1J2WkZhaERBNzZ4RHJ6TUxwQlVORC11MGViTWpWYVlwSFZsN0c1R1NvNXU?oc=5",
-     "summary": "",
-     "published": "2027-01-01T22:00:01+00:00",
-     "source": "아이뉴스24",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "b6de9237e332f4b5",
-     "title": "[2027 산업대전망] 삼성·SK 반도체 증설 본격화⋯소부장에도 '훈풍' 기대",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zQXAzY0hoY3RfdFpkbno4R1FNUGgzMUFRN3NULUZpdDZxSG9SNmQ0VG1VQV9lSlRRbkFXanEydUVFWm1MMmdXdGhscjU?oc=5",
-     "summary": "",
-     "published": "2027-01-01T22:00:01+00:00",
-     "source": "아이뉴스24",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "6ae366460ee73eaa",
-     "title": "[분석] 삼성·SK, 국내 공장만 뒤처진 '친환경'…위기의 K-반도체",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14OENJVG9FZUs1ckxKbmNMbHFSTUxGVmM2Y1BhVTEwemdhNk9SRzBaeEFaZ2tuXzFTZHgzeEFBeUs2OHRGcGhBUTQwTjc4Qm1YTkN4c2VvUWpZSFRPS3dYekFzUVFYNUtCeElxdktRdlpSU0pf?oc=5",
-     "summary": "",
-     "published": "2027-01-01T22:00:00+00:00",
-     "source": "파이낸셜포스트",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "e6bea472c27b6ca6",
-     "title": "삼성전자·SK하이닉스, 연초부터 美라스베이거스서 반도체 '물밑 영업전' 치열 [CES 2027 프리뷰②]",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN1Zia1B2X1pnUW9Lbjd0T2phd0Z6cFFzNlhHUmR6aHBFN3UwUDJWUzhIMzd3QThOdFRydF9zaXU2RENjN0QzZ2F5M0t6eFJkOGY3bXRocHhaSlBBZXJLV9IBeEFVX3lxTE1LTmFHdE5GSzVaLWxsRTVOS2hkampJMHZKQnpjYlUzSkxCX21udDB6a2o1bW1DdHpnV2tsd0V4cWNlZGVVTTZxSlR6RzZzcmpRZWdZVnJxSFJ0RWxkb3pRV3NqNHdPcUFPdjk4OWVqTE51YmZfMVNXVQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T21:00:00+00:00",
-     "source": "뉴시스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "068235148ff33f17",
-     "title": "농민신문",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ubnRESjByYllvN2lXQUxNeTVoa2E0ZUhIYy15V0RST0RsaWJaTEtIaW9QczJLQ3E0aFhtR2p6Rjl2cXRtM25KbXd0a2dIaWlSd3c?oc=5",
-     "summary": "",
-     "published": "2027-01-01T18:14:02+00:00",
-     "source": "농민신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "e53b7e90c8016680",
-     "title": "[비전 인사이트] 한국 반도체 산업의 미래가 걸린 2027년",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9USzVCcl9KT2ZGSWoxVm1xMEhlQVBmU29xZlVVZ0MwOWdmUnZvNWJCMmpaQndad1hXMXZhMDNOZTRKb2lZd0h4ZW9mS05WSTJ6SXRWdVNDOUdZcXd5M3BsZG1qM091UQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T15:00:47+00:00",
-     "source": "뉴스비전e",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "0cf6eaea2b5439fa",
-     "title": "이상일 용인시장 \"첨단기업 계속 모이는 도시로\"",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBZd3FzLWQzSzhib3R1RERzMXRFVnBocndvRFNHNE5DdGx5WXZsdC1jN2gydVZsTkY3M1RLS3RpaUE0T1k1VEJ5N2dsY1pZV0h6UTB3OWlpQklWWU9tdmNMUzNNTkZXNTRjQU5qY3pUbVAxVEE?oc=5",
-     "summary": "",
-     "published": "2027-01-01T13:02:19+00:00",
-     "source": "동방일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "bb57f9e918534344",
-     "title": "美 규제 임박했는데…中 반도체, 외국산 장비·인력 의존 여전",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wVkxfdm1Mb25Ib3pjUnd3TXRQbEdTek40TUdSVEh0eTVEYU5la1ozdzAteG41d0tuOGhpbGx3Ym1SR2Y0WG1rdzdaZmZJSHpUZWfSAVNBVV95cUxNeko3azZaZUJkd1dKOVlHSUFUdjVQYkFwQ21HRlRDZzN0TlN6WUREaVlmN2V4MGtWaGs2TmtyQ05xWDN3eEJNeUYteDgtZFhibHI3WQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T12:43:06+00:00",
-     "source": "서울경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "b13fe47a1b8c393c",
-     "title": "최태원 SK회장 ‘AI 플라이휠’로 반도체·에너지·서비스 묶어 ‘선순환 성장 엔진’ 만든다",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1aGF4MWFTVjY0X1hSQTBWTHVYdHpMUzZsdUo3bmp6ZE1SMy1yYUMtNW5kd1dyVFJZNDQzVVFVNHFuNkNGLUYzRTJMLVFSN3lSaTBSeGx5WGFRVzhSUDk5YWptQTJ5SDN6RmJicWlKeFQwMnI4dVE0?oc=5",
-     "summary": "",
-     "published": "2027-01-01T12:31:22+00:00",
-     "source": "이코노미트리뷴",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "25fdff7bd75d2112",
-     "title": "용인반도체 클러스터 물줄기 새해 첫날 개통, 하반기 생산 '이상 무'",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGxiRUlwSlQ1YjZlN19IY21PZ3JmZEhnSmZmMUk3RUNGNnF5d3lsTlJIZjlWQmdJZ1ByVjg5dzhaVlJVV0MzVDJjSHVUNm9HQThKSXp5WU02WUFCajlqR1FPZnk3Q0wtS0tuaThqdmRRMm5JdEtZZEpwU0M1VGc2bA?oc=5",
-     "summary": "",
-     "published": "2027-01-01T11:32:58+00:00",
-     "source": "이데일리",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "bb2a6be8d1d463e5",
-     "title": "[신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBMzNmdkw3anRINERTWkZFbU54T0xCNGVQS2JNV1F6SFU0Q3JBeGpqem5vcUZXYTZnMFZ3VlZyblEwN3hhaEVzVzhUSXRKQQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T10:49:29+00:00",
-     "source": "전자신문",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "59d3b1a87becb703",
-     "title": "기획-AI전쟁 100년②｜AI칩 도시 평택, 서울 전력 사용량의 43%를 썼다",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1yTDVySVNhX3diREU3Y1NPYS1tNnJVdDhjYUU5M0h0ekhGbmlHVjVyOUthb0J6WWlmNFZvVE1hd1hIcURRclVXVDYtT0xzS3pPb0NyaWxrSlpFX3BwT3hyS0VwME1KNVloRFE?oc=5",
-     "summary": "",
-     "published": "2027-01-01T10:36:15+00:00",
-     "source": "OBC 뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "c0cbb655d0750945",
-     "title": "용인특례시, ‘용인반도체클러스터’ 1단계 공업용수 공급 시작 > 뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOS2dmb25VOWdDOWEycm1RMjNNa25lY1lDTU5sbmVFT2ZHWWxEemRTVEVDM3JjUHVlQUp3X1RjOUhZTkZIOE9nczhDbw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T09:26:12+00:00",
-     "source": "더코리아",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "fdcfa768a2158b59",
-     "title": "SK하이닉스 용인 반도체클러스터, 공업용수 공급 본격화…10월 HBM 수출 전망",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZlYwbUpURUFnMjl1ZkpDbTJaNmVLM2VNNzdqR1hvNkJsaHRyV3lLMXA2OWhLLVA1SXJPVGhqbzk2UVRtTU5pdDlPVFpxX0NkVGE0ZWtjTkswSzFvYU9ZSTJFMzB6QzBkaTBEWA?oc=5",
-     "summary": "",
-     "published": "2027-01-01T07:37:00+00:00",
-     "source": "폴리타임즈",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "HBM·패키징"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "dc29e887ac37911d",
-     "title": "용인 반도체 클러스터 '혈관'…26.5만t 용수 첫 공급",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80bGpjLTl0eVdQUDEyd285QXo4MDQ1TjhZMVduSENyQm9uSjUxREpTOTdHdUJjT0pfdXJqUnZXdENTSGJPN2RYVjl5aXZQZmhrcUNDeE9YcHo5UDRmQy1TSdIBeEFVX3lxTE9XOWFPbG1xSE4xVlN5Y2NGeWJBOVBRQ1p4NVZubXVwT3JfTWFwY2JzS0dKdlNrS1I3NC0tZWRncEZ1aXFZM2JCdHNQc0xTNW1UWEtzckFDM2YydGtMREF0RE8wRDE3cThmVUJ3ZS1xZ25VRTJfT1pRcQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T07:01:45+00:00",
-     "source": "뉴시스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "c11a826115aea2ba",
-     "title": "[신년사] 이상일 시장 “‘용인 대도약’ 새해에도 새 역사 만들 것”",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzcXZnVjMwRzBQazdpYk9qSVUzdWV4bjJTbzBiVEYxX1RiMWdVVEFyRG51anIxY25IMzNldHYyVkctci1ha092X3ZpUmYyaC1hajMtWDdYQTdoWHNybDJIZ2dnYWVEUVFNODVfR2RhQzE?oc=5",
-     "summary": "",
-     "published": "2027-01-01T06:38:39+00:00",
-     "source": "용인일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "5196b31730c5f7c1",
-     "title": "삼성·SK하이닉스 中 공장 장비 반입 美 승인 해 넘겨",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ET1FlN2JEbUZXNUZsZExlVTBQb0g4T3FocFhuS29Od2xnbVhIaXZ5MnpUSDMwTVUwLWJtYVQ3ZU5ScjVkcjJaN2VVLVRRZGVlN0pTU0h6Rm14VXQzMmszTHVuRXI?oc=5",
-     "summary": "",
-     "published": "2027-01-01T06:18:10+00:00",
-     "source": "매일일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "32f3ee5b4824a6de",
-     "title": "12월 반도체 수출 사상 첫 700억 달러 돌파",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GdENsR0w0SEVDcFZWYnM3bHEweDNXcWEzSXdYTGZ1M2FXVkFGWFJrelE1N1pXQXJkaWJHTWM5dk0yNkp2cXJ6NWxtdVh4UW94WXVUMm1XOXIxQkdYUEhoSmlnWDhxVF82RXNMN05TU3pwdURtbzVvRHJLSVY?oc=5",
-     "summary": "",
-     "published": "2027-01-01T06:06:11+00:00",
-     "source": "부산일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "4642a0172ed3a797",
-     "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RVk5aVGpwdmxKamJWZ3R6cUtPUUtVdjQ1aEpsVjRuVEktR0NVVjNxVnVfbHFXUVhlczBkdUFjdHhkTlVmOXB5QUFqWUxIdmd5MDE2RlZBTUYwQQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T05:28:14+00:00",
-     "source": "한국경제",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "950e09cff3c8c31e",
-     "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
-     "summary": "",
-     "published": "2027-01-01T04:36:43+00:00",
-     "source": "조선일보",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "c71cef0be3f6fe4b",
-     "title": "SK하이닉스, HBM 생산 준비 '착착'…용인반도체클러스터 용수 공급 개시",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SQXpMallEdllJSXFjQ1FESW5KNmg2RHNZUl9CYzZrd1Rka3ZZVEVmVWo0MmJFY0lRelRMbEd1WlF2UC1jd2h4X0lFRlFVMksxVWhrOC1B?oc=5",
-     "summary": "",
-     "published": "2027-01-01T04:30:03+00:00",
-     "source": "뉴스1",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "HBM·패키징"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "a7ac25e06007ccfc",
-     "title": "[반도체포커스] 中 CXMT, 자국 CPU 기업과 ‘HBM3E 동맹’…베이스 다이 국산화 추진",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44bHl0QWl1ZmZxZjFkdV9NSXI4S3hyX2J1MEFMVVg2QVhEVnVDUDM4RVFFM1JDeUtDZWYxYTdIeTJTQUs1cmdpN3FSYjMyVGNqSDFhWEs5c2hwLWNPZ3NwR1pPZEVGLUlFUUFIVVNlUTNhUU53OFdR?oc=5",
-     "summary": "",
-     "published": "2027-01-01T04:00:00+00:00",
-     "source": "이코노미트리뷴",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "e521fbef24f4d4ad",
-     "title": "美 반도체 규제에 中 보복 카드?…삼전·닉스 '초긴장'",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Z0xHazRIVDF2d1ZuWXZkODhFTTZLLVNKV3huSmlza3FPZmE2ZHpsN1RTdHFQMDRBMVh1Z0xhdk5GRmg1cG1lTTdtMm84bzFIcnVRQ1I3Zm1VaEIzZWdKR1BINktvZlRHOVE?oc=5",
-     "summary": "",
-     "published": "2027-01-01T03:33:41+00:00",
-     "source": "금융소비자뉴스",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    },
-    {
-     "id": "c17568cdefad45b1",
-     "title": "SK하이닉스, 21조원 노광장비 확보…AI 메모리 수요 자신감",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Kd0swMVd5cXQwbmdPYkI4emJ4bGRWM1JWbWZndGYxVDE5SlFnbWVjRG5jVm5SZnd1UlM4cVhtVExqUHZwai1oSEFSQ3NxU0FPZ2h1M2MybWhQek1wSHVnYTlPX0I5UU9CaEJMUDBWYk7SAXRBVV95cUxOQUJFN1VQNEM0RzZLQ2JWR3FfbzBKeVhILVBodkE4cy1NSjhNT0hqdUJLdDdSQ25nX2lpMkNLUk9HU1E5TmRlV1ZVWVhhdUhIZVlWUU4wNm5FS3c0emJqeFE4Q1c2cF9oaTd3NVJpc1V1X2hqcw?oc=5",
-     "summary": "",
-     "published": "2027-01-01T03:15:27+00:00",
-     "source": "더페어",
-     "kind": "news",
-     "extra": {
-      "via": "Google News"
-     },
-     "tags": [
-      "EUV·리소",
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2027-01-02",
-     "new": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "papers",
@@ -1866,8 +951,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 27053,
-      "heat": 1893
+      "views": 27777,
+      "heat": 1840
      },
      "image": "https://i4.ytimg.com/vi/OF_uVS_HWvQ/hqdefault.jpg",
      "tags": [
@@ -1886,8 +971,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 106336,
-      "heat": 1147
+      "views": 106379,
+      "heat": 1138
      },
      "image": "https://i4.ytimg.com/vi/oBLTCmi7ffg/hqdefault.jpg",
      "tags": [
@@ -1916,8 +1001,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 94389,
-      "heat": 772
+      "views": 94522,
+      "heat": 768
      },
      "image": "https://i4.ytimg.com/vi/so5AeaU7srU/hqdefault.jpg",
      "tags": [],
@@ -1943,8 +1028,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 100389,
-      "heat": 631
+      "views": 100403,
+      "heat": 628
      },
      "image": "https://i1.ytimg.com/vi/TXIdYTBGCEc/hqdefault.jpg",
      "tags": [],
@@ -1971,8 +1056,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 44439,
-      "heat": 379
+      "views": 44473,
+      "heat": 377
      },
      "image": "https://i1.ytimg.com/vi/L-RNJ_4cApU/hqdefault.jpg",
      "tags": [
@@ -2001,8 +1086,8 @@
      "source": "SemiAnalysis",
      "kind": "video",
      "extra": {
-      "views": 8055,
-      "heat": 152
+      "views": 8076,
+      "heat": 150
      },
      "image": "https://i4.ytimg.com/vi/WWa8ItzqNO8/hqdefault.jpg",
      "tags": [],
@@ -2029,7 +1114,7 @@
      "source": "SemiAnalysis",
      "kind": "video",
      "extra": {
-      "views": 11415,
+      "views": 11430,
       "heat": 72
      },
      "image": "https://i3.ytimg.com/vi/rfLgMnNM0JY/hqdefault.jpg",
@@ -2058,25 +1143,25 @@
    "section": "계측·검사 뉴스",
    "source": "gnews: (semiconductor OR wafer) (metrology OR \"",
    "type": "gnews",
-   "state": "ok",
-   "note": "30건",
-   "kept": 4
+   "state": "error",
+   "note": "GET 실패 https://news.google.com/rss/search?q=%28semiconductor+OR+wafer%29+%28metrology+OR+%22wafer+inspection%22+OR+%22CD-SEM%22: HTTP Error 503: Service Unavailable",
+   "kept": 0
   },
   {
    "section": "계측·검사 뉴스",
    "source": "gnews: KLA OR \"Onto Innovation\" OR \"Nova Ltd\" O",
    "type": "gnews",
-   "state": "ok",
-   "note": "40건",
-   "kept": 7
+   "state": "error",
+   "note": "GET 실패 https://news.google.com/rss/search?q=KLA+OR+%22Onto+Innovation%22+OR+%22Nova+Ltd%22+OR+%22Hitachi+High-Tech%22+OR+Camtek: HTTP Error 503: Service Unavailable",
+   "kept": 0
   },
   {
    "section": "계측·검사 뉴스",
    "source": "gnews: 반도체 (계측 OR 검사장비 OR 오버레이 OR 결함검사)",
    "type": "gnews",
-   "state": "ok",
-   "note": "47건",
-   "kept": 7
+   "state": "error",
+   "note": "GET 실패 https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%28%EA%B3%84%EC%B8%A1+OR+%EA%B2%80%EC%82%AC%EC%9E%A5%EB: HTTP Error 503: Service Unavailable",
+   "kept": 0
   },
   {
    "section": "산업 뉴스",
@@ -2130,9 +1215,9 @@
    "section": "국내 뉴스",
    "source": "gnews: 반도체 (삼성전자 OR SK하이닉스 OR 파운드리 OR HBM OR 장비",
    "type": "gnews",
-   "state": "ok",
-   "note": "100건",
-   "kept": 93
+   "state": "error",
+   "note": "GET 실패 https://news.google.com/rss/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4+%28%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+OR+SK%ED%95%98%: HTTP Error 503: Service Unavailable",
+   "kept": 0
   },
   {
    "section": "논문",
@@ -2184,7 +1269,7 @@
   }
  ],
  "counts": {
-  "total": 92,
-  "new": 39
+  "total": 46,
+  "new": 8
  }
 }
