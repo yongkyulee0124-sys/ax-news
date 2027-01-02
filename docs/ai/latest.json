@@ -1678,7 +1678,12 @@
      ],
      "focus": 1,
      "first_seen": "2027-01-02",
-     "new": true
+     "new": true,
+     "ko_summary": "더 새로운 버전의 Claude가 사용자 추적 기능 구현에 더 적극적인 것으로 보인다는 논의다.",
+     "ko_points": [
+      "Claude",
+      "사용자 추적"
+     ]
     }
    ]
   },
@@ -2621,7 +2626,17 @@
      ],
      "focus": 2,
      "first_seen": "2027-01-02",
-     "new": true
+     "new": true,
+     "ko_summary": "lokospace-ai의 LokoSpace-AI-Desktop v4.2.0은 Claude Code·Codex·DeepSeek Harness를 한 그룹 채팅에 모으는 다중 에이전트 AI 데스크톱이다. MIT 플러그인 SDK, SOP 기반 사람 승인, MCP·.lokoharness 플러그인을 지원한다.",
+     "ko_points": [
+      "v4.2.0",
+      "MIT 플러그인 SDK",
+      "MCP·.lokoharness"
+     ],
+     "ko_big": {
+      "value": "v4.2.0",
+      "label": "버전"
+     }
     },
     {
      "id": "2066b54079ccc28f",
