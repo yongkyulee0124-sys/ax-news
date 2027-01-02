@@ -4,7 +4,7 @@
  "week": "2026-W53",
  "monday": "2026-12-28",
  "range": "2026.12.28 ~ 01.03",
- "count": 632,
+ "count": 633,
  "flow": [
   "사내 에이전트 도입과 직무별 성과 평가 확대",
   "도구 반복 실행·장기 기억으로 자동화 고도화",
@@ -1243,6 +1243,18 @@
    "link": "https://github.com/Sstobo/bloodlathe"
   },
   {
+   "section": "AX 도구 깃허브",
+   "title": "lokospace-ai/LokoSpace-AI-Desktop",
+   "source": "GitHub",
+   "date": "2026-12-30",
+   "tags": [
+    "에이전트",
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://github.com/lokospace-ai/LokoSpace-AI-Desktop"
+  },
+  {
    "section": "화제 논문",
    "title": "Omni Agents' Last Exam",
    "source": "HF Daily Papers",
@@ -1827,18 +1839,6 @@
    "link": "https://arxiv.org/abs/2612.42580"
   },
   {
-   "section": "AX 도구 깃허브",
-   "title": "AlanWPY/obsidian-agent-mesh",
-   "source": "GitHub",
-   "date": "2026-12-26",
-   "tags": [
-    "에이전트",
-    "LLM"
-   ],
-   "mi": false,
-   "link": "https://github.com/AlanWPY/obsidian-agent-mesh"
-  },
-  {
    "section": "새 오픈소스",
    "title": "Heman10x-NGU/llama.blood",
    "source": "GitHub",
@@ -2106,6 +2106,17 @@
    ],
    "mi": false,
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzNsRHBaSFR4N2VaWGxzTHRIdHJUcHc4N2hOQldGOTBGNmpZV1RBc0dzY0pIOTJkNEdpdkV3WnZDS05PaS1XcWdQWWhiXzdDUVpodWd0S21xQXdK?oc=5"
+  },
+  {
+   "section": "커뮤니티 화제",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "source": "Hacker News",
+   "date": "2027-01-01",
+   "tags": [
+    "LLM"
+   ],
+   "mi": false,
+   "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
   },
   {
    "section": "국내 AI 뉴스",

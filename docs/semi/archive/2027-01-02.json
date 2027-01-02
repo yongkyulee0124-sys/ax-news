@@ -7,7 +7,7 @@
   "exclude": "QYResearch|IndexBox|market size|market (to|by) 20\\d\\d|\\bCAGR\\b|연평균 ?성장률|시장 규모.*(예측|전망)|Stock Price|주가 ?(전망|분석)|\\((NASDAQ|NYSE|NasdaqGS|KLAC|ONTO|NVMI|CAMT)[^)]*\\)|\\bstock\\b|shares (rose|fell|jump|drop)|증시|주가|장비주|Simply Wall St"
  },
  "date": "2027-01-02",
- "generated_at": "2027-01-02T11:01+09:00",
+ "generated_at": "2027-01-02T11:56+09:00",
  "digest": null,
  "highlights": [],
  "sections": [
@@ -416,76 +416,6 @@
       "자체 팹 가능성",
       "맞춤형 AI 칩"
      ]
-    },
-    {
-     "id": "eaaaaea30dd2af1d",
-     "title": "China's chip, OLED and phone makers gain scale but still trail at the high end",
-     "link": "https://www.digitimes.com/news/a20261231PD213/apple-chips-samsung-2026-equipment.html",
-     "summary": "Chinese suppliers of memory chips and OLED panels gained a bigger role in the global electronics supply chain in 2026. Still, low yields, limited access to advanced equipment, and gaps in high-end orders show that added capacity has yet to bring technological parity.",
-     "published": "2026-12-31T02:51:48+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261231pd213_files/1_b.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "중국 메모리 반도체·OLED 패널 업체들이 2026년 세계 전자 공급망에서 비중을 키웠다. 다만 낮은 수율, 첨단 장비 접근 제한, 고급 제품 수주 격차로 생산능력 확대가 기술 수준의 대등함으로 이어지지는 못했다.",
-     "ko_points": [
-      "중국 메모리·OLED",
-      "낮은 수율",
-      "첨단 장비 접근 제한"
-     ]
-    },
-    {
-     "id": "8c2e50c4b8f1d8ee",
-     "title": "Chinese wafer maker plans second 12-inch plant in six months as AI squeezes supply",
-     "link": "https://www.digitimes.com/news/a20261231VL207/tcl-12-inch-wafer-capacity-expansion.html",
-     "summary": "TCL Zhonghuan plans to invest about CNY8.2 billion (US$1.23 billion) in a 12-inch silicon wafer base in Hefei, its second major 12-inch project in less than six months, as chipmakers' expansion and AI-related demand tighten wafer supply.",
-     "published": "2026-12-31T02:51:22+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261231vl207_files/1_b.jpg",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "TCL중환이 허페이에 약 82억위안을 투자해 12인치 실리콘 웨이퍼 생산기지를 추진한다. 6개월도 안 돼 추진하는 두 번째 대형 12인치 사업으로, 반도체 업체 증설과 AI 수요로 웨이퍼 공급이 빠듯해진 데 따른 것이다.",
-     "ko_points": [
-      "TCL중환",
-      "12인치 웨이퍼",
-      "6개월 내 두 번째"
-     ],
-     "ko_big": {
-      "value": "82억위안",
-      "label": "생산기지 투자 계획"
-     }
-    },
-    {
-     "id": "b9f4504288f02953",
-     "title": "Xi'an ESWIN's 12-inch wafer expansion rattles South Korean chip suppliers",
-     "link": "https://www.digitimes.com/news/a20261231PD212/expansion-12-inch-capacity-investment-materials.html",
-     "summary": "Xi'an ESWIN Material Technology plans two silicon wafer projects in Wuhan and Hefei with a combined investment of CNY15.7 billion (about US$2.35 billion), a build-out that could raise its total capacity above 3 million 12-inch wafers a month and intensify global competition.",
-     "published": "2026-12-31T02:47:13+00:00",
-     "source": "Digitimes",
-     "kind": "news",
-     "image": "https://img.digitimes.com/newsshow/20261231pd212_files/2_b.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "시안 ESWIN이 우한과 허페이에 총 157억위안 규모의 실리콘 웨이퍼 사업 두 건을 추진한다. 증설 후 전체 12인치 웨이퍼 생산능력이 월 300만 장을 넘을 수 있어 세계 공급 경쟁이 심해질 수 있다.",
-     "ko_points": [
-      "시안 ESWIN",
-      "우한·허페이",
-      "월 300만 장 초과 가능"
-     ],
-     "ko_big": {
-      "value": "157억위안",
-      "label": "두 사업 합산 투자액"
-     }
     }
    ]
   },
@@ -521,31 +451,6 @@
       "원자 수준 정렬 측정",
       "이중층 나노 표식",
       "실리콘 나노 산란체"
-     ]
-    },
-    {
-     "id": "bca8ae18f6cb498d",
-     "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
-     "link": "https://arxiv.org/abs/2612.19555",
-     "summary": "Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their context, and cannot verify their own conclusions. This paper introduces a Multi-Agent Prover-Verifier Framework for automated RCA, inspired by inter…",
-     "published": "2026-12-12T02:04:45+00:00",
-     "source": "arXiv",
-     "kind": "paper",
-     "extra": {
-      "authors": "Koushik Ghosh, Avishek Arora, Crispin Velez, Neelima Reddy 외",
-      "category": "cs.AI"
-     },
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-15",
-     "new": false,
-     "ko_summary": "반도체 제조 불량의 원인을 찾기 위해 여러 AI가 추론과 검증을 나누는 방법을 제안했다. 수율·계측 이상을 앞선 공정의 장비·센서까지 추적할 때 생기는 논리 오류와 긴 데이터 처리 문제를 다룬다.",
-     "ko_points": [
-      "반도체 원인 분석",
-      "다중 AI 추론·검증",
-      "장비·센서 데이터"
      ]
     }
    ]
@@ -1009,8 +914,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 27777,
-      "heat": 1840
+      "views": 28913,
+      "heat": 1805
      },
      "image": "https://i4.ytimg.com/vi/OF_uVS_HWvQ/hqdefault.jpg",
      "tags": [
@@ -1039,8 +944,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 106379,
-      "heat": 1138
+      "views": 106421,
+      "heat": 1127
      },
      "image": "https://i4.ytimg.com/vi/oBLTCmi7ffg/hqdefault.jpg",
      "tags": [
@@ -1069,8 +974,8 @@
      "source": "Asianometry",
      "kind": "video",
      "extra": {
-      "views": 94522,
-      "heat": 768
+      "views": 94634,
+      "heat": 763
      },
      "image": "https://i4.ytimg.com/vi/so5AeaU7srU/hqdefault.jpg",
      "tags": [],
@@ -1096,8 +1001,8 @@
      "source": "안될공학 - IT 테크 신기술",
      "kind": "video",
      "extra": {
-      "views": 100403,
-      "heat": 628
+      "views": 100422,
+      "heat": 625
      },
      "image": "https://i1.ytimg.com/vi/TXIdYTBGCEc/hqdefault.jpg",
      "tags": [],
@@ -1125,7 +1030,7 @@
      "kind": "video",
      "extra": {
       "views": 44473,
-      "heat": 377
+      "heat": 374
      },
      "image": "https://i1.ytimg.com/vi/L-RNJ_4cApU/hqdefault.jpg",
      "tags": [
@@ -1143,64 +1048,6 @@
      "ko_big": {
       "value": "25km/h 미만",
       "label": "작동 시 차량 속도"
-     }
-    },
-    {
-     "id": "9483c356cd17a6a2",
-     "title": "2027 Outlook - Anthropic Hit $2 Trillion. Can It Double? (Year-End Special: Models, Money, Memory)",
-     "link": "https://www.youtube.com/watch?v=WWa8ItzqNO8",
-     "summary": "Anthropic ends 2026 worth over $2 trillion. Tell New York that in January and it would have been \"very shocking,\" says Joey Brookhart. Now, \"it's just one more double.\" Jordan Nanos (@JordanNanos) sits down with Andrew Megalaa, Joey Brookhart (@SaasquatchC) and Sagar Kumathe to explain why cyber is the next staircase in demand, how cutting off distillation changes the race for the frontier, why 2026 was the year people cared about memory, and why agents need so many more CPUs. The table puts three bets on the record: a video game with AAA graphics, vibe coded in under ten prompts by August 1,…",
-     "published": "2026-12-30T20:15:11+00:00",
-     "source": "SemiAnalysis",
-     "kind": "video",
-     "extra": {
-      "views": 8076,
-      "heat": 150
-     },
-     "image": "https://i4.ytimg.com/vi/WWa8ItzqNO8/hqdefault.jpg",
-     "tags": [],
-     "focus": 0,
-     "first_seen": "2026-12-31",
-     "new": false,
-     "ko_summary": "앤트로픽의 2026년 말 기업가치는 2조 달러를 넘었다. 영상은 AI의 답을 학습해 다른 모델을 만드는 ‘증류’의 차단이 경쟁에 미치는 영향과 메모리의 중요성, AI 에이전트에 더 많은 CPU가 필요한 이유를 짚는다.",
-     "ko_points": [
-      "기업가치 2조 달러 초과",
-      "모델 증류 차단",
-      "메모리·CPU"
-     ],
-     "ko_big": {
-      "value": "2조달러 초과",
-      "label": "앤트로픽 기업가치"
-     }
-    },
-    {
-     "id": "0e95aabd66d1274d",
-     "title": "2027 Outlook - Money Is the New Bottleneck. Who Pays for AI? (Year-End Special: The Customer View)",
-     "link": "https://www.youtube.com/watch?v=rfLgMnNM0JY",
-     "summary": "For the first half of 2026, everyone asked SemiAnalysis the same thing: what's the next bottleneck? Then June came around, and the question became who is going to pay for all of it. Jordan Nanos (@JordanNanos) sits down with Clara Ee, Nick Doyle and Abhilash Jain (@AbhilashJain17) to explain which June note drew a ton of backlash, why the CUDA moat ended for inference, how investors changed their minds on optics every two months, and which model each of them actually opens every day. Then come the 2027 predictions: at least four neocloud acquisitions, CPU units growing on the same order as Nv…",
-     "published": "2026-12-26T12:00:01+00:00",
-     "source": "SemiAnalysis",
-     "kind": "video",
-     "extra": {
-      "views": 11430,
-      "heat": 72
-     },
-     "image": "https://i3.ytimg.com/vi/rfLgMnNM0JY/hqdefault.jpg",
-     "tags": [
-      "AI·ML"
-     ],
-     "focus": 0,
-     "first_seen": "2026-12-27",
-     "new": false,
-     "ko_summary": "SemiAnalysis는 2026년 6월 이후 AI의 병목 논의가 비용을 누가 부담할지로 옮겨갔다고 설명한다. 추론에서 CUDA의 경쟁 우위가 끝났다는 견해와 2027년 네오클라우드 인수 최소 4건 전망을 다룬다.",
-     "ko_points": [
-      "AI 비용 부담",
-      "추론·CUDA",
-      "인수 최소 4건 전망"
-     ],
-     "ko_big": {
-      "value": "4건",
-      "label": "2027년 인수 전망 하한"
      }
     }
    ]
@@ -1332,12 +1179,12 @@
    "source": "youtube: ",
    "type": "youtube",
    "state": "ok",
-   "note": "7건",
-   "kept": 7
+   "note": "5건",
+   "kept": 5
   }
  ],
  "counts": {
-  "total": 46,
+  "total": 40,
   "new": 8
  }
 }

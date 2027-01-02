@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:01+09:00",
+ "generated_at": "2027-01-02T11:56+09:00",
  "apps": [
   {
    "id": "ai",
@@ -7,8 +7,8 @@
    "date": "2027-01-02",
    "url": "ai/",
    "counts": {
-    "total": 102,
-    "new": 42
+    "total": 99,
+    "new": 43
    },
    "digest": "• SuperMem은 텍스트와 원본 매체를 묶는 장기 기억 구조를 제시했고, 별도 연구는 에이전트 행동 승인 전 시뮬레이션으로 후속 영향을 살피는 접근을 제안했다.\n• Reflex-RUA는 대형 시각·언어 모델과 빠른 행동 정책을 결합해 호출 비용과 복구 문제를 다루며, 평가 연구는 이전 상호작용을 설명하는 한 문장의 영향을 살핀다.\n• 사이먼 윌리슨은 에이전트가 유용한 소프트웨어 범주로 자리 잡았다고 평가했고, 보안 테스트·영상 편집·가계 연구용 실행 기반과 도구도 소개됐다.",
    "highlights": [
@@ -67,6 +67,16 @@
      "ko_summary": "이 연구는 이전 에이전트 상호작용을 설명하는 한 문장이 평가에 영향을 주는지 살핀다. 7B 모델의 응답은 고정하고, 8B~32B 공개 가중치 평가 모델 4개에 제공하는 문장만 바꾼다."
     },
     {
+     "title": "lokospace-ai/LokoSpace-AI-Desktop",
+     "link": "https://github.com/lokospace-ai/LokoSpace-AI-Desktop",
+     "source": "GitHub",
+     "tags": [
+      "에이전트",
+      "LLM"
+     ],
+     "ko_summary": null
+    },
+    {
      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
      "link": "https://huggingface.co/papers/2612.47935",
      "source": "HF Daily Papers",
@@ -87,20 +97,9 @@
       "멀티모달"
      ],
      "ko_summary": "이 저장소는 Claude Code와 AI 에이전트용 무료 인물 발화 영상 편집 스킬을 제공한다. 원본을 세로형 짧은 영상으로 바꾸며, 벵골어·영어 단어별 자막과 보조 영상·3D 소품·효과음·음악을 넣는다."
-    },
-    {
-     "title": "starl3xx/ethical-genealogy-agent-kit",
-     "link": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
-     "source": "GitHub",
-     "tags": [
-      "에이전트",
-      "LLM",
-      "오픈모델"
-     ],
-     "ko_summary": "이 키트는 Claude Code·Codex 등에서 쓰는 윤리적 AI 가계 연구용 플러그인과 공개 도구를 제공한다. 63개 기록 보관소의 검색 준비 기능, 200개 이상 보관소의 검색 자격 목록, 가계도 파일 점검과 필기 검토를 포함한다."
     }
    ],
-   "errors": 3
+   "errors": 2
   },
   {
    "id": "semi",
@@ -108,7 +107,7 @@
    "date": "2027-01-02",
    "url": "semi/",
    "counts": {
-    "total": 46,
+    "total": 40,
     "new": 8
    },
    "digest": null,
