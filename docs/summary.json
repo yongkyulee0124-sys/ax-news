@@ -10,7 +10,7 @@
     "total": 102,
     "new": 42
    },
-   "digest": null,
+   "digest": "• SuperMem은 텍스트와 원본 매체를 묶는 장기 기억 구조를 제시했고, 별도 연구는 에이전트 행동 승인 전 시뮬레이션으로 후속 영향을 살피는 접근을 제안했다.\n• Reflex-RUA는 대형 시각·언어 모델과 빠른 행동 정책을 결합해 호출 비용과 복구 문제를 다루며, 평가 연구는 이전 상호작용을 설명하는 한 문장의 영향을 살핀다.\n• 사이먼 윌리슨은 에이전트가 유용한 소프트웨어 범주로 자리 잡았다고 평가했고, 보안 테스트·영상 편집·가계 연구용 실행 기반과 도구도 소개됐다.",
    "highlights": [
     {
      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
@@ -22,7 +22,7 @@
       "문서·업무자동화",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "SuperMem은 텍스트·이미지·음성·영상을 함께 다루는 에이전트 장기 기억 구조다. 기존에는 복잡한 관계를 텍스트에만 적용하거나 여러 매체를 단순 연결했지만, 각 기억의 텍스트와 원본 매체를 함께 묶는다."
     },
     {
      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
@@ -33,7 +33,7 @@
       "LLM",
       "문서·업무자동화"
      ],
-     "ko_summary": null
+     "ko_summary": "이 논문은 사용자가 에이전트의 행동을 승인하기 전에 시뮬레이션으로 이후 결과를 살펴보는 접근을 제안한다. 승인 요청만으로는 드러나지 않는 후속 영향과 대안 판단의 어려움을 다룬다."
     },
     {
      "title": "2026 in LLMs: The year of tools in a loop",
@@ -43,7 +43,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "사이먼 윌리슨은 2026년 회고에서 에이전트가 유용한 소프트웨어 범주로 자리 잡았다고 평가했다. 코드의 95%를 AI가 작성했다는 말도 더는 놀랍지 않을 만큼 개발 방식이 바뀌었다고 썼다."
     },
     {
      "title": "mikedesu/berserker",
@@ -53,7 +53,7 @@
       "에이전트",
       "LLM"
      ],
-     "ko_summary": null
+     "ko_summary": "mikedesu/berserker는 Rust로 만든 자율 보안 테스트·버그바운티 에이전트 실행 기반이다. 특정 모델 제공업체에 종속되지 않으며, 로컬·클라우드 LLM으로 장시간 무인 실행하도록 설계됐다."
     },
     {
      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
@@ -64,7 +64,7 @@
       "LLM",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "이 연구는 이전 에이전트 상호작용을 설명하는 한 문장이 평가에 영향을 주는지 살핀다. 7B 모델의 응답은 고정하고, 8B~32B 공개 가중치 평가 모델 4개에 제공하는 문장만 바꾼다."
     },
     {
      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
@@ -75,7 +75,7 @@
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "Reflex-RUA는 판단을 맡는 대형 시각·언어 모델과 빠른 행동 정책을 결합한 로봇 에이전트다. 매 제어 단계의 대형 모델 호출 비용을 줄이고, 지시 불일치·잦은 검증·낯선 장면의 복구 문제를 다룬다."
     },
     {
      "title": "lutfur-rahman-build/ai-talking-head-reel-editor",
@@ -86,7 +86,7 @@
       "LLM",
       "멀티모달"
      ],
-     "ko_summary": null
+     "ko_summary": "이 저장소는 Claude Code와 AI 에이전트용 무료 인물 발화 영상 편집 스킬을 제공한다. 원본을 세로형 짧은 영상으로 바꾸며, 벵골어·영어 단어별 자막과 보조 영상·3D 소품·효과음·음악을 넣는다."
     },
     {
      "title": "starl3xx/ethical-genealogy-agent-kit",
@@ -97,7 +97,7 @@
       "LLM",
       "오픈모델"
      ],
-     "ko_summary": null
+     "ko_summary": "이 키트는 Claude Code·Codex 등에서 쓰는 윤리적 AI 가계 연구용 플러그인과 공개 도구를 제공한다. 63개 기록 보관소의 검색 준비 기능, 200개 이상 보관소의 검색 자격 목록, 가계도 파일 점검과 필기 검토를 포함한다."
     }
    ],
    "errors": 3
